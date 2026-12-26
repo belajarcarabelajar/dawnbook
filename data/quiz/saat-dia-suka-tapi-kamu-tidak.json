@@ -1,0 +1,1589 @@
+{
+  "book": "saat-dia-suka-tapi-kamu-tidak",
+  "chapters": {
+    "content/01_perasaan-yang-tidak-berbalas-itu-umum.html": [
+      {
+        "question": "Dua orang sudah berpacaran beberapa bulan. Yang satu sangat dalam perasaannya, sedangkan pasangannya hanya suka sekadarnya. Dalam penelitian Bringle dan rekan, hubungan ini termasuk apa?",
+        "options": [
+          "Di luar keduanya, sebab yang diteliti hanya orang yang belum berpacaran",
+          "Cinta tak berbalas, sebab kadar perasaan keduanya tidak setara",
+          "Cinta yang setara, sebab keduanya sudah resmi berpacaran",
+          "Cinta tak berbalas, sebab yang satu masih mengejar pasangannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Cakupan unrequited love dalam penelitian itu cukup lebar, sampai ke unequal love atau cinta yang tidak setara. Keduanya memang saling suka, tetapi kadarnya jauh berbeda. Status berpacaran tidak mengeluarkan mereka dari cakupan itu.",
+        "evidence_quote": "sampai cinta yang tidak setara (*unequal love*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti membandingkan rasa cinta tak berbalas dengan cinta yang saling suka. Pola mana yang sesuai dengan hasil penelitian kedua Bringle dan rekan?",
+        "options": [
+          "Gairah dan komitmen lebih lemah, gejolak batin lebih kuat",
+          "Gairah lebih kuat, komitmen dan gejolak batin lebih lemah",
+          "Gairah, komitmen, dan gejolak batin sama-sama lebih kuat",
+          "Gairah dan gejolak batin lebih kuat, komitmen lebih lemah"
+        ],
+        "answer_index": 0,
+        "explanation": "Cinta tak berbalas kalah kuat pada gairah, komitmen, dan aspek sejenisnya. Ia hanya unggul pada gejolak batin (turmoil). Gejolak dan gairah dibandingkan sebagai aspek yang berbeda, jadi gejolak yang kuat tidak berarti gairahnya juga kuat.",
+        "evidence_quote": "Cinta tak berbalas terasa kurang kuat pada gairah dan komitmen, tetapi lebih kuat pada gejolak batin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari 318 siswa dan mahasiswa, 88% pernah mengalami cinta tak berbalas dan 70% pernah mengalami cinta yang setara dalam dua tahun terakhir. Apa yang bisa disimpulkan dari dua angka itu?",
+        "options": [
+          "Kebanyakan peserta berpindah dari cinta tak berbalas ke cinta setara",
+          "Peserta terbagi menjadi kelompok yang ditolak dan kelompok yang diterima",
+          "Cinta tak berbalas bertahan lebih lama daripada cinta yang setara",
+          "Lebih dari separuh peserta mengalami keduanya dalam rentang waktu itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Jumlah 88% dan 70% adalah 158%, jadi paling sedikit 58% peserta masuk ke dua hitungan sekaligus. Angka itu tidak memberi tahu mana yang terjadi lebih dulu atau berapa lama masing-masing bertahan.",
+        "evidence_quote": "88% pernah mengalami setidaknya satu jenis cinta yang tidak berbalas, sementara cinta yang setara, yaitu saling suka, pernah dialami 70%",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah akun menulis, \"Hampir sembilan dari sepuluh orang dewasa saat ini sedang mengalami cinta tak berbalas,\" sambil mengutip angka 88% dari Bringle dan rekan. Dua kekeliruan apa yang ada di kalimat itu?",
+        "options": [
+          "Angkanya milik rasa naksir orang sekitar, dan pembulatannya terlalu jauh ke atas",
+          "Angkanya dibulatkan berlebihan, dan populasinya diperluas dari sampel yang berisi pelajar",
+          "Populasinya diperluas dari pelajar, dan pengalaman dua tahun dibaca sebagai saat ini",
+          "Pengalaman dua tahun dibaca sebagai saat ini, dan angkanya milik cinta yang setara"
+        ],
+        "answer_index": 2,
+        "explanation": "Pesertanya siswa dan mahasiswa yang mudah dijangkau, dan mereka ditanya tentang dua tahun terakhir. Pembulatan 88% menjadi hampir sembilan dari sepuluh masih wajar. Naksir orang sekitar angkanya 63%, sedangkan cinta yang setara 70%.",
+        "evidence_quote": "Dalam satu sampel kemudahan berisi pelajar, 88% pernah mengalami cinta tak berbalas dalam dua tahun terakhir.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu sedang bingung karena disukai orang yang tidak ia sukai. Kamu ingin menghiburnya dengan berkata, \"Tenang, 88% orang juga pernah ada di posisimu.\" Mengapa angka dari Bringle dan rekan kurang pas untuk kalimat itu?",
+        "options": [
+          "Yang diukur adalah pasangan yang perasaannya saling berbalas",
+          "Yang diukur adalah pengalaman orang yang menyimpan rasa",
+          "Yang diukur adalah gabungan cerita dari kedua belah pihak",
+          "Yang diukur adalah rasa yang sudah pernah dinyatakan langsung"
+        ],
+        "answer_index": 1,
+        "explanation": "Temanmu berada di sisi orang yang disukai, dan sisi itu tidak ikut diukur. Angka 88% menggambarkan mereka yang perasaannya tidak bertemu balasan. Cerita dari kedua sisi datang dari penelitian lain, yaitu Baumeister dan rekan.",
+        "evidence_quote": "Yang diukur hanya sisi orang yang menyimpan rasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misalkan rasa naksir pada orang terkenal dikeluarkan dari hitungan Bringle dan rekan. Apa yang akan terjadi pada angka 88%?",
+        "options": [
+          "Turun sebanyak semua peserta yang pernah mengalami jenis itu",
+          "Turun sampai sama dengan angka naksir orang di sekitar",
+          "Turun sebanyak peserta yang hanya mengalami jenis itu",
+          "Tetap, karena naksir orang di sekitar lebih banyak dialami"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka 88% mencakup siapa pun yang mengalami minimal satu jenis. Peserta yang naksir selebritas dan juga mengalami jenis lain tetap terhitung, jadi tidak semuanya hilang dari hitungan. Angka naksir orang di sekitar pun baru satu jenis, sebab masih ada yang lain seperti merindukan mantan kekasih.",
+        "evidence_quote": "Hitungannya ikut memasukkan rasa naksir pada selebritas, yang tentu berbeda dengan disukai oleh teman sendiri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Suasana hati orang yang naksir naik turun mengikuti balasan yang ia terima. Orang yang ditaksir pun ikut gelisah setiap kali melihatnya murung. Ciri mana dalam gambaran Baumeister dan rekan yang paling tampak di sini?",
+        "options": [
+          "Perasaan yang saling bergantung",
+          "Kadar cinta yang tidak setara",
+          "Gejolak batin yang lebih kuat",
+          "Sikap saling tidak memahami"
+        ],
+        "answer_index": 0,
+        "explanation": "Perasaan yang satu ikut bergerak karena yang lain, dan itulah emotional interdependence. Sikap saling tidak memahami juga disebut Baumeister, tetapi maknanya lain. Gejolak batin dan cinta tidak setara berasal dari penelitian Bringle.",
+        "evidence_quote": "sikap saling tidak memahami dan perasaan yang saling bergantung",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "\"Yang disukai mah enak, tinggal bilang tidak. Yang berat itu cuma yang ditolak,\" kata temanmu. Tanggapan mana yang sejalan dengan gambaran Baumeister dan rekan?",
+        "options": [
+          "Keduanya tertekan, tetapi yang ditolak terbukti lebih berat",
+          "Keduanya tertekan, dan masing-masing sulit memahami sisi yang lain",
+          "Keduanya tertekan, dan beban mereka terbukti sama berat",
+          "Keduanya tertekan, dan masing-masing paham beban yang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Baumeister dan rekan menyebutnya pengalaman yang menekan kedua belah pihak, ditandai sikap saling tidak memahami. Gambaran itu tidak membandingkan siapa yang lebih berat, dan tidak menjadikan salah satunya tokoh jahat atau pihak yang lemah.",
+        "evidence_quote": "Kurang lebih artinya pengalaman yang menekan bagi kedua belah pihak, ditandai dengan sikap saling tidak memahami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tahu sampel Bringle dan rekan tidak mewakili masyarakat, temanmu bertanya apakah angka 88% masih ada gunanya. Jawaban mana yang paling pas?",
+        "options": [
+          "Masih, sebagai petunjuk bahwa pengalaman ini lazim",
+          "Masih, sebagai petunjuk seberapa sering orang disukai tanpa membalas",
+          "Masih, sebagai ukuran bagi semua pelajar, di luar orang dewasa",
+          "Masih, sebagai bukti bahwa rasa tak berbalas lebih kuat daripada yang setara"
+        ],
+        "answer_index": 0,
+        "explanation": "Batasan sampel mengubah cara membaca angka, tanpa menghapus gunanya. Menjadikannya ukuran bagi semua pelajar tetap berlebihan, karena pesertanya dipilih atas dasar kemudahan. Sisi orang yang disukai juga tidak ikut diukur.",
+        "evidence_quote": "angka 88% sebaiknya dibaca sebagai petunjuk bahwa pengalaman ini lazim",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Situasi mana yang berada di luar pengertian cinta tak berbalas yang dipakai para peneliti?",
+        "options": [
+          "Seorang penggemar jatuh hati pada aktor yang tidak mengenalnya",
+          "Seorang mahasiswa merindukan mantan yang sudah bersama orang lain",
+          "Seorang siswa diam-diam menyukai teman sekelompok yang menyukai orang lain",
+          "Dua sahabat saling suka, tetapi sama-sama belum berani mengaku"
+        ],
+        "answer_index": 3,
+        "explanation": "Cinta tak berbalas ditandai oleh perasaan yang tidak bertemu dengan perasaan yang sama. Pada dua sahabat itu perasaannya sudah bertemu, hanya belum terucap. Siswa yang diam juga belum mengaku, tetapi perasaannya tidak bertemu balasan.",
+        "evidence_quote": "Yang menyatukan semuanya adalah perasaan yang tidak bertemu dengan perasaan yang sama dari pihak lain.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pertanyaan-yang-sebenarnya-bukan-pertanyaan.html": [
+      {
+        "question": "\"Percuma dia pakai kode, kamu juga langsung tahu maksudnya,\" komentar temanmu. Bagaimana Pinker dan rekan akan menilai kode semacam itu?",
+        "options": [
+          "Sudah gagal, karena maksudnya telah menjadi pengetahuan bersama",
+          "Tetap berguna, selama kalimatnya masih bisa dibaca sebagai basa-basi",
+          "Sudah gagal, karena alasan \"cuma iseng\" tidak akan meyakinkanmu lagi",
+          "Tetap berguna, selama alasan penyangkalannya terdengar meyakinkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Celah untuk menyangkal cukup ada, walau tidak meyakinkan. Tahu maksudnya juga berbeda dari pengetahuan bersama, karena belum ada pernyataan yang membuat kalian berdua tahu bahwa masing-masing sudah tahu.",
+        "evidence_quote": "Artinya, celah untuk menyangkal tidak harus meyakinkan. Cukup ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah tahu dia menyukaimu, dan dia menduga kamu sudah tahu. Lalu dia berkata, \"Aku suka kamu.\" Dalam kerangka Pinker dan rekan, apa yang berubah setelah kalimat itu?",
+        "options": [
+          "Dia akhirnya tahu apakah perasaannya akan berbalas",
+          "Kalian sama-sama tahu bahwa yang lain sudah tahu",
+          "Kalian lebih mudah kembali ke hubungan yang semula",
+          "Kamu akhirnya punya informasi baru tentang perasaannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pernyataan terang-terangan menciptakan common knowledge (pengetahuan bersama), dan pengetahuan semacam ini tidak bisa ditarik kembali. Isi perasaannya sudah kamu ketahui sebelumnya. Kemudahan kembali ke hubungan semula justru dikaitkan dengan ucapan yang memutar.",
+        "evidence_quote": "Kamu tahu, dia tahu, dan kalian berdua tahu bahwa masing-masing sudah tahu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lee dan Pinker (2010) menambahkan gagasan penyangkalan tingkat kedua (higher-order plausible deniability). Keadaan mana yang dijelaskan oleh gagasan ini?",
+        "options": [
+          "Orang bicara memutar lagi saat pendengar sudah pernah menolak",
+          "Orang tetap bicara memutar saat penyangkalannya tidak meyakinkan",
+          "Orang tetap bicara memutar saat pendengar sudah diketahui bersedia",
+          "Orang bicara memutar saat sikap pendengar masih belum jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesediaan pendengar sudah diketahui, jadi takut ditolak tidak lagi menjelaskan sikap itu. Kegunaan lainnya adalah mencegah kepastian, gosip, dan pengetahuan bersama tentang permintaannya. Penyangkalan yang tidak meyakinkan adalah gagasan dari esai tahun 2008.",
+        "evidence_quote": "bahkan ketika kesediaan pendengar sudah diketahui, ucapan tidak langsung masih berguna karena mencegah kepastian, gosip",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel menulis, \"Pinker, Nowak, dan Lee (2008) menemukan bahwa ajakan memakai kode membuat pertemanan lebih cepat pulih setelah ditolak.\" Apa yang perlu diperbaiki?",
+        "options": [
+          "Itu masih dugaan, dan penggagasnya Lee dan Pinker pada 2010",
+          "Itu memang temuan, tetapi dari eksperimen Lee dan Pinker pada 2010",
+          "Itu masih dugaan, dan tulisannya tidak memuat eksperimen",
+          "Itu memang temuan, tetapi hanya untuk ajakan yang berupa rayuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tulisan tahun 2008 berupa esai perspektif dengan argumen teoretis. Gagasan bahwa hubungan lebih mudah kembali seperti semula masih hipotesis dan belum diuji di sana. Kata \"menemukan\" membuatnya terdengar seperti hasil uji.",
+        "evidence_quote": "Perlu dicatat, ini masih hipotesis mereka dan belum diuji dalam tulisan itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, \"Malam Minggu di kosku sepi banget, nggak ada teman ngobrol. Sayang, ya.\" Kamu risi, tetapi sulit menegurnya dengan keras. Apa penyebabnya menurut logika ucapan tidak langsung?",
+        "options": [
+          "Secara harfiah tidak ada yang ia minta darimu",
+          "Alasan penyangkalannya terdengar terlalu meyakinkan",
+          "Maksud ucapannya masih terlalu samar untuk ditangkap",
+          "Kesediaanmu untuk datang sudah ia ketahui lebih dulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimatnya hanya bercerita soal kos yang sepi, sehingga kamu tidak punya pegangan untuk bereaksi keras. Itulah plausible deniability, dan celahnya tidak harus meyakinkan. Kamu tetap boleh membaca maksudnya, dan menangkapnya tidak menandakan kamu terlalu percaya diri.",
+        "evidence_quote": "Pendengar yang tidak mau tidak punya pegangan untuk bereaksi keras, karena secara harfiah tidak ada yang diminta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tidak tertarik, lalu mendapat pesan, \"Libur panjang nanti kamu sendirian aja, atau ada yang nemenin?\" Balasan mana yang menjaga pintu keluar bagi kedua pihak?",
+        "options": [
+          "\"Liburan nanti aku bantu-bantu di rumah nenek.\"",
+          "\"Belum tahu. Kamu mau ngajak aku jalan, ya?\"",
+          "\"Sama keluarga. Aku cuma anggap kamu teman, ya.\"",
+          "\"Sendirian, tapi aku belum mau pacaran dulu.\""
+        ],
+        "answer_index": 0,
+        "explanation": "Jawaban soal jadwal saja tidak menyentuh perasaan siapa pun, jadi belum ada penolakan yang harus terucap. Tiga balasan lain boleh dipakai, tetapi semuanya membuka maksud tersembunyi itu. Jawaban harfiah hanya berlaku sementara. Kalau pertanyaannya terus datang, jawaban yang lebih terang mungkin dibutuhkan.",
+        "evidence_quote": "Karena tidak ada ajakan yang terucap, tidak ada penolakan yang perlu terucap.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu dia bertanya, \"Minggu biasanya ngapain?\" dan jawaban soal jadwal terasa cukup. Sekarang dia menulis, \"Minggu ini nonton berdua, mau?\" Mengapa menjawab jadwal saja kini mungkin kurang memadai?",
+        "options": [
+          "Alasan jadwal sudah pernah dipakai, jadi ia tidak akan mempercayainya",
+          "Ia sudah yakin kamu bersedia, jadi yang tersisa hanya mencegah gosip",
+          "Ia sudah menebak perasaanmu, jadi kalian punya pengetahuan bersama",
+          "Ajakannya sudah terucap, jadi celah untuk menyangkalnya ikut hilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Jawaban harfiah bekerja selama pesannya masih bisa dibaca sebagai basa-basi. Begitu ajakannya jelas, jawaban yang lebih terang mungkin dibutuhkan. Yang mengubah keadaan adalah bentuk ajakannya, sedangkan alasan yang sudah pernah dipakai tidak dipersoalkan.",
+        "evidence_quote": "Kalau pertanyaan yang sama terus datang atau berubah menjadi ajakan yang jelas, celah penyangkalannya ikut hilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merasa ada maksud lain di balik pertanyaan ringan dari teman lesmu, lalu bertanya-tanya apakah kamu kegeeran. Sikap mana yang sejalan dengan teori ucapan tidak langsung?",
+        "options": [
+          "Menangkap subteks itu tanda kegeeran, walau tebakanmu bisa saja tepat",
+          "Menangkap subteks itu wajar, dan tebakanmu tetap bisa meleset",
+          "Menangkap subteks itu wajar, asalkan ia mengakui maksudnya lebih dulu",
+          "Menangkap subteks itu wajar, karena pertanyaan ringan umumnya pendekatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ucapan tidak langsung memang bekerja dengan maksud yang sampai tanpa diucapkan, jadi menangkapnya tidak berarti terlalu percaya diri dan tidak menunggu pengakuan. Namun, tidak setiap pertanyaan ringan adalah pendekatan.",
+        "evidence_quote": "Menangkap maksud lain di balik pertanyaan ringan tidak menandakan kamu terlalu percaya diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Kalau serius, dia pasti terus terang. Pakai kode begitu artinya cuma main-main,\" kata sepupumu. Bagian mana dari teori Pinker dan rekan yang membuat kesimpulan itu goyah?",
+        "options": [
+          "Jalan memutar membuat kalian berdua sama-sama mengakui maksudnya",
+          "Jalan memutar lebih sering berhasil daripada ajakan yang terus terang",
+          "Jalan memutar bisa melindunginya dari rasa yang tidak berbalas",
+          "Jalan memutar menandakan perasaan yang lebih dalam daripada terus terang"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang bicara memutar bisa jadi sedang menjaga diri, jadi caranya belum menunjukkan bahwa ia bermain-main. Teori itu juga tidak mengukur kedalaman perasaan atau keberhasilan ajakan, dan kode justru menunda pengakuan bersama.",
+        "evidence_quote": "Bisa jadi ia sedang menjaga diri dari kemungkinan perasaannya tidak berbalas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam teori strategic speaker (pembicara strategis), kondisi mana yang mendorong seseorang mencari ruang penyangkalan?",
+        "options": [
+          "Ia belum yakin pendengarnya sudah tahu perasaannya",
+          "Ia belum yakin pendengarnya sanggup menangkap maksudnya",
+          "Ia belum yakin perasaannya sendiri sudah cukup serius",
+          "Ia belum yakin pendengarnya akan ramah atau memusuhi"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketidakpastian soal reaksi pendengar membuat ruang penyangkalan berharga. Dalam percakapan sehari-hari, hukuman yang dihindari bisa sebatas sanksi emosional. Pembicara tetap berharap maksudnya sampai kepada pendengar yang mau bekerja sama.",
+        "evidence_quote": "ketika ia tidak yakin apakah pendengarnya akan bersikap kooperatif atau bermusuhan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_ramah-tidak-sama-dengan-tertarik.html": [
+      {
+        "question": "Seorang teman bergaya jenaka (playful) melontarkan candaan yang terasa seperti rayuan. Kemungkinan mana yang paling khas untuk gaya itu?",
+        "options": [
+          "Ia menikmati candaannya sendiri tanpa sedang mencari hubungan",
+          "Ia mencari kedekatan emosional dan memakai candaan sebagai jalannya",
+          "Ia mengira kamu lebih dulu tertarik, lalu menanggapinya dengan candaan",
+          "Ia sudah lama tertarik, tetapi pesannya butuh waktu untuk sampai"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang bergaya jenaka menikmati tebar pesona demi kesenangannya sendiri, bahkan ketika hubungan tidak ada di pikirannya. Pesan yang lama sampai khas gaya sopan, sedangkan mencari kedekatan emosional khas gaya tulus.",
+        "evidence_quote": "Orang bergaya jenaka, misalnya, menikmati tebar pesona demi kesenangannya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepanjang obrolan pertama, seseorang tampak menahan diri dan menjaga jarak. Temanmu menyimpulkan, \"Jelas dia tidak tertarik.\" Apa kelemahan kesimpulan itu?",
+        "options": [
+          "Orang bergaya tulus juga bersikap begitu saat mencari kedekatan emosional",
+          "Obrolan pertama terlalu singkat untuk memperlihatkan gaya seseorang",
+          "Orang bergaya fisik juga bersikap begitu sambil menunggu tanda darimu",
+          "Orang bergaya sopan juga bersikap begitu, dan ia bisa saja tertarik"
+        ],
+        "answer_index": 3,
+        "explanation": "Hall dan Xing mendapati orang bergaya sopan lebih menahan diri, padahal ketertarikannya bisa luput kamu sadari. Pola itu sudah tampak dalam obrolan 10 sampai 12 menit. Sikap itu juga belum menandakan ia tertarik, karena satu sinyal belum cukup untuk menyimpulkan isi hati seseorang.",
+        "evidence_quote": "orang bergaya sopan bisa saja sedang tertarik tanpa kamu sadari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang dengan gaya tebar pesona mana yang paling perlu memeriksa ulang keyakinannya bahwa lawan bicaranya tertarik?",
+        "options": [
+          "Gaya jenaka",
+          "Gaya tulus",
+          "Gaya fisik",
+          "Gaya sopan"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak. Gaya jenaka punya persoalan yang arahnya lain, yaitu candaannya bisa terasa seperti rayuan bagi orang yang mendengarnya.",
+        "evidence_quote": "Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dari sebuah kuesioner, temanmu sudah tahu gaya tebar pesonanya. Sekarang ia ingin tahu alasan apa saja yang bisa mendorong orang menebar pesona. Rujukan mana yang paling pas?",
+        "options": [
+          "Pengamatan Hall dan Xing",
+          "Alat ukur Hall dan rekan",
+          "Penelitian Henningsen",
+          "Penelitian laboratorium Abbey"
+        ],
+        "answer_index": 2,
+        "explanation": "Henningsen memetakan enam motivasi, seperti kesenangan, menjajaki, dan harga diri. Alat ukur Hall dan rekan menjawab pertanyaan tentang cara atau gaya, sedangkan Abbey meneliti bagaimana keramahan dibaca orang lain.",
+        "evidence_quote": "Selain gaya, ada pula alasan. Henningsen (2004) menyebut enam motivasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Laki-laki tebar pesona buat senang-senang, perempuan buat cari hubungan,\" ujar seorang teman. Apa yang perlu dikoreksi menurut penelitian tentang alasan orang menebar pesona?",
+        "options": [
+          "Keduanya sama banyak mengaitkannya dengan kesenangan",
+          "Perempuan juga lebih banyak mengaitkannya dengan kesenangan",
+          "Laki-laki juga lebih banyak mengaitkannya dengan hubungan",
+          "Keduanya sama banyak mengaitkannya dengan hubungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Perempuan lebih banyak mengaitkan flirting dengan hubungan dan juga kesenangan. Laki-laki cenderung memandangnya lebih bermuatan seksual. Yang tidak menunjukkan perbedaan adalah harga diri, menjajaki, dan instrumental.",
+        "evidence_quote": "Perempuan lebih banyak mengaitkan *flirting* dengan motivasi hubungan dan kesenangan daripada laki-laki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah acara kampus, satu orang mengenang obrolan mereka sebagai hiburan ringan, sedangkan yang lain mengenangnya sebagai awal hubungan. Bagaimana Henningsen menjelaskan selisih seperti ini?",
+        "options": [
+          "Keduanya memaknai momen itu dengan motivasi yang berlainan",
+          "Salah satunya menutupi niat yang sebenarnya selama mengobrol",
+          "Keduanya memakai gaya tebar pesona yang berlainan saat mengobrol",
+          "Salah satunya mengirim sinyal yang kurang jelas selama mengobrol"
+        ],
+        "answer_index": 0,
+        "explanation": "Henningsen membingkai perbedaan motivasi sebagai sumber salah komunikasi. Momennya sama, tetapi alasan yang dipakai untuk memaknainya berbeda. Gaya adalah soal cara menunjukkan rasa suka, dan itu dibahas dalam penelitian Hall.",
+        "evidence_quote": "Kalau dua orang membaca momen yang sama dengan alasan yang berbeda di kepala, wajar jika kesimpulan mereka juga berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam penelitian Abbey (1982), ada yang menduga peserta laki-laki menilai perempuan lebih menggoda hanya karena terbawa suasana saat mengobrol langsung. Bagian mana dari hasilnya yang melemahkan dugaan itu?",
+        "options": [
+          "Obrolannya hanya berlangsung lima menit di dalam laboratorium",
+          "Laki-laki yang hanya mengamati pun menilai dengan pola serupa",
+          "Perempuan yang mengamati menilai laki-laki sama menggodanya",
+          "Pengamatnya menonton dari tempat yang tidak terlihat peserta"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau penyebabnya hanya suasana obrolan, pengamat laki-laki semestinya tidak ikut menilai begitu. Nyatanya pola itu muncul pada yang mengobrol maupun yang menonton. Posisi pengamat yang tersembunyi hanya bagian dari cara penelitiannya.",
+        "evidence_quote": "peserta laki-laki, baik yang ikut mengobrol maupun yang mengamati",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah membaca penelitian Abbey, seseorang ingin menulis satu kesimpulan. Kalimat mana yang masih didukung penelitian itu?",
+        "options": [
+          "Perempuan mungkin lebih sering keliru membaca keramahan daripada laki-laki",
+          "Perempuan yang ramah mungkin memang sedang menunjukkan ketertarikan",
+          "Laki-laki mungkin lebih tepat membaca ketertarikan daripada perempuan",
+          "Keramahan mungkin dibaca sebagai ketertarikan oleh orang yang melihat"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang diukur adalah penilaian orang, jadi niat perempuan yang dinilai tidak ikut terbukti, begitu pula siapa yang menilai lebih tepat. Sampelnya kecil, berisi mahasiswa, dan terbit pada 1982, sehingga yang bisa diambil sebatas kemungkinan.",
+        "evidence_quote": "Yang bisa kita ambil hanyalah kemungkinan bahwa keramahan bisa dibaca sebagai ketertarikan oleh orang yang melihatnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Kamu selalu balas chat-ku cepat, jadi kukira kamu juga suka,\" kata seorang kenalan. Kamu memang seperti itu ke semua orang. Cara pandang mana yang paling sesuai?",
+        "options": [
+          "Ia salah paham, dan itu tidak membuatmu berutang perasaan",
+          "Ia salah paham, dan itu perlu kamu tebus dengan satu kesempatan",
+          "Ia salah paham, dan itu menandakan balasanmu kurang hati-hati",
+          "Ia salah paham, dan itu menandakan gaya tebar pesonanya fisik"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang lain mungkin membaca keramahanmu lebih jauh dari maksudmu. Balasan yang cepat tidak sama dengan jawaban \"iya\", jadi tidak ada yang perlu kamu tebus. Orang bergaya fisik memang lebih mungkin salah mengira, tetapi satu kejadian belum menunjukkan gaya seseorang.",
+        "evidence_quote": "Kalau ada yang salah paham, keramahanmu tidak membuatmu berutang perasaan pada siapa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu yakin kakak tingkatmu tertarik karena kemarin ia tersenyum lebar saat meminjamkan catatan. Pertimbangan mana yang paling tepat sebelum kamu percaya pada tebakan itu?",
+        "options": [
+          "Senyum itu khas gaya tulus, dan gaya itu mencari kedekatan",
+          "Senyum itu khas gaya sopan, dan pesannya memang lama sampai",
+          "Senyum itu khas gaya jenaka, dan ia hanya menikmati obrolan",
+          "Senyum itu baru satu sinyal, dan niat di baliknya bisa berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang bergaya tulus memang lebih banyak tersenyum, tetapi arah sebaliknya tidak berlaku: senyum belum menunjukkan gaya ataupun niat. Satu sinyal belum cukup, dan salah baca bisa terjadi dari pihakmu juga.",
+        "evidence_quote": "Satu sinyal belum cukup untuk menyimpulkan isi hati seseorang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_pujian-yang-membuat-canggung.html": [
+      {
+        "question": "Seorang teman hendak memuji lukisanmu dan mencoba membayangkan perasaanmu nanti. Kalau ia seperti peserta dalam dua penelitian tentang pujian, tebakannya akan meleset ke arah mana?",
+        "options": [
+          "Rasa senang dan rasa canggungmu sama-sama ditaksir terlalu rendah",
+          "Rasa senangmu ditaksir terlalu rendah, rasa canggungmu terlalu tinggi",
+          "Rasa senang dan rasa canggungmu sama-sama ditaksir terlalu tinggi",
+          "Rasa senangmu ditaksir terlalu tinggi, rasa canggungmu terlalu rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Zhao dan Epley serta Boothby dan Bohns menemukan dua kekeliruan sekaligus: dampak baik diremehkan, rasa tidak nyaman dilebih-lebihkan. Penerima sendiri melaporkan perasaan yang lebih baik daripada bayangan pemberi.",
+        "evidence_quote": "pemberi pujian meremehkan rasa senang penerima dan melebih-lebihkan rasa canggungnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang berpendapat, \"Pujian tetap menambah rasa canggung penerima, hanya saja tidak separah tebakan pemberinya.\" Temuan mana yang langsung membantah bagian \"menambah rasa canggung\"?",
+        "options": [
+          "Pemberi merasa lebih baik setelah pujiannya disampaikan",
+          "Pemberi melebih-lebihkan rasa terganggu yang dialami penerima",
+          "Penerima pujian tidak lebih canggung daripada kelompok kontrol",
+          "Penerima melaporkan skor canggung 2,06, di bawah tebakan 3,46"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk tahu apakah pujian menambah canggung, penerima harus dibandingkan dengan orang yang tidak menerima pujian, yaitu kelompok kontrol. Selisih 3,46 dan 2,06 hanya menunjukkan bahwa tebakan pemberi terlalu tinggi.",
+        "evidence_quote": "membaca pujian tidak membuat penerima merasa lebih canggung dibanding kelompok kontrol",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "\"Kalau sudah sekali saja mencoba memuji, orang akan sadar bahwa tebakannya soal perasaan penerima itu keliru,\" kata temanmu. Bagaimana temuan Boothby dan Bohns menanggapi dugaan ini?",
+        "options": [
+          "Cukup cocok, karena pemberi merasa lebih baik sesudah memuji",
+          "Kurang cocok, karena penerima menyembunyikan rasa canggungnya",
+          "Kurang cocok, karena kekeliruannya bertahan sesudah pujian terucap",
+          "Cukup cocok, karena kecemasannya hilang begitu pujian terucap"
+        ],
+        "answer_index": 2,
+        "explanation": "Kekeliruan itu tetap muncul saat pemberi menengok ke belakang. Pemberi memang merasa lebih baik setelah memuji, tetapi perasaan yang membaik itu tidak sama dengan tebakan yang menjadi tepat.",
+        "evidence_quote": "Kekeliruan ini tetap ada bahkan ketika mereka menengok ke belakang, setelah pujian itu disampaikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Boothby dan Bohns menelusuri mengapa pemberi pujian salah menebak perasaan penerima. Sumber kekeliruan mana yang mereka tunjuk?",
+        "options": [
+          "Pengalaman pemberi melihat orang lain canggung dipuji",
+          "Kurangnya pengetahuan pemberi tentang sifat penerima",
+          "Kekhawatiran pemberi bahwa pujiannya dikira rayuan",
+          "Kecemasan pemberi tentang kecakapan dirinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kekeliruan itu bermula dari diri pemberi, yang cemas soal kecakapannya sendiri. Kalau kamu berada di pihak yang dipuji, ini berarti orang di depanmu mungkin juga sedang gugup.",
+        "evidence_quote": "kekeliruan itu bersumber dari kecemasan pemberi sendiri tentang kecakapannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andai orang bisa menaksir dampak positif pujiannya dengan tepat, perubahan apa yang masuk akal menurut penjelasan Zhao dan Epley?",
+        "options": [
+          "Pujian yang diucapkan terdengar lebih tulus bagi penerima",
+          "Pujian yang tadinya ditahan lebih banyak terucap",
+          "Pujian yang diucapkan lebih sering dibalas dengan pujian",
+          "Pujian yang tadinya panjang lebar menjadi lebih singkat"
+        ],
+        "answer_index": 1,
+        "explanation": "Zhao dan Epley memandang taksiran yang terlalu rendah sebagai penghalang untuk mengungkapkan pujian. Kalau penghalang itu berkurang, pujian yang ditahan lebih mungkin keluar. Isi pujian dan balasannya tidak disinggung dalam penjelasan itu.",
+        "evidence_quote": "meremehkan dampak positif pujian menjadi penghalang untuk mengungkapkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca riset pujian, seseorang menyimpulkan, \"Jadi, dipuji oleh orang yang naksir aku mestinya juga tidak canggung.\" Penilaian mana yang tepat untuk kesimpulan itu?",
+        "options": [
+          "Sebatas tafsiran, karena pujian dari pengagum sepihak tidak diukur",
+          "Sebatas tafsiran, karena para pesertanya belum saling mengenal",
+          "Didukung riset, karena sebagian pesertanya berstatus pasangan",
+          "Didukung riset, karena penerima diminta melaporkan perasaannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Peserta Zhao dan Epley sudah saling kenal sebagai teman, keluarga, atau pasangan. Pujian dari orang yang rasa sukanya tidak kamu balas bisa membawa beban lain, karena kalimatnya mungkin sekaligus menjadi pembuka.",
+        "evidence_quote": "Riset di atas tidak mengukur situasi seperti itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Supaya obrolan cepat selesai, kamu membalas pujian dengan \"Ah, biasa saja kok.\" Mengapa cara ini bisa berakibat sebaliknya?",
+        "options": [
+          "Pemuji merasa tidak impas, sehingga ia menunggu pujian balasan",
+          "Pemuji merasa kamu tertarik, sehingga ia mulai mengajakmu pergi",
+          "Pemuji merasa ditolak, sehingga ia meminta penjelasan darimu",
+          "Pemuji merasa perlu meyakinkanmu, sehingga obrolan berlanjut"
+        ],
+        "answer_index": 3,
+        "explanation": "Bantahan memberi pemuji alasan untuk mengulang dan membela pujiannya. Terima kasih yang singkat menutup momen itu dengan lebih rapi. Saran ini datang dari buku, tanpa dasar temuan riset.",
+        "evidence_quote": "Bantahan bisa saja malah memperpanjang percakapan, karena orang yang memuji merasa perlu meyakinkanmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman menghadiahimu puisi buatannya. Kamu tulus berterima kasih, lalu menolak menjadi pacarnya. Kini kamu merasa berutang kepadanya. Apa saja yang sebenarnya tidak wajib kamu berikan sebagai balasan?",
+        "options": [
+          "Perasaan dan penjelasan, tetapi waktu tetap wajib",
+          "Perasaan, waktu, dan penjelasan",
+          "Perasaan saja, sedangkan dua hal lainnya tetap wajib",
+          "Perasaan dan waktu, tetapi penjelasan tetap wajib"
+        ],
+        "answer_index": 1,
+        "explanation": "Menghargai kebaikan seseorang tidak menimbulkan utang apa pun, termasuk utang penjelasan yang terdengar sopan. Rasa terima kasih dan rasa tertarik adalah dua hal yang terpisah, jadi syukurmu tetap tulus walau jawabanmu tidak.",
+        "evidence_quote": "tanpa merasa berutang apa pun kepadanya, baik waktu, balasan perasaan, maupun penjelasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Desain postermu keren! Besok makan malam berdua, yuk?\" Kamu tidak ingin pergi, lalu hanya membalas, \"Wah, makasih banyak, ya!\" Masalah apa yang muncul dari balasan itu?",
+        "options": [
+          "Ajakannya belum dijawab, sehingga pintunya tampak terbuka",
+          "Ajakannya sudah ditolak, tetapi alasannya belum kamu berikan",
+          "Pujiannya diterima terlalu hangat, sehingga terdengar dibuat-buat",
+          "Pujiannya belum dibalas, sehingga pertukarannya tidak impas"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesan itu berisi dua hal, pujian dan ajakan, dan balasanmu baru menyentuh yang pertama. Kalau jawabanmu tidak, sampaikan secara terpisah dengan jelas. Pujian sendiri tidak perlu dibalas dengan pujian.",
+        "evidence_quote": "ucapan \"makasih\" saja bisa dibaca sebagai pintu yang masih terbuka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis esai tentang pujian dan ingin memisahkan temuan penelitian dari sekadar saran. Kalimat mana yang perlu kamu tandai sebagai saran tanpa dasar riset?",
+        "options": [
+          "Terima kasih yang singkat menutup momen pujian dengan rapi",
+          "Pemberi pujian merasa lebih baik setelah menyampaikannya",
+          "Pemberi pujian menebak rasa terganggu penerima terlalu tinggi",
+          "Penerima merasa lebih positif daripada bayangan pemberinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Anjuran untuk cukup berterima kasih dengan singkat datang dari buku, tanpa dasar temuan riset. Tiga kalimat lainnya dilaporkan dari penelitian Boothby dan Bohns.",
+        "evidence_quote": "Bagian berikut adalah saran buku ini, tanpa dasar temuan riset.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kenalan-dari-layar-dan-batas-percaya.html": [
+      {
+        "question": "Temanmu mulai ragu pada kenalan daringnya, tetapi merasa sulit berhenti mengobrol dengannya. Dalam model Whitty, apa yang paling menjelaskan kesulitan itu?",
+        "options": [
+          "Keinginannya mencari pasangan ideal masih kuat",
+          "Profil kenalannya tampak ideal sejak awal",
+          "Obrolan yang sering telah menjadi rutinitas",
+          "Kenalannya terus mendesak supaya mereka bertemu"
+        ],
+        "answer_index": 2,
+        "explanation": "Whitty menggambarkan obrolan yang sering, pagi dan malam, sebagai pembentuk rutinitas, dan rutinitas membuat hubungan lebih sulit ditinggalkan. Profil ideal dan keinginan mencari pasangan ada di dua tahap sebelumnya. Desakan bertemu tidak termasuk dalam tiga tahap ini.",
+        "evidence_quote": "rutinitas itu membuatnya lebih sulit ditinggalkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Sudah sebulan ngobrol dan dia belum pernah menyinggung uang, berarti aman,\" kata temanmu tentang kenalan daringnya. Apa yang luput dari alasan ini menurut model Whitty?",
+        "options": [
+          "Masa tanpa permintaan uang menandakan ia masih di tahap profil ideal",
+          "Masa tanpa permintaan uang bisa dipakai membangun kepercayaan",
+          "Permintaan uang baru datang setelah kedua pihak bertemu langsung",
+          "Permintaan uang biasanya datang sebelum obrolan menjadi rutin"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada tahap grooming, penipu lebih dulu membangun kepercayaan yang cukup, baru kemudian menipu demi uang. Kenalan itu belum tentu penipu, tetapi pegangannya tetap sama: jangan mengirim uang kepada orang yang belum pernah kamu temui.",
+        "evidence_quote": "penipu membangun kepercayaan yang cukup untuk kemudian menipu korban demi uang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah disapa setiap hari selama enam minggu, kamu merasa dekat dengan seorang kenalan daring. Apa yang masih dibutuhkan supaya rasa dekat itu bisa menjadi kepercayaan?",
+        "options": [
+          "Obrolan yang lebih terbuka tentang perasaan",
+          "Hal-hal tentang dirinya yang sudah terbukti",
+          "Sapaan yang tetap rutin beberapa minggu lagi",
+          "Rasa nyaman yang sama kuat di kedua pihak"
+        ],
+        "answer_index": 1,
+        "explanation": "Kepercayaan diberikan sedikit demi sedikit, sedangkan rasa dekat yang tumbuh dari kebiasaan belum teruji. Seringnya pesan tidak menjadi ukuran. Sapaan rutin sendiri tidak otomatis berbahaya, karena bisa juga datang dari orang yang tulus.",
+        "evidence_quote": "Kepercayaan diberikan sedikit demi sedikit sesuai apa yang sudah terbukti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan dari kenalan barumu sangat puitis, dan kamu tidak tahu apakah ia menulisnya sendiri atau dibantu AI. Apa yang lebih membantu untuk menilai orangnya?",
+        "options": [
+          "Mencocokkan ucapannya dengan apa yang ia lakukan",
+          "Memeriksa gaya bahasanya untuk mencari ciri tulisan AI",
+          "Menanyakan apakah pesannya ditulis dengan bantuan AI",
+          "Membandingkan pesannya dari hari ke hari"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesan yang indah belum tentu ditulis sendiri, dan tidak perlu langsung dicurigai. Siapa pun penulisnya, kata-kata belum memperlihatkan bagaimana orangnya bersikap. Karena itu, lihat juga apakah tindakannya konsisten dengan kata-katanya.",
+        "evidence_quote": "Untuk menilai seseorang, lihat juga apakah tindakannya konsisten dengan kata-katanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Survei McAfee mencatat 24% responden yakin bisa mengenali pesan tulisan AI. Seseorang menulis, \"Artinya, 76% orang tidak mampu membedakan pesan AI.\" Apa yang keliru?",
+        "options": [
+          "Angkanya terbalik, sebab 76% itulah yang yakin bisa mengenali pesan AI",
+          "Angkanya hanya berlaku untuk lajang, sedangkan responden lain tidak ikut",
+          "Yang dicatat adalah kebiasaan memakai AI, sedangkan mengenali itu soal lain",
+          "Yang dicatat adalah keyakinan responden, sedangkan kemampuan itu soal lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Merasa yakin dan benar-benar mampu adalah dua hal berbeda. Orang yang tidak yakin bisa saja menebak dengan tepat, dan orang yang yakin bisa saja keliru. Survei terhadap para lajang adalah survei lain, dari Match dan Kinsey Institute.",
+        "evidence_quote": "hanya 24% responden yakin bisa mengenali pesan tulisan AI",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah poster memuat angka 376.529 kasus dari CATAHU 2025 dengan judul \"Inilah bahaya bertemu kenalan daring\". Mengapa judul itu tidak cocok dengan angkanya?",
+        "options": [
+          "Angka itu mencatat kekerasan berbasis gender terhadap perempuan secara umum",
+          "Angka itu hanya mencatat pengaduan yang masuk ke Komnas Perempuan",
+          "Angka itu mencatat kekerasan berbasis gender online selama beberapa tahun",
+          "Angka itu hanya mencatat kekerasan yang terjadi di ranah personal"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka itu tidak mengukur risiko bertemu kenalan daring. Ranah personal mencakup 89,76% dari jumlah tersebut, jadi tidak seluruhnya. Yang khusus menghitung pengaduan KBGO ke Komnas Perempuan adalah angka lain, yaitu 1.091 kasus.",
+        "evidence_quote": "Angka ini menggambarkan kekerasan berbasis gender yang tercatat secara umum.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kenalan dari forum daring mendesak supaya kalian bertemu akhir pekan ini, padahal baru seminggu kenal. Bagaimana panduan RAINN memandang desakan itu?",
+        "options": [
+          "Tanda bahaya, dan kamu menunggu sampai merasa nyaman",
+          "Tanda bahaya, kecuali ia memberi alasan yang masuk akal",
+          "Hal biasa, asalkan keluargamu tahu rencananya",
+          "Hal biasa, asalkan tempatnya terang dan ramai"
+        ],
+        "answer_index": 0,
+        "explanation": "Desakan untuk cepat bertemu disebut red flag, dan bertemu dianjurkan hanya saat kamu sudah nyaman. Tempat ramai dan keluarga yang tahu rencanamu tetap penting saat bertemu, tetapi keduanya tidak membuat desakan itu jadi biasa.",
+        "evidence_quote": "Desakan untuk cepat bertemu adalah tanda bahaya (*red flag*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Baru dua hari berkenalan di aplikasi kencan, seseorang mengajakmu pindah ke aplikasi chat lain. Mengapa ajakan ini layak ditunda dulu?",
+        "options": [
+          "Sapaan rutin lebih cepat terbentuk di aplikasi chat pribadi",
+          "Panduan RAINN melarang pindah aplikasi sebelum kalian bertemu",
+          "Penipu tercatat cepat memindahkan percakapan ke aplikasi lain",
+          "Pesan buatan AI lebih sulit dikenali di aplikasi chat lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Panduan RAINN menyarankan agar tidak terburu-buru keluar dari platform tempat berkenalan, dan catatan McAfee tentang kebiasaan penipu searah dengan itu. Ajakan pindah belum membuktikan niat buruk, tetapi kamu boleh menundanya.",
+        "evidence_quote": "McAfee juga mencatat bahwa penipu cepat memindahkan percakapan ke aplikasi chat lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan bertemu kenalan daring untuk pertama kali. Rencanamu: ia menjemputmu di rumah, kalian ke kafe yang ramai, dan kakakmu tahu tempat, orangnya, serta jam pulangmu. Bagian mana yang perlu diubah menurut panduan RAINN?",
+        "options": [
+          "Kabarnya, karena jam pulang sebaiknya dibiarkan longgar",
+          "Tidak ada, karena tempatnya ramai dan kakakmu sudah tahu",
+          "Tempatnya, karena rumah yang ada keluarganya lebih aman",
+          "Jemputannya, karena perjalananmu jadi bergantung padanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Transportasi sebaiknya kamu atur sendiri, dan dijemput di rumah juga membuat alamatmu diketahui. Saling berkunjung ke rumah disarankan menunggu sampai kepercayaan terbangun. Tempat ramai dan kakak yang tahu jam pulangmu sudah sesuai, tetapi belum menutup celah ini.",
+        "evidence_quote": "Pilih tempat umum yang terang dan ramai, jangan saling berkunjung ke rumah sebelum kepercayaan terbangun, atur transportasimu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Obrolan dengan seorang kenalan daring makin membuatmu tidak nyaman. Sebelum memblokirnya, apa yang diperlukan kalau kamu mengikuti panduan RAINN?",
+        "options": [
+          "Satu penjelasan singkat untuknya",
+          "Rasa tidak nyamanmu sendiri",
+          "Satu persetujuan dari temanmu",
+          "Satu bukti bahwa niatnya buruk"
+        ],
+        "answer_index": 1,
+        "explanation": "Panduan itu menyarankan mendengarkan firasat, berhenti berkomunikasi, memblokir, dan melaporkan perilaku yang mengganggu. Penjelasan terasa sopan, tetapi kamu tidak berutang itu. Bercerita kepada orang yang kamu percaya tetap dianjurkan, dan hal itu tidak menjadi syarat untuk memblokir.",
+        "evidence_quote": "kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_kenapa-menolak-terasa-berat.html": [
+      {
+        "question": "\"Aku yakin tidak berbuat salah, tapi kok tetap merasa bersalah, ya?\" kata temanmu setelah menolak seseorang. Dari mana rasa bersalah seperti ini datang menurut temuan Baumeister dan rekan?",
+        "options": [
+          "Keraguan apakah keputusannya sudah tepat",
+          "Ingatan bahwa ia pernah memberi harapan",
+          "Kesadaran bahwa ia telah menyakiti seseorang",
+          "Kekhawatiran bahwa alasannya kurang jujur"
+        ],
+        "answer_index": 2,
+        "explanation": "Para penolak menggambarkan diri tidak bersalah secara moral, tetapi tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan itu hidup berdampingan, jadi munculnya rasa bersalah tidak menandakan bahwa ada perbuatan yang keliru.",
+        "evidence_quote": "Meski begitu, mereka tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan ini hidup berdampingan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang ditolak masih gigih berusaha mendekat. Dalam penelitian Baumeister dan rekan, dua perasaan apa yang bisa muncul bersamaan pada si penolak?",
+        "options": [
+          "Bersalah dan terganggu",
+          "Terganggu dan ragu",
+          "Tersanjung dan ragu",
+          "Bersalah dan tersanjung"
+        ],
+        "answer_index": 0,
+        "explanation": "Banyak penolak memandang usaha gigih sebagai sesuatu yang mengganggu dan menjengkelkan, dan rasa itu bisa hadir bersama rasa bersalah. Dengan begitu, kegigihan belum tentu diterima sebagai hal yang manis. Rasa bersalah si penolak juga tidak menandakan bahwa ia salah.",
+        "evidence_quote": "penolak bisa merasa bersalah dan terganggu pada waktu yang sama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Berbulan-bulan setelah menolak, seseorang bercerita, \"Dari awal aku sudah memberi tanda, kok, dan situasinya memang sulit.\" Dalam temuan Baumeister dan rekan, apa fungsi cerita versi penolak seperti ini?",
+        "options": [
+          "Menjaga peluang berteman lagi",
+          "Memperjelas jawaban lamanya",
+          "Mengurangi rasa bersalahnya",
+          "Menjaga perasaan pihak lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Para penolak menyusun penjelasan tentang apa yang terjadi untuk meringankan rasa bersalah mereka sendiri. Rasa bersalah itu tidak menandakan bahwa ia sudah berbuat salah. Menjaga perasaan pihak lain terdengar dekat, tetapi itu motif yang diteliti Joel dan rekan.",
+        "evidence_quote": "semacam penjelasan tentang apa yang terjadi, yang disusun untuk mengurangi rasa bersalah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelompok orang lajang menghadapi ajakan dari calon kencan yang tidak cocok. Kelompok pertama percaya ajakannya nyata, kelompok kedua hanya membayangkan. Dibandingkan kelompok kedua, bagaimana kelompok pertama dalam temuan Joel dan rekan?",
+        "options": [
+          "Mereka menolak dengan alasan lebih jujur",
+          "Mereka kurang bersedia menolak",
+          "Mereka sama bersedianya untuk menolak",
+          "Mereka lebih tegas saat menolak"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketika situasinya dipercaya nyata, kesediaan menolak lebih rendah daripada saat hanya dibayangkan. Jadi, orang melebih-lebihkan kesediaannya untuk menolak. Tegas atau jujurnya cara mereka menolak tidak termasuk dalam temuan ini.",
+        "evidence_quote": "orang melebih-lebihkan kesediaan mereka untuk menolak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa merangkum, \"Hasil penelitian Joel dan rekan muncul karena peserta ingin menjaga perasaan orang lain.\" Catatan mana yang perlu ditambahkan pada rangkuman itu?",
+        "options": [
+          "Motif tersebut sama kuatnya dalam situasi nyata dan bayangan",
+          "Motif tersebut baru menjelaskan sebagian dari hasil itu",
+          "Motif tersebut hanya muncul pada situasi yang dibayangkan",
+          "Motif tersebut ditemukan Folkes, di luar penelitian Joel"
+        ],
+        "answer_index": 1,
+        "explanation": "Motif yang berpusat pada orang lain memang berperan, tetapi masih ada sisa selisih antara situasi nyata dan bayangan yang belum diterangkannya. Rangkuman itu membuatnya terdengar seperti penyebab tunggal. Dorongan tersebut dirasakan lebih besar dalam situasi nyata.",
+        "evidence_quote": "motif itu belum menjelaskan seluruh selisihnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam penelitian Joel dan rekan, apa yang salah diperkirakan oleh peserta yang hanya membayangkan ajakan kencan?",
+        "options": [
+          "Dorongan untuk menjaga perasaan orang lain, yang mereka kira lebih kecil",
+          "Risiko disalahkan oleh orang yang ditolak, yang mereka kira lebih besar",
+          "Tingkat ketidakcocokan calon kencan, yang mereka kira jauh lebih kecil",
+          "Dorongan untuk menjaga perasaan orang lain, yang mereka kira lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat membayangkan, peserta menaksir dorongan untuk tidak menyakiti lebih kecil daripada yang dirasakan peserta dalam situasi nyata. Kekhawatiran soal siapa yang disalahkan dibahas Folkes, dalam konteks alasan penolakan.",
+        "evidence_quote": "memperkirakan dorongan untuk tidak menyakiti perasaan orang lain lebih kecil daripada dorongan yang benar-benar dirasakan peserta dalam situasi nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat mana yang paling mirip dengan alasan yang terutama diucapkan para penolak dalam temuan Folkes?",
+        "options": [
+          "\"Besok aku harus jaga toko, pegawainya mendadak sakit.\"",
+          "\"Belakangan ini kamu terlalu sering mengirim pesan.\"",
+          "\"Dari dulu obrolan kita memang kurang nyambung.\"",
+          "\"Aku memang memutuskan tidak pacaran sampai lulus.\""
+        ],
+        "answer_index": 0,
+        "explanation": "Alasan yang diucapkan terutama impersonal, di luar kendali, dan tidak menetap. Jaga toko tidak menyangkut diri si pengajak, datang dari keadaan, dan hanya berlaku besok. Keputusan tidak pacaran sampai lulus memang impersonal, tetapi dipilih sendiri dan berlaku lama.",
+        "evidence_quote": "Alasan yang mereka ucapkan terutama bersifat impersonal (tidak menyangkut diri orang itu), di luar kendali, dan tidak menetap.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang menolak ajakan teman satu klubnya tanpa menyebut alasan. Ia khawatir anggota lain berkata dialah yang membuat suasana latihan jadi kaku. Kekhawatiran mana dalam bacaan Folkes yang paling menonjol?",
+        "options": [
+          "Reaksi emosional orang yang ditolak",
+          "Rasa bersalah karena menyakiti temannya",
+          "Masa depan hubungan di antara keduanya",
+          "Siapa yang akan disalahkan atas penolakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang ia pikirkan adalah siapa yang dianggap bersalah oleh orang lain. Masa depan hubungan dan reaksi emosional juga ada dalam daftar Folkes, tetapi keduanya menyangkut orang yang ditolak. Rasa bersalah karena menyakiti dibahas Baumeister dan rekan.",
+        "evidence_quote": "siapa yang akan disalahkan atas penolakan itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alasan soal penampilan atau kepribadian orang yang ditolak ternyata lebih jarang diungkapkan. Bagaimana Folkes membaca pola ini?",
+        "options": [
+          "Cara penolak menyisakan ruang berubah pikiran",
+          "Cara penolak meringankan rasa bersalah",
+          "Cara penolak menghindari usaha gigih",
+          "Cara penolak menjaga citra dirinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Folkes membacanya sebagai cara menjaga citra diri, yang mencerminkan kekhawatiran soal reaksi orang itu, kelanjutan hubungan, dan siapa yang disalahkan. Meringankan rasa bersalah dan terganggu oleh usaha gigih adalah temuan Baumeister dan rekan.",
+        "evidence_quote": "Folkes membaca pola ini sebagai cara menjaga citra diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum membalas ajakan makan berdua, kamu sadar bahwa kamu ingin mengiyakan karena tidak tega. Perlakuan mana terhadap rasa itu yang dianjurkan?",
+        "options": [
+          "Dikenali sebagai tekanan dari luar, lalu dikesampingkan",
+          "Dikenali sebagai rasa bersalah, lalu ditunggu sampai hilang",
+          "Dihargai sebagai kepedulian, lalu diikuti selama ajakannya ringan",
+          "Dihargai sebagai kepedulian, tanpa menjadi penentu jawaban"
+        ],
+        "answer_index": 3,
+        "explanation": "Peduli pada perasaan orang lain adalah hal baik, dan rasa itu biasa muncul saat situasinya nyata. Yang dijaga adalah agar kamu tidak sampai pada \"ya\" yang tidak kamu maksudkan, seringan apa pun ajakannya. Cukup berhenti sejenak sebelum menjawab.",
+        "evidence_quote": "rasa tidak tega itu layak dihargai, tetapi tidak harus menjadi keputusanmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_menolak-dengan-jelas-dan-tetap-hangat.html": [
+      {
+        "question": "Keempat balasan ini dikirim untuk menolak ajakan pergi berdua. Mana yang termasuk penolakan eksplisit?",
+        "options": [
+          "Makasih ajakannya. Aku lagi fokus belajar, jadi aku nggak pergi berdua dulu, ya",
+          "Makasih ajakannya. Maaf banget, minggu ini aku nggak bisa pergi berdua sama kamu",
+          "Makasih ajakannya. Kamu baik banget, cuma aku belum kepikiran soal pergi berdua",
+          "Makasih ajakannya. Aku senang ngobrol sama kamu, tapi aku nggak mau pergi berdua"
+        ],
+        "answer_index": 3,
+        "explanation": "Penolakan eksplisit menyatakan \"tidak\" dengan jelas, dan bisa tetap hangat. \"Minggu ini nggak bisa\" memang memuat kata tidak, tetapi yang ditolak hanya waktunya. \"Dulu\" dan \"belum kepikiran\" juga membuat jawabannya samar.",
+        "evidence_quote": "*Explicit rejection* (penolakan eksplisit), yaitu menyatakan \"tidak\" dengan jelas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu membaca ajakan seorang kenalan, lalu tidak membalasnya sampai ia berhenti sendiri. Dalam teori Freedman dan rekan, ini termasuk pilihan yang mana?",
+        "options": [
+          "Penolakan samar (ambiguous rejection)",
+          "Pengucilan (ostracism)",
+          "Di luar teori, karena belum ada jawaban",
+          "Penolakan eksplisit (explicit rejection)"
+        ],
+        "answer_index": 1,
+        "explanation": "Mendiamkan atau mengabaikan disebut ostracism dalam teori itu, dan dihitung sebagai salah satu dari tiga pilihan orang yang menolak. Penolakan samar berbeda, karena di sana ada jawaban yang diberikan, hanya isinya tidak jelas.",
+        "evidence_quote": "*Ostracism* (pengucilan), yaitu mendiamkan atau mengabaikan orang itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Freedman dan rekan memperkirakan bahwa berbicara jelas juga menguntungkan orang yang menolak. Keuntungan apa yang mereka maksud?",
+        "options": [
+          "Ia lebih dihargai karena berani menyampaikan perasaannya",
+          "Ia menghadapi lebih sedikit serangan balik dan beban emosi",
+          "Ia lebih mudah menjaga pertemanan yang sudah terjalin",
+          "Ia tidak perlu lagi menjelaskan alasan di balik jawabannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Teori itu melihat dua sisi. Yang ditolak diperkirakan tidak terlalu sakit hati, dan penolak diperkirakan lebih ringan bebannya. Ini masih prediksi yang belum dibuktikan lewat data. Pertemanan yang terjaga tidak termasuk di dalamnya.",
+        "evidence_quote": "sementara penolak diperkirakan menghadapi lebih sedikit serangan balik dan beban emosi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk menolak ajakan, seseorang menulis, \"Makasih ya, aku lagi banyak tugas sampai akhir bulan.\" Apa kelemahan kalimat itu sebagai penolakan?",
+        "options": [
+          "Ia terlalu langsung, padahal penolakan perlu diperhalus",
+          "Ia terlalu singkat, padahal alasannya perlu dirinci",
+          "Ia terdengar sementara, padahal penolakannya sudah pasti",
+          "Ia berpusat pada dirinya, padahal pesannya untuk si pengajak"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang terbaca dari alasan sementara adalah \"belum sekarang\", sehingga orang bisa terus menebak. Kalimat yang berpusat pada diri sendiri, langsung ke inti, dan singkat malah dianjurkan, dan kamu tidak wajib memberi alasan panjang.",
+        "evidence_quote": "Masalahnya, yang terbaca dari kalimat itu adalah \"belum sekarang\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian Baumeister dan rekan (1993) dipakai untuk membahas jawaban yang mengambang. Temuan mana yang memang berasal dari penelitian itu?",
+        "options": [
+          "Sebagian orang yang ditolak makin gigih mendekat setelah mendapat jawaban mengambang",
+          "Sebagian penolak menyesal karena jawabannya terdengar terlalu tegas",
+          "Sebagian orang yang ditolak merasa belum pernah menerima penolakan yang pasti",
+          "Sebagian penolak mengaku sengaja mengambangkan jawaban supaya tetap disukai"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang tercatat adalah keyakinan pihak yang ditolak tentang penolakan yang mereka terima. Apakah jawaban samar membuat orang terus mendekat tidak diukur di sana, jadi hal itu diperlakukan sebagai risiko yang mungkin terjadi.",
+        "evidence_quote": "sebagian orang yang perasaannya ditolak meyakini bahwa penolakan itu tidak pernah disampaikan secara pasti",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu sudah menulis, \"Makasih sudah jujur, aku nggak tertarik.\" Ia membalas, \"Kenapa? Jelasin dong.\" Kalau mengikuti prinsip penolakan yang baik hati, bagaimana kamu menilai pesanmu tadi?",
+        "options": [
+          "Sudah cukup, sebab alasan hanya perlu diberikan kepada teman dekat",
+          "Belum cukup, sebab satu alasan umum mencegahnya tersinggung",
+          "Belum cukup, sebab ia berhak memahami alasanmu secara rinci",
+          "Sudah cukup, sebab jawaban \"tidak\" sudah utuh tanpa alasan panjang"
+        ],
+        "answer_index": 3,
+        "explanation": "\"Tidak\" bisa menjadi kalimat yang utuh, dan kamu tidak wajib memberi alasan panjang. Mencari alasan umum demi menjaga perasaannya terasa sopan, tetapi pesan yang baik dianjurkan singkat dan langsung ke inti.",
+        "evidence_quote": "Menurut saran buku ini, kamu tidak wajib memberi alasan panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menolak, kamu menambahkan, \"Aku tetap mau berteman.\" Menurut psikolog yang diwawancarai Klikdokter, apa yang diperjelas oleh kalimat seperti itu?",
+        "options": [
+          "Penolakanmu hanya berlaku untuk hubungan romantis",
+          "Penolakanmu tidak disebabkan oleh kekurangan dirinya",
+          "Penolakanmu masih bisa ditinjau kalau kalian makin akrab",
+          "Penolakanmu tidak akan mengubah suasana di antara kalian"
+        ],
+        "answer_index": 0,
+        "explanation": "Tawaran berteman memberi tahu batasnya: yang ditolak adalah hubungan romantis. Sarannya, ucapkan kalimat itu hanya kalau memang kamu maksudkan. Rasa kecewanya atau keinginanmu untuk terdengar lembut belum menunjukkan bahwa kamu sungguh mau berteman.",
+        "evidence_quote": "Kamu boleh menawarkan tetap berteman supaya jelas bahwa penolakanmu hanya berlaku untuk hubungan romantis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menolak temannya dengan jujur, hangat, dan singkat. Temannya tetap tampak sedih. Apa yang dianjurkan kepadanya tentang rasa sakit hati itu?",
+        "options": [
+          "Menerimanya sebagai bagian dari sebuah penolakan",
+          "Meredakannya dengan penjelasan yang lebih panjang",
+          "Menebusnya dengan lebih sering menanyakan kabar",
+          "Meredakannya dengan tawaran untuk tetap berteman"
+        ],
+        "answer_index": 0,
+        "explanation": "Menerima bahwa orang itu akan merasa sakit hati termasuk hal yang disarankan, berdampingan dengan penghargaan, pujian tulus, dan kejujuran. Tawaran berteman gunanya memperjelas batas dan sebaiknya diucapkan hanya kalau dimaksudkan. Kesedihan temannya belum menandakan caranya keliru.",
+        "evidence_quote": "Tunjukkan penghargaan, beri pujian yang tulus, bicara jujur, dan terima bahwa orang itu akan merasa sakit hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semua kejadian ini mengganggu. Mana yang cocok dengan pengertian obsessive relational intrusion (gangguan relasional obsesif)?",
+        "options": [
+          "Kenalan yang terus muncul di depan rumahmu setelah kamu tolak",
+          "Tetangga yang terus menggedor pintumu karena kesal soal parkir",
+          "Kenalan yang satu kali menyindirmu di grup kelas setelah kamu tolak",
+          "Penjual yang terus mengirimimu pesan demi mengejar target"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada dua unsur yang harus terpenuhi: gangguannya berulang, dan pelakunya menginginkan atau menganggap ada hubungan intim. Sindiran satu kali tidak berulang, sedangkan tetangga dan penjual tidak mengejar kedekatan. Kalau kamu mengalaminya, ceritakan kepada orang yang kamu percaya.",
+        "evidence_quote": "yaitu pengejaran dan pelanggaran privasi fisik atau simbolis yang berulang dan tidak diinginkan, dilakukan oleh orang lain, entah orang asing atau kenalan, yang menginginkan atau menganggap ada hubungan intim",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu sudah menjawab, \"Makasih ajakannya, tapi jawabanku tidak.\" Orang itu masih mengirim ajakan setiap hari. Tanggapan mana yang wajar pada titik ini?",
+        "options": [
+          "Menambah alasan, karena penolakanmu mungkin terlalu singkat",
+          "Bersikap lebih tegas, karena jawabanmu sudah jelas",
+          "Memperhalus kalimat, karena ia mungkin merasa tersinggung",
+          "Menawarkan pertemanan, karena ia mungkin hanya ingin dekat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kamu sudah bilang tidak, jadi yang bermasalah adalah desakannya. Bersikap lebih tegas itu wajar, dan kamu juga boleh memblokirnya bila perlu. Kalau desakan itu membuatmu takut, ceritakan kepada orang yang kamu percaya.",
+        "evidence_quote": "Kalau orang itu terus mendesak setelah kamu bilang tidak, bersikap lebih tegas itu wajar",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_diam-sebagai-jawaban.html": [
+      {
+        "question": "Seseorang memakai hasil studi tentang ghosting untuk menilai situasi \"dia suka, kamu tidak\". Mengapa ia perlu berhati-hati?",
+        "options": [
+          "Hampir semua studinya meneliti hubungan yang berakhir",
+          "Hampir semua studinya meneliti pertemanan yang renggang",
+          "Hampir semua studinya meneliti pasangan yang bertemu daring",
+          "Hampir semua studinya meneliti ketertarikan yang baru tumbuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketertarikan sepihak yang baru tumbuh hampir tidak tersentuh oleh studi-studi itu. Kalau temuannya diterapkan pada orang yang menyukaimu, kesimpulan itu ditarik sendiri, di luar yang diteliti langsung.",
+        "evidence_quote": "hampir semua studi di bab ini meneliti berakhirnya hubungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang percaya bahwa pasangan itu soal takdir: kalau memang cocok, semuanya akan berjalan. Dalam data Freedman dan rekan (2019), keyakinan seperti ini berjalan seiring dengan apa?",
+        "options": [
+          "Sikap lebih menolak ghosting, tetapi lebih sering mengalaminya",
+          "Sikap lebih menerima ghosting dan lebih sering memakainya",
+          "Sikap lebih menolak ghosting dan lebih jarang memakainya",
+          "Sikap lebih menerima ghosting, tetapi lebih jarang memakainya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keyakinan destiny (takdir) yang kuat seiring dengan sikap menerima dan juga dengan perilakunya. Pola menolak dan jarang memakai lebih cocok untuk keyakinan growth, yaitu anggapan bahwa hubungan bisa bertumbuh. Semua data ini laporan diri peserta.",
+        "evidence_quote": "yang lebih kuat berjalan seiring dengan sikap lebih menerima dan lebih sering memakai *ghosting*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang tampak dalam studi LeFebvre dan rekan (2019) tentang pengalaman ghosting para pesertanya?",
+        "options": [
+          "Sebagian besar belum mengalaminya, dan sedikit yang pernah ditinggal",
+          "Sebagian besar pernah menghilang dan juga pernah ditinggal",
+          "Sebagian besar pernah menghilang, dan sedikit yang pernah ditinggal",
+          "Sebagian besar pernah ditinggal, dan sedikit yang pernah menghilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebagian besar peserta pernah berada di kedua posisi. Karena itu, membicarakan ghosting tidak sama dengan membagi orang menjadi pelaku dan korban. Orang yang pernah ditinggal bisa saja juga pernah menghilang.",
+        "evidence_quote": "sebagian besar peserta pernah berada di kedua posisi, sebagai orang yang menghilang dan sebagai orang yang ditinggal menghilang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gabungkan temuan-temuan Koessler, Kohut, dan Campbell (2019) tentang cara hubungan berakhir. Siapa yang cenderung melaporkan tekanan paling rendah?",
+        "options": [
+          "Orang yang mengakhiri secara langsung",
+          "Orang yang ditinggal lewat ghosting",
+          "Orang yang ditinggal secara langsung",
+          "Orang yang mengakhiri lewat ghosting"
+        ],
+        "answer_index": 3,
+        "explanation": "Ada dua langkah. Pihak yang mengakhiri lebih ringan tekanannya daripada yang ditinggalkan. Lalu, di antara pihak yang mengakhiri, yang memilih ghosting melaporkan tekanan lebih rendah daripada yang memutuskan secara langsung.",
+        "evidence_quote": "Di antara pihak yang mengakhiri, yang memilih *ghosting* melaporkan tekanan lebih rendah daripada yang memutuskan secara langsung.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pancani, Aureli, dan Riva (2022) membandingkan orang yang di-ghosting dengan orang yang ditolak. Apa yang mereka temukan tentang keduanya?",
+        "options": [
+          "Emosi dan rasa tersisih sama-sama setara pada kedua kelompok itu",
+          "Rasa tersisihnya setara, tetapi emosi lebih buruk pada yang di-ghosting",
+          "Emosinya setara, tetapi rasa tersisih lebih kuat pada yang di-ghosting",
+          "Emosi dan rasa tersisih sama-sama lebih kuat pada yang di-ghosting"
+        ],
+        "answer_index": 2,
+        "explanation": "Perbedaannya tampak pada rasa tersisih, sedangkan emosi tidak berbeda antarkondisi. Studi lain tidak menunjukkan bahwa orang yang di-ghosting lebih menderita, jadi bukti tentang mana yang lebih menyakitkan masih campur aduk.",
+        "evidence_quote": "Emosi peserta tidak berbeda antarkondisi, tetapi rasa tersisih lebih kuat pada yang di-*ghosting* daripada yang ditolak.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ditinggal tanpa kabar. Kini ia berusaha memperbaiki hubungan itu. Kalau pengalamannya mengikuti empat tahap reaksi terhadap ghosting, apa yang sudah ia lewati?",
+        "options": [
+          "Bingung, lalu marah, sedih, dan merasa bersalah",
+          "Bingung, lalu menerima bahwa hubungannya selesai",
+          "Menerima, lalu kembali marah dan merasa bersalah",
+          "Marah dan sedih, lalu bingung mencari penjelasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Urutannya dimulai dari terkejut dan bingung, disusul marah, sedih, dan merasa bersalah, baru kemudian usaha memperbaiki. Menerima berada di ujung, jadi pada titik ini tahap itu belum tercapai.",
+        "evidence_quote": "Marah, sedih, dan merasa bersalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam wawancara Campaioli, Testoni, dan Zamperini, ghosting digambarkan sebagai keadaan menggantung. Siapa yang disebut ikut mengaku lebih memilih \"kebenaran yang pahit\"?",
+        "options": [
+          "Orang yang belum pernah mengalami ghosting",
+          "Orang yang pernah diputus secara terang-terangan",
+          "Orang yang kemudian dihubungi lagi oleh pasangannya",
+          "Orang yang pernah menghilang dari orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Temuannya menarik karena datang juga dari pihak yang melakukannya: orang yang pernah meng-ghosting pun lebih memilih kepastian yang pahit daripada ketidakpastian. Ini studi kecil dengan 23 orang di Italia, jadi hasilnya dibaca sebagai suara yang patut didengar.",
+        "evidence_quote": "Bahkan orang yang pernah meng-*ghosting* mengaku lebih memilih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada orang yang memilih menghilang karena takut penolakannya dibalas. Powell dan Freedman (2024) mencatat bahwa keamanan cara itu belum diketahui. Keterangan apa yang membuatnya makin diragukan?",
+        "options": [
+          "Orang yang meng-ghosting jarang menyebut alasan perlindungan",
+          "Orang yang meng-ghosting sering menyesal lalu kembali",
+          "Orang yang di-ghosting sering mencoba menghubungi lagi",
+          "Orang yang di-ghosting lebih marah daripada yang ditolak"
+        ],
+        "answer_index": 2,
+        "explanation": "Upaya menghubungi lagi demi kejelasan berarti kontaknya belum tentu berhenti. Perlindungan malah termasuk alasan yang disebut dalam ringkasan itu. Diam tetap bisa menjadi pilihan yang wajar saat kamu merasa tidak aman, dan kalau kamu merasa terancam, minta bantuan orang yang kamu percaya.",
+        "evidence_quote": "belum diketahui apakah *ghosting* memang lebih aman, apalagi orang yang di-*ghosting* sering mencoba menghubungi lagi demi kejelasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penolakan singkat yang jelas sering kali lebih baik daripada membiarkan orang menggantung. Dalam keadaan mana saran itu paling pas dipakai?",
+        "options": [
+          "Kamu sudah menolak dengan jelas, tetapi ia terus mendesak",
+          "Kamu merasa aman, tetapi takut membuatnya sedih",
+          "Kamu merasa tidak aman, walau ia belum mengancam",
+          "Kamu ingin menjawab, tetapi khawatir ia akan membalas dendam"
+        ],
+        "answer_index": 1,
+        "explanation": "Saran itu berlaku saat kamu merasa aman, dan takut mengecewakan tidak mengubah hal itu. Kalau kamu merasa tidak aman atau terus didesak setelah menolak dengan jelas, diam bisa menjadi pilihan yang wajar. Dalam keadaan seperti itu, ceritakan juga kepada orang yang kamu percaya.",
+        "evidence_quote": "Kalau kamu merasa aman, penolakan singkat yang jelas sering kali lebih baik daripada membiarkan orang menggantung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin menolak dengan jujur, tetapi berkali-kali berakhir menghilang karena cara itu paling mudah. Hal apa yang disebut Powell dan Freedman (2024) bisa membantu?",
+        "options": [
+          "Menyusun naskah penolakan yang sesuai situasinya",
+          "Meyakini bahwa hubungan masih bisa bertumbuh",
+          "Meminta teman dekat menemani saat ia menolak",
+          "Memberi jeda beberapa hari sebelum ia menolak"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang disebut bisa membantu adalah naskah penolakan yang disesuaikan, jadi kalimatnya sudah siap ketika dibutuhkan. Keyakinan bahwa hubungan bisa bertumbuh memang berkaitan dengan ghosting yang lebih jarang, tetapi itu temuan lain dan tidak diajukan sebagai saran.",
+        "evidence_quote": "menyusun naskah penolakan yang disesuaikan bisa membantu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_dari-sisi-yang-tidak-dipilih.html": [
+      {
+        "question": "Eisenberger dan rekan memindai otak orang yang bermain lempar bola virtual, saat diikutsertakan dan saat dikucilkan. Pertanyaan mana yang belum bisa dijawab penelitian itu?",
+        "options": [
+          "Seberapa sakit rasanya ditolak gebetan",
+          "Apakah pengucilan dalam permainan bisa disertai rasa tertekan",
+          "Apakah otak merespons ketika seseorang dikucilkan",
+          "Apakah rasa tertekan naik seiring aktivitas bagian otak tertentu"
+        ],
+        "answer_index": 0,
+        "explanation": "Penelitian ini memakai permainan sederhana, jadi sakitnya ditolak gebetan tidak ikut ditakar. Tiga pertanyaan lain sudah tersentuh oleh hasilnya. Temuan ini tetap memberi alasan untuk tidak menertawakan orang yang bilang \"sakit\" setelah diabaikan.",
+        "evidence_quote": "Penelitian ini memakai permainan sederhana, jadi ia tidak menakar seberapa sakit ditolak gebetan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua peserta sama-sama dikucilkan dari sebuah permainan. Pada peserta kedua, korteks prefrontal ventral kanan jauh lebih aktif. Mengikuti pola temuan Eisenberger dan rekan, apa perkiraan yang masuk akal untuknya?",
+        "options": [
+          "Rasa tertekannya lebih tinggi",
+          "Rasa tertekannya muncul belakangan",
+          "Rasa tertekannya lebih rendah",
+          "Rasa tertekannya sama besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Tidak semua bagian otak menunjukkan pola yang sama. Aktivitas korteks singulat anterior naik bersama rasa tertekan, sedangkan aktivitas korteks prefrontal ventral kanan berhubungan dengan rasa tertekan yang lebih rendah.",
+        "evidence_quote": "(korteks prefrontal ventral kanan) berhubungan dengan rasa tertekan yang lebih rendah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang masih terdaftar di kelompoknya dan tetap diundang. Namun, sapaannya selalu dilewati, dan ia berpikir, \"Kalau aku pergi pun, tidak ada yang sadar.\" Kebutuhan mana yang paling langsung terguncang?",
+        "options": [
+          "Perasaan bahwa ia bagian dari kelompok",
+          "Penilaian bahwa dirinya cukup berharga",
+          "Perasaan bahwa ia bisa memengaruhi keadaan",
+          "Keyakinan bahwa kehadirannya berarti"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini kebutuhan akan keberadaan yang bermakna, yaitu yakin bahwa kehadiranmu diperhatikan dan berarti. Rasa memiliki terdengar dekat, tetapi itu soal menjadi bagian dan diterima, sedangkan dalam cerita ini ia masih diundang.",
+        "evidence_quote": "**Keberadaan yang bermakna**, keyakinan bahwa kehadiranmu diperhatikan dan berarti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan seseorang tidak dibalas karena temannya sedang mengurus keluarga yang sakit. Alasannya masuk akal, tetapi hatinya sempat perih juga. Di tahap mana alasan seperti itu mulai lebih berperan?",
+        "options": [
+          "Tahap menimbang, saat ia mengatasi pengalamannya",
+          "Tahap penerimaan, saat rasa sakitnya sudah hilang",
+          "Tahap jangka panjang, saat ia mulai merasa pasrah",
+          "Tahap segera, saat rasa sakitnya baru muncul"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa sakit di tahap segera bersifat refleksif, sehingga siapa yang mengabaikan dan mengapa hanya sedikit berpengaruh. Karena itu, wajar kalau hati tetap perih walau alasannya bisa diterima. Konteks baru lebih berperan ketika orang mulai menimbang.",
+        "evidence_quote": "Siapa dan mengapa baru lebih berperan di tahap menimbang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah ditolak, seseorang membaca bahwa pengucilan bisa mengarah pada rasa pasrah dan depresi. Ia langsung cemas akan nasibnya. Syarat apa yang ia lewatkan dari tulisan Williams (2009)?",
+        "options": [
+          "Pengucilannya mengancam keempat kebutuhan dasar",
+          "Pengucilannya berlangsung dalam waktu lama",
+          "Pengucilannya dilakukan oleh orang terdekat",
+          "Pengucilannya terjadi tanpa alasan yang jelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dibahas Williams adalah paparan berkepanjangan, dan itu pun tidak meramalkan nasib setiap orang yang pernah ditolak. Kalau rasa berat bertahan lama dan mengganggu keseharianmu, ceritakan kepada orang yang kamu percaya atau tenaga profesional.",
+        "evidence_quote": "Ia mengingatkan bahwa diabaikan terus-menerus dalam waktu lama adalah perkara serius.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang pernah berharap sering menyusun cerita tentang apa yang terjadi di antara mereka. Dalam penelitian Baumeister dan rekan, apa fungsi cerita itu bagi mereka?",
+        "options": [
+          "Meluruskan salah paham",
+          "Membangun kembali harga diri",
+          "Menghidupkan lagi harapan",
+          "Mengurangi rasa bersalah"
+        ],
+        "answer_index": 1,
+        "explanation": "Cerita pihak yang berharap disusun untuk memulihkan harga dirinya. Cerita untuk mengurangi rasa bersalah ada di sisi lain, yaitu pada orang yang menolak. Mengakui hal ini tidak perlu membuatmu malu.",
+        "evidence_quote": "cerita itu disusun untuk membangun kembali harga diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penolak merasa sikapnya selama ini wajar saja. Dalam kisah yang dikumpulkan Baumeister dan rekan, bagaimana ia cenderung tampak di mata orang yang berharap?",
+        "options": [
+          "Sopan dan merasa bersalah",
+          "Tegas dan menutup harapan",
+          "Dingin dan sengaja menyakiti",
+          "Berubah-ubah dan sulit dipahami"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang berharap melihat penolaknya tidak konsisten dan misterius. Kesan dingin mudah dibayangkan, tetapi yang tercatat adalah kebingungan. Penolak jadi tahu bahwa sikap yang ia anggap wajar bisa membingungkan dari seberang.",
+        "evidence_quote": "Di mata mereka, orang yang menolak tampak tidak konsisten dan misterius.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah ditolak, seseorang berkata, \"Menyukainya kan hakku.\" Hal apa di pihak orang yang ia sukai yang digambarkan setara dengan hak itu?",
+        "options": [
+          "Haknya untuk tahu alasan ia disukai",
+          "Kewajibannya untuk menjawab dengan halus",
+          "Haknya untuk tidak membalas perasaan",
+          "Kewajibannya untuk menjelaskan alasan"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyukai adalah hakmu, dan tidak membalas adalah haknya. Penjelasan atau jawaban yang halus memang menyenangkan untuk diterima, tetapi keduanya tidak digambarkan sebagai kewajiban. Perasaanmu nyata, dan keputusannya juga nyata.",
+        "evidence_quote": "Tidak membalas perasaan adalah hak dia, sama seperti menyukai adalah hakmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan seseorang tidak lagi dijawab, lalu ia memutuskan berhenti mengirim. Apa yang bisa ia dapatkan dari keputusan itu?",
+        "options": [
+          "Rasa sakit yang lebih cepat menghilang",
+          "Sedikit rasa kendali yang sempat goyah",
+          "Sedikit kejelasan tentang alasan ia diabaikan",
+          "Rasa memiliki yang kembali di antara mereka"
+        ],
+        "answer_index": 1,
+        "explanation": "Balasan orang lain di luar kuasanya, tetapi berhenti mengirim adalah keputusannya sendiri. Langkah ini tidak menjamin rasa sakit hilang dalam waktu tertentu. Rasa memiliki disarankan dibangun di tempat lain, misalnya bersama teman atau keluarga.",
+        "evidence_quote": "Keputusan untuk berhenti ada di tanganmu, dan itu cara kecil untuk mengambil kembali rasa kendali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah ditolak, seseorang merasa dirinya tidak cukup baik. Langkah mana yang paling langsung menguatkan kebutuhan yang terguncang itu?",
+        "options": [
+          "Mengingat kemampuan dan kebaikan yang tetap ia miliki",
+          "Mengisi hari dengan kegiatan kecil yang berarti baginya",
+          "Meluangkan waktu dengan kelompok yang menerimanya",
+          "Menentukan sendiri kapan ia berhenti menunggu kabar"
+        ],
+        "answer_index": 0,
+        "explanation": "Merasa tidak cukup baik menyangkut harga diri, dan kemampuan serta kebaikanmu tetap milikmu apa pun jawabannya. Langkah lain juga baik, tetapi masing-masing lebih dekat dengan rasa memiliki, makna, dan kendali.",
+        "evidence_quote": "Kemampuan, minat, dan kebaikan yang kamu tunjukkan kepada orang lain tetap milikmu, apa pun jawabannya.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_cinta-masa-sekolah-dan-kedewasaan-emosi.html": [
+      {
+        "question": "Collins (2003) mengkritik anggapan bahwa hubungan romantis remaja itu remeh dan cepat berlalu. Akibat apa yang ia soroti dari anggapan tersebut?",
+        "options": [
+          "Remaja enggan menceritakan perasaannya",
+          "Orang tua terlalu ketat mengawasi anaknya",
+          "Penelitian tentang topik itu terhambat",
+          "Hubungan remaja makin mudah berakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Sorotan Collins ada pada dunia penelitian: topik yang dianggap sepele jadi terhambat dipelajari. Remaja yang enggan bercerita terdengar masuk akal, tetapi hal itu tidak termasuk dalam yang ia tulis.",
+        "evidence_quote": "penelitian tentang hubungan romantis remaja terhambat oleh anggapan keliru bahwa hubungan semacam itu remeh dan cepat berlalu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Collins menyebut keterlibatan, pemilihan pasangan, isi, kualitas, serta proses kognitif dan emosional. Cara membaca daftar ini yang tepat adalah sebagai apa?",
+        "options": [
+          "Tahap-tahap yang dilalui remaja secara berurutan",
+          "Sisi-sisi yang perlu dicermati untuk memahaminya",
+          "Alasan-alasan yang membuat remaja saling tertarik",
+          "Syarat-syarat yang membuat hubungan disebut sehat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelima ciri itu menunjukkan bahwa hubungan romantis remaja punya banyak sisi yang layak dipelajari. Daftarnya tampak rapi seperti urutan tahap, padahal tidak ada urutan atau penilaian sehat dan tidak sehat di dalamnya.",
+        "evidence_quote": "Daftar itu menunjukkan bahwa hubungan romantis remaja punya banyak sisi yang layak dipelajari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari data Add Health, seseorang menyimpulkan: \"Hampir 75 persen remaja usia 18 di kota kita pernah naksir diam-diam.\" Dua fakta mana tentang data itu yang meruntuhkan kesimpulannya?",
+        "options": [
+          "Berasal dari Amerika Serikat dan mengukur keterlibatan romantis",
+          "Berasal dari Amerika Serikat dan mengukur perasaan sepihak",
+          "Berasal dari banyak negara dan mengukur perasaan sepihak",
+          "Berasal dari banyak negara dan mengukur keterlibatan romantis"
+        ],
+        "answer_index": 0,
+        "explanation": "Data dari Amerika Serikat tidak bisa langsung dipindahkan ke sekolah di sekitarmu. Selain itu, yang ditanyakan adalah keterlibatan romantis, sedangkan naksir diam-diam adalah perasaan sepihak yang tidak diukur di sana.",
+        "evidence_quote": "Data itu tidak mengukur perasaan sepihak.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bagaimana Casey dan rekan (2008) menggambarkan dua hal pada masa remaja, yaitu kepekaan terhadap imbalan dan kendali atas dorongan hati?",
+        "options": [
+          "Kepekaan sudah meningkat, sedangkan kendali berkembang bertahap",
+          "Kepekaan dan kendali sama-sama meningkat pada kecepatan serupa",
+          "Kepekaan dan kendali sama-sama tertunda sampai dewasa muda",
+          "Kendali sudah meningkat, sedangkan kepekaan berkembang bertahap"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepekaan terhadap imbalan dan suasana sosial-emosional naik di masa remaja. Sistem kendali berkembang lambat dan bertahap hingga dewasa muda, jadi keduanya tidak berjalan serempak.",
+        "evidence_quote": "sementara kendali atas dorongan hati masih relatif belum matang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Dulu aku sering mengejek teman karena korteks prefrontalku belum matang.\" Peringatan mana dari Casey dan rekan yang mengenai alasan ini?",
+        "options": [
+          "Kematangan bagian itu baru berpengaruh setelah masa remaja lewat",
+          "Bagian itu sudah matang lebih dulu daripada sistem limbik remaja",
+          "Kematangan bagian itu saja belum cukup menjelaskan perilaku remaja",
+          "Bagian itu berkaitan dengan imbalan dan tidak dengan kendali diri"
+        ],
+        "answer_index": 2,
+        "explanation": "Korteks prefrontal memang termasuk bagian yang paling akhir matang, tetapi hal itu saja tidak cukup untuk menjelaskan perilaku remaja. Temuan ini tidak bisa dipakai untuk menyalahkan otak atas setiap pilihan di masa sekolah.",
+        "evidence_quote": "Fungsi korteks prefrontal yang belum matang saja tidak cukup untuk menjelaskan perilaku remaja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ulasan Steinberg (2005) menyinggung sebuah celah yang diduga membuat remaja lebih rentan kesulitan mengatur perasaan dan perilaku. Celah apa yang dimaksud?",
+        "options": [
+          "Selisih antara kemampuan remaja dan tuntutan sekolah",
+          "Selisih jadwal matang antara otak, perilaku, dan kognitif",
+          "Selisih kedewasaan antara remaja dan teman sebayanya",
+          "Selisih antara perasaan remaja dan pemahaman orang dewasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem otak, perilaku, dan kognitif matang menurut jadwal yang berbeda-beda, dan celah antarjadwal itulah yang disorot. Kata \"diduga\" penting di sini, karena Steinberg tidak menyajikannya sebagai kepastian.",
+        "evidence_quote": "Sistem otak, perilaku, dan kognitif matang menurut jadwal yang berbeda-beda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bertahun-tahun setelah lulus, seseorang masih kesal pada teman sekolah yang dulu membaca pesannya tanpa membalas. Sudut pandang apa yang ditawarkan untuk kenangan seperti ini?",
+        "options": [
+          "Teman itu mungkin sama bingungnya dengan dirinya",
+          "Teman itu mungkin menunggu pesan yang lebih jelas",
+          "Kejadian itu layak dibahas lagi supaya ia mendapat penjelasan",
+          "Kejadian itu wajar disesali karena ia dulu terlalu berharap"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang menunda jawaban di masa sekolah mungkin sedang belajar menghadapi perasaan orang lain tanpa bekal yang cukup. Ini tawaran sudut pandang, sebab penelitiannya tidak menjelaskan adegan seperti ini satu per satu.",
+        "evidence_quote": "Teman yang dulu tidak membalas pesanmu mungkin sama bingungnya denganmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman menolak ajakanmu ikut paduan suara karena ingin punya waktu untuk dirinya sendiri. Kamu merasa ia seharusnya bisa menyempatkan diri. Pemahaman mana yang mencerminkan kedewasaan emosi di sini?",
+        "options": [
+          "Prioritasnya berbeda, dan itu menandakan kalian kurang cocok berteman",
+          "Prioritasnya berbeda, dan itu tidak bisa kamu paksakan",
+          "Prioritasnya berbeda, dan itu perlu diterima kalau alasannya kamu setujui",
+          "Prioritasnya berbeda, dan itu bisa berubah kalau kamu sabar mengajak"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedewasaan emosi bisa dipahami sebagai belajar bahwa perasaan, pilihan, dan prioritas tidak bisa dipaksakan. Terus mengajak masih bertujuan mengubah pilihannya. Menerima hanya saat kamu setuju juga masih menaruh keputusan di tanganmu.",
+        "evidence_quote": "Salah satu cara memahami kedewasaan emosi adalah belajar bahwa perasaan, pilihan, dan prioritas tidak bisa dipaksakan kepada siapa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memahami bahwa perasaan tidak bisa dipaksakan jarang datang sekaligus. Bagi sebagian orang, kapan pelajaran itu baru terasa?",
+        "options": [
+          "Setelah masa sekolah dan kesibukannya berlalu",
+          "Setelah menjalani satu hubungan yang bertahan lama",
+          "Setelah korteks prefrontalnya selesai berkembang",
+          "Setelah beberapa kali patah hati atau bingung menolak"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelajaran ini digambarkan tumbuh lewat pengalaman, baik di sisi yang ditolak maupun yang menolak. Kematangan otak memang bertahap, tetapi hal itu saja tidak cukup untuk menjelaskan perilaku. Dari kedua sisi, isinya sama: tidak ada yang wajib membalas perasaan.",
+        "evidence_quote": "Bagi sebagian orang, ia baru terasa setelah beberapa kali patah hati atau beberapa kali bingung menolak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membaca catatan harian masa sekolahnya dan merasa malu. Sikap mana yang disebut sebagai bagian dari proses tumbuh?",
+        "options": [
+          "Menganggap semuanya akibat otak yang belum matang",
+          "Menertawakan kejadiannya dulu supaya terasa ringan",
+          "Menyimpan catatannya supaya tidak dibaca siapa pun",
+          "Menengok dirinya yang dulu tanpa mengejek"
+        ],
+        "answer_index": 3,
+        "explanation": "Menengok diri yang dulu dengan ramah sudah termasuk bagian dari tumbuh. Kenangan seperti ini memang bisa ditertawakan atau disesali, tetapi cara pandang yang ditawarkan adalah tanpa mengejek. Otak yang belum matang saja tidak cukup menjelaskan perilaku remaja.",
+        "evidence_quote": "Kalau kamu bisa menengok dirimu yang dulu tanpa mengejek, itu sudah termasuk bagian dari proses tumbuh.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_siulan-yang-dianggap-biasa.html": [
+      {
+        "question": "Survei KRPA 2019 terbuka bagi siapa saja yang mau mengisi, dan memuat angka 64% untuk perempuan. Kalimat mana yang melaporkan angka itu dengan tepat?",
+        "options": [
+          "64% responden perempuan dalam survei itu pernah dilecehkan di ruang publik",
+          "64% responden yang pernah dilecehkan di ruang publik adalah perempuan",
+          "64% responden perempuan dalam survei itu pernah mengalami pelecehan verbal",
+          "64% perempuan di 34 provinsi Indonesia pernah dilecehkan di ruang publik"
+        ],
+        "answer_index": 0,
+        "explanation": "Karena survei itu terbuka, angkanya hanya menggambarkan para respondennya. Meluaskannya ke semua perempuan di 34 provinsi melewati batas data, dan membaliknya menjadi \"64% korban adalah perempuan\" mengubah arti angkanya.",
+        "evidence_quote": "Hasilnya, 64% responden perempuan pernah mengalami pelecehan di ruang publik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang berkata, \"Pelecehan di ruang publik itu urusan orang dewasa.\" Data mana dari survei KRPA 2019 yang tepat untuk membantahnya?",
+        "options": [
+          "Tiga dari lima korban mengalaminya di sekolah atau kampus",
+          "Satu dari sepuluh korban mengalaminya sebelum berusia 16 tahun",
+          "Satu dari dua korban mengalaminya sebelum berusia 16 tahun",
+          "Tiga dari lima korban mengenakan seragam sekolah saat kejadian"
+        ],
+        "answer_index": 2,
+        "explanation": "Separuh korban dalam survei itu mengalaminya sebelum berusia 16 tahun. Seragam sekolah juga tercatat sebagai pakaian korban, tetapi angkanya 14%. Anak yang mengalaminya perlu didampingi orang dewasa yang dipercaya.",
+        "evidence_quote": "Satu dari dua korban mengalami pelecehan sebelum menginjak usia 16 tahun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teman sekelas memuji presentasimu, dan kamu senang. Di jalan, sekelompok orang asing berseru memuji penampilanmu, dan kamu merasa tidak enak. Apa yang menjadi dasar untuk membedakan keduanya?",
+        "options": [
+          "Orang asing itu berseru keras, sedangkan temanmu berbicara pelan",
+          "Orang asing itu berjumlah banyak, sedangkan temanmu memuji sendirian",
+          "Orang asing itu menyorot tubuhmu, sedangkan temanmu melihatmu utuh",
+          "Orang asing itu memuji sekali, sedangkan temanmu bisa mengulanginya"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang asing itu tidak mengenalmu dan tidak sedang mengajakmu bicara, sehingga yang disorot hanya tubuh atau penampilanmu. Jumlah orang dan kerasnya suara bisa saja berbeda, tetapi pembedanya adalah cara mereka memandangmu. Merasa tidak nyaman itu wajar.",
+        "evidence_quote": "Seorang teman sekelas yang bilang presentasimu bagus sedang melihatmu sebagai orang utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketika seseorang disiuli di trotoar, orang-orang di sekitar tidak bereaksi. Penjelasan apa yang diberikan mengapa penonton bisa menganggapnya biasa?",
+        "options": [
+          "Orang yang disiuli terlihat tetap berjalan tenang",
+          "Kejadiannya singkat dan tidak melibatkan sentuhan",
+          "Pelakunya terlihat bercanda dengan teman-temannya",
+          "Kejadiannya di tempat umum dan cukup sering"
+        ],
+        "answer_index": 3,
+        "explanation": "Hal yang sering terlihat di tempat umum bisa dianggap biasa oleh penonton. Namun, \"biasa\" bagi penonton tidak sama dengan \"tidak apa-apa\" bagi yang mengalaminya, dan siulan tercatat sebagai pelecehan verbal dalam survei KRPA.",
+        "evidence_quote": "Karena terjadi di tempat umum dan cukup sering, orang yang menonton bisa menganggapnya biasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sering disiuli, seseorang mulai terus menilai tubuhnya sendiri dari sudut pandang orang yang melihat. Istilah mana yang paling tepat untuk kecenderungan itu?",
+        "options": [
+          "Stranger harassment",
+          "Catcalling",
+          "Self-objectification",
+          "Active coping"
+        ],
+        "answer_index": 2,
+        "explanation": "Self-objectification adalah kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain. Stranger harassment dan catcalling menamai perlakuan dari orang asing, sedangkan active coping menamai cara menghadapinya.",
+        "evidence_quote": "(kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam sebuah studi, kaitan dengan self-objectification tidak muncul pada perempuan yang memakai cara aktif. Seseorang menyimpulkan, \"Berarti semua yang disiuli sebaiknya menegur.\" Apa yang ia abaikan?",
+        "options": [
+          "Kaitan itu sudah berupa sebab, dan menegur perlu dilatih dulu",
+          "Cara aktif jarang dipakai, dan temuannya jadi tidak berlaku",
+          "Cara aktif punya banyak bentuk, dan menegur tidak termasuk",
+          "Kaitan tidak menjamin hasil, dan menegur bisa tidak aman"
+        ],
+        "answer_index": 3,
+        "explanation": "Studi itu hanya menunjukkan kaitan, dan keadaan di jalan bisa berbahaya. Cara aktif memang jarang dipakai dalam studi itu, tetapi hal tersebut tidak membatalkan temuannya. Utamakan keselamatanmu: menjauh sama sahnya dengan bersuara. Apa pun reaksimu, kesalahannya ada pada pelaku.",
+        "evidence_quote": "Ingat, studi itu hanya menunjukkan kaitan tanpa menjamin hasil, dan menegur tidak selalu aman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel menulis, \"Siulan menyebabkan perempuan membatasi geraknya,\" dengan merujuk studi tentang pelecehan oleh orang asing dan rasa takut. Dua hal apa yang membuat kalimat itu melampaui studinya?",
+        "options": [
+          "Temuannya baru kaitan, dan rasa takutnya tidak ikut diteliti",
+          "Temuannya sudah sebab, dan cakupannya lebih luas dari siulan",
+          "Temuannya baru kaitan, dan cakupannya hanya siulan di jalan",
+          "Temuannya baru kaitan, dan cakupannya lebih luas dari siulan"
+        ],
+        "answer_index": 3,
+        "explanation": "Studi itu membahas pelecehan oleh orang asing secara umum dan belum menunjukkan sebab. Batas ini tidak membuat rasa takut jadi berlebihan. Mengubah rute karena takut tetap masuk akal dan tidak menandakan kamu lemah.",
+        "evidence_quote": "Yang dibahas juga pelecehan oleh orang asing secara umum, lebih luas dari siulan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "UU TPKS tidak memakai kata catcalling. Kapan sebuah siulan atau komentar tentang tubuh bisa memenuhi unsur Pasal 5 tentang pelecehan seksual nonfisik?",
+        "options": [
+          "Saat dilakukan di tempat umum dan disaksikan oleh orang lain di sekitarnya",
+          "Saat dimaksudkan merendahkan martabat orang itu berdasarkan seksualitasnya",
+          "Saat membuat orang yang mengalaminya merasa takut atau terganggu secara seksual",
+          "Saat dilakukan berulang kali oleh orang yang sama kepada korban yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Unsurnya dua: ditujukan pada tubuh, keinginan seksual, dan/atau organ reproduksi, serta bermaksud merendahkan harkat dan martabat orang itu berdasarkan seksualitas dan/atau kesusilaannya. Merasa terganggu atau takut itu wajar, tetapi tidak tercantum sebagai unsur. Untuk urusan hukum, minta bantuan orang dewasa yang kamu percaya.",
+        "evidence_quote": "dilakukan dengan maksud merendahkan harkat dan martabat orang itu berdasarkan seksualitas dan/atau kesusilaannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam UU TPKS, pelecehan seksual nonfisik termasuk delik aduan. Bagaimana aturan itu berlaku ketika korbannya seorang anak?",
+        "options": [
+          "Ada pengecualian, sehingga perkaranya tidak menunggu pengaduan",
+          "Tetap berlaku, sehingga pengaduan harus datang dari anak itu",
+          "Ada kelonggaran, sehingga pengaduan bisa menunggu ia dewasa",
+          "Tetap berlaku, sehingga pengaduan harus datang dari orang tuanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Delik aduan berarti perkaranya membutuhkan pengaduan, dengan pengecualian untuk korban anak atau penyandang disabilitas. Anak yang mengalaminya tetap sebaiknya bercerita kepada orang dewasa yang dipercaya supaya didampingi.",
+        "evidence_quote": "Pengecualiannya berlaku jika korbannya anak atau penyandang disabilitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu melihat temanmu disiuli sekelompok orang, dan wajahnya berubah. Setelah kalian menjauh, tanggapan mana yang disarankan?",
+        "options": [
+          "Mengajaknya kembali untuk menegur mereka",
+          "Menanyakan apakah ia baik-baik saja",
+          "Menenangkannya bahwa mereka hanya bercanda",
+          "Mengalihkan obrolan supaya ia cepat lupa"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan sederhana itu memberi ruang bagi perasaannya, dan rasa tidak nyaman itu wajar. Menyebutnya bercanda mungkin dimaksudkan menghibur, tetapi mengecilkan yang ia alami. Kembali untuk menegur bisa tidak aman, dan temanmu tidak wajib melakukannya.",
+        "evidence_quote": "Kalau kamu melihat teman mengalaminya, jangan ikut bilang itu hanya bercanda. Tanyakan apakah ia baik-baik saja.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_mencari-orang-yang-sejalan.html": [
+      {
+        "question": "Kamu bercerita bahwa lamaran kerjamu diterima. Temanmu menyahut, \"Wah, aku jadi ingat waktu pertama kali melamar kerja. Waktu itu ceritanya begini...\" Dalam pemetaan Gable dan Reis, tanggapan ini termasuk jenis apa?",
+        "options": [
+          "Aktif-konstruktif",
+          "Pasif-destruktif",
+          "Pasif-konstruktif",
+          "Aktif-destruktif"
+        ],
+        "answer_index": 1,
+        "explanation": "Temanmu membelokkan cerita ke dirinya sendiri, sehingga kabarmu terabaikan. Tanggapan aktif-destruktif bekerja lain: kabarmu tetap dibahas, tetapi dikecilkan. Nada yang ramai tidak otomatis membuat sebuah tanggapan termasuk aktif.",
+        "evidence_quote": "sedangkan penanggap pasif-destruktif mengganti topik atau membelokkan cerita ke dirinya sendiri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mendengar kabar baikmu, seorang teman berkata, \"Sip, bagus,\" lalu melanjutkan pekerjaannya. Bagaimana tanggapan pasif-konstruktif seperti ini dinilai?",
+        "options": [
+          "Mengabaikan kabarmu, tetapi dengan cara yang sopan",
+          "Mendukung dengan tenang, tetapi belum ikut terlibat",
+          "Mendukung dengan antusias, tetapi memakai sedikit kata",
+          "Mengecilkan kabarmu, tetapi tanpa mengucapkannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanggapan pasif-konstruktif tetap berupa dukungan, hanya belum hadir sepenuhnya. Mengabaikan adalah ciri pasif-destruktif, dan mengecilkan adalah ciri aktif-destruktif.",
+        "evidence_quote": "tanggapan pasif-konstruktif sebenarnya tidak jahat. Ia hanya belum ikut hadir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama rajin menceritakan kabar baik, tetapi salah satunya memetik manfaat lebih besar. Mengikuti temuan Gable dan rekan (2004), perbedaan apa yang bisa menjelaskannya?",
+        "options": [
+          "Seberapa lama ia mengenal pendengarnya",
+          "Besarnya kabar baik yang ia ceritakan",
+          "Cara pendengarnya menanggapi kabar itu",
+          "Banyaknya orang yang mendengar ceritanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Membagikan peristiwa positif berkaitan dengan suasana hati dan kesejahteraan yang lebih baik. Manfaat itu makin besar ketika pendengar dirasa menanggapi secara aktif dan membangun. Besar kecilnya kabar tidak disebut sebagai penentunya.",
+        "evidence_quote": "Manfaat itu makin besar ketika pendengarnya dirasa menanggapi secara aktif dan membangun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti ingin mengukur perceived partner responsiveness (kesan bahwa pasangan tanggap). Pernyataan mana yang paling cocok untuk kuesionernya?",
+        "options": [
+          "Dia mengerti seperti apa diriku sebenarnya",
+          "Dia menyukai banyak hal yang juga kusukai",
+          "Dia sering menyetujui keputusan yang kubuat",
+          "Dia cepat membalas setiap pesan dariku"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanggap di sini berarti kamu merasa dipahami, diakui, dan dipedulikan. Cepat membalas pesan terdengar seperti tanggap dalam arti sehari-hari, tetapi kecepatan tidak termasuk dalam rumusannya.",
+        "evidence_quote": "tanggap berarti kamu merasa dipahami, diakui, dan dipedulikan oleh pasanganmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bercita-cita berani bicara di depan umum, tetapi masih gugup. Sikap pasangan mana yang paling sesuai dengan peneguhan dalam fenomena Michelangelo?",
+        "options": [
+          "Menemaninya mencari bidang lain yang lebih cocok baginya",
+          "Memujinya sebagai pendengar yang baik di setiap acara keluarga",
+          "Menenangkannya bahwa menjadi orang pendiam pun sudah baik",
+          "Mendukungnya memimpin rapat kecil, seolah ia memang sanggup"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang meneguhkan melihat versi dirimu yang sedang kamu tuju, lalu memperlakukanmu seolah kamu bisa sampai ke sana. Menenangkan dan memuji terasa hangat, tetapi keduanya tidak mengarah pada diri yang ia inginkan.",
+        "evidence_quote": "orang yang meneguhkan melihat versi dirimu yang sedang kamu tuju, lalu memperlakukanmu seolah kamu bisa sampai ke sana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Istilah crab mentality (mental kepiting) sering muncul saat orang membahas teman yang mengecilkan mimpi. Bagaimana kedudukan istilah ini?",
+        "options": [
+          "Istilah ensiklopedia yang merujuk tulisan Feather",
+          "Metafora rakyat yang belum mapan sebagai konsep ilmiah",
+          "Konsep ilmiah yang mapan sejak ada skala pengukurnya",
+          "Istilah sekolah yang khusus menggambarkan murid"
+        ],
+        "answer_index": 1,
+        "explanation": "Memang ada skala untuk mengukurnya di sekolah, tetapi sebagai konsep ilmiah istilah ini belum mapan. Entri yang merujuk Feather membahas istilah lain, yaitu tall poppy syndrome. Keduanya tidak membuktikan apa pun tentang orang tertentu.",
+        "evidence_quote": "sebagian besar adalah metafora rakyat. Sebagai konsep ilmiah, istilah ini belum mapan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pasangan sudah lama bersama. Pasangan pertama terukur sangat mirip, tetapi tidak merasa mirip. Pasangan kedua merasa mirip, padahal hasil ukurnya biasa saja. Mengikuti meta-analisis Montoya dan rekan, siapa yang diperkirakan lebih saling tertarik?",
+        "options": [
+          "Pasangan pertama, karena rasa mirip memudar oleh waktu",
+          "Pasangan pertama, karena kemiripan nyata lebih kuat",
+          "Pasangan kedua, karena rasa mirip tetap berperan",
+          "Keduanya setara, karena kemiripan berhenti berperan"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam hubungan yang sudah berjalan, efek kemiripan nyata tidak signifikan, sedangkan kemiripan yang dirasakan tetap memprediksi ketertarikan. Secara umum, kemiripan nyata memang berkaitan dengan ketertarikan, tetapi kaitan itu tidak tampak dalam hubungan yang sudah berjalan.",
+        "evidence_quote": "dalam hubungan yang sudah berjalan, efek kemiripan nyata tidak signifikan, sementara kemiripan yang dirasakan tetap memprediksi ketertarikan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Joel, Eastwick, dan rekan (2020) menganalisis 43 kumpulan data pasangan. Keterangan mana yang termasuk kelompok prediktor terkuat bagi kualitas hubungan?",
+        "options": [
+          "Seberapa terbuka kepribadian masing-masing orang",
+          "Seberapa mirip nilai hidup yang mereka pegang",
+          "Seberapa banyak hobi yang mereka sukai bersama",
+          "Seberapa besar seseorang merasa dihargai pasangannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Prediktor terkuatnya adalah hal yang khas hubungan itu sendiri, seperti rasa dihargai, komitmen pasangan yang dirasakan, dan konflik. Nilai bersama tidak disebut dalam ringkasannya, jadi tidak bisa dimasukkan ke kelompok itu.",
+        "evidence_quote": "Prediktor terkuat kualitas hubungan ternyata hal-hal yang khas hubungan itu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memakai temuan tentang kabar baik, rasa tanggap, dan fenomena Michelangelo untuk menilai seseorang yang baru kamu kenal minggu lalu. Batas apa yang perlu kamu ingat?",
+        "options": [
+          "Penelitiannya membahas hubungan yang sudah dekat",
+          "Penelitiannya membahas cara memilih calon pasangan",
+          "Penelitiannya membahas pasangan yang sudah menikah",
+          "Penelitiannya membahas kemiripan hobi dan kebiasaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang baru kamu kenal belum tercakup dalam penelitian itu. Temuannya masih bisa menjadi bahan pengamatan dari waktu ke waktu, tanpa diperlakukan sebagai alat ukur untuk perkenalan baru.",
+        "evidence_quote": "membahas hubungan dekat, jadi orang yang baru kamu kenal belum tercakup di sana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang mengamati siapa yang sejalan denganmu. Teman mana yang perilakunya paling layak kamu waspadai?",
+        "options": [
+          "Teman yang berulang kali menyebut mimpimu terlalu tinggi",
+          "Teman yang menanggapi kabarmu dengan tenang, lalu kembali bekerja",
+          "Teman yang selera dan hobinya jauh berbeda darimu",
+          "Teman yang hari ini membelokkan kabar baikmu ke ceritanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang perlu diwaspadai adalah pola yang menetap. Membelokkan kabar baik memang mengecewakan, tetapi satu hari yang buruk belum menjadi masalah. Tanggapan yang tenang tetap berupa dukungan, dan selera yang berbeda tidak menghalangi kalian untuk sejalan.",
+        "evidence_quote": "Kalau terus berulang, itu pola yang layak kamu cermati.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

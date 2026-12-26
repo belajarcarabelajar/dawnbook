@@ -1,0 +1,1589 @@
+{
+  "book": "kecerdasan-interpersonal",
+  "chapters": {
+    "content/01_fondasi-kecerdasan-interpersonal.html": [
+      {
+        "question": "Empat konsultan bertemu klien yang tampak tergesa. Siapa yang sudah menjalankan kecerdasan interpersonal secara utuh?",
+        "options": [
+          "Ia menangkap kecemasan klien, lalu mencatatnya untuk laporan",
+          "Ia menyadari dirinya ikut tegang, lalu mengatur suaranya",
+          "Ia menangkap kecemasan klien, lalu memendekkan paparannya",
+          "Ia membagikan ringkasan satu halaman yang biasa ia siapkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecerdasan interpersonal punya dua bagian: membaca suasana hati, motivasi, atau niat orang lain, lalu bertindak tepat berdasarkan bacaan itu. Mencatat kecemasan klien baru sampai membaca, ringkasan yang biasa disiapkan tidak lahir dari bacaan, dan menyadari ketegangan sendiri termasuk wilayah intrapersonal.",
+        "evidence_quote": "kemudian bertindak secara tepat berdasarkan pemahaman tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan interpersonal ditopang oleh sensitivitas sosial, manajemen hubungan, dan pengaruh sosial. Tindakan mana yang termasuk manajemen hubungan?",
+        "options": [
+          "Membuat klien lama bersemangat mencoba gagasan barumu",
+          "Tetap menyapa klien lama secara berkala setelah proyeknya usai",
+          "Menangkap keraguan klien lama sebelum ia mengatakannya",
+          "Memahami mengapa kamu gugup saat bertemu klien lama"
+        ],
+        "answer_index": 1,
+        "explanation": "Manajemen hubungan berarti membangun dan memelihara koneksi profesional agar tetap sehat dalam jangka panjang. Menangkap keraguan yang belum terucap adalah sensitivitas sosial, membuat orang terdorong bergerak adalah pengaruh sosial, sedangkan memahami kegugupan sendiri termasuk wilayah intrapersonal.",
+        "evidence_quote": "menjaga agar koneksi profesional tetap sehat dalam jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan interpersonal diibaratkan sebagai universal adapter. Dalam perumpamaan ini, siapa yang digambarkan oleh perangkat canggih yang tidak menyala di negara asing?",
+        "options": [
+          "Ahli yang hasil kerjanya belum dipahami divisi lain",
+          "Ahli yang pengetahuannya sudah tertinggal zaman",
+          "Ahli yang pindah ke bidang yang belum ia kuasai",
+          "Ahli yang belum mendapat alat kerja yang memadai"
+        ],
+        "answer_index": 0,
+        "explanation": "Perangkatnya sendiri sudah canggih, jadi keahliannya tidak kurang. Yang belum ada adalah penghubung ke sistem luar, yaitu rekan kerja, divisi lain, atau klien. Negara asing dalam perumpamaan ini mewakili orang dengan sistem yang berbeda, sedangkan bidang keahliannya tetap sama.",
+        "evidence_quote": "Kemampuan ini menghubungkan keahlian teknismu yang mendalam dengan sistem luar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang akuntan ingin memperlebar garis horizontal pada profil T-shaped miliknya. Langkah mana yang mengarah ke sana?",
+        "options": [
+          "Mempelajari aplikasi akuntansi yang dipakai beragam perusahaan",
+          "Membahas kebutuhan tim gudang sebelum menyusun laporan biaya",
+          "Meraih sertifikat audit yang diakui di banyak negara dan industri",
+          "Memperdalam aturan pajak supaya laporannya makin akurat"
+        ],
+        "answer_index": 1,
+        "explanation": "Garis horizontal mewakili kelenturan bekerja sama lintas disiplin dan memahami perspektif yang berbeda. Sertifikat yang diakui luas dan aplikasi yang dipakai banyak perusahaan terdengar melebar, tetapi keduanya menambah kedalaman keahlian, yaitu garis vertikal.",
+        "evidence_quote": "Mewakili kelenturan kamu untuk bekerja sama lintas disiplin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang diberi skor keahlian teknis dan skor kecerdasan interpersonal. Dengan rumus nilai profesional yang menggabungkan keduanya, siapa yang nilainya paling tinggi?",
+        "options": [
+          "Keahlian teknis 3, interpersonal 8",
+          "Keahlian teknis 8, interpersonal 3",
+          "Keahlian teknis 9, interpersonal 2",
+          "Keahlian teknis 5, interpersonal 5"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua skor dikalikan, jadi hasilnya 25, sedangkan yang lain 18, 24, dan 24. Kalau skornya dijumlahkan, orang ini malah paling rendah. Perkalian membuat skor kecil pada satu sisi menekan nilai akhirnya.",
+        "evidence_quote": "\\text{Nilai Profesional} = \\text{Keahlian Teknis} \\times \\text{Kecerdasan Interpersonal}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tim penjualan meminta laporan stok dari gudang dipangkas menjadi satu halaman. Cara membaca permintaan mana yang menunjukkan bahwa ego sektoral petugas gudang sudah runtuh?",
+        "options": [
+          "\"Mereka mengejar hasil akhir yang lain dari kita\"",
+          "\"Mereka masih ragu dengan ketelitian angka dari kita\"",
+          "\"Mereka perlu kita bimbing dulu membaca laporan ini\"",
+          "\"Mereka belum terbiasa membaca laporan selengkap ini\""
+        ],
+        "answer_index": 0,
+        "explanation": "Permintaan format yang lebih sederhana lahir dari perbedaan tujuan akhir tiap tim. Menganggap tim lain belum terbiasa atau perlu dibimbing terdengar maklum, tetapi tetap membaca permintaan itu sebagai kekurangan mereka.",
+        "evidence_quote": "Permintaan itu lahir dari perbedaan tujuan akhir yang harus dicapai masing-masing tim",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Para anggota sebuah tim punya hubungan interpersonal yang baik. Mengapa keadaan itu mendukung lahirnya inovasi?",
+        "options": [
+          "Satu gagasan lebih cepat disepakati dan segera dikerjakan",
+          "Kritik jarang muncul sehingga gagasan awal bisa tetap utuh",
+          "Anggota lebih rela mengikuti gagasan dari orang yang paling ahli",
+          "Pandangan yang berlawanan bisa muncul dan keakraban bertahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Inovasi lahir dari tabrakan berbagai perspektif, dan hubungan yang baik menciptakan ruang diskusi yang aman untuk itu. Cepat sepakat terasa seperti tanda tim yang akrab, tetapi tabrakan perspektif yang menjadi sumber inovasi malah berkurang.",
+        "evidence_quote": "tempat perbedaan pendapat tidak akan merusak hubungan personal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan interpersonal menjadi fondasi organisasi antara lain karena mendukung efisiensi operasional. Kejadian mana yang paling pas sebagai contohnya?",
+        "options": [
+          "Pesan antardivisi langsung dipahami, jadi rapat susulan berkurang",
+          "Seorang teknisi mengerti alasan divisi lain meminta format berbeda",
+          "Seorang anggota baru berani menyampaikan pandangan yang berlawanan",
+          "Dua divisi berdebat terbuka sampai muncul rancangan yang baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Efisiensi operasional muncul saat gesekan sosial seperti kesalahpahaman pesan dan rapat bertele-tele dipangkas. Debat terbuka dan keberanian berbeda pandangan termasuk katalisator inovasi, sedangkan memahami alasan divisi lain termasuk mengikis ego sektoral.",
+        "evidence_quote": "Komunikasi yang buruk sering menjadi biang keladi rapat yang bertele-tele",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim penjualan meminta desainer memasang tombol berkedip di setiap halaman, dan ia merasa permintaan itu janggal. Ia ingin memahami motivasi mereka lebih dulu. Pertanyaan mana yang paling sesuai?",
+        "options": [
+          "\"Kapan tombol ini harus mulai tampil?\"",
+          "\"Di halaman mana tombol ini paling penting?\"",
+          "\"Hasil apa yang diharapkan dari tombol ini?\"",
+          "\"Bagaimana kalau warnanya saja yang mencolok?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Motivasi terlihat dari tujuan di balik permintaan, jadi pertanyaannya mengarah ke hasil yang ingin dicapai. Pertanyaan tentang waktu dan letak hanya merinci pelaksanaan, sedangkan usul warna sudah melompat ke solusi.",
+        "evidence_quote": "\"Apa tujuan bisnis utama dari fitur ini untuk pengguna kita?\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tim product manager meminta sebuah fitur. Seorang developer menjawab, \"Kalau dipasang sekarang, pembeli akan menunggu 5 detik lebih lama. Apakah klien bisa menerimanya?\" Bagaimana ia menanggapi permintaan itu?",
+        "options": [
+          "Menolak permintaan itu dengan alasan yang lebih mudah diterima",
+          "Menyebut akibatnya bagi pengguna, lalu meminta pertimbangan",
+          "Menyetujui permintaan itu sambil mencatat risikonya bagi server",
+          "Menggali tujuan bisnis fitur itu sebelum membahas kendalanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kendala teknis diterjemahkan menjadi hal yang dialami pengguna, lalu tim lain diajak menimbang. Pertanyaannya masih membuka kemungkinan, jadi permintaan itu belum ditolak atau disetujui. Menggali tujuan bisnis adalah langkah lain, yaitu bertanya untuk apa fitur itu dibuat.",
+        "evidence_quote": "waktu akses pengguna akan bertambah sekitar 5 detik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_seni-mendengar-aktif-dan-empati.html": [
+      {
+        "question": "Seorang rekan berkata, \"Aku kewalahan dengan klien baru ini.\" Tanggapan mana yang menunjukkan autobiographical listening?",
+        "options": [
+          "\"Jadi, kamu merasa kewalahan menghadapi klien yang satu ini, ya?\"",
+          "\"Hm-mm, saya mengerti. Lalu, apa yang terjadi sesudahnya?\"",
+          "\"Klienku dulu juga begitu, coba kirimi laporan tiap hari\"",
+          "\"Bagian mana dari klien ini yang paling menguras tenagamu?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Autobiographical listening menyaring pesan orang lain lewat pengalaman sendiri, lalu cepat memberi saran sebelum pesannya tertangkap. Tanggapan lain masih berada di sisi si pembicara: bertanya, mengulang tangkapan, atau memberi tanda menyimak.",
+        "evidence_quote": "kita menyaring pesan orang lain melalui kacamata pengalaman kita sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekanmu memaparkan usul yang menurutmu keliru. Dalam mendengar aktif, kapan kamu menentukan sikap setuju atau tidak?",
+        "options": [
+          "Sesudah kamu menemukan bagian yang bisa disetujui",
+          "Sesudah kelemahan terbesar usulnya kamu temukan",
+          "Sesudah sudut pandangnya kamu pahami secara utuh",
+          "Sesudah ia meminta pendapatmu secara langsung"
+        ],
+        "answer_index": 2,
+        "explanation": "Mendengar aktif mendahulukan pemahaman yang utuh, baru kemudian tanggapan. Kamu tetap boleh tidak setuju. Mencari titik setuju atau titik lemah sejak awal berarti kamu sudah menilai saat masih mendengar.",
+        "evidence_quote": "Setuju atau tidak dengan perkataannya bisa kamu tentukan sesudah itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas komunikasi digambarkan sebagai E = P × Pem / G, dengan P pesan, Pem pemahaman penerima, dan G gangguan. Awalnya P = 6, Pem = 4, G = 3. Perubahan mana yang menghasilkan E tertinggi?",
+        "options": [
+          "Pemahaman naik dari 4 menjadi 5",
+          "Gangguan turun dari 3 menjadi 2",
+          "Pesan naik dari 6 menjadi 8",
+          "Pesan menjadi 7 dan pemahaman menjadi 5"
+        ],
+        "answer_index": 1,
+        "explanation": "Awalnya E = 8. Gangguan yang turun ke 2 menghasilkan 12, sedangkan perubahan lain menghasilkan 10, sekitar 10,7, dan sekitar 11,7. Dalam gambaran ini, mengurangi asumsi, interupsi, atau ego bisa lebih berarti daripada menambah pesan.",
+        "evidence_quote": "Semakin besar gangguan $G$ yang kita bawa saat mendengar, semakin kecil efektivitas komunikasi kita.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada ucapan mana nada suara dan ekspresi wajah paling banyak membawa isi pesan, sehingga kamu perlu mendengar dengan mata?",
+        "options": [
+          "\"Anggarannya turun sepuluh persen\"",
+          "\"Tidak apa-apa, idenya boleh diganti\"",
+          "\"Berkas revisinya sudah aku unggah\"",
+          "\"Rapatnya pindah ke lantai tiga\""
+        ],
+        "answer_index": 1,
+        "explanation": "Porsi verbal yang hanya sekitar 7% berlaku untuk pesan tentang perasaan atau sikap. Ucapan \"tidak apa-apa\" menyampaikan sikap, dan ekspresi wajahnya bisa berlawanan dengan kata-katanya. Tiga ucapan lain menyampaikan keterangan.",
+        "evidence_quote": "Pada pesan tentang perasaan atau sikap, hanya sekitar 7% yang bersifat verbal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rekanmu sedang bercerita panjang tentang kendalanya. Kamu ingin memakai encouragers. Mana yang kamu lakukan?",
+        "options": [
+          "Merangkum ceritanya, lalu bertanya, \"Betul begitu?\"",
+          "Bertanya, \"Apa bagian yang terberat buatmu?\"",
+          "Berkata, \"Wajar kalau kamu kesal soal itu\"",
+          "Mengangguk pelan sambil berkata, \"Lalu?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Encouragers adalah sinyal kecil bahwa kamu masih menyimak, seperti anggukan, kontak mata, atau penegas pendek. Merangkum termasuk parafrase, pertanyaan terbuka termasuk clarifying, dan mengakui kekesalan termasuk validasi emosi.",
+        "evidence_quote": "Gunakan sinyal kecil untuk menunjukkan kamu masih menyimak secara aktif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer berkata, \"Kalau halamannya terus ditambah, aku tidak sempat merapikan tampilannya.\" Tanggapan mana yang memakai teknik restating?",
+        "options": [
+          "\"Halaman mana yang paling banyak menyita waktumu sejauh ini?\"",
+          "\"Bagaimana kalau halaman tambahannya kita kerjakan pekan depan?\"",
+          "\"Aku paham, tambahan yang datang terus memang melelahkan\"",
+          "\"Jadi, kamu cemas mutu desainnya turun karena tambahan ini?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Restating mengulang apa yang kamu tangkap dengan kata-katamu sendiri untuk memastikan tidak ada miskomunikasi. Tanggapan lain juga ramah, tetapi menggali informasi baru, mengakui perasaan, atau menawarkan solusi.",
+        "evidence_quote": "Ulangi apa yang kamu tangkap dengan kata-katamu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua tim ingin menanyakan kemajuan laporan anggotanya dengan pertanyaan terbuka. Kalimat mana yang ia pilih?",
+        "options": [
+          "\"Kamu perlu bantuan untuk merapikan laporan ini?\"",
+          "\"Apakah ada bagian laporan yang masih mengganjal?\"",
+          "\"Apa yang paling menyulitkanmu di laporan ini?\"",
+          "\"Laporannya lebih enak selesai sore ini atau besok?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan terbuka mengundang penjelasan yang mendalam. Menawarkan bantuan dan menanyakan ganjalan terdengar peduli, tetapi keduanya cukup dijawab ya atau tidak, dan pilihan sore atau besok cukup dijawab satu kata.",
+        "evidence_quote": "Gunakan pertanyaan yang mengundang eksplorasi mendalam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam cerita gajah dan orang buta, ada yang memegang kaki gajah dan mengira itu pohon. Tim seperti apa yang digambarkan orang ini?",
+        "options": [
+          "Tim yang membaca proyek lewat prioritasnya sendiri",
+          "Tim yang mengerjakan bagian proyek milik tim lain",
+          "Tim yang membaca proyek lewat laporan dari tim lain",
+          "Tim yang menyimpan temuannya dari tim-tim yang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang itu benar-benar menyentuh gajah, hanya saja satu bagian. Setiap departemen juga punya prioritas sendiri, dan empati berarti mundur selangkah untuk melihat seluruh gajah lewat mata departemen lain.",
+        "evidence_quote": "setiap departemen memiliki \"bahasa\" dan \"prioritas\" yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sistem mati mendadak dan tim layanan pelanggan kebanjiran keluhan. Kalimat mana yang menerapkan validasi emosi kepada mereka?",
+        "options": [
+          "\"Pasti berat menghadapi keluhan sebanyak ini sekaligus\"",
+          "\"Gangguannya berasal dari pembaruan semalam, sore ini pulih\"",
+          "\"Tetap tenang, kalian pasti sanggup melewati hari ini\"",
+          "\"Bagaimana kita mengatur langkah supaya antreannya terurai?\""
+        ],
+        "answer_index": 0,
+        "explanation": "Validasi emosi mengakui rasa frustrasi mereka, di samping membahas logikanya. Menyemangati terdengar hangat, tetapi beban yang mereka rasakan belum diakui. Ajakan mengatur langkah bersama menyingkirkan sekat kelompok, dan penjelasan penyebab gangguan baru menyentuh sisi logika.",
+        "evidence_quote": "Akui rasa frustrasi mereka jika ada kendala mendadak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menerapkan aturan 80/20 dalam percakapan 50 menit. Bagaimana waktumu terbagi?",
+        "options": [
+          "40 menit bertanya, 10 menit menyimak dan menanggapi",
+          "40 menit menyimak, 10 menit bertanya dan menanggapi",
+          "40 menit menyimak dan bertanya, 10 menit menanggapi",
+          "40 menit bertanya dan menanggapi, 10 menit menyimak"
+        ],
+        "answer_index": 1,
+        "explanation": "Delapan puluh persen waktu dipakai sepenuhnya untuk menyimak, membaca situasi, dan mencerna informasi. Pertanyaan klarifikasi terasa seperti bagian dari mendengar, tetapi aturan ini menaruhnya di jatah 20% bersama tanggapan.",
+        "evidence_quote": "barulah digunakan untuk mengajukan pertanyaan klarifikasi serta merespons dengan tepat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_komunikasi-verbal-dan-non-verbal-yang-efektif.html": [
+      {
+        "question": "Kejadian mana yang merupakan inkongruensi?",
+        "options": [
+          "Berkata \"Aku gugup sekali\" dengan suara yang bergetar",
+          "Berkata \"Aku keberatan\" dengan nada tegas dan dahi berkerut",
+          "Berkata \"Aku belum tahu\" sambil mengangkat kedua bahu",
+          "Berkata \"Silakan bertanya\" sambil berkali-kali melirik jam"
+        ],
+        "answer_index": 3,
+        "explanation": "Inkongruensi terjadi saat kata-kata dan bahasa tubuh menyampaikan hal yang berbeda, dan orang akan lebih memercayai bahasa tubuhnya. Rasa keberatan atau gugup yang terlihat jelas tetap selaras, karena kata, suara, dan tubuhnya menyatakan hal yang sama.",
+        "evidence_quote": "orang akan lebih memercayai bahasa tubuhmu daripada kata-katamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyampaikan rasa kecewa lewat telepon, jadi lawan bicaramu hanya mendengar kata dan suaramu. Dalam model 7-38-55, seberapa besar porsi pesan yang tidak sampai kepadanya?",
+        "options": [
+          "Sekitar 55%",
+          "Sekitar 93%",
+          "Sekitar 45%",
+          "Sekitar 38%"
+        ],
+        "answer_index": 0,
+        "explanation": "Lewat telepon, bahasa tubuh dan ekspresi yang porsinya 55% tidak terlihat. Kata (7%) dan suara (38%) masih sampai, jumlahnya 45%. Angka 93% baru berlaku kalau suaramu juga tidak terdengar.",
+        "evidence_quote": "sedangkan bahasa tubuh dan ekspresi nonverbal mendominasi hingga 55%",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang koordinator ingin mengubah kalimat \"Aku mau kamu merapikan data pelanggan\" menjadi bahasa inklusif. Kalimat mana yang ia pilih?",
+        "options": [
+          "\"Supaya tim kita cepat selesai, kamu yang merapikan data pelanggan, ya\"",
+          "\"Aku sangat terbantu kalau data pelanggannya kamu rapikan\"",
+          "\"Tolong rapikan data pelanggan kalau kamu ada waktu, ya\"",
+          "\"Yuk, kita rapikan data pelanggan supaya laporannya akurat\""
+        ],
+        "answer_index": 3,
+        "explanation": "Bahasa inklusif mengganti instruksi dengan ajakan menuju tujuan bersama, sehingga tumbuh rasa kepemilikan bersama. Permintaan yang sopan, ungkapan \"aku sangat terbantu\", dan sebutan \"tim kita\" memang ramah, tetapi pekerjaannya masih dilimpahkan dari satu orang ke orang lain.",
+        "evidence_quote": "Langkah sederhana ini langsung membangun rasa kepemilikan bersama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mengusulkan perubahan jadwal rapat mingguan. Kalimat mana yang paling memenuhi prinsip clarity?",
+        "options": [
+          "\"Aku mendengar banyak yang kesulitan dengan jadwal rapat mingguan\"",
+          "\"Aku mengusulkan rapat mingguan dipindah ke hari Rabu\"",
+          "\"Aku mengusulkan jadwal rapat mingguan dibuat lebih efektif\"",
+          "\"Aku rasa mungkin ada baiknya rapat mingguan kita geser ke hari Rabu\""
+        ],
+        "answer_index": 1,
+        "explanation": "Clarity menuntut kalimat ringkas yang langsung pada sasaran. Usul yang dibuka dengan \"aku rasa mungkin ada baiknya\" sudah menyebut hari Rabu, tetapi berputar dulu. \"Dibuat lebih efektif\" terdengar tegas, padahal pendengar masih harus menebak perubahannya.",
+        "evidence_quote": "Pilihlah kalimat yang ringkas dan langsung pada sasaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang analis berkata, \"Datanya sudah kami periksa,\" dengan nada yang naik di ujung kalimat. Apa risiko dari kebiasaan ini?",
+        "options": [
+          "Pendengar menganggap ia sedang menggurui",
+          "Pendengar kurang percaya pada pernyataannya",
+          "Pendengar mengira ia bicara karena tergesa",
+          "Pendengar merasa bosan dengan pernyataannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola ini disebut uptalking: pernyataan terdengar seperti pertanyaan, dan kepercayaan pendengar bisa terkikis. Rasa bosan berkaitan dengan tempo yang terlalu lambat, yaitu aspek vokal yang berbeda.",
+        "evidence_quote": "Pola ini bisa mengikis kepercayaan pendengar pada kata-katamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menyebut angka terpenting, seorang pembicara sengaja diam dua detik. Apa kegunaan jeda itu?",
+        "options": [
+          "Pendengar tahu bahwa topiknya akan berganti",
+          "Pembicara memancing pertanyaan dari pendengar",
+          "Pendengar sempat mencerna angka yang disebut",
+          "Pembicara sempat meredakan rasa gugupnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Jeda yang disengaja memberi pendengar waktu untuk mencerna poin penting. Rasa gugup dibahas dalam hal lain, yaitu tempo bicara yang terlalu cepat.",
+        "evidence_quote": "agar pendengar memiliki waktu untuk mencerna poin-poin penting",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu berdiri mengobrol dengan rekan kerja. Posisi mana yang memenuhi saran tentang postur sekaligus jarak fisik?",
+        "options": [
+          "Berjarak 1,5 meter, bahu relaks, kedua tangan di dalam saku",
+          "Berjarak 1,5 meter, bahu tegak, tangan terlipat rapi di depan dada",
+          "Berjarak 60 sentimeter, bahu relaks, tangan terlihat di samping badan",
+          "Berjarak 1,5 meter, bahu relaks, tangan terlihat di samping badan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jarak sosial yang disarankan di lingkungan kerja sekitar 1,2 hingga 2 meter, dan postur terbuka memberi sinyal siap berkolaborasi. Tangan di saku atau di depan dada menutup postur, sedangkan 60 sentimeter masuk ke ruang pribadi rekanmu.",
+        "evidence_quote": "Postur terbuka mengirimkan sinyal bahwa kamu siap berkolaborasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dampak komunikasi digambarkan dengan menggabungkan skor kata-kata, suara, dan bahasa tubuh. Seorang pembicara mendapat skor 8, 3, dan −4. Setelah postur defensifnya hilang, skor bahasa tubuhnya menjadi 2. Bagaimana dampaknya berubah?",
+        "options": [
+          "Dari 7 menjadi 13",
+          "Dari 11 menjadi 13",
+          "Dari 15 menjadi 13",
+          "Dari 7 menjadi 9"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketiga unsur dijumlahkan: 8 + 3 − 4 = 7, lalu 8 + 3 + 2 = 13. Skor negatif ikut mengurangi dampak walaupun kata-katanya kuat, jadi tidak boleh dianggap nol atau dibaca sebagai angka positif.",
+        "evidence_quote": "Jika salah satu bernilai negatif (misalnya bahasa tubuh yang defensif), maka nilai",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Peluncuran fitur tertunda dan kamu harus mengabari manajer bisnis. Kalimat mana yang memenuhi unsur verbal yang jelas dan berfokus pada solusi?",
+        "options": [
+          "\"Ada hambatan integrasi, kami perlu 3 hari lagi untuk mengamankan data\"",
+          "\"Ada hambatan integrasi, kami akan mengabari lagi begitu ada kemajuan\"",
+          "\"Vendor terlambat memberi akses, sehingga jadwal kami ikut bergeser\"",
+          "\"Kami minta maaf, keterlambatan ini sepenuhnya tanggung jawab tim kami\""
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat ini menyebut hambatannya, waktu yang diperlukan, dan apa yang dikerjakan. Janji mengabari lagi menyebut hambatannya, tetapi penyelesaiannya belum terlihat. Permintaan maaf belum menjelaskan masalahnya, dan menunjuk vendor termasuk menyalahkan pihak lain.",
+        "evidence_quote": "yang membutuhkan waktu 3 hari tambahan untuk memastikan keamanan data",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa rekan bilang presentasimu terdengar ketus, padahal kamu merasa ramah. Latihan mana yang paling langsung memeriksa keluhan itu?",
+        "options": [
+          "Berbicara di depan cermin sambil mengamati wajahmu",
+          "Mengamati sikap tubuh rekan yang paling didengar saat rapat",
+          "Mendengarkan audio rekamanmu tanpa melihat videonya",
+          "Menonton video rekamanmu dengan suara dimatikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Keluhannya menyangkut nada bicara, jadi suaranya yang perlu diperiksa secara terpisah. Rekaman tanpa suara berguna untuk menilai gerakan tubuh, sedangkan cermin membantu mengamati ekspresi wajah.",
+        "evidence_quote": "dengarkan audionya saja tanpa melihat video untuk memeriksa apakah ada nada bicara yang kurang pas",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_memahami-berbagai-gaya-kerja-dan-kepribadian.html": [
+      {
+        "question": "Isi emailmu akurat dan lengkap, tetapi dua rekan dari divisi lain salah menangkap maksudnya. Dari sudut pandang gaya kerja, apa yang paling dulu perlu ditinjau?",
+        "options": [
+          "Penguasaan mereka atas topik email itu",
+          "Cara kamu menyampaikan isi email itu",
+          "Pembagian tugas antara kamu dan mereka",
+          "Ketelitian mereka saat membaca email itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kesalahpahaman sering dipicu oleh cara penyampaian walaupun isinya sudah benar. Perbedaan gaya kerja juga tidak menunjukkan bahwa salah satu pihak kurang kompeten, jadi meragukan penguasaan atau ketelitian mereka salah sasaran.",
+        "evidence_quote": "dipicu oleh cara penyampaian pesan walaupun isinya sudah benar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua rekan sama-sama bertempo cepat. Yang satu mengejar hasil akhir, yang lain mengutamakan kehangatan hubungan. Pasangan tipe DISC mana yang paling cocok, sesuai urutannya?",
+        "options": [
+          "Dominance dan Steadiness",
+          "Conscientiousness dan Steadiness",
+          "Dominance dan Influence",
+          "Conscientiousness dan Influence"
+        ],
+        "answer_index": 2,
+        "explanation": "DISC memakai dua sumbu: tugas atau orang, dan tempo cepat atau reflektif. Steadiness juga hangat, tetapi ia menyukai stabilitas dan butuh waktu memproses. Conscientiousness juga berfokus pada tugas, tetapi bekerja sistematis dan mendahulukan akurasi.",
+        "evidence_quote": "tempo kerja (**Cepat/Aktif vs. Lambat/Reflektif**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengusulkan sistem antrean baru kepada rekan bertipe Conscientiousness. Pembuka mana yang paling cocok untuknya?",
+        "options": [
+          "\"Sistem ini langsung memangkas antrean sejak hari pertama dipakai\"",
+          "\"Sistem ini akan membuat petugas dan pengunjung lebih senang\"",
+          "\"Sistem ini dijalankan bertahap supaya tim tidak kewalahan\"",
+          "\"Sistem ini dipilih karena unggul dalam uji tiga alternatif\""
+        ],
+        "answer_index": 3,
+        "explanation": "Tipe ini mencari jawaban atas \"mengapa\", yaitu alasan suatu metode dipilih beserta buktinya. Hasil nyata menjawab \"apa\" untuk Dominance, orang yang senang menjawab \"siapa\" untuk Influence, dan langkah bertahap menjawab \"bagaimana\" untuk Steadiness.",
+        "evidence_quote": "mengapa metode tersebut yang akhirnya dipilih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu perlu persetujuan seorang rekan bertipe Steadiness untuk mengubah jadwal piket. Cara mana yang paling sesuai dengan tipenya?",
+        "options": [
+          "Mulai dengan obrolan seru, lalu ajak ia langsung mencoba",
+          "Sebutkan hasil akhirnya, lalu minta keputusannya saat itu",
+          "Kirim tabel datanya, lalu minta ia memeriksa ketepatannya",
+          "Jelaskan dampaknya bagi tim, lalu beri ia waktu berpikir"
+        ],
+        "answer_index": 3,
+        "explanation": "Tipe Steadiness perlu waktu memproses dan ingin tahu bagaimana keputusan memengaruhi anggota tim. Ringkas dan cepat cocok untuk Dominance, obrolan penuh energi untuk Influence, sedangkan data untuk Conscientiousness.",
+        "evidence_quote": "hindari mendesak keputusan seketika",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas kolaborasi digambarkan sebagai E = C × log(A + 1), dengan C mutu gagasan dan A penyesuaian gaya komunikasi. Seorang ahli punya C = 90 dan A = 0. Tindakan mana yang bisa menaikkan E?",
+        "options": [
+          "Memperdalam keahliannya di bidang yang sedang ia usulkan",
+          "Mengganti istilahnya dengan istilah yang akrab bagi pendengar",
+          "Memperkuat gagasannya dengan hasil uji yang lebih lengkap",
+          "Menyempurnakan rancangannya sampai semua celahnya tertutup"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat A = 0, log(0 + 1) = 0, sehingga E tetap nol berapa pun besarnya C. Uji tambahan, rancangan yang lebih rapi, dan keahlian yang lebih dalam hanya menaikkan C. Memilih istilah yang akrab bagi pendengar menaikkan A.",
+        "evidence_quote": "maka menurut ilustrasi ini nilai $E$ menjadi nol meskipun kualitas gagasan $C$ sangat unggul",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengusulkan penggantian mesin cetak kantor kepada atasan bertipe Dominance. Kalimat mana yang paling cocok disampaikan lebih dulu?",
+        "options": [
+          "\"Mesin lama sering macet karena rol penariknya sudah menipis\"",
+          "\"Teman-teman akan lebih nyaman bekerja dengan mesin yang baru\"",
+          "\"Biaya cetak turun 20%, dan penggantiannya selesai dalam 3 hari\"",
+          "\"Enam mesin sudah dibandingkan, dan ini tabel spesifikasinya\""
+        ],
+        "answer_index": 2,
+        "explanation": "Tipe Dominance berfokus pada hasil akhir, jadi manfaat konkret dan waktunya disebut di awal. Penyebab kerusakan dan tabel spesifikasi adalah rincian yang tidak ia perlukan di awal, sedangkan kenyamanan orang lebih mengena bagi Influence.",
+        "evidence_quote": "Sajikan ringkasan eksekutif secara langsung pada hasil akhir yang ingin dicapai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membuat kartu profil seorang rekan bertipe Influence. Isi mana yang cocok untuk baris \"hal yang dihindari\"?",
+        "options": [
+          "Laporan tebal dan perdebatan soal rincian kecil",
+          "Keputusan yang diminta seketika tanpa waktu berpikir",
+          "Usulan yang belum disertai data dan bukti tertulis",
+          "Basa-basi panjang sebelum masuk ke inti bahasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rekan bertipe Influence bersemangat dan mementingkan sisi sosial, sehingga laporan panjang dan debat rincian kurang cocok. Desakan memutuskan seketika kurang cocok bagi Steadiness, usulan tanpa data bagi Conscientiousness, dan basa-basi panjang bagi Dominance.",
+        "evidence_quote": "Laporan 50 halaman, debat soal detail sintaksis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu biasanya berbicara pelan, sedangkan rekanmu berbicara cepat dan bersemangat. Tindakan mana yang merupakan mirroring yang sehat?",
+        "options": [
+          "Menaikkan sedikit tempo bicaramu agar seimbang dengannya",
+          "Menjaga tempo pelanmu agar ia ikut menjadi lebih tenang",
+          "Berperan sebagai orang yang seramai dirinya sepanjang rapat",
+          "Memintanya melambat agar kalian berdua sama-sama nyaman"
+        ],
+        "answer_index": 0,
+        "explanation": "Mirroring yang sehat mengimbangi tempo lawan bicara dengan memilih cara berkomunikasi yang nyaman baginya. Berperan menjadi orang lain sudah memalsukan kepribadian, sedangkan dua cara lainnya meminta rekanmu yang menyesuaikan diri.",
+        "evidence_quote": "cobalah untuk mengimbangi tempo tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu perlu membahas satu keputusan dengan rekan bertipe D dan rekan bertipe C. Saluran mana yang umumnya paling nyaman bagi mereka?",
+        "options": [
+          "Telepon singkat untuk tipe D maupun tipe C",
+          "Email untuk tipe D, telepon singkat untuk tipe C",
+          "Email untuk tipe D maupun tipe C",
+          "Telepon singkat untuk tipe D, email untuk tipe C"
+        ],
+        "answer_index": 3,
+        "explanation": "Tipe D cenderung menyukai percakapan langsung yang mempercepat keputusan. Tipe C biasanya lebih nyaman dengan pesan tertulis karena punya waktu menganalisis data. Satu saluran untuk semua orang mengabaikan perbedaan itu.",
+        "evidence_quote": "cenderung menyukai panggilan telepon singkat atau pertemuan tatap muka untuk mempercepat pengambilan keputusan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim penjualan mengejar momentum minggu depan, tim desain ingin acara peluncuran interaktif, dan tim teknologi khawatir sistem terganggu saat trafik melonjak. Seperti apa usulan versi MVP yang menjembatani ketiganya?",
+        "options": [
+          "Fitur utama terbit minggu depan, dan sistemnya dipantau bertahap",
+          "Fitur utama ditahan dulu, dan acara kecil dipakai untuk menguji sistem",
+          "Semua fitur terbit minggu depan, dan pengujiannya menyusul sesudah acara",
+          "Acara digelar minggu depan, dan fitur utama terbit setelah pengujian selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Fitur utama yang terbit lebih dulu memenuhi urgensi penjualan, dan pemantauan bertahap membantu konsep kreatif berjalan tanpa terhambat performa sistem. Menerbitkan semua fitur mengabaikan risiko gangguan, sedangkan menahan fitur utama membuat momentum pasar terlewat.",
+        "evidence_quote": "Kita luncurkan fitur utama dulu, sementara tim Engineering memantau stabilitas sistem secara bertahap.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kolaborasi-lintas-departemen-cross-functional.html": [
+      {
+        "question": "Gudang dan penjualan berkantor di satu gedung dan berada di satu grup chat. Meski begitu, penjualan sering kaget saat gudang mengubah jadwal kirim. Ciri silo mana yang tampak di sini?",
+        "options": [
+          "Saluran komunikasi antardivisi masih kurang",
+          "Istilah kedua divisi sulit dipahami satu sama lain",
+          "Wewenang kedua divisi saling tumpang tindih",
+          "Informasi dan tujuan belum dibagi antardivisi"
+        ],
+        "answer_index": 3,
+        "explanation": "Silo terjadi ketika departemen beroperasi sendiri tanpa berbagi informasi atau tujuan. Menambah saluran terdengar seperti jalan keluar, padahal satu gedung dan satu grup saja belum cukup untuk menyelaraskan prioritas kerja.",
+        "evidence_quote": "beroperasi secara independen tanpa berbagi informasi atau tujuan dengan departemen lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Silo punya beberapa penyebab. Kejadian mana yang menggambarkan penyebab berupa minimnya transparansi?",
+        "options": [
+          "Tim teknis menjelaskan gangguan dengan istilah yang sulit diikuti",
+          "Tim pemasaran salah menafsirkan istilah dari tim keuangan",
+          "Kepala divisi menahan data pelanggan agar tetap memegang kendali",
+          "Dua tim berbenturan karena target kinerjanya berlainan"
+        ],
+        "answer_index": 2,
+        "explanation": "Minimnya transparansi adalah kebiasaan menyimpan informasi untuk kelompok sendiri demi pengaruh atau kendali. Istilah yang sulit diikuti termasuk masalah jargon, sedangkan target yang berlainan termasuk perbedaan metrik kerja.",
+        "evidence_quote": "menyimpan informasi untuk kelompok sendiri demi mempertahankan pengaruh atau kendali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat proyek aplikasi, seorang peserta bertanya, \"Kalau penggunanya naik sepuluh kali lipat, apakah rancangan ini masih sanggup?\" Prioritas apa yang ia bawa?",
+        "options": [
+          "Pangsa pasar, prioritas tim bisnis",
+          "Skalabilitas, prioritas tim teknis",
+          "Pengalaman pengguna, prioritas tim kreatif",
+          "Laba atas investasi, prioritas tim bisnis"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia menanyakan kesanggupan sistem ketika beban bertambah, dan itu urusan skalabilitas. Kata \"pengguna\" bisa mengecoh: tim kreatif bertanya apakah alurnya menyenangkan bagi pengguna, sedangkan tim bisnis bertanya kapan fitur siap menangkap peluang pasar.",
+        "evidence_quote": "| **Teknis (IT/Eng)** | Keamanan, Skalabilitas, Efisiensi |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengiriman email promosi terganggu. Seorang teknisi mengabari tim pemasaran dengan bahasa jembatan. Kalimat mana yang ia pakai?",
+        "options": [
+          "\"Antrean email menumpuk karena batas kirim per jam terlewati\"",
+          "\"Sebagian promosi telat sampai, jadi pembelian bisa berkurang\"",
+          "\"Email promosi sedang terganggu, kami targetkan pulih sore ini\"",
+          "\"Kami sedang menyetel ulang server supaya antreannya terurai\""
+        ],
+        "answer_index": 1,
+        "explanation": "Bahasa jembatan menyebut dampak langsung bagi bisnis atau pengguna. Kabar bahwa email akan pulih sore ini memang bebas istilah rumit, tetapi tim pemasaran belum tahu apa akibat gangguan itu bagi penjualan.",
+        "evidence_quote": "Fokuslah pada dampak langsung terhadap bisnis atau pengguna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga divisi memulai proyek bersama dan memakai North Star Metric. Susunan mana yang mereka buat?",
+        "options": [
+          "Satu ukuran bersama, dengan peran berbeda di tiap divisi",
+          "Satu ukuran bersama, dengan tugas yang sama di tiap divisi",
+          "Ukuran berbeda di tiap divisi, dengan jadwal yang sama",
+          "Ukuran berbeda di tiap divisi, lalu hasilnya digabungkan"
+        ],
+        "answer_index": 0,
+        "explanation": "North Star Metric adalah satu metrik utama yang disepakati bersama. Untuk kepuasan pengguna, misalnya, tim teknis mempercepat halaman, tim kreatif merancang antarmuka, dan tim bisnis menyusun program loyalitas. Targetnya satu, sumbangannya berlainan.",
+        "evidence_quote": "memerlukan satu metrik utama yang disepakati bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proyek lintas fungsi dijalankan dengan Scrum. Kapan perwakilan tim nonteknis sebaiknya mulai dilibatkan?",
+        "options": [
+          "Saat rencana awal proyek disusun",
+          "Saat versi pertamanya siap dicoba",
+          "Saat strategi peluncurannya dibahas",
+          "Saat rancangan teknisnya sudah matang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kerangka kerja yang inklusif melibatkan perwakilan nonteknis sejak perencanaan. Kalau mereka baru diajak saat versi pertama siap dicoba, rencananya sudah terbentuk tanpa sudut pandang mereka.",
+        "evidence_quote": "pastikan perwakilan tim non-teknis dilibatkan sejak tahap perencanaan awal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kesuksesan kolaborasi digambarkan sebagai K = V × A / S, dengan V kesamaan visi, A keselarasan langkah, dan S silo. Nilai silo naik dua kali lipat. Perubahan mana yang membuat K tetap seperti semula?",
+        "options": [
+          "Keselarasan naik dua kali lipat, visi turun setengah",
+          "Keselarasan dan visi sama-sama naik dua kali lipat",
+          "Keselarasan naik dua kali lipat, visi tetap",
+          "Keselarasan turun setengah, visi tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Silo menjadi pembagi, jadi kalau nilainya naik dua kali lipat, K tinggal setengah. Satu faktor di atas yang naik dua kali lipat cukup untuk mengembalikannya. Kalau visi dan keselarasan sama-sama naik dua kali lipat, K malah menjadi dua kali semula.",
+        "evidence_quote": "keberadaan ego sektoral atau silo yang tinggi akan secara drastis menurunkan peluang keberhasilan kolaborasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tim bisnis, teknis, dan kreatif berselisih soal fitur pembayaran yang harus terbit dalam empat minggu. Dalam kasus QuickPay, apa yang dilakukan sebelum tawar-menawar fitur dimulai?",
+        "options": [
+          "Tiap tim menyerahkan usulan tertulis untuk dipilih pimpinan",
+          "Tim teknis menyusun daftar fitur aman, lalu tim lain menyetujuinya",
+          "Grup khusus dibuka supaya tiap tim memilih fitur yang ditunda",
+          "Tiap tim memaparkan batasan dan kebutuhannya di satu pertemuan"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah pertamanya pertemuan selaras target: keterbatasan waktu, urgensi pasar, dan alternatif desain dibuka di hadapan semua perwakilan. Sesudah itu barulah negosiasi trade-off. Grup khusus juga dibuat, tetapi sebagai kanal koordinasi setelah kesepakatan.",
+        "evidence_quote": "Tim teknis memaparkan limitasi waktu, tim bisnis menerangkan urgensi pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada proyek yang lalu, dua manajer sama-sama merasa berhak menyetujui desain akhir. Alat mana yang paling tepat dipakai di awal proyek berikutnya agar hal itu tidak terulang?",
+        "options": [
+          "Pemetaan RACI",
+          "Kegiatan Empathy Walk",
+          "Acara Demo Day",
+          "Papan Trello bersama"
+        ],
+        "answer_index": 0,
+        "explanation": "RACI (Responsible, Accountable, Consulted, Informed) memetakan tanggung jawab agar wewenang tidak tumpang tindih sejak awal. Papan bersama membuat perkembangan pekerjaan terlihat, sedangkan Demo Day dan Empathy Walk membantu divisi mengenal pekerjaan satu sama lain.",
+        "evidence_quote": "untuk mencegah tumpang tindih wewenang sejak awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu heran mengapa tim layanan pelanggan sering lambat menjawab permintaanmu, lalu mencoba Empathy Walk. Apa yang kamu lakukan?",
+        "options": [
+          "Membuka papan tugas bersama supaya antrean mereka terlihat",
+          "Mengajak mereka berjalan santai supaya hubungan kalian akrab",
+          "Mengundang mereka memamerkan cara kerjanya di depan divisi lain",
+          "Duduk satu jam bersama mereka dan melihat kendala hariannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Empathy Walk berarti meluangkan waktu untuk duduk bersama departemen lain guna memahami tantangan hariannya. Namanya memuat kata \"walk\", tetapi intinya melihat pekerjaan mereka. Memamerkan hasil kerja lebih dekat ke Demo Day.",
+        "evidence_quote": "guna memahami tantangan harian yang mereka hadapi di lapangan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_manajemen-konflik-dan-resolusi-masalah.html": [
+      {
+        "question": "Dua insinyur berdebat tajam tentang metode uji yang sudah lama dipakai. Rapatnya terasa panas, lalu lahir metode baru. Konflik ini termasuk jenis apa, dan mengapa?",
+        "options": [
+          "Konstruktif, karena yang diserang adalah metode kerjanya",
+          "Destruktif, karena perdebatannya tajam dan terasa panas",
+          "Destruktif, karena metode yang sudah mapan digugat",
+          "Konstruktif, karena salah satu akhirnya mau mengalah"
+        ],
+        "answer_index": 0,
+        "explanation": "Konflik konstruktif boleh tajam asalkan berpusat pada pemecahan masalah, termasuk menantang metode lama yang tidak lagi efektif. Suasana yang panas belum menjadikannya destruktif. Konflik destruktif menyerang ranah pribadi, merusak reputasi, dan melumpuhkan ritme kerja tim.",
+        "evidence_quote": "Perdebatan tajam yang berpusat pada pemecahan masalah teknis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Konflik diibaratkan gesekan pada mobil. Sebuah tim selalu meredam perbedaan pendapat sampai tidak tersisa. Mobil seperti apa yang menggambarkan tim itu?",
+        "options": [
+          "Mobil yang tidak melaju karena bannya kehilangan gesekan",
+          "Mobil yang melaju hemat karena gesekannya mengecil",
+          "Mobil yang mesinnya aus karena pelumasnya habis",
+          "Mobil yang melaju mulus karena pelumasnya mencukupi"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanpa gesekan antara ban dan jalan, mobil tidak bisa maju, jadi perbedaan pendapat tidak perlu dihilangkan sepenuhnya. Mesin yang aus menggambarkan keadaan sebaliknya, yaitu gesekan yang terlalu besar.",
+        "evidence_quote": "Tanpa gesekan antara ban dan jalan, mobil tidak akan pernah bisa melaju.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anggota tim meributkan warna map arsip. Suara mereka mulai meninggi, padahal pilihan warnanya tidak berpengaruh pada pekerjaan. Gaya Thomas-Kilmann mana yang efektif di sini?",
+        "options": [
+          "Competing",
+          "Collaborating",
+          "Compromising",
+          "Avoiding"
+        ],
+        "answer_index": 3,
+        "explanation": "Menunda pembahasan efektif saat emosi memuncak atau saat persoalannya tidak bernilai tinggi, dan keduanya ada di sini. Collaborating disebut standar terbaik untuk mendorong inovasi, sedangkan pilihan warna map tidak sampai memerlukan solusi baru.",
+        "evidence_quote": "Pendekatan ini efektif saat emosi tim sedang memuncak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tim memperebutkan satu ruang rapat pada pukul sembilan. Penyelesaian mana yang tergolong compromising?",
+        "options": [
+          "Satu tim ternyata perlu layar saja, jadi keduanya dapat ruang yang pas",
+          "Satu tim mundur karena rapat tim lain jauh lebih penting",
+          "Kedua tim menunda pembahasan sampai suasananya lebih tenang",
+          "Tiap tim memakai ruang itu separuh dari waktu yang diminta"
+        ],
+        "answer_index": 3,
+        "explanation": "Compromising bertemu di titik tengah, dan tiap pihak merelakan sebagian keinginannya. Satu tim yang mundur berarti accommodating, sedangkan solusi yang membuat kebutuhan kedua tim terpenuhi penuh berarti collaborating.",
+        "evidence_quote": "Bertemu di titik tengah dengan saling mengorbankan sebagian keinginan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di awal pembicaraan, kamu berkata, \"Aku senang bekerja denganmu, dan itu tidak berubah walaupun pendapat kita soal jadwal berseberangan.\" Langkah IBR mana yang kamu jalankan?",
+        "options": [
+          "Mendengar aktif sebelum merespons",
+          "Menempatkan relasi sebagai prioritas utama",
+          "Menggali kepentingan di balik posisi",
+          "Memisahkan individu dari masalah teknis"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalimat itu menegaskan bahwa kamu menghargai rekanmu secara personal, dan IBR menaruhnya di langkah pertama. Memisahkan individu dari masalah juga menjaga hubungan, tetapi wujudnya mengganti kalimat menyerang dengan deskripsi masalah yang objektif.",
+        "evidence_quote": "Tegaskan sejak awal bahwa kamu menghargai rekan kerja tersebut secara personal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan berkata, \"Aku mau rapat mingguan dipindah ke pagi.\" Ucapan lanjutan mana yang mengungkap kepentingan di balik posisinya?",
+        "options": [
+          "\"Aku keberatan kalau rapatnya tetap siang hari\"",
+          "\"Aku ingin rapatnya dimulai pukul delapan tepat\"",
+          "\"Aku butuh siang yang utuh untuk menulis laporan\"",
+          "\"Aku mengusulkan ini berlaku mulai pekan depan\""
+        ],
+        "answer_index": 2,
+        "explanation": "Kepentingan adalah kebutuhan yang membuat seseorang mengambil suatu posisi. Jam yang lebih rinci, penolakan, dan tanggal mulai masih menyatakan apa yang ia mau. Kebutuhan akan siang yang utuh menjelaskan alasannya.",
+        "evidence_quote": "\"Saya membutuhkan konsistensi data yang tinggi untuk laporan keuangan.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menjalankan IBR dan baru saja mengganti kalimat yang menyerang dengan gambaran masalah yang objektif. Apa dua langkah berikutnya secara berurutan?",
+        "options": [
+          "Mencari opsi win-win, lalu menggali kepentingan",
+          "Menjelaskan sudut pandangmu, lalu mendengar aktif",
+          "Menggali kepentingan, lalu mendengar aktif",
+          "Mendengar aktif, lalu mencari opsi win-win"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutan IBR adalah relasi, pemisahan orang dari masalah, kepentingan, mendengar aktif, lalu opsi win-win. Opsi win-win ada di ujung karena harus memuaskan kebutuhan bersama, sedangkan sudut pandangmu dijelaskan setelah kamu mendengar.",
+        "evidence_quote": "menggali kepentingan di balik posisi, mendengar aktif sebelum merespons, dan menemukan opsi win-win",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim ingin benturan ide menghasilkan solusi baru dan menetapkan aturan main untuk kritik. Seseorang berkata, \"Rancangan ini akan macet di jam sibuk.\" Apa yang wajib ia tambahkan?",
+        "options": [
+          "Bukti bahwa rancangan serupa pernah macet",
+          "Pengakuan atas kelebihan rancangan yang ia kritik",
+          "Pertanyaan tentang alasan rancangan itu dipilih",
+          "Usul rancangan lain yang lebih tahan beban"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan main yang produktif mewajibkan setiap kritik disertai alternatif solusi nyata. Bukti memang membantu saat debat mulai bias, tetapi bukti kegagalan hanya memperkuat kelemahan ide lawan, dan itu belum cukup.",
+        "evidence_quote": "Setiap kritik yang dilontarkan wajib disertai dengan alternatif solusi nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lead developer menginginkan microservices demi skalabilitas jangka panjang. Seorang project manager menginginkan monolith demi rilis cepat. Mengapa modular monolith memenuhi kepentingan keduanya?",
+        "options": [
+          "Rilisnya cepat, dan batas modulnya memudahkan peralihan nanti",
+          "Rilisnya cepat, dan urusan skalabilitas dibahas lagi nanti",
+          "Rilisnya mundur sedikit, dan sistemnya langsung siap membesar",
+          "Rilisnya cepat, dan separuh sistemnya sudah microservices"
+        ],
+        "answer_index": 0,
+        "explanation": "Produk tetap terbit cepat, dan batas modul yang jelas memudahkan peralihan ke microservices di masa depan, jadi belum ada bagian yang sudah berpindah. Rilis yang mundur atau skalabilitas yang ditunda pembahasannya mengorbankan kepentingan salah satu pihak.",
+        "evidence_quote": "dengan batas modul yang jelas sehingga memudahkan transisi ke *microservices* di masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan melewati pemeriksaan akhir. Kamu ingin menanggapinya dengan I-Statement. Kalimat mana yang tepat?",
+        "options": [
+          "\"Aku tahu kamu sibuk, tetapi kamu perlu lebih tertib\"",
+          "\"Aku khawatir barangnya cacat kalau pemeriksaan dilewati\"",
+          "\"Aku merasa kamu kurang peduli pada pemeriksaan akhir\"",
+          "\"Kita semua sebaiknya lebih tertib soal pemeriksaan akhir\""
+        ],
+        "answer_index": 1,
+        "explanation": "I-Statement menyatakan kekhawatiranmu sendiri tentang suatu langkah tanpa menyerang orangnya. Kalimat yang dibuka dengan \"Aku merasa kamu\" tetap berisi penilaian terhadap rekanmu, hanya dibungkus kata \"aku\".",
+        "evidence_quote": "\"Saya khawatir dengan stabilitas sistem jika kita mengambil langkah ini,\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_persuasi-dan-memberi-pengaruh-tanpa-otoritas.html": [
+      {
+        "question": "Situasi mana yang menuntut kemampuan influence without authority?",
+        "options": [
+          "Seorang manajer desain meminta timnya merevisi label itu",
+          "Seorang manajer gudang meminta tim desain mengubah label",
+          "Seorang kepala gudang meminta stafnya menguji label baru",
+          "Seorang direktur meminta para kepala tim memeriksa label itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Jabatan manajer gudang tidak membuat tim desain wajib membantunya secara struktural, jadi ia perlu meyakinkan mereka. Pada tiga permintaan lain, yang diminta adalah bawahan sendiri, sehingga wewenang formal ikut bekerja.",
+        "evidence_quote": "bantuan dari departemen lain yang secara struktural tidak memiliki kewajiban untuk membantumu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu mengusulkan cara baru menyusun jadwal dan ingin menguatkan pilar Ethos. Langkah mana yang paling mengena?",
+        "options": [
+          "Menjelaskan urutan alasan mengapa jadwal lama mudah bentrok",
+          "Menunjukkan hitungan jam kerja yang dihemat oleh cara baru itu",
+          "Menyebut jadwal proyek lalu yang kamu susun dan berjalan rapi",
+          "Menceritakan lelahnya rekan yang lembur karena jadwal bentrok"
+        ],
+        "answer_index": 2,
+        "explanation": "Ethos menyangkut kredibilitas orang yang berbicara, dan rekam jejak menjadi penentunya. Hitungan jam dan urutan alasan menguatkan Logos, sedangkan cerita tentang rekan yang lelah menyentuh Pathos.",
+        "evidence_quote": "Rekam jejak dan integritas menentukan pilar ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu perlu bantuan tim lain dan ingin menawarkan \"mata uang tugas\" menurut model Cohen-Bradford. Tawaran mana yang cocok?",
+        "options": [
+          "Meminjamkan satu anggota timmu untuk membantu proyek mereka",
+          "Memberi mereka kesempatan mempelajari metode yang timmu kuasai",
+          "Mengajak mereka makan siang bersama dan mendengar keluh kesahnya",
+          "Menyebut andil mereka dalam laporan yang dibaca jajaran direksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Mata uang tugas berupa bantuan langsung, sokongan teknis, atau sumber daya untuk merampungkan pekerjaan. Laporan ke direksi termasuk mata uang posisi, makan siang termasuk hubungan, dan kesempatan belajar termasuk personal.",
+        "evidence_quote": "Bantuan langsung untuk merampungkan proyek, sokongan teknis, atau alokasi sumber daya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menjanjikan pujian di depan direktur, tetapi seorang rekan tetap enggan membantu. Ia pernah mengeluh setiap langkah kerjanya diatur orang lain. Menurut model Cohen-Bradford, tawaran apa yang lebih mengena?",
+        "options": [
+          "Keleluasaan menentukan sendiri cara mengerjakan bagiannya",
+          "Obrolan santai berkala supaya kalian menjadi lebih akrab",
+          "Pujian tertulis yang dibaca seluruh kepala departemen",
+          "Bantuan tenaga supaya tugas rutinnya lebih cepat selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Keluhannya menunjukkan bahwa ia menghargai otonomi, yang termasuk mata uang personal. Pujian yang disebarkan lebih luas tetap memakai mata uang posisi, padahal nilai itu tadi tidak menggerakkannya.",
+        "evidence_quote": "Otonomi kerja, rasa dihargai, serta ruang untuk belajar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengusulkan format catatan rapat yang baru. Kalimat mana yang memakai prinsip Consistency dari Cialdini?",
+        "options": [
+          "\"Kemarin saya sudah membantu merapikan catatanmu, kan?\"",
+          "\"Tim gudang dan tim kasir juga mendukung format ini.\"",
+          "\"Kalau ditunda, catatan proyek ini akan sulit dilacak.\"",
+          "\"Boleh kita coba dulu untuk satu rapat minggu ini?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Consistency dimulai dari kesepakatan kecil, lalu orang cenderung lebih terbuka pada langkah berikutnya. Dukungan tim lain adalah Social Proof, kerugian akibat menunda adalah Scarcity, dan bantuan yang lebih dulu diberikan adalah Reciprocity.",
+        "evidence_quote": "Mulailah dengan meminta kesepakatan kecil terlebih dahulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang staf merasa prinsip Authority dari Cialdini tidak berlaku baginya karena ia tidak punya jabatan. Penjelasan mana yang meluruskannya?",
+        "options": [
+          "Authority di sini tumbuh dari restu atasan yang ikut mendukung idenya",
+          "Authority di sini tumbuh dari kedekatan dengan pengambil keputusan",
+          "Authority di sini tumbuh dari lamanya seseorang bekerja di kantor itu",
+          "Authority di sini tumbuh dari penguasaan mendalam atas bidangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Prinsip ini berbicara tentang otoritas pakar: orang bersedia mendengarkan mereka yang menguasai masalah. Karena itu staf tanpa jabatan pun bisa membangunnya lewat reputasi keahlian.",
+        "evidence_quote": "Orang akan bersedia mendengarkan mereka yang menguasai masalah dengan mendalam.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin membangun dukungan untuk idemu dan sudah tahu siapa saja yang berwenang menyetujuinya. Apa langkah berikutnya?",
+        "options": [
+          "Mengumpulkan nama rekan yang sudah menyukai ide itu",
+          "Mempelajari target dan kendala yang sedang mereka hadapi",
+          "Menyusun pesan dengan istilah yang akrab bagi tiap tim",
+          "Meminta persetujuan kecil dari orang yang paling ramah"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah pemangku kepentingan dikenali, giliran kebutuhan riil mereka yang dianalisis. Menyusun pesan dengan bahasa yang relevan baru menyusul, karena isinya bergantung pada hasil analisis itu.",
+        "evidence_quote": "Pelajari target (KPI) bulanan mereka serta tantangan terbesar yang sedang mereka hadapi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tim kreatif mengisi catatan jam kerja. Kalimat mana yang paling sesuai dengan teknik WIIFM?",
+        "options": [
+          "\"Catatan ini sudah dipakai tim operasional dan mereka merasa cukup terbantu.\"",
+          "\"Catatan ini membantu kantor menghitung biaya setiap proyek dengan lebih cermat.\"",
+          "\"Catatan ini membantu saya mengirim laporan bulanan tepat waktu kepada direksi.\"",
+          "\"Catatan ini membantu kita menjaga waktu kalian untuk mencoba gagasan baru.\""
+        ],
+        "answer_index": 3,
+        "explanation": "WIIFM menyelaraskan ide dengan kepentingan pendengarnya, dan bagi tim kreatif ruang inovasi adalah salah satunya. Hitungan biaya lebih relevan untuk tim keuangan, sedangkan cerita tim operasional bersandar pada bukti sosial.",
+        "evidence_quote": "Tekankan ruang inovasi, nilai estetika, dan kekuatan ekspresi merek.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang data analyst membuatkan laporan performa otomatis untuk tim Sales sebelum ia mengusulkan sistem input data yang baru. Prinsip mana yang ia pakai pada langkah itu, dan apa alasannya?",
+        "options": [
+          "Scarcity, karena laporan itu menunjukkan peluang yang hilang",
+          "Consistency, karena tim Sales menyepakati hal kecil dulu",
+          "Reciprocity, karena orang cenderung ingin membalas bantuan",
+          "Social Proof, karena laporan itu dipakai oleh banyak orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Laporan itu memudahkan tim Sales memantau bonus, dan bantuannya datang sebelum ada permintaan. Tim Sales belum diminta menyepakati apa pun. Data prospek yang hilang dan cerita Top Sales baru dipakai pada langkah sesudahnya.",
+        "evidence_quote": "bantu tim *Sales* membuatkan laporan performa mingguan otomatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Saya mengerti kamu merasa formulir ini merepotkan. Setelah dua minggu, tim gudang ternyata lebih jarang salah kirim.\" Apa yang perlu disisipkan agar polanya menjadi Feel, Felt, Found?",
+        "options": [
+          "Cerita bahwa tim gudang mulanya juga merasa direpotkan",
+          "Tawaran untuk membantu mengisi formulir di minggu pertama",
+          "Pertanyaan tentang bagian formulir yang paling merepotkan",
+          "Angka penghematan biaya yang sudah dicapai tim gudang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat pertama adalah feel dan kalimat kedua adalah found, jadi bagian felt masih kosong. Bagian ini menyebut orang lain yang pada awalnya merasakan keberatan yang sama.",
+        "evidence_quote": "Rekan-rekan di tim operasional juga merasakan (*felt*) hal yang sama pada awalnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_memberi-dan-menerima-umpan-balik-feedback.html": [
+      {
+        "question": "Bekerja tanpa feedback diibaratkan pilot yang terbang menembus kabut tanpa instrumen navigasi. Keadaan siapa yang paling mirip?",
+        "options": [
+          "Seorang desainer ragu memulai karena belum tahu selera kliennya",
+          "Seorang desainer bingung karena menerima tiga masukan yang bertentangan",
+          "Seorang desainer tahu karyanya keliru, tetapi belum sempat memperbaikinya",
+          "Seorang desainer yakin karyanya cocok, padahal makin jauh dari pesanan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pilot dalam perumpamaan itu merasa arahnya sudah benar sementara ia perlahan menjauh dari tujuan. Desainer yang ragu atau yang tahu kekeliruannya masih sadar ada masalah.",
+        "evidence_quote": "Kita merasa sudah terbang ke arah yang benar, padahal perlahan-lahan sedang menjauh dari tujuan asli.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyusun feedback dengan model SBI tentang laporan stok seorang rekan. Kalimat mana yang tepat untuk bagian Behavior?",
+        "options": [
+          "\"Laporanmu membuat pesanan barang mundur tiga hari.\"",
+          "\"Laporanmu masuk hari Rabu, dua hari setelah jadwal.\"",
+          "\"Laporanmu tampaknya kamu kerjakan dengan terburu-buru.\"",
+          "\"Laporanmu untuk penutupan stok bulan Maret kemarin.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Behavior memuat apa yang terlihat atau terdengar langsung. Dugaan bahwa rekanmu terburu-buru sudah menjadi asumsi, pesanan yang mundur adalah Impact, dan penutupan stok bulan Maret adalah Situation.",
+        "evidence_quote": "tanpa berasumsi tentang niat di balik perilaku tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Di fungsi hitungOngkir tadi, aku melihat data yang sama diambil lima kali. Bagaimana kalau disimpan sekali saja di awal?\" Bagian apa dari model SBI yang belum ada?",
+        "options": [
+          "Akibat nyata dari kode itu bagi aplikasi atau tim",
+          "Letak kejadian yang sedang dibicarakan dalam kode",
+          "Gambaran hal yang terlihat langsung di dalam kode",
+          "Alasan penulis kode memilih cara seperti itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Nama fungsinya mengisi Situation dan pengambilan data lima kali mengisi Behavior, sedangkan Impact belum disebut. Alasan penulis kode tidak termasuk dalam SBI, karena model ini menghindari asumsi tentang niat.",
+        "evidence_quote": "Jelaskan akibat nyata dari perilaku tersebut terhadap tim atau proyek berjalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekan akrabmu berulang kali salah menghitung diskon. Setiap sore kamu diam-diam membetulkannya supaya ia tidak malu. Menurut Radical Candor, langkah mana yang melengkapi sikapmu?",
+        "options": [
+          "Membetulkannya sambil meninggalkan catatan penyemangat",
+          "Mengingatkan seluruh tim agar lebih teliti menghitung",
+          "Menunjukkan langsung kepadanya letak kesalahan itu",
+          "Menanyakan kabarnya dan apakah ia sedang banyak beban"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa pedulimu sudah ada, sedangkan unsur Challenge Directly belum. Keadaan ini disebut Ruinous Empathy. Catatan penyemangat dan pertanyaan soal kabar menambah kepedulian, dan pengingat untuk seluruh tim belum membuatnya tahu bahwa ia yang keliru.",
+        "evidence_quote": "jika kamu sangat peduli, tetapi tidak berani menantang kesalahannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua tim menyebut kesalahan anggotanya dengan jelas dan akurat, lalu langsung pergi. Anggota itu merasa diserang secara pribadi. Bagaimana Radical Candor membacanya?",
+        "options": [
+          "Obnoxious Aggression, sebab kesalahannya disebut langsung",
+          "Ruinous Empathy, sebab perasaan anggotanya tidak ditanyakan",
+          "Obnoxious Aggression, sebab kepeduliannya tidak tampak",
+          "Ruinous Empathy, sebab kesalahannya disebut tanpa solusi"
+        ],
+        "answer_index": 2,
+        "explanation": "Menantang secara langsung justru satu dari dua unsur feedback terbaik, jadi kelugasannya tidak bermasalah. Yang kurang adalah kepedulian nyata, sehingga masukannya terdengar seperti serangan pribadi.",
+        "evidence_quote": "Jika kamu menantang seseorang tanpa menunjukkan kepedulian nyata, tindakanmu jatuh pada kategori **Obnoxious Aggression**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Atasanmu berkata, \"Tulisanmu kurang rapi.\" Kamu sudah mendengarkannya sampai selesai tanpa membantah. Langkah apa yang menyusul?",
+        "options": [
+          "Memilah sisi mana dari masukan itu yang berguna",
+          "Menjelaskan pertimbanganmu saat menulis bagian itu",
+          "Berterima kasih karena ia sudah memberi masukan",
+          "Bertanya bagian mana dari tulisan itu yang dimaksud"
+        ],
+        "answer_index": 3,
+        "explanation": "Masukan itu masih terlalu umum, jadi klarifikasi datang sebelum penyaringan dan ucapan terima kasih. Menjelaskan pertimbanganmu dekat dengan dorongan mencari alasan yang perlu ditahan.",
+        "evidence_quote": "Jika masukan yang diberikan terasa terlalu umum, bantu mereka untuk memperjelasnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan berkata ketus, \"Grafikmu payah, sumbunya saja tidak berlabel.\" Labelnya memang tertinggal. Sikap mana yang sesuai dengan The Sifting Process?",
+        "options": [
+          "Mencatat soal label sumbu dan nada bicaranya untuk dibahas",
+          "Mencatat soal label sumbu dan melepaskan nada bicaranya",
+          "Meminta rekan lain menilai grafik itu dengan lebih objektif",
+          "Menunda soal label sumbu sampai kalian berdua lebih tenang"
+        ],
+        "answer_index": 1,
+        "explanation": "Menyaring masukan seperti mendulang emas: pelajarannya diambil dan pasirnya dibuang. Label sumbu adalah pelajaran yang berharga, sedangkan cara penyampaian yang kurang ramah termasuk pasir.",
+        "evidence_quote": "Ambil butiran emas berupa pelajaran berharganya, lalu buang pasir kasarnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemberi feedback diumpamakan sebagai GPS. Kalimat mana yang bekerja seperti itu setelah presentasi temanmu bertele-tele?",
+        "options": [
+          "\"Lain kali jangan sepanjang itu lagi, orang sampai bosan.\"",
+          "\"Tadi pembukaannya panjang, jadi beberapa orang kehilangan fokus.\"",
+          "\"Lain kali, buka dengan kesimpulannya, lalu beri dua contoh.\"",
+          "\"Menurutmu sendiri, bagaimana jalannya presentasi tadi?\""
+        ],
+        "answer_index": 2,
+        "explanation": "GPS memberi panduan baru untuk jalan di depan tanpa memarahi pengemudi. Larangan yang dimulai dengan \"lain kali\" terdengar mengarah ke depan, tetapi isinya omelan dan belum menunjukkan jalan yang perlu diambil. Dua kalimat lain masih membahas presentasi yang sudah lewat.",
+        "evidence_quote": "Tugasmu cukup memberikan panduan baru tanpa memarahi pengemudi yang salah mengambil jalur belokan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai Stop-Start-Continue saat berbincang berdua dengan rekan. Jawaban mana yang termasuk Start?",
+        "options": [
+          "\"Kirim ringkasan rapat tiap Jumat, selama ini belum ada.\"",
+          "\"Pesan pengingatmu setiap jam membuat kami sulit fokus.\"",
+          "\"Ringkasan Jumat lalu memuat satu angka yang keliru.\"",
+          "\"Ringkasan rapat yang kamu kirim tiap Jumat sangat membantu.\""
+        ],
+        "answer_index": 0,
+        "explanation": "Start berisi satu hal baru yang perlu dilakukan supaya kamu lebih membantu tim. Ringkasan yang sudah membantu masuk Continue, sedangkan pengingat setiap jam yang menghambat masuk Stop.",
+        "evidence_quote": "Apa satu hal baru yang perlu saya lakukan agar bisa lebih membantu tim?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam rumus metaforis Growth = (Action × Feedback) / Ego, misalkan Action, Feedback, dan Ego masing-masing menjadi dua kali lipat. Apa yang terjadi pada Growth?",
+        "options": [
+          "Menjadi empat kali semula",
+          "Menjadi dua kali semula",
+          "Tetap sama seperti semula",
+          "Menjadi setengah dari semula"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembilang menjadi 2 × 2 = 4 kali, lalu dibagi 2, sehingga hasilnya dua kali semula. Tanpa kenaikan ego, hasilnya bisa empat kali: ego yang membesar memangkas pertumbuhan.",
+        "evidence_quote": "Semakin besar pembagi (ego), semakin kecil hasil pertumbuhan yang akan kamu dapatkan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_fasilitasi-rapat-dan-diskusi-kolaboratif.html": [
+      {
+        "question": "Rapat membahas pindah gudang. Ucapan fasilitator mana yang menjalankan peran Sintesis?",
+        "options": [
+          "\"Saya tidak memihak lokasi mana pun, saya menjaga alurnya.\"",
+          "\"Saya ingin mendengar pendapat yang belum sempat berbicara.\"",
+          "\"Sejauh ini kita sepakat pindah bulan Mei, lokasinya belum.\"",
+          "\"Kita sudah menyinggung soal parkir, mari kembali ke gudang.\""
+        ],
+        "answer_index": 2,
+        "explanation": "Sintesis berarti merangkum kesepakatan secara berkala supaya tidak ada salah paham di akhir sesi. Mengembalikan arah adalah Navigasi, membuka ruang bicara adalah Inklusivitas, dan tidak memihak adalah Netralitas.",
+        "evidence_quote": "Merangkum kesepakatan secara berkala agar tidak ada kesalahpahaman di akhir sesi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai Rapat dihitung dari Kualitas Keputusan × Penerimaan Tim, lalu dibagi Biaya Waktu. Rapat mana yang nilainya tertinggi?",
+        "options": [
+          "Kualitas 9, penerimaan 8, biaya waktu 6",
+          "Kualitas 8, penerimaan 8, biaya waktu 8",
+          "Kualitas 10, penerimaan 6, biaya waktu 5",
+          "Kualitas 6, penerimaan 6, biaya waktu 2"
+        ],
+        "answer_index": 3,
+        "explanation": "Rapat dengan biaya waktu 2 bernilai 36/2 = 18, sedangkan yang lain 72/6 = 12, 60/5 = 12, dan 64/8 = 8. Keputusan yang paling berkualitas belum tentu memberi nilai rapat tertinggi bila waktu yang terpakai juga besar.",
+        "evidence_quote": "\\text{Nilai Rapat} = \\frac{\\text{Kualitas Keputusan} \\times \\text{Penerimaan Tim}}{\\text{Biaya Waktu}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebutuhan mana yang paling pantas dibawa ke dalam rapat?",
+        "options": [
+          "Menentukan satu pemasok dari tiga calon di daftar pendek",
+          "Mengabarkan pemasok terpilih beserta jadwal kirimnya ke semua cabang",
+          "Membagikan hasil penilaian pemasok tahun lalu kepada setiap kepala cabang",
+          "Mengingatkan semua cabang tentang batas akhir pengisian data pemasok"
+        ],
+        "answer_index": 0,
+        "explanation": "Rapat dibutuhkan untuk menyusun keputusan, memecahkan kendala rumit, atau menyelaraskan pemahaman. Mengabarkan, membagikan hasil, dan mengingatkan termasuk informasi searah yang cukup lewat email atau pesan instan.",
+        "evidence_quote": "Jika kebutuhan utama hanya menyampaikan informasi searah, gunakan email atau saluran komunikasi instan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menulis agenda rapat tentang uji coba layanan antar. Rumusan mana yang paling efektif?",
+        "options": [
+          "Perkembangan uji coba layanan antar di setiap kota",
+          "Memilih dua kota untuk uji coba layanan antar",
+          "Pembahasan lengkap rencana uji coba layanan antar",
+          "Evaluasi dan masukan untuk uji coba layanan antar"
+        ],
+        "answer_index": 1,
+        "explanation": "Agenda sebaiknya berupa kalimat aktif yang menunjukkan hasil yang dicari. \"Perkembangan\", \"pembahasan\", dan \"evaluasi\" masih berupa frasa benda, seperti \"Update Proyek\", sehingga hasil akhirnya belum terlihat.",
+        "evidence_quote": "Sebaiknya gunakan kalimat aktif berbasis hasil atau pertanyaan konkret.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa keuntungan teknik Round Robin bagi rekan yang introvert?",
+        "options": [
+          "Ia bisa menitipkan pendapatnya lewat fasilitator",
+          "Ia bisa memberi suara tanpa menjelaskan alasannya",
+          "Ia mendapat waktu bicara yang lebih panjang",
+          "Ia mendapat giliran bicara tanpa perlu berebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap orang diminta berbicara bergiliran, jadi kesempatannya adil bagi semua peserta. Teknik ini tidak memberi waktu lebih panjang kepada orang tertentu, dan pendapatnya tetap disampaikan sendiri.",
+        "evidence_quote": "Minta setiap orang menyampaikan pandangannya secara bergiliran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah rapat anggaran, seorang peserta melontarkan ide menarik tentang seragam baru. Tanggapan mana yang menerapkan Parking Lot?",
+        "options": [
+          "\"Menarik. Kita bahas lima menit saja, lalu kita lanjutkan anggaran.\"",
+          "\"Menarik. Siapa setuju kita masukkan seragam ke agenda hari ini?\"",
+          "\"Menarik. Sayangnya rapat hari ini khusus membahas anggaran, ya.\"",
+          "\"Menarik. Saya catat untuk sesi lain, sekarang kita lanjutkan anggaran.\""
+        ],
+        "answer_index": 3,
+        "explanation": "Parking Lot menyimpan topik di luar agenda untuk dibahas di sesi terpisah, sehingga fokus terjaga dan idenya tidak hilang. Menolak dengan sopan menjaga fokus, tetapi idenya tidak punya tempat untuk dibahas nanti.",
+        "evidence_quote": "mari kita masukkan topik tersebut ke dalam parking lot terlebih dahulu untuk dibahas di sesi terpisah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lima orang menjawab sebuah usulan lewat Fist of Five. Hasilnya 5, 5, 4, 3, dan 2 jari. Apa yang perlu dilakukan fasilitator?",
+        "options": [
+          "Meminta orang yang netral memilih setuju atau menolak",
+          "Menggali keraguan orang yang mengangkat dua jari",
+          "Meresmikan usulan karena sebagian besar sudah setuju",
+          "Meminta orang yang paling setuju meyakinkan yang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka 1 atau 2 menandakan keberatan atau keraguan yang wajib digali sebelum keputusan diresmikan. Tiga jari sudah berarti bisa menerima keputusan tim, jadi orang itu tidak perlu didesak.",
+        "evidence_quote": "fasilitator wajib melanjutkan diskusi guna menggali keberatan mereka sebelum meresmikan keputusan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah brainstorming, papan tulis penuh dengan 24 ide. Tim lalu memakai Dot Voting. Apa yang mereka peroleh dari metode ini?",
+        "options": [
+          "Tingkat persetujuan tiap orang pada satu ide",
+          "Daftar keberatan peserta terhadap tiap ide",
+          "Urutan ide yang akan dibahas lebih dulu",
+          "Satu ide yang siap dikerjakan hari itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Jumlah stiker mengurutkan ide untuk menentukan prioritas pembahasan selanjutnya. Mengukur tingkat persetujuan pada satu usulan adalah tugas Fist of Five.",
+        "evidence_quote": "Urutkan ide berdasarkan jumlah stiker terbanyak untuk menentukan prioritas pembahasan selanjutnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rapat hampir usai. Kalimat penutup mana yang sudah memenuhi ketiga unsur W-W-W?",
+        "options": [
+          "\"Daftar harga sudah harus dikirim paling lambat Rabu sore.\"",
+          "\"Bendahara mengirim daftar harga, lalu kita bahas bersama.\"",
+          "\"Bendahara mengirim daftar harga paling lambat Rabu sore.\"",
+          "\"Bendahara menindaklanjuti urusan harga sesegera mungkin.\""
+        ],
+        "answer_index": 2,
+        "explanation": "W-W-W meminta orang yang bertanggung jawab, tindakan konkret, dan tenggatnya. Kalimat tanpa pelaku, dengan tindakan yang kabur, atau tanpa batas waktu yang jelas belum melengkapi ketiganya.",
+        "evidence_quote": "Tutup pertemuan dengan merangkum elemen **W-W-W** (*Who-What-When*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua divisi berselisih soal tanggal pameran. Fasilitator sudah membuka dengan tujuan bersama tanpa mencari siapa yang salah. Dalam urutan penanganan konflik kepentingan, apa langkah berikutnya?",
+        "options": [
+          "Memetakan risiko tiap pilihan tanggal di papan tulis",
+          "Mengukur dukungan tiap divisi dengan Fist of Five",
+          "Mengajak kedua divisi membahas tanggal jalan tengah",
+          "Menetapkan penanggung jawab untuk tiap tugas pameran"
+        ],
+        "answer_index": 0,
+        "explanation": "Sesudah problem framing datang visualisasi masalah, yaitu memetakan dampak setiap pilihan. Jalan tengah dibahas sesudahnya, lalu kesepakatannya dikonfirmasi dengan Fist of Five.",
+        "evidence_quote": "Gambarkan tabel risiko di papan tulis untuk memetakan dampak dari pilihan",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_membangun-kepercayaan-dan-keamanan-psikologis.html": [
+      {
+        "question": "Pikiran mana yang lebih menggambarkan psychological safety daripada trust?",
+        "options": [
+          "\"Saya nyaman bercerita kepada teman satu proyek saya itu.\"",
+          "\"Di tim ini, orang yang bertanya hal dasar tidak diejek.\"",
+          "\"Rekan sebelah saya selalu menepati janjinya kepada saya.\"",
+          "\"Atasan saya tidak akan mengakui ide saya sebagai idenya.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Psychological safety bekerja di level kelompok, berupa norma dan iklim seluruh tim. Kalimat lainnya bicara tentang keyakinan kepada satu orang tertentu, dan itu wilayah trust.",
+        "evidence_quote": "bekerja di level kelompok dengan membentuk norma serta iklim tim yang aman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "The Trust Equation: T = (C + R + I) / S. Orang pertama punya C 9, R 9, I 6, S 8. Orang kedua punya C 6, R 6, I 6, S 3. Siapa yang lebih dipercaya, dan mengapa?",
+        "options": [
+          "Orang kedua, karena orientasi pada dirinya lebih rendah",
+          "Orang pertama, karena kredibilitasnya jauh lebih tinggi",
+          "Orang kedua, karena kedekatan emosionalnya lebih tinggi",
+          "Orang pertama, karena jumlah ketiga komponennya lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang pertama mendapat 24/8 = 3, orang kedua 18/3 = 6. Kedekatan keduanya sama, jadi pembeda yang mengangkat orang kedua adalah S yang kecil. Kompetensi tinggi pun tertekan oleh orientasi diri yang dominan.",
+        "evidence_quote": "akan turun, bahkan jika kamu memiliki kompetensi dan keandalan kerja yang tinggi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang konsultan menjelaskan masalah dengan meyakinkan dan enak diajak bercerita, tetapi dokumen yang ia janjikan kerap datang terlambat. Komponen Trust Equation mana yang lemah?",
+        "options": [
+          "Intimacy",
+          "Self-orientation",
+          "Reliability",
+          "Credibility"
+        ],
+        "answer_index": 2,
+        "explanation": "Reliability menyangkut apa yang kamu lakukan, dan janji dokumen itu kerap tidak terpenuhi tepat waktu. Penjelasannya yang meyakinkan termasuk Credibility, yaitu apa yang kamu katakan.",
+        "evidence_quote": "Keandalan tindakan (apa yang kamu lakukan).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anggota tim sudah diterima dengan hangat serta bebas bertanya dan bereksperimen kecil. Namun, setiap hasil desainnya masih harus didikte langkah demi langkah. Tahap mana yang perlu dibangun berikutnya?",
+        "options": [
+          "Inclusion Safety",
+          "Learner Safety",
+          "Challenger Safety",
+          "Contributor Safety"
+        ],
+        "answer_index": 3,
+        "explanation": "Inclusion dan Learner Safety sudah ia miliki, sedangkan otonomi untuk berkarya dengan keahliannya belum. Challenger Safety adalah tingkat tertinggi yang datang sesudah Contributor Safety.",
+        "evidence_quote": "menggunakan keahlian pribadi dalam menghasilkan karya nyata, didukung oleh otonomi penuh dari tim",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Peristiwa mana yang menandakan sebuah tim sudah mencapai Challenger Safety?",
+        "options": [
+          "Seorang staf mengaku belum paham istilah yang dipakai rapat",
+          "Seorang staf mengkritik rencana kepala divisinya dalam rapat",
+          "Seorang staf baru dilibatkan dalam setiap obrolan timnya",
+          "Seorang staf merancang alur kerja sesuai bidang keahliannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Memberi masukan kritis terhadap ide atasan tanpa takut pembalasan adalah ciri tingkat tertinggi. Mengaku belum paham menandakan Learner Safety, berkarya sesuai keahlian Contributor Safety, dan dilibatkan Inclusion Safety.",
+        "evidence_quote": "menantang status quo, memberikan masukan kritis terhadap ide atasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketua tim membuka rapat setelah stok barang keliru dihitung. Kalimat mana yang menunjukkan vulnerability?",
+        "options": [
+          "\"Saya ingin mendengar tim kasir, apa yang paling menyulitkan?\"",
+          "\"Langkah mana di alur kita yang meloloskan kekeliruan ini?\"",
+          "\"Bulan ini kita anggap percobaan, tiap kegagalan kita catat.\"",
+          "\"Taksiran saya kemarin meleset, dan ini yang saya pelajari.\""
+        ],
+        "answer_index": 3,
+        "explanation": "Vulnerability berarti lebih dulu mengakui keterbatasan atau kekeliruan diri sendiri. Kalimat lainnya juga membangun rasa aman, tetapi lewat bingkai eksperimen, evaluasi sistem, dan undangan berpartisipasi.",
+        "evidence_quote": "Kejujuran tim dimulai dari kesediaanmu untuk mengakui keterbatasan diri terlebih dahulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Brosur terlanjur dicetak dengan harga yang salah. Pertanyaan mana yang sejalan dengan blame-free post-mortem?",
+        "options": [
+          "\"Siapa yang perlu kita dampingi supaya lebih teliti memeriksa harga?\"",
+          "\"Bagaimana kalau bulan depan orang lain yang memeriksa harga?\"",
+          "\"Apa yang membuat penulis brosur kurang teliti pada hari itu?\"",
+          "\"Di tahap mana harga seharusnya diperiksa dan ternyata terlewat?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Evaluasi diarahkan pada kelemahan sistem, yaitu langkah yang terlewat dalam alur kerja. Pertanyaan tentang siapa yang perlu didampingi terdengar ramah, tetapi tetap menempatkan masalahnya pada seseorang.",
+        "evidence_quote": "arahkan fokus evaluasi pada kelemahan sistem dan hindari menunjuk kesalahan individu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rapat jadwal pengiriman sunyi setelah ketua tim bertanya, \"Ada yang mau menambahkan?\" Kalimat mana yang paling sesuai untuk mengundang partisipasi?",
+        "options": [
+          "\"Teman-teman, kalau nanti terpikir sesuatu, kabari saya kapan saja.\"",
+          "\"Tim gudang, kalian sudah cocok dengan jadwal pengiriman ini, kan?\"",
+          "\"Tim gudang, menurut kalian bagian mana yang rawan terlambat?\"",
+          "\"Teman-teman, silakan sampaikan apa saja yang masih mengganjal.\""
+        ],
+        "answer_index": 2,
+        "explanation": "Undangan yang disarankan terbuka sekaligus terarah: ada pihak yang disapa dan ada hal tertentu yang ditanyakan. Ajakan untuk menyampaikan apa saja memang terbuka, tetapi belum mengarah ke tim atau hal tertentu.",
+        "evidence_quote": "Ajukan pertanyaan terbuka yang terarah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menegur pembuat kekeliruan di hadapan forum kantor. Dalam gambaran blame culture, perubahan apa yang cenderung muncul pada timnya?",
+        "options": [
+          "Kekeliruan kecil ditutupi, dan percobaan baru dihindari",
+          "Kekeliruan kecil ditutupi, dan percobaan baru tetap berjalan",
+          "Kekeliruan kecil cepat dilaporkan, dan percobaan baru lebih matang",
+          "Kekeliruan kecil cepat dilaporkan, dan percobaan baru dihindari"
+        ],
+        "answer_index": 0,
+        "explanation": "Takut menjadi sasaran kritik berikutnya membuat orang cenderung menutupi kekeliruan kecil sekaligus menghindari eksperimen. Karena itu, laporan kesalahan yang berkurang sesudah teguran belum tentu berarti tim menjadi lebih teliti.",
+        "evidence_quote": "Mereka menghindari eksperimen baru karena takut berbuat salah, serta cenderung menutupi kekeliruan kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer ragu membangun psychological safety karena timnya punya target tinggi. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Tim lebih berani mengejar target, dan standarnya tetap",
+          "Tim lebih berani mengejar target, asal standarnya dilonggarkan",
+          "Tim lebih cepat belajar, dan performa rendah jadi dimaklumi",
+          "Tim lebih kompak bekerja, dan targetnya ikut disesuaikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa aman menghilangkan ketakutan yang menghambat potensi, sementara standar kerja tidak ikut turun. Kebebasan berbuat salah saat belajar juga tidak berarti performa rendah ditoleransi.",
+        "evidence_quote": "Standar kerja tidak turun, dan performa rendah tidak ikut ditoleransi.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_etika-komunikasi-digital-dan-kolaborasi-virtual.html": [
+      {
+        "question": "Seorang rekan menerima pesan singkat, \"Nanti temui saya, ya,\" dan gelisah sepanjang siang. Ternyata ia hanya diminta mengambil kunci. Apa yang menjelaskan kegelisahannya?",
+        "options": [
+          "Otak cenderung lebih memercayai suara daripada pesan yang tertulis",
+          "Otak cenderung mengaitkan pesan singkat dengan teguran yang lalu",
+          "Otak cenderung menambal konteks yang hilang dengan dugaan buruk",
+          "Otak cenderung membaca pesan pendek sebagai perintah yang mendesak"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa petunjuk visual dan konteks, kekosongan informasi cenderung diisi dengan asumsi negatif. Pesannya pendek, dan yang memicu cemas adalah ketiadaan konteks tentang keperluannya.",
+        "evidence_quote": "otak manusia memiliki kecenderungan bawaan untuk mengisi kekosongan informasi dengan asumsi negatif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pukul sepuluh malam kamu mengirim ide untuk pekan depan ke rekan satu tim. Tambahan mana yang paling diperlukan demi menghormati batas waktunya?",
+        "options": [
+          "Ringkasan ide yang diletakkan di kalimat pertama",
+          "Keterangan bahwa pesan itu bisa dibaca lain waktu",
+          "Ucapan selamat beristirahat di bagian akhir pesan",
+          "Permintaan maaf karena kamu mengirimnya malam-malam"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesan di luar jam kerja tanpa keterangan non-urgent bisa mengganggu keseimbangan hidup penerimanya. Permintaan maaf terdengar sopan, tetapi belum memberi tahu apakah pesan itu harus segera ditanggapi.",
+        "evidence_quote": "Mengirim pesan di luar jam kerja tanpa keterangan \"non-urgent\" bisa mengganggu keseimbangan hidup mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengumumkan perubahan jadwal pelatihan kasir lewat email. Kalimat pembuka mana yang mengikuti metode piramida terbalik?",
+        "options": [
+          "\"Berikut latar belakang penataan ulang pelatihan kasir.\"",
+          "\"Ruang pelatihan kasir sedang dipakai tim audit pekan ini.\"",
+          "\"Pelatihan kasir pindah ke Kamis pukul sembilan pagi.\"",
+          "\"Terima kasih atas antusiasme kalian pada pelatihan kasir.\""
+        ],
+        "answer_index": 2,
+        "explanation": "Piramida terbalik menaruh inti email di paragraf pertama, dan intinya di sini adalah jadwal baru. Alasan, latar belakang, dan detail lain menyusul di bawahnya.",
+        "evidence_quote": "Taruh informasi terpenting atau inti dari email di paragraf pertama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu butuh daftar harga kertas dari seorang rekan. Pesan chat mana yang paling sesuai dengan prinsip No-Hello?",
+        "options": [
+          "\"Halo, boleh minta daftar harga kertas? Untuk rapat pukul dua.\"",
+          "\"Halo, selamat pagi. Boleh saya bertanya sesuatu sebentar?\"",
+          "\"Halo, kalau sudah senggang, tolong kabari saya dulu, ya.\"",
+          "\"Halo, saya mau bertanya soal harga. Kamu sedang sibuk?\""
+        ],
+        "answer_index": 0,
+        "explanation": "No-Hello tetap membolehkan salam, asalkan pertanyaannya ikut dalam satu pesan utuh sehingga rekanmu bisa langsung menjawab saat senggang. Bertanya apakah ia sibuk masih membuatnya menunggu isi permintaanmu.",
+        "evidence_quote": "Biasakan langsung menuliskan poin pertanyaan kamu dalam satu pesan utuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat berbicara di rapat video, ke mana pandanganmu sesekali perlu diarahkan supaya rekan merasa benar-benar diajak bicara?",
+        "options": [
+          "Ke lensa kamera di perangkatmu",
+          "Ke kolom chat tempat rekan menanggapi",
+          "Ke wajah rekan yang tampil di layar",
+          "Ke wajahmu sendiri yang tampil di layar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesan kontak mata muncul saat kamu melihat lensa. Melihat wajah rekan di layar terasa wajar, padahal pandangan itulah yang disarankan untuk sesekali dialihkan ke lensa.",
+        "evidence_quote": "Hal ini memberi kesan bahwa kamu benar-benar sedang berbicara dengan mereka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Timmu mulai lelah karena rapat video beruntun. Rapat mana yang paling cocok diganti dengan komunikasi asinkron?",
+        "options": [
+          "Rapat untuk mencari ide nama produk yang akan dirilis",
+          "Rapat untuk mengenalkan dua anggota yang baru masuk",
+          "Rapat untuk mendamaikan dua anggota yang berselisih",
+          "Rapat mingguan untuk menyampaikan kemajuan tiap tugas"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembaruan status bisa ditulis di dokumen bersama dan dibaca kapan saja. Brainstorming, penyelesaian konflik, dan perkenalan anggota baru lebih ideal dilakukan secara langsung.",
+        "evidence_quote": "Ini cocok untuk pembaruan status proyek, pengerjaan teknis mandiri, dan penyampaian informasi yang tidak mendesak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada dokumenmu muncul komentar singkat, \"Format salah. Perbaiki.\" Kamu tersinggung. Pikiran mana yang sejalan dengan langkah mengambil jeda?",
+        "options": [
+          "\"Bisa jadi ia benar, langsung saya perbaiki saja tanpa bertanya.\"",
+          "\"Bisa jadi ia mengetik buru-buru, teks tidak membawa nada suara.\"",
+          "\"Bisa jadi ia belum tahu saya lembur, itu perlu saya jelaskan.\"",
+          "\"Bisa jadi ia kecewa kepada saya, sebaiknya saya minta maaf dulu.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda dipakai untuk mengingat bahwa teks tidak punya nada maupun ekspresi, sehingga kesan dinginnya belum tentu disengaja. Pikiran bahwa ia kecewa masih menebak perasaan di balik tulisan.",
+        "evidence_quote": "Ia menyadari bahwa pesan teks tidak memiliki nada suara atau ekspresi wajah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan rekan sudah empat kali berbalas chat soal ukuran spanduk, dan pemahaman kalian masih berbeda. Tindakan mana yang disarankan?",
+        "options": [
+          "Merangkum semua perbedaan dalam satu chat yang rapi",
+          "Mengajaknya menelepon sebentar untuk menyamakan maksud",
+          "Memindahkan obrolan itu ke thread supaya lebih tertata",
+          "Menulis email yang menjelaskan ukurannya dengan lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah lebih dari tiga kali bolak-balik tanpa titik terang, percakapan perlu pindah ke suara atau video. Rangkuman, thread, dan email memang lebih rapi, tetapi kalian tetap bertukar tulisan.",
+        "evidence_quote": "segera alihkan ke panggilan suara atau video",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu meninjau kode tampilan buatan rekan. Kalimat mana yang paling mengikuti anjuran code review dengan empati?",
+        "options": [
+          "\"Tampilannya sudah bagus, tinggal gelapkan warna judulnya.\"",
+          "\"Warna judulnya sebaiknya lebih gelap supaya mudah terbaca.\"",
+          "\"Apakah ada kendala kalau warna judulnya dibuat lebih gelap?\"",
+          "\"Bisakah kamu gelapkan warna judulnya hari ini juga?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Umpan balik disarankan berbentuk pertanyaan reflektif, karena terasa lebih suportif daripada perintah langsung. \"Bisakah kamu gelapkan hari ini juga?\" memang memakai tanda tanya, tetapi isinya tetap perintah dan tidak mengajak rekanmu menimbang.",
+        "evidence_quote": "Sampaikan umpan balik dalam bentuk pertanyaan reflektif daripada perintah langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tim yang bekerja jarak jauh, pertanyaan yang sama terus berulang dan jawabannya berbeda-beda. Langkah mana yang menghasilkan Single Source of Truth?",
+        "options": [
+          "Menunjuk satu rekan senior untuk menjawab setiap pertanyaan",
+          "Mengadakan sesi tanya jawab lewat video setiap awal pekan",
+          "Membuka kanal tanya jawab yang bisa diikuti oleh semua orang",
+          "Menulis panduan yang mudah dipahami dan dirujuk semua orang"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam kerja jarak jauh, dokumentasi berperan sebagai sumber rujukan tunggal, jadi panduannya perlu dipahami rekan non-teknis juga. Kanal, narasumber, dan sesi video memberi jawaban, tetapi belum berupa dokumentasi.",
+        "evidence_quote": "dokumentasi berfungsi sebagai *Single Source of Truth*",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_kepemimpinan-interpersonal-dalam-tim-t-shaped.html": [
+      {
+        "question": "Seorang ketua tim kalah mahir dari para perancang dan pemrogram yang ia pimpin. Menurut filosofi kepemimpinan T-shaped, di mana letak kekuatannya?",
+        "options": [
+          "Memilih anggota paling mahir untuk menentukan arah kerja",
+          "Memahami tiap keahlian dan menyelaraskan tempo kerjanya",
+          "Membagi tugas agar tiap ahli bekerja tanpa saling menunggu",
+          "Mendalami satu keahlian sampai setara dengan anggotanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemimpin T-shaped berperan seperti konduktor: kekuatannya horizontal, yaitu memahami karakter setiap instrumen dan menyelaraskan temponya. Kedalaman teknis tetap berada pada para spesialis.",
+        "evidence_quote": "Kekuatanmu terletak pada kemampuan horizontal untuk memahami karakter setiap instrumen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas Tim = jumlah Keahlian Spesialis × Faktor Integrasi. Sebuah tim yang para ahlinya nyaris tidak bekerja sama mendapat tambahan satu ahli hebat. Apa yang diperkirakan rumus ini?",
+        "options": [
+          "Hasil tim hampir tidak berubah dari semula",
+          "Hasil tim naik lebih cepat daripada jumlah ahlinya",
+          "Hasil tim naik sebesar keahlian ahli baru",
+          "Hasil tim turun karena jumlah keahliannya berlebih"
+        ],
+        "answer_index": 0,
+        "explanation": "Kerja sama yang nyaris tidak ada berarti Faktor Integrasi mendekati nol, jadi tambahan keahlian yang dikalikan dengannya hampir tidak menambah hasil. Keahlian baru lebih terasa bila integrasinya ikut diperbaiki.",
+        "evidence_quote": "Jika faktor ini mendekati nol, maka total kekuatan tim juga akan mendekati nol",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam rapat proyek, orang terus menyebut \"kode mereka\" dan \"desain kalian\". Langkah integrasi mana yang paling langsung menjawab gejala ini?",
+        "options": [
+          "Menjelaskan istilah teknis lewat manfaatnya bagi pelanggan",
+          "Menunjukkan bahwa desain seseorang memudahkan tim lapangan",
+          "Membiasakan tim memakai sebutan \"produk kita\"",
+          "Merangkum semua masukan menjadi satu keputusan bersama"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebutan yang memisahkan hasil kerja menandakan kepemilikan bersama yang belum tumbuh, dan langkah yang dianjurkan adalah membiasakan frasa yang menyatukan. Menunjukkan kaitan antarpekerjaan juga mengintegrasikan tim, tetapi sasarannya memperlihatkan manfaat kontribusi seseorang.",
+        "evidence_quote": "Biasakan memakai frasa \"produk kita\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ketua tim berkata kepada penulis konten, \"Sejak petunjukmu dipasang, petugas loket lebih cepat melayani.\" Langkah integrasi mana yang ia jalankan?",
+        "options": [
+          "Menghubungkan titik-titik antarpekerjaan",
+          "Menerjemahkan bahasa teknis ke bahasa nilai",
+          "Menumbuhkan kepemilikan bersama atas produk",
+          "Menyintesis masukan menjadi satu keputusan"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia menunjukkan bagaimana kerja satu orang mempermudah pekerjaan harian orang lain di lapangan. Menerjemahkan bahasa teknis berlaku saat istilah rumit perlu dijelaskan, sedangkan menyintesis masukan menghasilkan sebuah keputusan.",
+        "evidence_quote": "secara langsung mempermudah pekerjaan harian tim operasional di lapangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua ahli berdebat sengit soal jenis huruf untuk aplikasi pendaftaran pasien, padahal pengaruhnya kecil bagi tujuan proyek. Tanggapan pemimpin mana yang paling sesuai?",
+        "options": [
+          "\"Saya paham kalian peduli. Kita tambah setengah jam supaya ini tuntas.\"",
+          "\"Saya paham kalian peduli. Apa yang paling memudahkan pasien mendaftar?\"",
+          "\"Saya paham kalian peduli. Kita buat dua versi, lalu kita bandingkan.\"",
+          "\"Saya paham kalian peduli. Mari ikuti pendapat yang paling berpengalaman.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Peran pemimpin di sini adalah menengahi dengan empati lalu mengembalikan fokus ke visi besar. Tambahan waktu atau dua versi terdengar adil, tetapi tim tetap tenggelam dalam detail yang kurang relevan.",
+        "evidence_quote": "menengahi dengan empati, mengembalikan fokus mereka ke visi besar yang ingin dicapai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memimpin sesi kick-off sebuah inisiatif lintas tim. Pertanyaan mana yang sebaiknya dibahas paling awal pada tahap Kontekstualisasi?",
+        "options": [
+          "\"Alat apa yang paling cocok dipakai oleh semua tim di sini?\"",
+          "\"Kesulitan siapa yang hendak kita atasi lewat proyek baru ini?\"",
+          "\"Fitur apa yang harus tersedia pada rilis pertama proyek ini?\"",
+          "\"Siapa yang mengerjakan setiap bagian dan kapan selesainya?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Kontekstualisasi menjawab \"why\": tim memahami tujuan utama dan masalah siapa yang diselesaikan. Fitur, pembagian tugas, dan alat menyangkut detail tentang apa dan bagaimana, yang dibahas sesudahnya.",
+        "evidence_quote": "masalah siapa yang ingin kita selesaikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tujuan proyek sudah dipahami, dan semua spesialis sudah menyampaikan ide secara bergiliran. Dalam kerangka tiga tahap memimpin inisiatif kolaboratif, apa yang dikerjakan berikutnya?",
+        "options": [
+          "Menyerahkan keputusan kepada spesialis yang idenya paling matang",
+          "Mengadakan kick-off untuk menegaskan lagi tujuan utama perusahaan",
+          "Merangkum masukan menjadi keputusan yang didokumentasikan bersama",
+          "Membuka putaran ide kedua khusus bagi anggota yang masih pendiam"
+        ],
+        "answer_index": 2,
+        "explanation": "Setelah tahap Orkestrasi datang Sintesis, yaitu menyerap berbagai sudut pandang menjadi satu keputusan yang disepakati. Kick-off termasuk tahap pertama, dan putaran ide termasuk tahap kedua yang sudah dilalui.",
+        "evidence_quote": "merangkumnya menjadi satu keputusan bulat yang disepakati bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Masukan teknis para spesialis sangat kompleks, sementara bisnis menuntut peluncuran cepat. Kamu memutuskan merilis versi MVP. Bagaimana pilihan itu sebaiknya dijelaskan kepada tim teknis?",
+        "options": [
+          "Sebagai pengorbanan mutu sementara yang ditebus di fase kedua",
+          "Sebagai tuntutan bisnis yang harus didahulukan dari sisi teknis",
+          "Sebagai uji coba untuk menilai saran teknis mana yang diperlukan",
+          "Sebagai strategi masuk pasar dengan mutu yang tetap dijaga"
+        ],
+        "answer_index": 3,
+        "explanation": "Rilis MVP disampaikan sebagai langkah strategis untuk masuk pasar, dan kualitasnya tidak dikorbankan. Fase kedua memang ada, tetapi isinya rencana skalabilitas. Menyebutnya sebagai tebusan atas mutu yang turun bertentangan dengan penjelasan itu.",
+        "evidence_quote": "pilihan ini adalah langkah strategis untuk masuk pasar dan kualitas tidak dikorbankan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemimpin berkata kepada ilustrator, \"Edisi ini kita pakai templat standar dulu. Edisi depan, gayanya kamu yang tentukan.\" Pendekatan mana yang ia pakai, dan apa cirinya?",
+        "options": [
+          "Kontekstualisasi, karena tujuan perusahaan dijelaskan sebelum bekerja",
+          "Pendekatan empati, karena kendala teknis digali lewat mendengar aktif",
+          "Penyelarasan visi, karena reputasi merek diletakkan di atas fitur",
+          "Negosiasi konstruktif, karena permintaannya disertai kesepakatan timbal balik"
+        ],
+        "answer_index": 3,
+        "explanation": "Ilustrator diminta memakai pola standar sekarang dengan kesepakatan mendapat keleluasaan pada fase berikutnya. Pemimpin itu tidak sedang menggali kendala teknis, dan ia tidak menyebut reputasi merek atau tujuan perusahaan.",
+        "evidence_quote": "dengan kesepakatan akan memberikan keleluasaan optimasi desain pada fase berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekan pemasaran ingin mengumumkan lima fitur sekaligus. Dengan alasan apa pemimpin T-shaped mengajaknya mendahulukan fitur inti?",
+        "options": [
+          "Desain yang rapi lebih mudah dicapai kalau fiturnya sedikit",
+          "Pengumuman bertahap membuat pesaing lebih sulit meniru produk",
+          "Sistem yang stabil menjaga nama baik merek bagi pengguna awal",
+          "Fitur yang sedikit membuat biaya promosi lebih mudah dihemat"
+        ],
+        "answer_index": 2,
+        "explanation": "Penyelarasan visi menjelaskan bahwa kestabilan sistem jauh lebih penting daripada meluncurkan banyak fitur sekaligus, demi reputasi merek. Biaya promosi, langkah pesaing, dan kerapian desain tidak dipakai sebagai alasan dalam pendekatan ini.",
+        "evidence_quote": "demi menjaga reputasi *brand* di mata pengguna awal",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

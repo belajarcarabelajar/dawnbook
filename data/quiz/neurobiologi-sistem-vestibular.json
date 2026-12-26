@@ -1,0 +1,1589 @@
+{
+  "book": "neurobiologi-sistem-vestibular",
+  "chapters": {
+    "content/01_pengantar-neurobiologi-sistem-vestibular.html": [
+      {
+        "question": "Listrik padam dan kamu berjalan di lorong yang gelap gulita. Tubuhmu tetap tegak. Apa yang berubah dalam cara otak menjaga posisimu?",
+        "options": [
+          "Otak menyerahkan pengaturan posisi kepada otot kaki",
+          "Otak menunda pengaturan posisi sampai mata melihat lagi",
+          "Otak lebih bersandar pada laporan dari telinga dalam",
+          "Otak memakai pantulan suara langkah sebagai pengganti mata"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa cahaya, laporan dari mata terhenti. Otak lalu lebih mengandalkan sistem vestibular, yang memberi tahu apakah tubuh masih tegak. Otot tetap menjalankan pengaturan dari otak, sehingga tugas itu tidak diserahkan kepadanya.",
+        "evidence_quote": "sistem vestibular mengambil alih peran utama karena sistem visual tidak aktif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menatap satu huruf di papan tulis sambil menoleh cepat ke kanan. Huruf itu tetap terlihat tajam. Apa yang dilakukan bola matamu selama kepala menoleh?",
+        "options": [
+          "Berputar ke kiri mengimbangi kepala",
+          "Diam di tengah sampai kepala berhenti",
+          "Berputar ke kanan bersama kepala",
+          "Berputar ke kanan mendahului kepala"
+        ],
+        "answer_index": 0,
+        "explanation": "Sinyal cepat dari sistem vestibular menggerakkan mata berlawanan arah dengan kepala, sehingga bayangan huruf tetap jatuh di fovea. Jika mata ikut ke kanan atau diam saja di tengah, bayangan huruf bergeser dari fovea.",
+        "evidence_quote": "mengirimkan sinyal cepat ke otot mata untuk bergerak berlawanan arah dengan gerakan kepala",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari empat kejadian berikut, mana yang terutama ditangkap oleh kanalis semisirkularis?",
+        "options": [
+          "Penumpang merasakan kereta mulai meninggalkan peron",
+          "Penumpang merasakan lift mulai naik",
+          "Pengemudi menengok ke kaca spion samping",
+          "Penumpang merasakan bus mengerem di lampu merah"
+        ],
+        "answer_index": 2,
+        "explanation": "Menengok memutar kepala, dan akselerasi rotasi adalah urusan kanalis semisirkularis. Lift, bus, dan kereta itu mengubah kecepatan pada garis lurus, sehingga organ otolit yang menangkapnya.",
+        "evidence_quote": "Dideteksi oleh **Kanalis Semisirkularis**. Hal ini terjadi saat kepala menggeleng, mengangguk, atau memiringkan kepala ke bahu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kereta berjalan di rel yang lurus dan mulus. Pada tahap mana sistem vestibular penumpang paling sedikit menangkap gerakan kereta?",
+        "options": [
+          "Saat kereta mulai bergerak dari 0 km/jam",
+          "Saat kereta melaju tetap 90 km/jam",
+          "Saat kereta naik dari 40 ke 90 km/jam",
+          "Saat kereta turun dari 90 ke 20 km/jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dideteksi adalah perubahan kecepatan. Pada 90 km/jam yang tetap, kereta memang cepat, tetapi kecepatannya tidak berubah. Berangkat, menambah laju, dan mengerem semuanya mengubah kecepatan.",
+        "evidence_quote": "Mendeteksi perubahan kecepatan (linear maupun rotasi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kursi belakang taksi yang melewati jalan berkelok, kamu lama membaca pesan di ponsel, lalu merasa mual. Laporan apa yang bertabrakan di otakmu?",
+        "options": [
+          "Mata melapor bergerak, telinga dalam melapor diam",
+          "Telinga kanan melapor bergerak, telinga kiri melapor diam",
+          "Mata dan telinga dalam sama-sama melapor bergerak",
+          "Mata melapor diam, telinga dalam melapor bergerak"
+        ],
+        "answer_index": 3,
+        "explanation": "Mual muncul ketika data dari dua indra tidak cocok. Tulisan di ponsel ikut bergerak bersama tubuhmu, sehingga mata melaporkan keadaan diam. Telinga dalam tetap merasakan belokan dan guncangan taksi.",
+        "evidence_quote": "Otak mengalami kebingungan karena data sensorik tidak cocok, yang sering kali memicu rasa mual.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk meregangkan leher, kamu mendekatkan telinga kanan ke bahu kanan. Gerakan kepala ini termasuk apa?",
+        "options": [
+          "Yaw, pada sumbu vertikal",
+          "Roll, pada sumbu sagital",
+          "Roll, pada sumbu vertikal",
+          "Pitch, pada sumbu transversal"
+        ],
+        "answer_index": 1,
+        "explanation": "Memiringkan kepala ke bahu adalah roll, dan porosnya sumbu sagital. Sumbu vertikal menjadi poros saat kamu menggeleng (yaw), sedangkan sumbu transversal menjadi poros saat kamu mengangguk (pitch).",
+        "evidence_quote": "**Roll:** Gerakan memiringkan kepala ke bahu (sumbu sagital).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu berdiri di papan keseimbangan yang tiba-tiba miring, dan kepalamu ikut condong. Rangkaian apa yang menahanmu agar tidak jatuh?",
+        "options": [
+          "Otot inti dan kaki menyesuaikan, telinga dalam melapor, otak mencatat",
+          "Telinga dalam memerintah otot inti dan kaki, otak menerima salinannya",
+          "Otak memerintah otot inti dan kaki, telinga dalam melapor setelahnya",
+          "Telinga dalam melapor, otak mengolah, otot inti dan kaki menyesuaikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Sinyal posisi kepala dari telinga dalam masuk ke otak, diproses, lalu dipakai mengatur kontraksi otot agar pusat gravitasi stabil. Telinga dalam berperan sebagai sensor, sedangkan pengaturan otot berasal dari pengolahan di otak.",
+        "evidence_quote": "Sinyal ini kemudian diproses untuk mengatur kontraksi otot di seluruh tubuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu duduk diam dengan mata tertutup di kursi yang sandarannya direbahkan. Kamu tetap tahu mana arah atas. Kemampuan sistem vestibular yang mana yang berperan?",
+        "options": [
+          "Menstabilkan arah pandangan",
+          "Mendeteksi awal gerak lurus",
+          "Mendeteksi putaran kepala",
+          "Mendeteksi gaya gravitasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Tubuhmu diam, jadi tidak ada putaran atau gerak lurus yang bisa dilaporkan, dan mata tertutup tidak memerlukan pandangan yang stabil. Gravitasi tetap bekerja, dan dari situlah persepsi atas dan bawah diperoleh meski tanpa bantuan visual.",
+        "evidence_quote": "memungkinkan kita untuk memiliki persepsi \"atas\" dan \"bawah\" yang absolut, meski tanpa bantuan visual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan fungsi vestibular yang jauh menurun merasa sangat lelah setelah berdiri mengantre sebentar. Apa penjelasan yang paling sesuai?",
+        "options": [
+          "Berdiri tegak kini menuntut konsentrasi darinya",
+          "Otot kakinya kini menerima tenaga lebih sedikit dari telinga dalam",
+          "Otaknya kini menerima sinyal gravitasi yang berlebihan",
+          "Matanya kini harus bergerak lebih cepat untuk melihat antrean"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem vestibular membuat berdiri tegak terasa ringan bagi pikiran. Tanpa bantuannya, kegiatan sederhana itu membutuhkan konsentrasi mental yang besar. Gangguan keseimbangan seperti ini perlu diperiksakan ke dokter.",
+        "evidence_quote": "aktivitas sederhana seperti berdiri tegak akan membutuhkan konsentrasi mental yang besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah seharian di atas kapal, kamu berdiri di dermaga dan merasa lantainya masih bergoyang. Apa yang terjadi?",
+        "options": [
+          "Mata masih mengirim gambar gerakan ombak yang tersimpan",
+          "Organ otolit masih merasakan tarikan gravitasi di tengah laut",
+          "Otak masih memakai penyesuaian yang dibuatnya selama di kapal",
+          "Cairan di telinga dalam masih berayun mengikuti irama ombak"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa terombang-ambing di darat adalah wujud adaptasi sistem saraf pusat terhadap masukan vestibular yang berubah terus seharian. Sumbernya ada pada penyesuaian di otak, sedangkan telinga dalammu sudah berada di tempat yang diam.",
+        "evidence_quote": "merupakan salah satu wujud adaptasi sistem saraf pusat terhadap input vestibular yang terus-menerus berubah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_anatomi-makroskopis-labyrinth-tulang-dan-membran.html": [
+      {
+        "question": "Telinga dalam memiliki kanalis semisirkularis tulang dan juga ductus semicircularis. Apa hubungan keduanya?",
+        "options": [
+          "Yang kedua adalah lanjutan yang pertama menuju koklea",
+          "Yang kedua adalah saluran lunak di dalam yang pertama",
+          "Yang kedua adalah lapisan keras yang membungkus yang pertama",
+          "Yang kedua adalah nama lain yang pertama pada telinga kiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Kanalis semisirkularis tulang adalah terowongan di tulang temporal. Ductus semicircularis adalah saluran membran yang terletak di dalamnya, seperti selang karet di dalam pipa besi.",
+        "evidence_quote": "Saluran membran yang berada di dalam kanalis semisirkularis tulang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah laboratorium menerima setetes cairan telinga dalam. Kadar natriumnya tinggi dan kaliumnya rendah. Cairan apa ini dan dari mana asalnya?",
+        "options": [
+          "Endolymph, dari celah antara tulang dan membran",
+          "Endolymph, dari rongga di dalam labirin membran",
+          "Perilymph, dari celah antara tulang dan membran",
+          "Perilymph, dari rongga di dalam labirin membran"
+        ],
+        "answer_index": 2,
+        "explanation": "Natrium tinggi dan kalium rendah adalah ciri perilymph, yang mengisi ruang di luar labirin membran. Komposisinya mirip cairan serebrospinal. Cairan di dalam membran memiliki pola ion yang terbalik.",
+        "evidence_quote": "Kaya akan Natrium ($\\text{Na}^+$) dan rendah Kalium ($\\text{K}^+$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dinding labirin membran robek kecil sehingga endolymph dan perilymph bercampur. Mengapa sinyal keseimbangan jadi terganggu?",
+        "options": [
+          "Campuran cairan yang mengental menahan gerak sensornya",
+          "Tulang di sekitarnya menyerap natrium dari campuran itu",
+          "Beda kadar ion yang menopang sinyal listrik menghilang",
+          "Bantalan yang menahan benturan dari tulang menghilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua cairan itu berbeda kadar ionnya, dan perbedaan itulah yang menciptakan gradien listrik untuk transduksi sinyal. Percampuran menghapus perbedaan tersebut, seperti hubungan arus pendek. Kekentalan dan benturan tidak menjelaskan gangguan listrik ini.",
+        "evidence_quote": "Keduanya tidak boleh bercampur. Jika bercampur, sistem sensorik akan mengalami \"hubungan arus pendek\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berpendapat bahwa endolymph pasti kaya natrium, sebab letaknya di luar sel seperti cairan ekstraseluler lain. Di mana letak kekeliruannya?",
+        "options": [
+          "Natrium pada endolymph berpindah ke tulang temporal",
+          "Endolymph adalah pengecualian di antara cairan luar sel",
+          "Cairan luar sel pada umumnya lebih kaya kalium",
+          "Endolymph sebenarnya tersimpan di bagian dalam sel"
+        ],
+        "answer_index": 1,
+        "explanation": "Endolymph memang berada di luar sel, jadi titik tolak temanmu benar. Namun, cairan ini satu-satunya cairan ekstraseluler yang kaliumnya tinggi, mirip cairan di dalam sel. Aturan umum cairan luar sel tidak berlaku padanya.",
+        "evidence_quote": "satu-satunya cairan ekstraseluler dalam tubuh yang memiliki konsentrasi Kalium tinggi, menyerupai cairan intraseluler",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misalkan suatu gangguan hanya merusak dua kantong membran yang berada di dalam vestibulum. Kemampuan apa yang paling terdampak?",
+        "options": [
+          "Menangkap bunyi dan membedakan tinggi nadanya",
+          "Merasakan kepala yang menggeleng dan mengangguk",
+          "Merasakan posisi diam kepala dan awal gerak lurus",
+          "Meredam benturan antara membran dan dinding tulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua kantong itu adalah utriculus dan sacculus, tempat reseptor untuk keseimbangan statis dan akselerasi linear. Pendengaran ditangani organ Corti di koklea, sedangkan peredaman benturan adalah tugas perilymph.",
+        "evidence_quote": "Keduanya berisi organ reseptor untuk keseimbangan statis dan akselerasi linear.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada seorang pasien, labirin tulang tampak utuh, sedangkan labirin membrannya rusak luas. Apa akibat yang paling mungkin?",
+        "options": [
+          "Keseimbangan dan pendengaran terganggu, meski pelindungnya utuh",
+          "Keseimbangan terganggu, sedangkan pendengaran bertumpu pada tulang",
+          "Keseimbangan dan pendengaran tetap baik karena rongganya utuh",
+          "Pendengaran terganggu, sedangkan keseimbangan bertumpu pada tulang"
+        ],
+        "answer_index": 0,
+        "explanation": "Labirin tulang adalah wadah pelindung, sedangkan organ sensoriknya ada pada labirin membran. Bagian membran itu mencakup sensor keseimbangan dan juga organ Corti di koklea, sehingga kerusakan luas dapat mengenai dua indra.",
+        "evidence_quote": "Jika labirin tulang adalah wadahnya, maka labirin membran adalah organ sensorik yang sebenarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Telinga dalam ditiru dengan selang karet berisi cairan di dalam pipa besi, dan ruang di antara keduanya diisi air. Bila air di ruang antara itu dikuras, masalah apa yang ditiru?",
+        "options": [
+          "Labirin membran menggembung karena cairannya bertambah",
+          "Labirin membran lebih mudah terbentur dinding tulang",
+          "Sensor kehilangan cairan yang biasa menggoyangkannya",
+          "Sensor kehilangan sumber kalium di sekelilingnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Air di ruang antara mewakili perilymph, yang bertugas sebagai bantalan peredam kejut. Cairan yang menggoyangkan sensor dan kaya kalium adalah endolymph, yaitu isi selang, dan isi selang tidak ikut dikuras.",
+        "evidence_quote": "Bertindak sebagai bantalan peredam kejut bagi labirin membran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produksi endolymph seseorang berjalan seperti biasa, tetapi penyerapannya melambat. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Kadar natrium di dalam labirin membran naik tanpa perubahan volume",
+          "Volume di dalam labirin membran turun dan sensornya mengering",
+          "Tekanan di luar labirin membran naik dan dindingnya mengempis",
+          "Tekanan di dalam labirin membran naik dan dindingnya membengkak"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam keadaan normal, produksi dan penyerapan endolymph seimbang. Bila yang keluar lebih sedikit daripada yang dibuat, cairan menumpuk di dalam membran. Kelebihan volume ini disebut hidrops endolimfatik.",
+        "evidence_quote": "Dalam kondisi normal, produksi dan penyerapan endolymph berada dalam keseimbangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hidrops endolimfatik, serangan pusing berputar dapat datang bersama telinga berdenging dan pendengaran yang menurun. Mengapa dua indra terganggu bersamaan?",
+        "options": [
+          "Sensor keduanya berada dalam labirin membran yang berisi endolymph",
+          "Koklea mengambil alih tugas keseimbangan lalu menjadi terlalu lelah",
+          "Tulang pendengaran membengkak lalu menekan kanalis semisirkularis",
+          "Pusing yang berat membuat otak menutup masukan dari pendengaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem keseimbangan dan pendengaran berbagi ruang dan cairan di tulang temporal. Karena itu, tekanan endolymph yang berlebih dapat mengacaukan sinyal keduanya. Vertigo berat atau pendengaran yang turun tiba-tiba perlu segera diperiksakan ke dokter.",
+        "evidence_quote": "keduanya berbagi ruang fisik dan cairan yang sama di dalam tulang temporal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tulang pendengaran stapes berhubungan dengan sebuah jendela kecil pada labirin tulang. Jendela itu berada di dinding bagian mana?",
+        "options": [
+          "Kanalis semisirkularis lateral",
+          "Koklea",
+          "Kanalis semisirkularis anterior",
+          "Vestibulum"
+        ],
+        "answer_index": 3,
+        "explanation": "Fenestra vestibuli atau oval window terletak di dinding lateral vestibulum, ruang yang menghubungkan koklea dan kanalis semisirkularis. Koklea memang organ pendengaran, tetapi hubungan dengan stapes terjadi di ruang sentral ini.",
+        "evidence_quote": "Di dinding lateralnya terdapat *fenestra vestibuli* (oval window) yang berhubungan dengan tulang pendengaran stapes.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_kanalis-semisirkularis-mekanisme-pendeteksi-rotasi.html": [
+      {
+        "question": "Kepalamu mulai menoleh ke kiri. Pada saat pertama, apa yang terjadi pada endolimfe di kanalis horizontal?",
+        "options": [
+          "Terdorong, sehingga mengalir ke kiri mendahului kepala",
+          "Ikut berputar, sehingga diam terhadap salurannya",
+          "Tertinggal, sehingga relatif mengalir ke kanan",
+          "Tertinggal, sehingga relatif mengalir ke kiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Tulang kanalis langsung ikut kepala ke kiri, sedangkan cairannya cenderung diam karena inersia. Dilihat dari saluran, cairan yang tertinggal itu mengalir ke arah berlawanan, yaitu ke kanan.",
+        "evidence_quote": "Hal ini menyebabkan aliran relatif cairan ke arah yang berlawanan dengan gerakan kepala.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu duduk di ruang tertutup tanpa jendela yang terus diputar dengan laju tetap. Setelah beberapa lama, kamu merasa ruang itu sudah tidak berputar. Apa yang terjadi di kanalismu?",
+        "options": [
+          "Endolimfe berhenti mengalir, lalu kupula bengkok ke arah lawan",
+          "Endolimfe terus mendorong kupula, tetapi sel rambutnya berhenti bekerja",
+          "Endolimfe mendahului saluran, lalu kupula tertekan ke dasar ampula",
+          "Endolimfe menyamai kecepatan saluran, lalu kupula tegak lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kupula bengkok hanya selama ada selisih gerak antara cairan dan saluran. Pada putaran yang tetap, selisih itu akhirnya hilang dan sensasi berputar mereda, padahal ruangnya masih berputar. Sel rambutnya sendiri masih sanggup bekerja.",
+        "evidence_quote": "Cairan endolimfe akhirnya akan ikut bergerak dengan kecepatan yang sama dengan saluran, kupula kembali ke posisi tegak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak berputar lama di komidi putar yang kemudian berhenti mendadak. Ia masih merasa berputar. Apa yang terjadi di kanalisnya?",
+        "options": [
+          "Cairan yang masih melaju menekuk kupula ke arah tekukan awal",
+          "Cairan yang masih melaju menekuk kupula ke arah sebaliknya",
+          "Cairan yang memantul dari dinding tulang membuat kupula bergetar",
+          "Cairan yang ikut berhenti membiarkan kupula bertahan pada tekukan awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat putaran dimulai, cairan tertinggal di belakang saluran. Saat berhenti, keadaannya terbalik: saluran diam dan cairan masih melaju karena inersia, sehingga dorongannya pada kupula juga berbalik arah.",
+        "evidence_quote": "cairan endolimfe masih terus bergerak karena momentum (inersia). Hal ini mendorong kupula ke arah yang berlawanan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Andaikan kupula lebih berat daripada endolimfe di sekitarnya. Perubahan apa yang akan muncul?",
+        "options": [
+          "Kanalis ikut memberi sinyal saat kepala hanya miring dan diam",
+          "Kanalis memberi sinyal putaran dengan arah yang terbalik",
+          "Kanalis berhenti memberi sinyal saat kepala mulai berputar",
+          "Kanalis hanya memberi sinyal saat laju putaran kepala tetap"
+        ],
+        "answer_index": 0,
+        "explanation": "Berat jenis kupula sama dengan endolimfe, sehingga gravitasi tidak memengaruhinya. Bila lebih berat, kupula akan tertarik ke bawah setiap kali kepala miring, mirip cara kerja otolit, walaupun kepala tidak berputar.",
+        "evidence_quote": "kupula sangat sensitif terhadap dorongan cairan, sementara gravitasi tidak memengaruhinya (berbeda dengan otolit)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Misalkan laju istirahat saraf 80 spikes/s dan sensitivitasnya 0,4 spikes/s untuk tiap derajat per detik. Kepala menoleh ke kiri dengan kecepatan 50°/s. Berapa firing rate kanalis horizontal kanan?",
+        "options": [
+          "20 spikes/s",
+          "100 spikes/s",
+          "80 spikes/s",
+          "60 spikes/s"
+        ],
+        "answer_index": 3,
+        "explanation": "Putaran ke kiri tercatat negatif bagi sisi kanan: 80 + 0,4 × (−50) = 60. Angka 100 adalah nilai sisi kiri, sedangkan 20 hanya besar perubahannya dan belum dihitung dari laju istirahat.",
+        "evidence_quote": "putaran ke arah sensor menambah laju itu dan putaran ke arah lawan menguranginya, sebanding dengan kecepatan sudutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kepala diam, saraf dari kedua kanalis horizontal menembak 90 spikes/s. Sesaat kemudian sisi kanan 115 dan sisi kiri 65. Apa yang sedang dilakukan kepala?",
+        "options": [
+          "Bergerak lurus ke depan",
+          "Miring diam ke kanan",
+          "Menoleh ke kanan",
+          "Menoleh ke kiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Kanalis horizontal di sisi arah putaran naik lajunya, sedangkan pasangannya turun. Kanan naik dan kiri turun berarti kepala berputar ke kanan. Gerak lurus dan kemiringan yang diam menjadi urusan organ otolit.",
+        "evidence_quote": "Kanalis horizontal **kanan** mengalami eksitasi (peningkatan *firing rate*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Infeksi melemahkan sinyal kanalis di telinga kiri seseorang. Ia duduk diam, tetapi merasa berputar. Apa penjelasannya?",
+        "options": [
+          "Sinyal dua sisi menjadi sama lemah sehingga diam tak terbaca",
+          "Endolimfe kanan mengalir lebih deras untuk menutupi sisi kiri",
+          "Selisih sinyal kiri dan kanan muncul tanpa gerakan kepala",
+          "Kupula kiri menjadi berat dan tertarik oleh gravitasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak menilai putaran dengan membandingkan masukan dari dua telinga. Bila satu sisi melemah, perbandingannya kacau walaupun kepala diam, lalu timbul vertigo. Pusing berputar seperti ini perlu diperiksakan ke dokter.",
+        "evidence_quote": "Jika ada ketidaksesuaian (misalnya karena infeksi pada satu sisi), otak akan mengalami kebingungan sinyal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan ketiga kanalis di satu telinga terletak sejajar, semuanya mendatar. Kerugian apa yang timbul?",
+        "options": [
+          "Gelengan kepala hampir tidak menggerakkan cairan di dalamnya",
+          "Kemiringan kepala yang diam terbaca sebagai putaran",
+          "Cairan dari ketiga saluran saling mendorong ke arah berlawanan",
+          "Anggukan kepala hampir tidak menggerakkan cairan di dalamnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap kanalis peka terhadap putaran pada bidangnya sendiri. Susunan tegak lurus membuat putaran ke mana pun mengenai setidaknya satu saluran. Bila semuanya mendatar, gelengan tetap terasa, sedangkan putaran pada bidang tegak terlewat.",
+        "evidence_quote": "Ke mana pun kepala berputar, setidaknya satu dari lingkaran ini akan merasakan gerakannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tolehan kepala mencapai kecepatan puncak yang sama. Tolehan pertama mencapainya dalam 0,1 detik, tolehan kedua dalam 0,5 detik. Mana yang memberi torsi lebih besar pada endolimfe?",
+        "options": [
+          "Tolehan kedua, sebab dorongannya berlangsung lebih lama",
+          "Tolehan pertama, sebab akselerasi sudutnya lebih besar",
+          "Dua-duanya sama, sebab momen inersia cairannya tetap",
+          "Dua-duanya sama, sebab kecepatan puncaknya setara"
+        ],
+        "answer_index": 1,
+        "explanation": "Torsi mengikuti τ = I · α. Momen inersia cairannya memang tetap, jadi pembedanya adalah akselerasi sudut. Kecepatan yang sama dalam waktu lebih singkat berarti akselerasi yang lebih besar.",
+        "evidence_quote": "yang bekerja pada endolimfe sebanding dengan inersia cairan dan akselerasi kepala",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kanalis di telinga kiri dan kanan bekerja berpasangan secara dorong-tarik. Kanalis mana yang menjadi pasangan kanalis anterior kanan?",
+        "options": [
+          "Kanalis posterior kiri",
+          "Kanalis horizontal kiri",
+          "Kanalis posterior kanan",
+          "Kanalis anterior kiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Hanya kanalis horizontal yang berpasangan dengan kanalis bernama sama di seberangnya. Kanalis anterior satu sisi berpasangan dengan kanalis posterior sisi lain, sehingga anterior kanan bekerja bersama posterior kiri.",
+        "evidence_quote": "Kanalis Anterior satu sisi berpasangan dengan Kanalis Posterior sisi lainnya.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_organ-otolit-sakulus-dan-utrikulus.html": [
+      {
+        "question": "Lift mulai turun dengan cepat. Apa yang terjadi di sakulus saat itu?",
+        "options": [
+          "Otoconia terlepas sebentar dari membrannya",
+          "Tekanan otoconia pada sel rambut berkurang",
+          "Tekanan otoconia pada sel rambut bertambah",
+          "Endolimfe mengalir naik dan mengangkat sel rambut"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat lift melesat naik, inersia membuat otoconia menekan lebih kuat dan tubuh terasa berat. Saat lift turun cepat, keadaannya terbalik: tekanannya berkurang, sehingga timbul rasa seperti melayang. Kristalnya tetap berada di atas membran.",
+        "evidence_quote": "timbul sensasi seolah-olah \"melayang\" karena tekanan otoconia pada sel rambut berkurang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Misalkan hanya utrikulus yang terganggu, sedangkan sensor lain di telinga dalam normal. Dengan mata tertutup, gerakan mana yang paling sulit dideteksi telinga dalam?",
+        "options": [
+          "Mobil yang mulai melaju di jalan datar",
+          "Kepala yang menggeleng saat berkata tidak",
+          "Lift yang mulai bergerak ke lantai atas",
+          "Kursi kantor yang mulai berputar di tempat"
+        ],
+        "answer_index": 0,
+        "explanation": "Makula utrikulus hampir mendatar dan paling peka terhadap akselerasi linear horizontal, seperti mobil yang mulai melaju. Gerak naik lift ditangkap sakulus, sedangkan putaran kursi dan gelengan ditangkap kanalis semisirkularis.",
+        "evidence_quote": "Struktur ini paling sensitif terhadap **akselerasi linear horizontal**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan semua otoconia hilang, sedangkan membran otolitik dan sel rambut masih utuh. Apa yang terjadi ketika mobil mulai melaju?",
+        "options": [
+          "Sel rambut bengkok lebih jauh karena membran lebih mudah bergeser",
+          "Sel rambut bengkok seperti biasa karena membrannya masih utuh",
+          "Sel rambut bengkok ke arah lawan karena membran mendahului kepala",
+          "Sel rambut nyaris tidak bengkok karena membran ikut bergerak bersama kepala"
+        ],
+        "answer_index": 3,
+        "explanation": "Otoconia memberi massa pada membran, dan massa itulah yang membuatnya tertinggal lalu menekuk sel rambut. Membran yang ringan memang terdengar lebih lincah, tetapi inersianya kecil, sehingga geserannya terhadap kepala juga kecil.",
+        "evidence_quote": "Karena kristal kalsium karbonat ini lebih padat daripada cairan di sekitarnya (endolimf), struktur ini memiliki **inersia**.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu duduk menghadap ke depan di bus yang mengerem mendadak. Ke mana otoconia bergeser terhadap kepalamu, dan mengapa?",
+        "options": [
+          "Ke belakang, sebab terdorong oleh gaya rem bus",
+          "Ke belakang, sebab tertinggal oleh kepala yang melambat",
+          "Ke depan, sebab cenderung mempertahankan geraknya",
+          "Ke bawah, sebab berat kristalnya bertambah saat mengerem"
+        ],
+        "answer_index": 2,
+        "explanation": "Inersia membuat otoconia menolak perubahan gerak. Saat mobil atau bus mulai melaju, kristal tertinggal ke belakang. Saat mengerem, kepala melambat lebih dulu, sehingga kristal yang masih melaju bergeser ke depan.",
+        "evidence_quote": "otoconia cenderung mempertahankan posisinya saat terjadi gerakan, yang memungkinkan deteksi akselerasi yang sangat halus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ruangan gelap, kamu memiringkan kepala ke samping lalu menahannya tanpa bergerak. Bagaimana sinyal dari organ otolit selama kepala ditahan?",
+        "options": [
+          "Berhenti, sebab kristal kembali ke tengah seperti kupula",
+          "Tetap ada, sebab tarikan ke bawah pada kristal terus bekerja",
+          "Berhenti, sebab kepala sudah tidak mengalami perubahan gerak",
+          "Tetap ada, sebab cairan di sekitar kristal terus mengalir"
+        ],
+        "answer_index": 1,
+        "explanation": "Gravitasi menarik otoconia selama kepala miring, sehingga otak terus tahu mana arah bawah. Perubahan gerak memang diperlukan untuk merasakan akselerasi, tetapi posisi terhadap gravitasi tetap terbaca saat diam.",
+        "evidence_quote": "Otak menerima sinyal kontinu ini untuk memberi tahu di mana posisi \"bawah\" berada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada BPPV, kristal telinga berada di tempat yang salah, dan pasien merasa berputar saat mengubah posisi kepala. Mengapa yang muncul adalah rasa berputar?",
+        "options": [
+          "Kristal itu kini menarik makula utrikulus dari dua arah",
+          "Kristal itu menghambat saraf sehingga otak menebak gerakan",
+          "Kristal itu kini mengganggu saluran pendeteksi rotasi",
+          "Makula yang kehilangan kristal mengirim sinyal putaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Otoconia yang terlepas masuk ke kanalis semisirkularis, yaitu bagian yang bertugas melaporkan putaran. Akibatnya muncul sinyal palsu bahwa kepala sedang berputar. Pusing berputar seperti ini perlu diperiksakan ke dokter.",
+        "evidence_quote": "\"batu\" yang salah tempat tersebut memicu sinyal palsu bahwa kepala sedang berputar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepala miring ke satu sisi sehingga membran otolitik utrikulus bergeser. Apa yang terjadi pada sel rambut di kedua sisi garis striola?",
+        "options": [
+          "Sisi kiri dan kanan garis terangsang sama kuat",
+          "Sisi kiri dan kanan garis terhambat sama kuat",
+          "Sebagian terangsang, sebagian lain tetap seperti saat diam",
+          "Sebagian terangsang, sebagian lain terhambat"
+        ],
+        "answer_index": 3,
+        "explanation": "Polaritas sel rambut di dua sisi striola berlawanan. Geseran yang sama menekuk sebagian sel ke arah kinosilium dan sebagian lain menjauhinya. Pola campuran ini membantu otak menafsirkan arah gerakan.",
+        "evidence_quote": "gerakan apa pun akan merangsang beberapa sel rambut sambil menghambat sel rambut lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Struktur mikroskopis utrikulus dan sakulus serupa. Lalu, apa yang membuat keduanya memberi informasi yang berbeda kepada otak?",
+        "options": [
+          "Makula keduanya terpasang pada bidang yang berbeda",
+          "Utrikulus membaca gerakan, sedangkan sakulus membaca gravitasi",
+          "Kristal pada sakulus lebih padat daripada kristal pada utrikulus",
+          "Utrikulus membaca gerak lurus, sedangkan sakulus membaca putaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Makula utrikulus hampir horizontal, sedangkan makula sakulus vertikal, sehingga arah kepekaannya berbeda. Pembagian antara gerakan dan gravitasi keliru, sebab dua organ ini sama-sama menangkap akselerasi linear dan posisi terhadap gravitasi.",
+        "evidence_quote": "perbedaan utama antara utrikulus dan sakulus terletak pada **orientasi spasial** masing-masing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu duduk tegak, lalu menoleh pelan ke samping tanpa memiringkan kepala. Mengapa organ otolit hampir tidak ikut melaporkan gerakan ini?",
+        "options": [
+          "Massa otoconia terlalu besar untuk digeser oleh gerakan kepala",
+          "Arah kepala terhadap gravitasi tetap sama dan gerak lurusnya kecil",
+          "Gerakan yang pelan hanya bisa ditangkap oleh penglihatan",
+          "Membran otolitik mengeras selama kanalis semisirkularis bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Organ otolit menangkap akselerasi linear dan orientasi kepala terhadap gravitasi. Menoleh sambil duduk tegak adalah putaran mendatar, jadi keduanya nyaris tidak berubah. Kanalis semisirkularis yang bertugas menangkap putaran itu.",
+        "evidence_quote": "Fungsi utama adalah mendeteksi **akselerasi linear** dan **orientasi kepala terhadap gravitasi**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepala dimiringkan 10° dan ditahan, lalu dimiringkan lagi sampai 30° dan ditahan. Bagaimana perbedaan keadaan sel rambut pada dua posisi itu?",
+        "options": [
+          "Pada 30°, sel rambut lebih bengkok",
+          "Pada dua posisi itu, sel rambut sama bengkoknya",
+          "Pada 10°, sel rambut lebih bengkok",
+          "Pada 30°, sel rambut kembali tegak"
+        ],
+        "answer_index": 0,
+        "explanation": "Gravitasi memang besarnya tetap, tetapi pengaruhnya pada otoconia bergantung pada kemiringan. Sel rambut bengkok sesuai sudut itu, sehingga otak dapat membedakan miring sedikit dan miring banyak.",
+        "evidence_quote": "secara konstan membengkokkan sel rambut sesuai dengan sudut kemiringan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_fisiologi-sel-rambut-vestibular-dan-transduksi-sinyal.html": [
+      {
+        "question": "Andaikan semua tip link pada sel rambut putus, sedangkan stereosilianya utuh dan masih bisa bengkok. Apa yang terjadi saat kepala bergerak?",
+        "options": [
+          "Kanal ion di ujungnya tidak lagi tertarik membuka",
+          "Kanal ion tetap ditarik membuka oleh kinosilium",
+          "Kanal ion di ujungnya terbuka lebar tanpa penahan",
+          "Kanal ion membuka lebih lambat lewat kurir kimiawi"
+        ],
+        "answer_index": 0,
+        "explanation": "Tekukan stereosilia baru menjadi sinyal bila tip link meregang dan menarik gerbang kanal. Tanpa tautan itu, gerakannya tidak tersambung ke gerbang. Kinosilium hanya menjadi titik acuan arah.",
+        "evidence_quote": "Peregangan ini secara mekanis menarik terbuka saluran ion sensitif regangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Begitu rambutnya bengkok, sel rambut bereaksi amat cepat. Apa yang membuat respons secepat itu mungkin?",
+        "options": [
+          "Kurir kimiawi di dalam selnya sudah siap sebelum gerakan",
+          "Glutamatnya mengalir balik untuk membuka gerbang ion",
+          "Kinosiliumnya mengalirkan listrik langsung ke serat saraf",
+          "Gerbang ionnya digerakkan langsung oleh tarikan fisik"
+        ],
+        "answer_index": 3,
+        "explanation": "Tekukan rambut menarik gerbang ion secara mekanis, sehingga tahap kurir kimiawi yang lambat dilewati. Glutamat baru berperan belakangan, saat sel meneruskan pesan ke saraf.",
+        "evidence_quote": "Gerbang saluran ion dibuka secara fisik langsung, tanpa menunggu kurir kimiawi sekunder yang lambat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada kebanyakan sel saraf, masuknya natrium memicu depolarisasi. Pada sel rambut vestibular, ion utama apa yang masuk saat kanal di ujungnya terbuka, dan apa sebabnya?",
+        "options": [
+          "Natrium, sebab cairan di sekitar ujungnya kaya ion itu",
+          "Kalsium, sebab hanya ion itu yang memicu depolarisasi",
+          "Kalium, sebab cairan di sekitar ujungnya kaya ion itu",
+          "Natrium, sebab bagian dalam selnya bermuatan negatif"
+        ],
+        "answer_index": 2,
+        "explanation": "Ujung sel rambut terendam endolimfe yang sangat kaya kalium, dan bagian dalam selnya bermuatan negatif. Gradien yang curam ini membuat kalium masuk dengan cepat, disertai kalsium.",
+        "evidence_quote": "saat saluran $\\text{MET}$ terbuka, ion $\\text{K}^+$ mengalir masuk dengan sangat cepat ke dalam sel",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ikuti urutan langkah transduksi dari ujung sampai dasar sel. Suatu zat menutup kanal kalsium di dasar sel rambut, sementara kanal di ujung stereosilia bekerja normal. Apa yang terjadi ketika stereosilia bengkok ke arah kinosilium?",
+        "options": [
+          "Sel gagal mengalami depolarisasi, dan pelepasan glutamatnya terhenti",
+          "Sel gagal mengalami depolarisasi, tetapi glutamat tetap dilepaskan",
+          "Sel mengalami depolarisasi, tetapi pelepasan glutamatnya gagal dipicu",
+          "Sel mengalami depolarisasi, dan glutamat dilepaskan seperti biasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Depolarisasi berasal dari ion yang masuk lewat ujung rambut, jadi tahap itu tetap berjalan. Glutamat baru dilepaskan setelah kalsium masuk melalui kanal di dasar sel. Rantainya terputus tepat sebelum pesan sampai ke saraf.",
+        "evidence_quote": "memicu eksositosis vesikel sinaptik yang melepaskan neurotransmiter utama, yaitu **glutamat**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat kepala diam, sebagian kecil saluran MET tetap terbuka. Andaikan saluran itu tertutup rapat ketika diam, tekukan ke arah mana yang tidak lagi mengubah sinyal?",
+        "options": [
+          "Tekukan yang kuat ke arah kinosilium",
+          "Tekukan menjauhi kinosilium",
+          "Tekukan menuju kinosilium",
+          "Tekukan ke dua arah tersebut"
+        ],
+        "answer_index": 1,
+        "explanation": "Tekukan menjauhi kinosilium dilaporkan dengan menurunkan laju dari tingkat dasarnya. Bila saluran sudah tertutup sejak awal, tidak ada lagi yang bisa diturunkan. Tekukan menuju kinosilium masih bisa membuka saluran.",
+        "evidence_quote": "hanya melalui modulasi frekuensi penembakan impuls di atas atau di bawah laju basal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Stereosilia bengkok menjauhi kinosilium. Rangkaian mana yang tepat?",
+        "options": [
+          "Tip link meregang, saluran menutup, impuls saraf melambat",
+          "Tip link mengendur, saluran membuka, impuls saraf bertambah",
+          "Tip link mengendur, saluran menutup, impuls saraf melambat",
+          "Tip link mengendur, saluran menutup, impuls saraf bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Tip link menarik saluran terbuka ketika meregang. Bila mengendur, saluran menutup, arus kalium terhenti, dan neurotransmiter yang dilepas berkurang. Saraf menerima rangsangan lebih sedikit, sehingga frekuensi impulsnya turun.",
+        "evidence_quote": "Saluran tertutup $\\rightarrow$ Arus $\\text{K}^+$ terhenti $\\rightarrow$ Pelepasan neurotransmiter menurun",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kepala dimiringkan lalu ditahan. Sinyal sel rambut yang mula-mula sangat kuat kemudian berkurang sebagian. Apa yang berubah di dalam sel rambut?",
+        "options": [
+          "Persediaan glutamat habis sehingga saraf berhenti dirangsang",
+          "Kinosilium berpindah sisi sehingga arah kepekaannya berbalik",
+          "Stereosilia tegak kembali sehingga tip link mengendur",
+          "Titik jangkar tip link turun sehingga tegangannya mengendur"
+        ],
+        "answer_index": 3,
+        "explanation": "Protein motorik miosin menggeser titik jangkar tip link ke bawah, sehingga tarikan pada saluran MET berkurang. Stereosilianya sendiri masih bengkok selama kepala miring.",
+        "evidence_quote": "titik penjangkaran *tip link* pada stereosilia dapat bergeser ke arah bawah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan sel rambut tidak dapat beradaptasi. Kepala yang sudah lama miring tiba-tiba bergerak lagi. Masalah apa yang paling mungkin muncul?",
+        "options": [
+          "Sinyal sudah padam, sehingga perubahan baru terlambat terbaca",
+          "Sinyal berbalik arah, sehingga perubahan baru terbaca terbalik",
+          "Sinyal terlalu lemah, sehingga perubahan baru tertutup laju basal",
+          "Sinyal sudah jenuh, sehingga perubahan baru sulit terbaca"
+        ],
+        "answer_index": 3,
+        "explanation": "Adaptasi menjaga agar sinyal tidak bertahan di tingkat maksimal selama posisi diam yang lama. Tanpa itu, sel kehabisan ruang untuk menaikkan sinyal ketika ada akselerasi baru.",
+        "evidence_quote": "selalu siap merespons perubahan akselerasi baru tanpa mengalami kejenuhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Infeksi labirin seorang dewasa sudah sembuh, tetapi gangguan keseimbangannya menetap. Penjelasan mana yang paling sesuai dengan sifat sel rambut?",
+        "options": [
+          "Sel rambut yang hilang diganti sel baru dengan arah terbalik",
+          "Sel rambut yang hilang sukar digantikan oleh sel baru",
+          "Sel rambut yang tersisa berhenti menembak karena beradaptasi",
+          "Sel rambut yang tersisa membuka salurannya terus-menerus"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemampuan regenerasi spontan sel rambut vestibular pada mamalia dewasa terbatas, sehingga kehilangannya bersifat permanen. Penyebabnya bisa hilang, sedangkan kerusakannya tinggal. Keluhan keseimbangan yang menetap perlu dibicarakan dengan dokter.",
+        "evidence_quote": "bersifat permanen karena keterbatasan kapasitas regenerasi spontan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penumpang merajut di mobil yang melewati jalan berliku. Ia mulai mual dan berkeringat dingin. Dari mana gejala itu berasal?",
+        "options": [
+          "Saraf otonom yang bereaksi atas ketidakcocokan sinyal",
+          "Lambung yang terguncang lalu mengacaukan sinyal mata",
+          "Sel rambut yang rusak sementara akibat guncangan mobil",
+          "Otot mata yang kelelahan mengejar benang yang bergoyang"
+        ],
+        "answer_index": 0,
+        "explanation": "Sel rambut melaporkan gerakan, sedangkan mata yang tertuju pada rajutan melaporkan keadaan diam. Ketidakcocokan ini diolah di nukleus vestibular batang otak dan memicu respons otonom. Sel rambutnya sendiri bekerja sebagaimana mestinya.",
+        "evidence_quote": "memicu respons sistem saraf otonom berupa gejala mabuk perjalanan seperti mual, keringat dingin, dan pusing",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_saraf-vestibular-dan-transmisi-sinyal-ke-batang-otak.html": [
+      {
+        "question": "Sel rambut seseorang masih sehat, tetapi badan sel saraf di Ganglion Scarpa rusak. Apa yang terjadi ketika ia menggerakkan kepala?",
+        "options": [
+          "Sel rambut berhenti bereaksi, tetapi otak tetap menerima laju dasar",
+          "Sel rambut tetap bereaksi, tetapi pesannya gagal sampai ke otak",
+          "Sel rambut berhenti bereaksi, sebab rangsangannya datang dari ganglion",
+          "Sel rambut tetap bereaksi, dan pesannya sampai lewat saraf koklear"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengubahan gerak menjadi sinyal terjadi di sel rambut. Neuron bipolar yang badan selnya berada di Ganglion Scarpa lalu membawa sinyal itu ke batang otak. Bila neuron ini rusak, sensornya utuh tetapi kabelnya terputus.",
+        "evidence_quote": "merupakan tempat berkumpulnya badan sel neuron aferen primer vestibular",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peradangan hanya mengenai saraf vestibular superior. Sensor mana yang jalur sinyalnya ke otak tetap utuh?",
+        "options": [
+          "Kanalis anterior dan utrikulus",
+          "Kanalis posterior dan sakulus",
+          "Kanalis posterior dan utrikulus",
+          "Kanalis lateral dan sakulus"
+        ],
+        "answer_index": 1,
+        "explanation": "Cabang superior membawa sinyal kanalis anterior, kanalis lateral, dan utrikulus. Kanalis posterior dan sakulus memakai cabang inferior, sehingga fungsinya dapat bertahan. Vertigo akibat gangguan saraf seperti ini perlu ditangani dokter.",
+        "evidence_quote": "dengan fungsi organ otolit sakulus atau kanalis posterior yang tetap intak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekaman satu serat saraf vestibular naik dari 90 menjadi 140 denyut per detik. Tinggi setiap denyutnya tidak berubah. Apa yang dapat disimpulkan?",
+        "options": [
+          "Stereosilia di sensornya bengkok ke arah kinosilium",
+          "Rangsangannya tetap, sebab tinggi denyutnya sama",
+          "Stereosilia di sensornya bengkok menjauhi kinosilium",
+          "Kepala sedang diam, sebab tinggi denyutnya sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesan dibawa oleh frekuensi denyut, sedangkan tinggi denyut tidak dipakai sebagai kode. Frekuensi yang naik di atas laju istirahat menandakan eksitasi, yaitu tekukan mendekati kinosilium.",
+        "evidence_quote": "Informasi vestibular dikodekan melalui **modulasi frekuensi tembakan**. Amplitudo potensial aksi tidak dipakai sebagai kode.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat perekam mencatat 85 denyut per detik pada saraf vestibular seseorang yang kepalanya tegak dan diam. Bagaimana catatan ini sebaiknya dibaca?",
+        "options": [
+          "Sebagai sisa sinyal dari gerakan sebelumnya",
+          "Sebagai tanda sarafnya sedang teriritasi",
+          "Sebagai tanda kepala sedang berputar pelan",
+          "Sebagai laju dasar yang wajar saat diam"
+        ],
+        "answer_index": 3,
+        "explanation": "Serat saraf vestibular terus melepaskan potensial aksi meski kepala diam, rata-rata sekitar 70 sampai 100 denyut per detik. Laju 85 berada di rentang itu. Gerakan terlihat dari naik atau turunnya laju dari titik dasar ini.",
+        "evidence_quote": "Bahkan saat kepala berada dalam posisi diam tegak tanpa akselerasi, serat saraf vestibular tetap melepaskan potensial aksi secara kontinu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah sensor buatan baru mengirim sinyal ketika ada gerakan. Dibandingkan dengan sensor ini, apa keunggulan cara kerja saraf vestibular?",
+        "options": [
+          "Lajunya tetap sama di segala arah gerakan kepala",
+          "Denyutnya makin tinggi ketika gerakan makin kuat",
+          "Pesannya sampai ke korteks sebelum ke batang otak",
+          "Perubahan kecil pun langsung tampak pada lajunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Karena sudah ada laju dasar, rangsangan kecil langsung terlihat sebagai kenaikan atau penurunan laju. Sistem yang hanya aktif saat ada rangsangan lebih rendah sensitivitasnya. Kekuatan gerakan sendiri dibaca dari frekuensi, sedangkan tinggi denyut tidak dipakai sebagai kode.",
+        "evidence_quote": "sensitivitas yang jauh lebih tinggi dibandingkan sistem ambang yang hanya aktif saat timbul stimulus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berdiri di kereta yang tiba-tiba tersentak. Serat saraf vestibular mana yang terutama memicu penyesuaian tubuh secara darurat, dan mengapa?",
+        "options": [
+          "Serat irreguler, sebab sinyalnya stabil dan berkelanjutan",
+          "Serat reguler, sebab peka terhadap akselerasi mendadak",
+          "Serat irreguler, sebab peka terhadap akselerasi mendadak",
+          "Serat reguler, sebab jarak antardenyutnya paling konstan"
+        ],
+        "answer_index": 2,
+        "explanation": "Serat irreguler berfungsi sebagai detektor perubahan cepat ketika posisi berpindah tiba-tiba. Sinyal yang stabil dan berkelanjutan adalah keunggulan serat reguler, yang menopang gerakan kepala normal.",
+        "evidence_quote": "detektor transien cepat untuk memicu kompensasi motorik darurat ketika terjadi perpindahan posisi tiba-tiba",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien tumor saraf ke-VIII melihat tulisan bergoyang halus setiap kali kepalanya bergerak, karena refleks yang menahan pandangannya terganggu. Penekanan pada serat mana yang paling sesuai dengan keluhan ini?",
+        "options": [
+          "Serat irreguler, yang peka pada getaran cepat",
+          "Serat koklear, yang berjalan di sampingnya",
+          "Serat irreguler, yang intervalnya bervariasi",
+          "Serat reguler, yang intervalnya konstan"
+        ],
+        "answer_index": 3,
+        "explanation": "Serat reguler menopang refleks vestibulo-okular, yang menjaga pandangan tetap terkunci saat kepala bergerak. Bila serat ini tertekan, ketepatannya turun dan muncul osilopsia halus. Keluhan seperti ini perlu diperiksakan ke dokter.",
+        "evidence_quote": "menurunkan ketepatan penguncian fovea selama gerakan kepala, menimbulkan osilopsia halus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Schwannoma vestibular tumbuh pada cabang keseimbangan. Namun, pasien juga sering mengalami telinga berdenging di sisi yang sama. Apa penyebabnya?",
+        "options": [
+          "Tumornya menyumbat aliran endolimfe dari vestibulum ke koklea",
+          "Serat vestibular turut membawa suara bernada tinggi ke otak",
+          "Serat koklear melintas tepat di sampingnya dan ikut tertekan",
+          "Tumornya berawal dari serat koklear lalu menjalar ke sebelahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Serat pendengaran dan serat keseimbangan berjalan berdampingan di saluran tulang yang sama, sehingga massa pada satu serat dapat mengganggu tetangganya. Telinga berdenging atau pendengaran menurun di satu sisi perlu diperiksakan ke dokter, dan hari itu juga kalau pendengaran turun mendadak.",
+        "evidence_quote": "Karena serat koklear berjalan berdampingan dengan serat vestibular di meatus akustikus internus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sinyal gerakan kepala berjalan dari telinga dalam menuju otak. Urutan mana yang tepat?",
+        "options": [
+          "Sel rambut, Ganglion Scarpa, sudut serebelopontin, nukleus vestibularis",
+          "Sel rambut, Ganglion Scarpa, nukleus vestibularis, sudut serebelopontin",
+          "Sel rambut, sudut serebelopontin, Ganglion Scarpa, nukleus vestibularis",
+          "Ganglion Scarpa, sel rambut, sudut serebelopontin, nukleus vestibularis"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuron dengan badan sel di Ganglion Scarpa menerima sinyal dari sel rambut. Aksonnya melewati sudut serebelopontin, yaitu ruang di antara tulang tengkorak dan batang otak, lalu masuk ke nukleus vestibularis.",
+        "evidence_quote": "tempat saraf melintasi batas antara tulang tengkorak dan parenkim batang otak",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Angkot berbelok mendadak dan kepalamu ikut terayun. Tubuhmu sudah menyeimbangkan diri sebelum kamu sadar hampir jatuh. Apa yang menjelaskan urutan ini?",
+        "options": [
+          "Korteks memutuskan gerakan dulu, lalu rasa sadarnya tertunda",
+          "Otot kaki bereaksi sendiri, lalu telinga dalam mengirim laporan",
+          "Refleks dari sinyal vestibular berjalan mendahului persepsi di korteks",
+          "Serat saraf vestibular melewati korteks dulu, lalu turun ke otot"
+        ],
+        "answer_index": 2,
+        "explanation": "Saraf vestibular menghantarkan sinyal dengan cepat ke batang otak, tempat sinyal disalurkan ke sirkuit motorik. Penyesuaian terhadap gravitasi terjadi sebelum persepsi sadar terbentuk di korteks serebri.",
+        "evidence_quote": "harus terjadi sebelum persepsi sadar terbentuk di korteks serebri",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_nukleus-vestibularis-pusat-integrasi-sensorimotor.html": [
+      {
+        "question": "Apa yang terjadi pada sinyal telinga dalam di nukleus vestibularis sebelum menjadi perintah gerak?",
+        "options": [
+          "Disalin utuh ke jalur mata dan jalur otot",
+          "Diperiksa korteks sebelum dikirim turun ke otot",
+          "Dipadukan dengan data dari mata dan leher",
+          "Diperkuat agar tidak melemah di jalan ke otot"
+        ],
+        "answer_index": 2,
+        "explanation": "Stasiun pengulang cukup menerima lalu meneruskan salinan sinyal. Nukleus vestibularis juga mengolahnya: laporan telinga dalam, penglihatan, serta sensor otot dan sendi digabung menjadi gambaran posisi tubuh.",
+        "evidence_quote": "berfungsi sebagai prosesor komputasi biologis yang mengintegrasikan informasi dari berbagai modalitas sensorik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu sub-nukleus vestibularis memiliki neuron raksasa yang aksonnya turun ke sumsum tulang belakang. Kalau bagian ini terganggu, kemampuan apa yang paling langsung terdampak?",
+        "options": [
+          "Mengalibrasi gerakan halus",
+          "Menggerakkan bola mata",
+          "Mempertahankan postur tubuh",
+          "Menyadari posisi di ruang"
+        ],
+        "answer_index": 2,
+        "explanation": "Akson yang turun ke sumsum tulang belakang bekerja lewat refleks vestibulo-spinal, yaitu jalur penjaga postur. Gerakan mata terutama diurus sub-nukleus superior dan medialis, yang mengarahkan sinyalnya ke jalur berbeda.",
+        "evidence_quote": "Berisi neuron-neuron raksasa yang memproyeksikan akson ke sumsum tulang belakang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kepala yang sama miringnya terhadap bumi bisa terjadi karena leher menengadah atau karena seluruh badan condong. Setelah gerakannya berhenti, masukan mana yang membuat otak bisa membedakan keduanya?",
+        "options": [
+          "Laporan sensor pada otot dan sendi leher",
+          "Laporan kemiringan kepala dari organ otolit",
+          "Laporan penekanan dari nukleus sisi seberang",
+          "Laporan putaran dari kanalis semisirkularis"
+        ],
+        "answer_index": 0,
+        "explanation": "Sensor di otot leher, tendon, dan persendian memberi tahu posisi kepala terhadap badan. Organ otolit melaporkan keadaan kepala, sehingga laporannya saja belum menjelaskan apakah badan ikut miring.",
+        "evidence_quote": "menyampaikan informasi mengenai orientasi kepala terhadap torso tubuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lampu merah, mobil sebelah maju dan sesaat kamu merasa mobilmu mundur. Sekejap kemudian rasa itu hilang, padahal mobil sebelah masih bergerak. Apa yang mengoreksinya?",
+        "options": [
+          "Telinga dalam melaporkan bahwa tubuhmu tidak dipercepat",
+          "Otot leher melaporkan bahwa kepalamu tegak di atas badan",
+          "Retina melaporkan bahwa mobil sebelah makin jauh darimu",
+          "Serebelum melaporkan bahwa gerak matamu sudah terkalibrasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Ilusi ini lahir dari penglihatan yang sempat mengecoh nukleus vestibularis, jadi tambahan data dari retina tidak menyelesaikannya. Sensor vestibular memberi data pembanding tentang gerak tubuhmu sendiri.",
+        "evidence_quote": "sistem visual sempat mengecoh nukleus vestibularis sebelum sensor vestibular memberikan data koreksi yang akurat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepalamu menoleh ke kanan. Apa yang terjadi pada nukleus vestibularis kiri?",
+        "options": [
+          "Aktivitasnya tetap karena hanya nukleus kanan yang bekerja",
+          "Aktivitasnya turun karena dihambat oleh nukleus kanan",
+          "Aktivitasnya turun karena dihambat oleh korteks visual",
+          "Aktivitasnya naik karena didorong oleh nukleus kanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua nukleus terhubung oleh serabut komisural yang memakai inhibisi timbal balik: sisi yang searah dengan putaran menjadi lebih aktif sambil menekan sisi seberangnya. Pada tolehan ke kiri, peran keduanya bertukar.",
+        "evidence_quote": "sekaligus mengirimkan sinyal inhibisi untuk menekan aktivitas nukleus vestibularis kanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selisih aktivitas dihitung sebagai nukleus kiri dikurangi nukleus kanan. Pada orang sehat, nukleus kiri menembak 70 kali per detik dan nukleus kanan 130 kali per detik. Apa yang terbaca oleh otak?",
+        "options": [
+          "Selisih -60, kepala menoleh ke kiri",
+          "Selisih +60, kepala menoleh ke kanan",
+          "Selisih +200, kepala menoleh ke kiri",
+          "Selisih -60, kepala menoleh ke kanan"
+        ],
+        "answer_index": 3,
+        "explanation": "70 dikurangi 130 menghasilkan -60. Nukleus yang lebih aktif berada di sisi arah putaran, jadi unggulnya sisi kanan berarti kepala menoleh ke kanan. Tanda minus hanya mengikuti urutan pengurangannya.",
+        "evidence_quote": "Ketika kepala menoleh ke kiri, nukleus vestibularis kiri mengalami peningkatan frekuensi penembakan impuls",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah berlatih berdiri dengan satu kaki setiap hari, koreksi tubuhmu makin halus dan tepat. Keluaran nukleus vestibularis ke mana yang paling berkaitan dengan proses belajar ini?",
+        "options": [
+          "Ke otot mata lewat MLF",
+          "Ke medulla spinalis",
+          "Ke talamus dan korteks",
+          "Ke serebelum"
+        ],
+        "answer_index": 3,
+        "explanation": "Serebelum mengurus kalibrasi dan pembelajaran motorik keseimbangan. Jalur ke medulla spinalis memang menjaga tonus otot tungkai, tetapi tugasnya mempertahankan postur, sedangkan penyetelan lewat latihan dikaitkan dengan serebelum.",
+        "evidence_quote": "kalibrasi adaptif, dan pembelajaran motorik keseimbangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penumpang mobil berhenti membaca buku dan mulai memandang jalan di depan. Apa yang berubah pada sinyal yang tiba di nukleus vestibularisnya?",
+        "options": [
+          "Mata kini melaporkan diam, sejalan dengan telinga dalam",
+          "Telinga dalam kini melaporkan gerak, berlawanan dengan mata",
+          "Mata kini melaporkan gerak, sejalan dengan telinga dalam",
+          "Telinga dalam kini melaporkan diam, sejalan dengan mata"
+        ],
+        "answer_index": 2,
+        "explanation": "Halaman buku relatif diam terhadap tubuh, sehingga mata melaporkan keadaan statis sementara telinga dalam merasakan guncangan dan belokan. Pemandangan jalan yang bergerak membuat kedua laporan lebih cocok.",
+        "evidence_quote": "mata terfokus pada halaman buku yang relatif diam terhadap tubuh, sehingga visual melaporkan kondisi statis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa penjelasan evolusioner untuk mual dan muntah yang muncul ketika laporan mata dan telinga dalam bertentangan?",
+        "options": [
+          "Otak menanggapinya seperti infeksi lambung, lalu kuman dikeluarkan dengan muntah",
+          "Otak menanggapinya seperti kelebihan makan, lalu beban lambung dikurangi dengan muntah",
+          "Otak menanggapinya seperti tekanan di kepala, lalu tekanan diturunkan dengan muntah",
+          "Otak menanggapinya seperti keracunan, lalu tubuh dilindungi dengan muntah"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertentangan sinyal yang besar menyerupai gangguan saraf akibat racun, sehingga area postrema, pusat pemicu muntah, ikut terangsang. Respons itu masuk akal sebagai perlindungan, walau dalam perjalanan tidak ada racun yang masuk.",
+        "evidence_quote": "sebagai sesuatu yang menyerupai neurotoksisitas (keracunan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa pekan setelah satu labirinnya rusak, seseorang sudah cukup stabil. Andaikan sinyal dari lehernya lalu berkurang dan ia menjadi lebih goyah daripada orang sehat dalam keadaan serupa. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Serebelumnya kini menekan sinyal dari leher supaya seimbang",
+          "Otaknya kini memberi bobot lebih besar pada sinyal dari leher",
+          "Labirinnya yang rusak kini mengirim sinyal lewat otot leher",
+          "Nukleus di sisi rusak kini berhenti menerima sinyal mata"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam substitusi sensorik, penglihatan dan sensor leher diandalkan lebih besar untuk menggantikan masukan labirin yang hilang. Saat sinyal leher berkurang, sumber pengganti itu ikut melemah. Gangguan keseimbangan tetap perlu diperiksa dokter.",
+        "evidence_quote": "dari modalitas visual dan proprioseptif servikal untuk menggantikan input labirin yang hilang",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_refleks-vestibulo-okular-vor.html": [
+      {
+        "question": "Tulisan di dinding tetap terbaca saat kepalamu menggeleng cepat. Namun saat kepalamu diam dan kertas bertulisan digoyang secepat itu, tulisannya kabur. Mengapa hasilnya berbeda?",
+        "options": [
+          "Mata diam di rongganya saat kepala menggeleng, sedangkan mengikuti kertas membuatnya bergerak",
+          "Bayangan jatuh di fovea saat kepala menggeleng, sedangkan kertas jatuh di luar retina",
+          "VOR dipicu gerak benda, sedangkan menggeleng mengandalkan retina yang lebih cepat",
+          "VOR dipicu gerak kepala, sedangkan mengikuti kertas mengandalkan retina yang lebih lambat"
+        ],
+        "answer_index": 3,
+        "explanation": "Sensor VOR ada di telinga dalam, jadi aba-aba cepat itu muncul ketika kepala bergerak. Saat hanya kertas yang bergerak, mata harus menunggu pemrosesan cahaya di retina yang jedanya jauh lebih panjang.",
+        "evidence_quote": "Jika kita hanya mengandalkan pemrosesan cahaya di retina untuk mengikuti gerakan (refleks *optokinetic*), akan ada jeda (latensi)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kepala berputar 200° per detik. Kira-kira sejauh apa kepala sudah berputar sebelum mata mulai merespons, jika jeda jalur visual 100 milidetik dan jeda VOR 10 milidetik?",
+        "options": [
+          "2° lewat jalur visual, 20° lewat VOR",
+          "200° lewat jalur visual, 20° lewat VOR",
+          "20° lewat jalur visual, 2° lewat VOR",
+          "20° lewat jalur visual, 0,2° lewat VOR"
+        ],
+        "answer_index": 2,
+        "explanation": "Sudut sama dengan kecepatan dikali waktu: 200 × 0,1 = 20° dan 200 × 0,01 = 2°. Makin besar sudut yang terlewat sebelum mata bergerak, makin jauh bayangan bergeser di retina dan makin buram pandangan.",
+        "evidence_quote": "Pada kecepatan gerakan kepala yang tinggi, jeda ini akan membuat pandangan kita buram.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rute sinyal mana yang menjelaskan kecepatan VOR?",
+        "options": [
+          "Dari telinga dalam ke batang otak, lalu ke otot mata",
+          "Dari telinga dalam ke korteks, lalu ke otot mata",
+          "Dari telinga dalam ke otot mata tanpa lewat nukleus",
+          "Dari retina ke batang otak, lalu ke otot mata"
+        ],
+        "answer_index": 0,
+        "explanation": "VOR hanya memakai tiga neuron berurutan dan tidak singgah di korteks yang pengolahannya kompleks. Rutenya tetap melewati nukleus di batang otak, tempat sinyal dialihkan ke sisi seberang dan dibagi ke kedua mata.",
+        "evidence_quote": "terhubung langsung dari sensor di telinga ke otot mata tanpa harus mampir ke korteks serebri yang kompleks",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rectus lateralis menarik mata ke arah luar, sedangkan rectus medialis menariknya ke arah hidung. Saat kepala menoleh ke kanan, pasangan otot mana yang harus berkontraksi agar pandangan stabil?",
+        "options": [
+          "Rectus lateralis mata kiri dan rectus lateralis mata kanan",
+          "Rectus medialis mata kiri dan rectus medialis mata kanan",
+          "Rectus lateralis mata kanan dan rectus medialis mata kiri",
+          "Rectus lateralis mata kiri dan rectus medialis mata kanan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepala ke kanan harus diimbangi mata ke kiri. Bagi mata kiri, kiri berarti ke arah luar, sedangkan bagi mata kanan, kiri berarti ke arah hidung. Karena itu otot yang bekerja berbeda jenis pada tiap mata.",
+        "evidence_quote": "menghasilkan gerakan mata yang berlawanan arah dengan gerakan kepala",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kepala menoleh ke kiri. Nukleus abducens bekerja baik, tetapi sinyalnya yang lewat MLF menuju nukleus okulomotorik terputus. Apa yang akan terlihat?",
+        "options": [
+          "Mata kanan dan kiri bergerak ke kiri mengikuti kepala",
+          "Mata kanan bergerak ke kanan, mata kiri tertinggal",
+          "Mata kanan dan kiri bergerak ke kanan tetapi terlambat",
+          "Mata kiri bergerak ke kanan, mata kanan tertinggal"
+        ],
+        "answer_index": 1,
+        "explanation": "Nukleus abducens langsung mengurus otot penarik mata kanan ke luar. Mata kiri baru ikut bergerak ke kanan bila pesannya sampai lewat MLF, sehingga putusnya jalur itu membuat kedua mata tidak lagi serempak.",
+        "evidence_quote": "untuk menginstruksikan otot **Rectus Medialis** mata kiri berkontraksi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat kepala berputar 100° per detik, mata seseorang berputar ke arah berlawanan 60° per detik. Apa yang ia alami?",
+        "options": [
+          "Gain 0,6, sehingga dunia tampak bergoyang",
+          "Gain 0,6, sehingga pandangannya tetap tajam",
+          "Gain 0,4, sehingga dunia tampak bergoyang",
+          "Gain 1,7, sehingga mata mendahului kepala"
+        ],
+        "answer_index": 0,
+        "explanation": "Gain adalah kecepatan mata dibagi kecepatan kepala, yaitu 60 ÷ 100 = 0,6 dalam nilai mutlak. Di bawah 1, mata tertinggal, bayangan bergeser di retina, dan muncul osilopsia. Pandangan yang terus bergoyang perlu diperiksakan ke dokter.",
+        "evidence_quote": "mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecepatan mata seseorang persis menyamai kecepatan kepalanya dan arahnya berlawanan, tetapi mata baru bergerak sesaat setelah kepala. Bagaimana gain dan fasenya?",
+        "options": [
+          "Gain menyimpang, fase juga menyimpang",
+          "Gain ideal, fase menyimpang",
+          "Gain menyimpang, fase ideal",
+          "Gain ideal, fase juga ideal"
+        ],
+        "answer_index": 1,
+        "explanation": "Gain membandingkan kecepatan, dan di sini kecepatannya sudah sama. Fase menilai ketepatan waktu, jadi mata yang mulai terlambat membuat fasenya bergeser dari 180 derajat.",
+        "evidence_quote": "Fase mengukur ketepatan waktu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membaca di bus, lalu jalan berlubang membuat kepalamu tersentak mendongak. Bagaimana VOR menjaga hurufnya tetap tajam?",
+        "options": [
+          "Mata berputar ke bawah secepat gerak kepala",
+          "Mata berputar ke atas secepat gerak kepala",
+          "Mata berputar ke bawah setelah hurufnya kabur",
+          "Mata tertahan di tengah sampai guncangan reda"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepala yang mendongak diimbangi mata yang turun dengan kecepatan setara. Pemicunya adalah rotasi yang dirasakan kanalis anterior dan posterior, jadi mata tidak menunggu tulisan menjadi kabur.",
+        "evidence_quote": "bergerak secara otomatis untuk melawan arah hentakan bus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dokter memutar kepala pasien dengan cepat ke kanan. Mata pasien ikut terbawa ke kanan, lalu melompat kembali ke hidung dokter. Temuan ini mengarah ke gangguan di mana?",
+        "options": [
+          "Organ vestibular kiri",
+          "Organ vestibular kanan",
+          "Nukleus abducens kanan",
+          "Retina mata sebelah kanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Jika VOR sisi itu utuh, mata tetap terkunci pada hidung dokter. Lompatan koreksi berarti mata sempat gagal mengimbangi, dan sisi yang diuji adalah sisi arah putaran. Tes ini dilakukan dan dinilai oleh dokter.",
+        "evidence_quote": "Ini menandakan adanya kerusakan pada organ vestibular di sisi tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada tes kalori, kepala pasien diam, tetapi air hangat di liang telinga bisa membuat matanya bergerak. Bagaimana itu terjadi?",
+        "options": [
+          "Tekanan air mendorong bola mata, lalu retina mengoreksi posisinya",
+          "Beda suhu merangsang otot mata, tanpa melibatkan telinga dalam",
+          "Beda suhu mengalirkan endolimfe, seperti saat kepala berputar",
+          "Tekanan air menggeser kristal otolit, seperti saat kepala miring"
+        ],
+        "answer_index": 2,
+        "explanation": "Sensor VOR menanggapi aliran endolimfe, apa pun penyebabnya. Arus konveksi akibat perbedaan suhu meniru aliran saat kepala berputar, sehingga refleksnya bisa diperiksa tanpa menggerakkan kepala. Tes ini hanya dilakukan oleh tenaga medis.",
+        "evidence_quote": "untuk menciptakan arus konveksi pada endolymph, yang secara buatan merangsang VOR",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_jalur-vestibulo-spinal-dan-kontrol-postur-otomatis.html": [
+      {
+        "question": "Kamu berdiri di perahu dan badanmu mulai condong ke kiri. Respons mana yang paling membantu, dan lewat jalur apa?",
+        "options": [
+          "Otot penegak tungkai kiri menguat lewat LVST kiri",
+          "Otot penegak tungkai kanan menguat lewat MVST kanan",
+          "Otot penegak tungkai kanan menguat lewat LVST kiri",
+          "Otot penekuk tungkai kiri menguat lewat LVST kiri"
+        ],
+        "answer_index": 0,
+        "explanation": "LVST berjalan di sisi yang sama dengan asal sinyalnya, jadi condong ke kiri memanggil otot ekstensor kiri. Dorongan dari tungkai di sisi condong itulah yang menahan badan agar tidak terus jatuh ke arah tersebut.",
+        "evidence_quote": "di sisi tersebut akan mengirimkan impuls kuat ke otot kaki untuk melawan gravitasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor hewan percobaan bisa berdiri kokoh, tetapi kepalanya bergoyang setiap kali badannya bergerak. Tugas jalur mana yang tampaknya terganggu?",
+        "options": [
+          "Traktus vestibulospinalis medialis",
+          "Traktus vestibulospinalis lateralis",
+          "Neuron motorik gamma di tungkai",
+          "Jalur retikulospinal menuju betis"
+        ],
+        "answer_index": 0,
+        "explanation": "Jalur medial mengatur otot leher dan punggung atas supaya kepala stabil, mirip gimbal kamera. Jalur lateral terutama menopang badan lewat tungkai, dan kemampuan berdirinya masih baik.",
+        "evidence_quote": "memastikan posisi kepala tetap stabil meskipun tubuh bergerak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jalur vestibulo-spinal menguatkan otot penegak sambil menekan otot penekuk. Seandainya penekanan itu hilang, apa yang terjadi pada tungkai yang menahan badan?",
+        "options": [
+          "Tungkai lebih kokoh karena penekuk ikut mendorong badan ke atas",
+          "Tungkai terkunci lurus karena penekuk berhenti berkontraksi",
+          "Tungkai lebih mudah melipat karena penegak dilawan penekuk",
+          "Tungkai tetap sama karena hanya penegak yang menahan badan"
+        ],
+        "answer_index": 2,
+        "explanation": "Otot penekuk menarik sendi ke arah yang berlawanan dengan otot penegak. Selama ia dihambat, dorongan penegak bekerja tanpa lawan, dan pola berpasangan inilah yang mencegah tubuh kolaps oleh gravitasi.",
+        "evidence_quote": "Pola inhibisi dan eksitasi timbal balik ini mencegah tubuh kolaps akibat gaya gravitasi saat berdiri tegak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Otot paha seseorang sudah berkontraksi, tetapi lambat menyesuaikan diri ketika bebannya tiba-tiba bertambah. Neuron mana yang tugasnya paling berkaitan dengan masalah ini?",
+        "options": [
+          "Neuron alfa, pemicu kontraksi serabut otot utama",
+          "Neuron alfa, pengatur kepekaan gelendong otot",
+          "Neuron gamma, pemicu kontraksi serabut otot utama",
+          "Neuron gamma, pengatur kepekaan gelendong otot"
+        ],
+        "answer_index": 3,
+        "explanation": "Kontraksinya sudah ada, berarti kerja neuron alfa berjalan. Kesiapan otot merespons perubahan beban bergantung pada gelendong otot, sensor yang kepekaannya diatur oleh neuron gamma.",
+        "evidence_quote": "memastikan otot senantiasa siap merespons perubahan beban lebih lanjut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian 1: tungkaimu menegang sesudah seseorang menyenggolmu. Kejadian 2: betismu menegang sesaat sebelum kamu menarik pintu berat. Mekanisme apa yang bekerja pada masing-masing?",
+        "options": [
+          "Kejadian 1 umpan maju, kejadian 2 umpan maju",
+          "Kejadian 1 umpan balik, kejadian 2 umpan maju",
+          "Kejadian 1 umpan maju, kejadian 2 umpan balik",
+          "Kejadian 1 umpan balik, kejadian 2 umpan balik"
+        ],
+        "answer_index": 1,
+        "explanation": "Umpan balik menanggapi gangguan yang sudah terjadi dan tidak terduga. Umpan maju menyiapkan otot lebih dulu untuk gerakan yang memang direncanakan, jadi penegangannya mendahului gangguan.",
+        "evidence_quote": "Mekanisme ini bekerja saat tubuh hendak menginisiasi suatu gerakan volunter terencana.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang mengangkat galon penuh di depannya, lalu badannya langsung terhuyung ke depan. Bagian kontrol postur mana yang tampaknya kurang bekerja?",
+        "options": [
+          "Penguatan otot betis dan punggung sesudah badan terhuyung",
+          "Penguatan otot betis dan punggung sebelum galon terangkat",
+          "Penguatan otot leher dan lengan sesudah badan terhuyung",
+          "Pelemasan otot betis dan punggung sebelum galon terangkat"
+        ],
+        "answer_index": 1,
+        "explanation": "Beban di depan menarik titik berat ke depan begitu terangkat. Tonus betis dan punggung perlu dinaikkan lebih dulu lewat jalur retikulospinal, sedangkan koreksi sesudah terhuyung baru datang setelah gangguannya terjadi.",
+        "evidence_quote": "sehingga titik berat tubuh tidak terlempar ke depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah percobaan, organ otolit mendeteksi kemiringan dan nukleus Deiters ikut aktif, tetapi neuron motorik untuk otot tungkai tidak menerima apa pun. Di mana putusnya sinyal?",
+        "options": [
+          "Di MVST, antara nukleus medialis dan otot leher",
+          "Di saraf tepi, antara kornu anterior dan otot tungkai",
+          "Di saraf vestibular, antara otolit dan nukleus Deiters",
+          "Di LVST, antara nukleus Deiters dan kornu anterior"
+        ],
+        "answer_index": 3,
+        "explanation": "Nukleus Deiters aktif, jadi bagian sebelum nukleus itu masih utuh. Neuron motorik di kornu anterior tidak menerima pesan, berarti hambatannya ada pada jalur turun yang menghubungkan keduanya.",
+        "evidence_quote": "menuju kornu anterior (*anterior horn*) di medula spinalis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu tetap tegak di geladak kapal yang miring sambil asyik mengobrol. Mengapa pikiranmu tidak perlu mengatur otot kaki?",
+        "options": [
+          "Perintahnya keluar dari batang otak tanpa menunggu instruksi sadar",
+          "Perintahnya keluar dari telinga dalam langsung ke otot tungkai",
+          "Perintahnya keluar dari korteks, tetapi terlalu cepat untuk disadari",
+          "Perintahnya keluar dari otot tungkai yang menyimpan pola gerakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Telinga dalam memberi data, nukleus vestibularis di batang otak mengolahnya, lalu perintah turun ke sumsum tulang belakang. Rangkaian ini berjalan di bawah ambang kesadaran tanpa instruksi sadar dari korteks.",
+        "evidence_quote": "berlangsung otomatis tanpa memerlukan instruksi sadar dari korteks serebri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada cedera berat di batang otak bagian atas, lengan dan tungkai pasien bisa menjadi kaku lurus. Bagaimana kekakuan itu timbul?",
+        "options": [
+          "Sinyal telinga dalam terputus, otot penegak bekerja dengan perintah korteks",
+          "Jalur penguat otot penegak terputus, penghambatan dari korteks masih utuh",
+          "Penghambatan dari korteks terputus, jalur penguat otot penegak masih utuh",
+          "Penghambatan dari korteks bertambah, otot penekuk berkontraksi tanpa henti"
+        ],
+        "answer_index": 2,
+        "explanation": "LVST di batang otak bagian bawah tetap bekerja, tetapi pengendalinya dari atas hilang, sehingga otot ekstensor terus dirangsang. Postur seperti ini menyertai cedera otak berat dan merupakan keadaan darurat medis.",
+        "evidence_quote": "pengaruh inhibisi dari korteks serebri terputus sementara jalur vestibulo-spinal di batang otak bawah tetap intak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang berdiri tegak selama satu menit. Bagaimana kerja otot-ototnya selama itu?",
+        "options": [
+          "Menunggu sampai badan hampir terjatuh",
+          "Menahan satu kekuatan kontraksi yang tetap",
+          "Beristirahat karena tulang menopang badan",
+          "Melakukan koreksi kecil terus-menerus"
+        ],
+        "answer_index": 3,
+        "explanation": "Keseimbangan adalah rangkaian koreksi mikro yang dijalankan jalur vestibulo-spinal terus-menerus. Kontraksi yang tetap tidak cukup, karena tubuh harus terus menyesuaikan diri agar tidak jatuh.",
+        "evidence_quote": "Keseimbangan adalah serangkaian koreksi mikro terintegrasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_proyeksi-kortikal-dan-persepsi-kesadaran-ruang.html": [
+      {
+        "question": "Mata seseorang masih berputar berlawanan arah saat kepalanya diputar, tetapi ia tidak lagi sadar bahwa badannya sedang diputar. Bagian mana yang paling mungkin terganggu?",
+        "options": [
+          "Kompleks nukleus vestibularis di dalam batang otak",
+          "Saraf vestibular dari telinga dalam ke batang otak",
+          "Kanalis semisirkularis dan organ otolit di telinga dalam",
+          "Jalur naik dari batang otak ke talamus dan korteks"
+        ],
+        "answer_index": 3,
+        "explanation": "Refleks matanya masih jalan, jadi telinga dalam, saraf, dan nukleus di batang otak masih bekerja. Kesadaran akan gerak diri memerlukan sinyal yang diteruskan lewat talamus sampai ke korteks.",
+        "evidence_quote": "Sebelum informasi dari telinga dalam mencapai kesadaran di korteks serebri, sinyal saraf harus melewati stasiun relai utama otak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa beda cara korteks menangani penglihatan dan keseimbangan?",
+        "options": [
+          "Penglihatan diolah secara sadar, keseimbangan berhenti di batang otak",
+          "Keseimbangan punya satu pusat primer, penglihatan tersebar di beberapa area",
+          "Penglihatan punya satu pusat primer, keseimbangan tersebar di beberapa area",
+          "Keseimbangan diolah di talamus saja, penglihatan berlanjut sampai korteks"
+        ],
+        "answer_index": 2,
+        "explanation": "Penglihatan memiliki korteks visual primer (V1). Persepsi ruang dibangun oleh jaringan beberapa area yang memadukan berbagai indra, dengan PIVC sebagai area intinya.",
+        "evidence_quote": "sistem vestibular tidak memiliki satu area kortikal tunggal yang mendominasi secara eksklusif",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah stroke di insula bagian belakang, seseorang melihat ruangan seolah miring, padahal mata dan telinga dalamnya sehat. Kemampuan apa yang terganggu?",
+        "options": [
+          "Menentukan arah tegak lurus terhadap bumi",
+          "Membaca arah laju dari pola gerak visual",
+          "Mengatur gerak mata saat kepala menoleh",
+          "Merasakan posisi kepala terhadap bahu"
+        ],
+        "answer_index": 0,
+        "explanation": "PIVC memadukan gerakan kepala dengan rasa vertikal terhadap gravitasi, jadi gangguannya menggeser patokan tegak. Ruangan yang mendadak tampak miring atau disorientasi yang datang tiba-tiba perlu pertolongan medis segera.",
+        "evidence_quote": "sehingga penderita merasa lingkungan visual miring",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seandainya korteks tidak lagi menerima kabar dari otot dan sendi leher, kekeliruan mana yang paling mungkin muncul?",
+        "options": [
+          "Lantai yang datar dikira sedang miring ke salah satu sisi",
+          "Kepala yang menoleh dikira seluruh badan yang berputar",
+          "Badan yang melaju ke depan dikira sedang bergerak mundur",
+          "Ruangan yang sudah dikenal dikira tempat yang baru didatangi"
+        ],
+        "answer_index": 1,
+        "explanation": "Area 2v dan 3a memadukan gerak kepala dengan sinyal leher untuk tahu apakah kepala bergerak sendiri. Tanpa pembanding itu, putaran kepala saja sulit dibedakan dari putaran seluruh tubuh.",
+        "evidence_quote": "membedakan apakah hanya kepala yang bergerak secara independen atau seluruh tubuh yang sedang berputar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mobil melaju, pohon di tepi jalan tampak bergerak ke belakang. Untuk apa area MST memadukan pola itu dengan sinyal akselerasi dari telinga dalam?",
+        "options": [
+          "Memastikan arah dan kecepatan gerak tubuh sendiri",
+          "Memastikan mata terkunci pada satu pohon saja",
+          "Memastikan kepala tegak lurus terhadap gravitasi",
+          "Memastikan jarak setiap pohon dari badan mobil"
+        ],
+        "answer_index": 0,
+        "explanation": "Pola gerak pada retina (optic flow) memberi petunjuk tentang laju dan arah, lalu sinyal vestibular dipakai untuk memvalidasinya. Penentuan arah tegak lebih berkaitan dengan PIVC.",
+        "evidence_quote": "untuk memvalidasi kecepatan dan arah lintasan gerak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu terbangun di kamar yang gelap gulita dan masih tahu mana arah atas serta letak badanmu di kasur. Masukan apa yang dipakai otakmu?",
+        "options": [
+          "Aliran optik di retina serta otot dan sendi",
+          "Telinga dalam serta aliran optik di retina",
+          "Telinga dalam saja tanpa bantuan indra lain",
+          "Telinga dalam serta sensor otot dan sendi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesadaran ruang disusun dari masukan vestibular, visual, dan proprioseptif. Dalam gelap, bagian visualnya hilang, sementara telinga dalam serta sensor otot dan sendi tetap melapor.",
+        "evidence_quote": "Otak menyusun representasi realitas berdasarkan konsensus berbagai modalitas sensorik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor tikus berjalan dari sudut kandang ke tengah sambil terus menghadap utara. Apa yang berubah pada sel-sel navigasinya?",
+        "options": [
+          "Place cell yang aktif tetap, sel arah kepala juga tetap",
+          "Place cell yang aktif berganti, sel arah kepala berganti",
+          "Place cell yang aktif berganti, sel arah kepala tetap",
+          "Place cell yang aktif tetap, sel arah kepala berganti"
+        ],
+        "answer_index": 2,
+        "explanation": "Place cells menandai lokasi, dan lokasinya memang berubah. Head direction cells bekerja seperti kompas yang mengikuti arah hadap kepala, dan arah itu masih utara sepanjang jalan.",
+        "evidence_quote": "menembakkan potensial aksi sesuai arah hadap kepala dalam bidang horizontal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam gelap, kamu berjalan beberapa langkah, berbelok, lalu diminta kembali ke titik awal. Apa sumbangan telinga dalam untuk tugas ini?",
+        "options": [
+          "Peta ruangan yang tersimpan untuk mengenali lokasi awal",
+          "Data gerak berkelanjutan untuk memperbarui posisi dan arah",
+          "Petunjuk letak benda di sekitar untuk menghindari dinding",
+          "Koreksi otot tungkai untuk menyamakan panjang tiap langkah"
+        ],
+        "answer_index": 1,
+        "explanation": "Otak menghitung posisi dari gerakan yang terus ditambahkan, disebut path integration. Peta lingkungan dibentuk di hipokampus, sedangkan telinga dalam memasok data geraknya sehingga acuan arah tetap stabil.",
+        "evidence_quote": "Sinyal vestibular memberikan input kinematik kontinu untuk mekanisme integrasi jalur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dalam awan tebal, seorang penerbang yakin pesawatnya lurus padahal sedang berputar menukik. Apa yang membuat keyakinan itu bisa bertahan?",
+        "options": [
+          "Telinga dalam melapor dengan tepat, tetapi korteks lebih percaya pada ingatan",
+          "Telinga dalam berhenti melapor, dan otak memakai pandangan luar sebagai gantinya",
+          "Pandangan luar mengecoh mata, dan telinga dalam terlalu lemah untuk mengoreksi",
+          "Telinga dalam terkecoh manuver, dan pandangan luar tidak ada untuk mengoreksi"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaya inersia saat pesawat bermanuver dapat menipu otolit dan kanalis semisirkularis. Biasanya penglihatan ikut memeriksa laporan itu, sedangkan di dalam awan tebal rujukan visual dari luar hilang.",
+        "evidence_quote": "gaya inersia manuver pesawat dapat menipu reseptor otolit dan kanalis semisirkularis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain gim balap VR mual saat mobilnya melesat di layar. Temannya menduga telinga dalamnya rusak. Penjelasan mana tentang laporan telinga dalamnya yang paling cocok dengan mual ini?",
+        "options": [
+          "Laporannya keliru, sebab ikut terbawa pola gerak yang dilihat mata",
+          "Laporannya tepat, tetapi berlawanan dengan sinyal dari otot leher",
+          "Laporannya tepat, tetapi berlawanan dengan pola gerak yang dilihat mata",
+          "Laporannya terhenti, sebab tubuh di atas kursi tidak berpindah tempat"
+        ],
+        "answer_index": 2,
+        "explanation": "Telinga dalam melaporkan tubuh yang nyaris diam di kursi, dan memang begitu keadaannya. Mata menangkap laju kencang di layar, lalu ketidakcocokan itu memicu mual. Dugaan bahwa sensornya rusak tidak diperlukan untuk menjelaskannya.",
+        "evidence_quote": "sementara organ vestibular mengonfirmasi bahwa posisi kepala dan tubuh relatif statis di atas kursi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_neuroplastisitas-dan-kompensasi-vestibular.html": [
+      {
+        "question": "Beberapa minggu setelah saraf keseimbangan di satu telinga rusak, seseorang bisa berjalan normal lagi. Apa yang paling mungkin sudah berubah?",
+        "options": [
+          "Otaknya menata ulang cara mengolah sinyal",
+          "Saraf yang rusak sudah menyambung ke batang otak",
+          "Telinga yang sehat mengirim sinyal dua kali lipat",
+          "Sel rambut di telinga itu sudah tumbuh kembali"
+        ],
+        "answer_index": 0,
+        "explanation": "Sel rambut vestibular manusia tidak beregenerasi secara signifikan, jadi pemulihan datang dari penyesuaian di otak. Sisi yang sehat sendiri malah diturunkan aktivitasnya supaya selisih kedua sisi mengecil.",
+        "evidence_quote": "Kemampuan pulih ini datang dari otak kita yang melakukan **reprogramming**.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pasien tidak lagi merasa berputar saat duduk diam, tetapi pandangannya masih goyang ketika menoleh. Bagaimana tahap kompensasinya?",
+        "options": [
+          "Tahap statis dan tahap dinamis belum mulai berjalan",
+          "Tahap statis dan tahap dinamis sudah sama-sama tuntas",
+          "Tahap statis sudah berjalan, tahap dinamis belum tuntas",
+          "Tahap dinamis sudah berjalan, tahap statis belum tuntas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kompensasi statis menghilangkan vertigo saat kepala diam dan berlangsung dalam hitungan jam hingga hari. Kompensasi dinamis menstabilkan pandangan saat bergerak dan perlu minggu hingga bulan. Perkembangannya tetap perlu dipantau dokter.",
+        "evidence_quote": "Tujuannya adalah memastikan pandangan tetap stabil saat kepala bergerak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kerusakan, sisi sehat menembak 100 Hz dan sisi rusak 10 Hz. Beberapa waktu kemudian angkanya menjadi 70 Hz dan 45 Hz. Bagaimana membaca perubahan ini?",
+        "options": [
+          "Sisi sehat turun dari 100 ke 70 Hz karena kerusakannya mulai menjalar",
+          "Selisih turun dari 90 ke 25 Hz karena otak menyeimbangkan kedua sisi",
+          "Selisih turun dari 90 ke 25 Hz karena organ yang rusak mulai sembuh",
+          "Jumlah naik dari 110 ke 115 Hz karena otak menambah tenaga kedua sisi"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dipulihkan adalah keseimbangan antara kiri dan kanan. Sisi sehat diturunkan, sedangkan sisi rusak naik lewat aktivitas nukleus vestibularis sendiri, tanpa kesembuhan pada organnya.",
+        "evidence_quote": "lewat aktivitas intrinsik nukleus vestibularis, tanpa organnya sembuh",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sisi yang masukannya tinggal sedikit, otak mengurangi penghambatan oleh GABA. Apa gunanya?",
+        "options": [
+          "Sisi itu lebih mudah menanggapi sisa sinyal yang ada",
+          "Sisi itu berhenti bekerja sehingga sisi sehat mengambil alih",
+          "Sisi itu lebih tenang sehingga sinyal kelirunya teredam",
+          "Sisi itu lebih cepat menumbuhkan sel rambut yang baru"
+        ],
+        "answer_index": 0,
+        "explanation": "GABA bekerja seperti rem. Saat rem dilonggarkan, neuron di sisi yang lemah menjadi lebih peka, sehingga masukan yang kecil pun lebih terasa dan jarak aktivitasnya dari sisi sehat berkurang.",
+        "evidence_quote": "di sisi tersebut agar lebih sensitif terhadap sisa input yang ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam latihan yang dipandu terapis, pasien menatap satu titik sambil menggerakkan kepala, dan titik itu sempat kabur. Apa arti kekaburan itu bagi proses belajar otak?",
+        "options": [
+          "Tanda bahwa sirkuit saraf yang tersisa ikut rusak",
+          "Sinyal kesalahan yang mendorong perbaikan VOR",
+          "Tanda bahwa retina sedang dilatih agar lebih tajam",
+          "Sinyal agar otak berhenti memakai data penglihatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Titik yang kabur berarti gerak mata belum mengimbangi gerak kepala. Selisih ini (retinal slip) memberi tahu otak bahwa hitungannya meleset, lalu kekuatan sinapsis disesuaikan. Latihannya dijalankan dengan arahan tenaga kesehatan.",
+        "evidence_quote": "otak menerima sinyal bahwa kalkulasinya salah dan akan memicu plastisitas sinaptik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan kekuatan sinapsis dirumuskan sebagai laju belajar dikali besar kesalahan. Bila laju belajarnya tetap dan pandangan pasien makin jarang kabur, apa yang terjadi pada perubahan sinapsisnya?",
+        "options": [
+          "Tetap, sebab besarnya hanya ditentukan laju belajar",
+          "Mengecil, sebab sinapsis kembali ke kekuatan semula",
+          "Membesar, sebab otak makin terlatih mengubah sinapsis",
+          "Mengecil, sebab kesalahan yang diterima makin kecil"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesalahan adalah pengali dalam rumus itu, jadi perubahan ikut menyusut saat pandangan makin stabil. Mengecilnya perubahan berbeda dari kembali ke keadaan semula, karena penyesuaian yang sudah terbentuk itulah yang membuat pandangan membaik.",
+        "evidence_quote": "bergantung pada sinyal kesalahan (*error*) yang diterima dari penglihatan yang kabur",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam program terapi, seorang pasien berkali-kali dihadapkan pada gerakan yang dulu memicu pusing. Lama-kelamaan reaksinya terhadap gerakan itu melemah. Strategi otak mana yang tampak?",
+        "options": [
+          "Adaptasi",
+          "Regenerasi",
+          "Habituasi",
+          "Substitusi"
+        ],
+        "answer_index": 2,
+        "explanation": "Habituasi adalah berkurangnya respons karena rangsangan yang sama berulang. Adaptasi mengubah kepekaan sirkuit yang tersisa, sedangkan substitusi meminjam masukan lain seperti mata dan sendi. Pusing yang baru atau makin berat perlu diperiksa dokter.",
+        "evidence_quote": "Pengurangan respons terhadap stimulasi berulang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah satu telinga dalamnya rusak, seseorang kini mengandalkan mata dan tekanan di telapak kaki. Di mana cadangan itu paling sedikit membantu?",
+        "options": [
+          "Di trotoar beton yang keras pada siang yang terang",
+          "Di pantai berpasir lembut pada siang yang terang",
+          "Di trotoar beton yang keras pada malam gelap",
+          "Di pantai berpasir lembut pada malam gelap"
+        ],
+        "answer_index": 3,
+        "explanation": "Substitusi sensorik bekerja selama masukan penggantinya tersedia. Gelap mengurangi petunjuk mata, dan permukaan lunak mengaburkan petunjuk tekanan dari kaki, sehingga kedua cadangan melemah pada saat yang sama.",
+        "evidence_quote": "Otak mulai lebih mengandalkan input dari mata (visual) dan sensor tekanan di kaki (somatosensorik).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena takut pusing, seorang pasien berbaring diam sepanjang hari selama berminggu-minggu. Mengapa kompensasinya bisa terhambat?",
+        "options": [
+          "Otaknya kekurangan sinyal kesalahan untuk dipelajari",
+          "Otaknya kelebihan sinyal kesalahan dari telinga yang rusak",
+          "Sel rambutnya kekurangan rangsangan untuk tumbuh kembali",
+          "Telinga sehatnya kehilangan kemampuan mendeteksi gerakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesalahan antara gerak mata dan gerak kepala baru muncul ketika kepala bergerak, dan dari situlah otak belajar. Jenis gerakan dan waktu memulainya sebaiknya ditentukan bersama dokter atau terapis.",
+        "evidence_quote": "otak tidak akan pernah menerima input kesalahan yang diperlukan untuk belajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa obat penekan vertigo yang dipakai dalam jangka panjang dapat memperlambat kompensasi?",
+        "options": [
+          "Obat itu merusak sel rambut di telinga yang masih sehat",
+          "Obat itu mempercepat habituasi sebelum adaptasi terbentuk",
+          "Obat itu memperbesar selisih sinyal telinga kiri dan kanan",
+          "Obat itu meredam sistem saraf yang sedang perlu belajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Kompensasi adalah proses belajar di sistem saraf pusat, sedangkan sedatif vestibular menurunkan aktivitasnya. Kapan obat dipakai, dikurangi, atau dihentikan adalah keputusan yang perlu dibuat bersama dokter.",
+        "evidence_quote": "karena obat tersebut menidurkan sistem saraf pusat yang seharusnya belajar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_patofisiologi-gangguan-sistem-vestibular.html": [
+      {
+        "question": "Seorang teman berkata, \"Penyakitku vertigo.\" Tanggapan mana yang paling sesuai dengan pengertian vertigo?",
+        "options": [
+          "Vertigo adalah gejala, jadi sumbernya gangguan di otak",
+          "Vertigo adalah gejala, jadi sumbernya masih perlu dicari",
+          "Vertigo adalah nama lain BPPV, jadi sumbernya kristal lepas",
+          "Vertigo adalah penyakit, jadi sumbernya ada di telinga dalam"
+        ],
+        "answer_index": 1,
+        "explanation": "Beberapa gangguan yang berbeda dapat memunculkan vertigo, baik dari telinga dalam maupun dari sistem pusat. Vertigo mendadak yang disertai kelemahan tubuh, bicara pelo, atau sakit kepala hebat perlu pertolongan medis segera.",
+        "evidence_quote": "adalah sebuah gejala, sehingga tidak bisa disebut penyakit tersendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Misalkan telinga kanan dan kiri seseorang sama-sama melemah, sehingga masing-masing hanya mengirim 30 impuls per detik saat kepala diam. Seberapa kuat dorongan untuk merasa berputar saat itu?",
+        "options": [
+          "Kecil, sebab sinyal yang selemah itu tidak lagi dibaca otak",
+          "Besar, sebab sinyal kedua sisi jauh di bawah normal",
+          "Besar, sebab kehilangan di kedua sisi saling menambah",
+          "Kecil, sebab sinyal kedua sisi tetap setara"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa berputar timbul dari selisih sinyal kiri dan kanan. Di sini keduanya turun sama banyak, jadi selisihnya tetap nol, berbeda dari kerusakan pada satu sisi. Gangguan pada kedua telinga dalam tetap perlu diperiksa dokter.",
+        "evidence_quote": "manifestasi dari ketidakseimbangan (asimetri) sinyal saraf antara telinga kanan dan kiri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Penderita BPPV bangun dari tempat tidur, lalu merasa berputar. Urutan kejadian mana yang berlangsung di dalam kanalisnya?",
+        "options": [
+          "Kupula terdorong, cairan mengalir, kristal bergerak",
+          "Kristal bergerak, cairan mengalir, kupula terdorong",
+          "Kristal bergerak, kupula terdorong, cairan mengalir",
+          "Cairan mengalir, kupula terdorong, kristal terlepas"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat posisi kepala berubah, kristal bergerak mengikuti gravitasi. Geraknya menciptakan arus, dan arus itulah yang mendorong kupula sehingga saraf melaporkan putaran palsu. Kristalnya sudah lepas dari utrikulus sebelum keluhan ini muncul.",
+        "evidence_quote": "Pergerakan kristal menciptakan arus cairan yang mendorong kupula.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Otoconia yang lepas paling sering berakhir di kanalis posterior dibandingkan kanalis lain. Apa sebabnya?",
+        "options": [
+          "Letaknya paling rendah saat tubuh berbaring",
+          "Salurannya paling lebar di antara ketiganya",
+          "Kupulanya paling lengket terhadap kristal",
+          "Letaknya paling dekat dengan cairan koklea"
+        ],
+        "answer_index": 0,
+        "explanation": "Kristal kalsium karbonat bergerak mengikuti gravitasi. Saat tubuh berbaring, kanalis posterior menjadi titik terendah, sehingga ke sanalah kristal umumnya jatuh.",
+        "evidence_quote": "karena posisi anatominya yang paling rendah saat posisi tubuh berbaring",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada BPPV, rasa berputar umumnya reda dalam waktu kurang lebih semenit meskipun posisi kepala tidak diubah lagi. Apa yang terjadi di dalam kanal?",
+        "options": [
+          "Kristal larut di dalam endolimfe dan arus cairan berhenti",
+          "Kristal tetap meluncur dan kupula berhenti menanggapinya",
+          "Kristal mengendap di titik terendah dan arus cairan berhenti",
+          "Kristal kembali ke utrikulus dan kanalnya menjadi bersih"
+        ],
+        "answer_index": 2,
+        "explanation": "Sinyal palsu ada selama kristal bergerak. Setelah mengendap, kristal masih berada di dalam kanal, sehingga perubahan posisi berikutnya dapat menggerakkannya lagi. Rasa berputar yang baru muncul tetap perlu diperiksa dokter untuk memastikan penyebabnya, meskipun cepat reda.",
+        "evidence_quote": "untuk berhenti bergerak dan mengendap kembali di titik terendah kanal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Telinga berdenging dan pendengaran yang naik turun termasuk gejala penyakit Meniere, tetapi tidak termasuk gejala BPPV. Mengapa BPPV tidak mengganggu pendengaran?",
+        "options": [
+          "Kristalnya bergerak terlalu singkat untuk mengacaukan koklea",
+          "Kristalnya mengacaukan saluran pendeteksi putaran, di luar koklea",
+          "Kristalnya menahan cairan agar tekanannya tidak sampai ke koklea",
+          "Kristalnya masuk ke koklea, tetapi terlalu kecil untuk menekan membrannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada BPPV, kristal berada di kanalis semisirkularis yang bertugas mendeteksi putaran. Pada Meniere, cairan yang berlebihan ikut meregangkan membran Reissner di koklea, organ pendengaran. Pendengaran yang menurun perlu segera diperiksa dokter.",
+        "evidence_quote": "ke dalam kanalis semisirkularis yang peka terhadap akselerasi sudut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Serangan Meniere dijelaskan antara lain lewat robekan kecil pada membran yang memisahkan endolimfe dan perilimfe. Mengapa percampuran keduanya mengacaukan saraf vestibular?",
+        "options": [
+          "Kalium yang tinggi dari perilimfe mendepolarisasi saraf",
+          "Kalsium karbonat dari endolimfe menyumbat celah saraf",
+          "Kalium yang tinggi dari endolimfe mendepolarisasi saraf",
+          "Tekanan endolimfe yang tersisa menjepit pangkal saraf"
+        ],
+        "answer_index": 2,
+        "explanation": "Endolimfe kaya kalium, sedangkan perilimfe miskin kalium. Saraf yang mendadak terkena kalium tinggi mengalami depolarisasi massal, yang dirasakan sebagai serangan vertigo hebat.",
+        "evidence_quote": "secara mendadak membanjiri saraf vestibular dengan kalium",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada neuritis vestibularis, rasa berputar dapat menetap berhari-hari walau pasien berbaring diam. Pada BPPV, rasa itu datang ketika posisi kepala berubah. Mengapa neuritis tidak menunggu gerakan?",
+        "options": [
+          "Cairan di sisi yang meradang terus bertambah, bergerak atau tidak",
+          "Kristal di sisi yang meradang terus meluncur, bergerak atau tidak",
+          "Sinyal dari sisi yang meradang terus lemah, bergerak atau tidak",
+          "Kupula di sisi yang meradang terus terdorong, bergerak atau tidak"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerusakan satu sisi membuat sinyal kiri dan kanan timpang sepanjang waktu. Stroke bisa tampak mirip neuritis, jadi vertigo yang berlangsung terus perlu segera diperiksa dokter. Langsung ke gawat darurat bila disertai kelemahan, bicara pelo, pandangan ganda, sulit berdiri, atau sakit kepala hebat.",
+        "evidence_quote": "Otak menerima perbedaan 70 impuls per detik meskipun kepala berada dalam posisi diam.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat melakukan tes Dix-Hallpike, klinisi mengamati bola mata pasien. Apa nilai tambah nistagmus dibandingkan cerita pasien tentang rasa pusingnya?",
+        "options": [
+          "Tampak oleh pemeriksa dan membantu mengukur beratnya rasa mual pasien",
+          "Terasa oleh pasien dan membantu mengembalikan kristal ke tempat asalnya",
+          "Terasa oleh pasien dan membantu otak mengabaikan sinyal yang keliru",
+          "Tampak oleh pemeriksa dan membantu menunjukkan kanal yang terganggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa berputar hanya bisa diceritakan, sedangkan gerak ritmis bola mata bisa dilihat langsung. Karena itu nistagmus menjadi petunjuk objektif, dan penafsirannya dilakukan oleh tenaga medis.",
+        "evidence_quote": "berfungsi sebagai indikator objektif klinis untuk mengevaluasi sistem vestibular",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manuver Epley yang dilakukan klinisi cocok dengan mekanisme BPPV, tetapi tidak dengan mekanisme penyakit Meniere. Mengapa?",
+        "options": [
+          "Manuver itu memindahkan partikel, sedangkan Meniere berpangkal pada cairan",
+          "Manuver itu menurunkan tekanan cairan, sedangkan Meniere berpangkal pada partikel",
+          "Manuver itu meredakan radang saraf, sedangkan Meniere berpangkal pada cairan",
+          "Manuver itu melatih otak beradaptasi, sedangkan Meniere berpangkal pada partikel"
+        ],
+        "answer_index": 0,
+        "explanation": "Rangkaian posisi kepala mengarahkan kristal keluar dari kanalis posterior menuju utrikulus. Kelebihan endolimfe tidak bisa dipindahkan dengan cara itu, jadi penyebabnya perlu dipastikan lewat pemeriksaan klinisi sebelum ada tindakan.",
+        "evidence_quote": "keluar dari kanalis semisirkularis posterior menuju utrikulus, tempat fisiologis asalnya",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

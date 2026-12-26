@@ -1,0 +1,1853 @@
+{
+  "book": "multiple-intelligences",
+  "chapters": {
+    "content/01_fondasi-teori-kecerdasan-majemuk.html": [
+      {
+        "question": "Pada awal abad ke-20, kecerdasan dipandang sebagai satu kapasitas umum yang bisa diringkas menjadi skor. Pengamatan mana yang membuat Gardner meragukan pandangan itu?",
+        "options": [
+          "Anak berbakat unggul merata di setiap bidang yang diujikan kepadanya",
+          "Siswa dengan skor IQ tinggi umumnya berprestasi di sekolah formal",
+          "Pasien cedera otak mengalami penurunan semua kemampuan secara serempak",
+          "Pasien yang kehilangan bahasa masih mampu mencipta melodi rumit"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau kecerdasan itu satu kapasitas utuh, hilangnya bahasa mestinya ikut merusak kemampuan bermusik. Gardner membaca kasus seperti ini sebagai petunjuk bahwa kecerdasan terdiri dari komponen yang bisa bekerja terpisah.",
+        "evidence_quote": "Ada pasien yang kehilangan kemampuan bahasanya akibat kerusakan otak, tapi masih bisa menciptakan melodi yang kompleks",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan rumus IQ lama, seorang anak berusia 6 tahun punya usia mental 9 tahun. Saat ia berusia 12 tahun, usia mentalnya 15 tahun. Apa yang terjadi pada IQ-nya?",
+        "options": [
+          "Turun, karena selisih yang sama dibagi usia yang lebih besar",
+          "Turun, karena pembaginya adalah usia mental yang terbaru",
+          "Naik, karena usia mentalnya sudah bertambah enam tahun",
+          "Tetap, karena usia mentalnya masih tiga tahun di atas usianya"
+        ],
+        "answer_index": 0,
+        "explanation": "Rumusnya usia mental dibagi usia kronologis, lalu dikali 100. Hasilnya 9/6 × 100 = 150, kemudian 15/12 × 100 = 125. Selisih tiga tahun memang tetap, tetapi rumus ini menghitung perbandingan, dan pembaginya usia kronologis.",
+        "evidence_quote": "Dalam rumus ini, $MA$ mewakili Usia Mental (Mental Age) dan $CA$ mewakili Usia Kronologis (Chronological Age).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tes kecerdasan penuh soal membaca grafik saham. Seorang nelayan yang mahir menentukan arah di laut mendapat skor rendah. Kelemahan tes apa yang paling tampak di sini?",
+        "options": [
+          "Tes itu mengukur terlalu banyak jenis kemampuan dalam satu skor",
+          "Tes itu menganggap kemampuan si nelayan sudah menetap sejak lahir",
+          "Tes itu melewatkan keahlian yang dihargai di lingkungan si nelayan",
+          "Tes itu gagal meramalkan prestasi si nelayan di sekolah formal"
+        ],
+        "answer_index": 2,
+        "explanation": "Standar cerdas di kota berbeda dengan keahlian yang penting bagi masyarakat pesisir. Anggapan bahwa kecerdasan itu statis juga termasuk kritik terhadap pendekatan lama, tetapi kasus ini tidak menyinggung soal pertumbuhan kemampuan.",
+        "evidence_quote": "Standar cerdas di tengah kota (seperti membaca tren pasar saham) jelas berbeda dengan keahlian navigasi laut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gardner merumuskan kecerdasan dengan tiga unsur. Peristiwa mana yang paling lengkap memenuhi rumusannya?",
+        "options": [
+          "Siswa meraih skor tes penalaran tertinggi di angkatannya",
+          "Warga pesisir merancang perahu yang cocok untuk ombak setempat",
+          "Peserta lomba mengingat enam puluh angka acak dalam lima menit",
+          "Seorang bayi menunjukkan refleks yang lebih cepat dari saudaranya"
+        ],
+        "answer_index": 1,
+        "explanation": "Merancang perahu memecahkan masalah nyata, menghasilkan produk, dan hasilnya bernilai bagi lingkungan pembuatnya. Skor tes yang tinggi mungkin menggoda, padahal Gardner menolak menjadikannya tolok ukur akhir.",
+        "evidence_quote": "Kemampuan untuk memecahkan masalah atau menciptakan produk yang bernilai dalam satu atau lebih latar budaya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu payah membaca peta, lalu menyimpulkan dirinya kurang cerdas. Kalau manusia diibaratkan kotak perkakas, di mana letak kekeliruannya?",
+        "options": [
+          "Ia menyangka kotaknya berisi banyak macam alat",
+          "Ia mengira alat yang tumpul masih bisa diasah",
+          "Ia menilai seluruh isi kotak dari satu alat",
+          "Ia memakai satu alat untuk bermacam pekerjaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Obeng yang tumpul tidak membuat seisi kotak menjadi rongsokan, karena alat lain masih berfungsi. Menilai diri dari satu kemampuan mirip dengan cara pandang lama, yaitu pisau lipat yang hanya punya satu bilah.",
+        "evidence_quote": "Kalau obeng kamu kebetulan tumpul, itu sama sekali tidak membuat kotak perkakas kamu jadi rongsokan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa berkata, \"Aku orang musikal, jadi aku tidak punya kecerdasan logis.\" Bagaimana teori Gardner menanggapi ucapan itu?",
+        "options": [
+          "Setiap orang punya beberapa jenis sejak lahir, lalu susunannya menetap",
+          "Setiap orang punya satu jenis utama, dan jenis lain menyusul saat dewasa",
+          "Setiap orang punya semua jenisnya dengan komposisi yang berbeda",
+          "Setiap orang punya semua jenisnya dengan kadar yang seimbang"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam teori ini yang berbeda antarorang adalah komposisi dan dominasinya. Menonjol di satu bidang tidak menghapus bidang lain. Kadarnya pun tidak harus seimbang pada setiap orang.",
+        "evidence_quote": "Setiap dari kita sebenarnya memiliki semua jenis kecerdasan yang ada, hanya saja komposisi dan dominasinya berbeda-beda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anak sama-sama payah menggambar pada usia tujuh tahun. Tiga tahun kemudian, hanya satu yang berkembang pesat. Penjelasan mana yang paling sejalan dengan Gardner?",
+        "options": [
+          "Ia mengurangi latihan bidang lain agar kapasitasnya pindah ke gambar",
+          "Ia mulai berlatih sebelum kadar kecerdasannya menetap, temannya sesudahnya",
+          "Ia sejak awal bertipe spasial, sedangkan temannya bertipe lain",
+          "Ia mendapat lebih banyak dukungan dan rangsangan dari lingkungannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Gardner memandang kecerdasan sebagai sesuatu yang dinamis. Perkembangannya bertumpu pada dukungan lingkungan, metode belajar yang pas, dan stimulasi yang cukup. Anggapan bahwa kadarnya menetap kembali ke pandangan statis yang ia kritik.",
+        "evidence_quote": "Asalkan ada dukungan lingkungan, metode belajar yang pas, dan stimulasi yang cukup, hampir semua orang bisa meningkatkan kapasitas mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua guru sejarah sama-sama dikagumi. Yang satu memikat lewat cerita, yang lain lewat peta dan bagan buatannya. Kesimpulan mana yang sejalan dengan teori kecerdasan majemuk?",
+        "options": [
+          "Keunggulan di satu bidang bisa dicapai lewat jalan yang berlainan",
+          "Perbedaan cara itu akan hilang setelah keduanya cukup lama mengajar",
+          "Mengajar sejarah menuntut susunan kecerdasan yang sama pada tiap guru",
+          "Salah satu dari mereka akan lebih unggul kalau pindah ke bidang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Teori ini menolak adanya satu standar mutlak untuk menilai kecerdasan dalam sebuah bidang. Dua orang bisa sama-sama unggul dengan kombinasi kemampuan yang berbeda.",
+        "evidence_quote": "tidak ada satu standar mutlak untuk menilai kecerdasan seseorang dalam sebuah bidang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kemampuan diusulkan sebagai kecerdasan baru. Letaknya di otak terlacak, ada savant yang menonjol di sana, dan akar evolusinya panjang. Syarat Gardner mana yang masih perlu dipenuhi?",
+        "options": [
+          "Kadarnya serupa pada orang dari berbagai budaya",
+          "Skornya sejalan dengan hasil tes IQ yang sudah mapan",
+          "Manfaatnya terbukti untuk nilai di sekolah formal",
+          "Temuannya bisa diuji ulang lewat tugas eksperimental"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah letak di otak, kasus savant, dan jejak evolusi, temuannya masih harus divalidasi lewat tugas eksperimental di ranah psikologi. Kesesuaian dengan hasil tes IQ tidak termasuk kriterianya.",
+        "evidence_quote": "Semua temuan ini kemudian harus bisa divalidasi dan diuji ulang lewat tugas-tugas eksperimental di ranah psikologi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah menguji siswanya, lalu menempatkan mereka secara tetap di kelas \"visual\" atau \"auditori\" dengan alasan mengikuti Gardner. Apa kritik yang paling tepat?",
+        "options": [
+          "Dasarnya kurang kuat, padahal skor IQ lebih adil untuk membagi kelas",
+          "Teorinya dipakai sebagai label, padahal gunanya mengenali ragam rute belajar",
+          "Kelasnya terlalu sedikit, padahal tiap kecerdasan perlu ruang belajar terpisah",
+          "Tesnya diadakan terlalu dini, padahal susunan kecerdasan baru menetap saat remaja"
+        ],
+        "answer_index": 1,
+        "explanation": "Teori kecerdasan majemuk dimaksudkan untuk membantu mengenali beragam rute belajar, tanpa mengotak-ngotakkan orang ke dalam label sempit. Menambah jumlah kelas hanya memperbanyak kotaknya, sementara masalahnya tetap ada.",
+        "evidence_quote": "Konsep ini sama sekali tidak ditujukan untuk mengotak-ngotakkan orang ke dalam label sempit",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_kecerdasan-linguistik.html": [
+      {
+        "question": "Temanmu bisa bicara berjam-jam dengan kosakata yang kaya, tetapi pendengarnya bingung apa yang ia inginkan. Unsur apa dari rumusan Gardner tentang kecerdasan linguistik yang masih lemah?",
+        "options": [
+          "Memakai bahasa untuk mencapai tujuan tertentu",
+          "Mempelajari bahasa baru selain bahasa ibunya",
+          "Peka terhadap ragam kata yang bisa dipilih",
+          "Berani menyampaikan pikiran secara lisan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rumusan Gardner mencakup kepekaan terhadap bahasa, kemampuan mempelajarinya, dan kapasitas memakainya untuk tujuan tertentu. Kosakata temanmu sudah kaya, tetapi maksud bicaranya belum sampai.",
+        "evidence_quote": "kapasitas menggunakan bahasa untuk tujuan tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyunting ragu memilih \"kurus\" atau \"langsing\" untuk sebuah artikel. Kedua kata menunjuk hal yang serupa. Apa yang sedang ia timbang dari sisi semantik?",
+        "options": [
+          "Urutan kata yang membuat kalimat runut",
+          "Jumlah suku kata yang menjaga irama",
+          "Tingkat resmi acara tempat teks dibaca",
+          "Rasa yang dibawa masing-masing kata"
+        ],
+        "answer_index": 3,
+        "explanation": "Semantik menyangkut kepekaan terhadap variasi makna. Dua kata bisa punya denotasi serupa dengan nuansa emosi yang berbeda. Urutan kata masuk wilayah sintaksis, irama masuk fonologi, dan kecocokan dengan situasi masuk pragmatik.",
+        "evidence_quote": "memiliki denotasi serupa tetapi membawa nuansa emosi yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lirik buatanmu sudah tertata kalimatnya dan jelas maknanya, tetapi tersendat ketika dibacakan. Perbaikan mana yang paling mengena?",
+        "options": [
+          "Semantik, dengan memilih kata yang lebih tajam artinya",
+          "Sintaksis, dengan membuat alur logikanya runut",
+          "Fonologi, dengan mengatur letak jeda",
+          "Pragmatik, dengan menyesuaikan tingkat resminya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tersendat saat dibacakan adalah persoalan bunyi dan ritme, dan itu wilayah fonologi. Susunan kalimat serta maknanya sudah beres, jadi sintaksis dan semantik tidak perlu dibongkar lebih dulu.",
+        "evidence_quote": "seorang penyair tahu pasti di mana harus meletakkan jeda napas agar ritme puisinya terjaga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang sedang mengobrol dengan teman yang baru putus cinta. Siapa yang paling menunjukkan kekuatan pragmatik?",
+        "options": [
+          "Orang yang menemukan kata paling tepat untuk rasa kecewa",
+          "Orang yang menceritakan ulang kejadiannya dengan sangat detail",
+          "Orang yang menahan nasihatnya dan memilih mendengarkan",
+          "Orang yang menangkap lompatan logika dalam cerita temannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pragmatik adalah kepiawaian menempatkan bahasa sesuai konteks, termasuk tahu kapan sebaiknya diam. Tiga orang lainnya juga menunjukkan kekuatan linguistik, tetapi pada makna, logika, dan penceritaan.",
+        "evidence_quote": "Mereka tahu pasti kapan waktunya bicara formal, kapan suasana santai, dan kapan sebaiknya diam mendengarkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang dengan kecerdasan linguistik tinggi disebut punya cara mengingat yang khas. Cara mana yang paling cocok dengan gambaran itu saat ia berkenalan dengan orang baru?",
+        "options": [
+          "Menyalin namanya berulang kali sampai tangannya hafal",
+          "Membayangkan wajahnya di tempat mereka bertemu",
+          "Mengubah namanya menjadi rangkaian nada pendek",
+          "Menghubungkan namanya dengan istilah yang sudah ia kenal"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam gambaran itu, daya ingat mereka lebih bertumpu pada asosiasi verbal ketimbang gambar. Membayangkan wajah di suatu tempat bisa terasa wajar, tetapi cara itu bersandar pada gambar.",
+        "evidence_quote": "Daya ingat mereka pun lebih bertumpu pada asosiasi verbal ketimbang gambar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memahami ucapan orang lain dengan baik, tetapi kesulitan menyusun kalimatnya sendiri. Dalam pembagian tugas dua area bahasa di otak, area mana yang paling terkait?",
+        "options": [
+          "Area Wernicke di belahan kiri",
+          "Area Broca di belahan kiri",
+          "Area Broca di belahan kanan",
+          "Area Wernicke di belahan kanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Area Broca menangani produksi bahasa dan susunan gramatikal, sedangkan area Wernicke mencerna makna. Keduanya berada di belahan kiri. Kesulitan berbahasa seperti ini tetap perlu diperiksakan ke dokter.",
+        "evidence_quote": "Area Broca menangani produksi bahasa dan penyusunan struktur gramatikal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah model sederhana menghitung efisiensi komunikasi sebagai kosakata dikali konteks, lalu dibagi hambatan. Kosakatamu naik dua kali lipat, konteks tetap, tetapi hambatan naik empat kali lipat. Bagaimana efisiensinya?",
+        "options": [
+          "Naik menjadi dua kali lipat",
+          "Turun menjadi setengahnya",
+          "Tetap sama seperti semula",
+          "Turun menjadi seperempatnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembilang menjadi dua kali, penyebut menjadi empat kali, jadi hasilnya 2/4 atau setengah. Model ini hanya ilustrasi, dan pesannya jelas: kosakata yang kaya kurang berguna kalau kebisingan atau miskomunikasi dibiarkan membesar.",
+        "evidence_quote": "asalkan faktor penghambat seperti miskomunikasi atau kebisingan bisa ditekan serendah mungkin",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah toko mengganti satu frasa di pembuka iklannya. Produk, harga, dan gambarnya sama, lalu penjualan naik. Pelajaran apa yang paling tepat diambil?",
+        "options": [
+          "Pilihan kata yang jarang didengar membuat pembaca lebih percaya",
+          "Tata bahasa yang lebih rapi menaikkan nilai sebuah produk",
+          "Kalimat pembuka lebih penting daripada mutu barang yang dijual",
+          "Cara bahasa dipakai dapat memengaruhi tindakan pembaca"
+        ],
+        "answer_index": 3,
+        "explanation": "Hanya bahasanya yang berubah, jadi contoh ini menunjukkan daya pragmatik dalam mengarahkan audiens. Kasusnya tidak membandingkan bahasa dengan mutu barang, sebab barangnya tetap sama.",
+        "evidence_quote": "pragmatik bahasa dapat berpengaruh besar dalam mengarahkan tindakan audiens",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu diminta melukiskan pasar malam tanpa memakai kata \"ramai\" dan \"lampu\". Mengapa larangan seperti ini berguna sebagai latihan linguistik?",
+        "options": [
+          "Kamu terdorong menulis lebih singkat supaya aturannya tidak dilanggar",
+          "Kamu terbiasa memeriksa ejaan sebelum tulisanmu dibaca orang",
+          "Kamu terdorong mencari metafora dari perbendaharaan katamu",
+          "Kamu terbiasa menyusun fakta dari yang umum ke yang khusus"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat kata yang paling mudah ditutup, kamu harus menggali kosakata dan melukiskan suasana lewat gambaran lain. Larangannya menyangkut kata tertentu, jadi panjang tulisan tidak ikut dibatasi.",
+        "evidence_quote": "Ia harus menggali perbendaharaan katanya untuk melukiskan suasana tersebut melalui metafora",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Minggu depan kamu harus menawar gaji di hadapan atasan yang keras. Latihan mana yang paling mendekati keadaan itu?",
+        "options": [
+          "Bermain peran dengan teman yang terus menolak tawaranmu",
+          "Merangkum siniar tentang negosiasi dengan suara lantang",
+          "Menyusun peta konsep berisi alasan dan bukti prestasimu",
+          "Mengucapkan permintaan gaji di depan cermin sampai lancar"
+        ],
+        "answer_index": 0,
+        "explanation": "Bermain peran menempatkanmu dalam simulasi komunikasi yang sarat tekanan. Berlatih di depan cermin juga melatih ucapan, tetapi tidak menghadirkan lawan bicara yang menekan.",
+        "evidence_quote": "bermain peran (*role-playing*) dalam simulasi komunikasi yang sarat tekanan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_kecerdasan-logis-matematis.html": [
+      {
+        "question": "Temanmu lambat berhitung di luar kepala, tetapi cepat menemukan celah dalam sebuah alasan. Bagaimana sebaiknya kemampuan logis-matematisnya dinilai?",
+        "options": [
+          "Belum bisa dinilai, karena ia perlu diuji dengan soal angka dulu",
+          "Tetap kuat, karena intinya ada pada pola dan penalaran",
+          "Belum terlihat, karena alasan termasuk urusan kata dan bahasa",
+          "Masih lemah, karena kecepatan berhitung menjadi fondasinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecerdasan ini sering disamakan dengan bakat mencerna angka di luar kepala. Intinya kepekaan mengenali pola dan menyusun penalaran, jadi menemukan celah dalam alasan sudah menunjukkannya.",
+        "evidence_quote": "Inti dari kecerdasan ini sebenarnya terletak pada kepekaan mengenali pola dan menyusun penalaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang detektif menemukan payung basah, sepatu kering, dan jendela yang terbuka. Langkah mana yang paling mencerminkan pikiran analitis ala Sherlock Holmes?",
+        "options": [
+          "Mencocokkan ruangan itu dengan kasus yang mirip dulu",
+          "Memusatkan perhatian pada petunjuk yang paling mencolok",
+          "Mencatat letak setiap benda serinci mungkin di buku",
+          "Menyusun urutan kejadian dari petunjuk yang ada"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi pikiran analitis, kenyataan adalah rantai sebab dan akibat. Mencatat letak benda memang berguna, tetapi baru menghasilkan daftar petunjuk yang belum terhubung.",
+        "evidence_quote": "Realitas bagi pikiran analitis adalah rantai sebab dan akibat yang terus menyambung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah iklan menulis, \"Sembilan dari sepuluh pengguna merasa puas.\" Respons mana yang paling khas pada orang dengan kecerdasan logis-matematis yang menonjol?",
+        "options": [
+          "Menerimanya karena klaim itu disertai angka",
+          "Meminta pendapat teman yang sudah memakainya",
+          "Menanyakan bagaimana angka itu diperoleh",
+          "Menolaknya karena iklan dibuat untuk menjual"
+        ],
+        "answer_index": 2,
+        "explanation": "Mereka sangsi terhadap informasi yang pijakan logikanya rapuh, jadi yang diperiksa adalah dasar klaimnya. Menolak hanya karena itu iklan sama cepatnya dengan menerima: keduanya melewatkan pemeriksaan.",
+        "evidence_quote": "Mereka otomatis sangsi menghadapi rentetan informasi yang pijakan logikanya rapuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menarik kesimpulan tentang tiket bioskop. Kesimpulan siapa yang memakai penalaran deduktif?",
+        "options": [
+          "Tiket di tiga bioskop naik harga, jadi harga tiket di kota ini naik",
+          "Semua tiket pagi didiskon, tiketku tiket pagi, jadi tiketku didiskon",
+          "Tiga Sabtu ini tiket pagi habis, jadi tiket pagi habis tiap Sabtu",
+          "Lima tiket pagi yang kubeli didiskon, jadi semua tiket pagi didiskon"
+        ],
+        "answer_index": 1,
+        "explanation": "Deduksi turun dari premis umum ke kesimpulan khusus, dan hasilnya mengikuti premisnya. Tiga kesimpulan lainnya bergerak dari sejumlah kejadian menuju pernyataan umum, jadi termasuk induksi.",
+        "evidence_quote": "adalah cara menarik kesimpulan spesifik dari premis universal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama sebulan kamu mencatat jam kedatangan bus, lalu menyimpulkan bahwa bus itu biasa terlambat pada hari Senin. Apa yang membuat penalaranmu tergolong induktif?",
+        "options": [
+          "Pernyataan umumnya dibangun dari kumpulan pengamatan",
+          "Kesimpulannya bersandar pada data yang berupa angka",
+          "Pengamatannya dicatat berurutan dari hari ke hari",
+          "Pernyataan khususnya diturunkan dari aturan yang berlaku umum"
+        ],
+        "answer_index": 0,
+        "explanation": "Induksi merangkai kejadian terpisah untuk membentuk dalil umum. Catatan yang urut atau berupa angka bisa dipakai dalam penalaran apa pun, sehingga kedua hal itu tidak menjadi pembedanya.",
+        "evidence_quote": "merangkai kejadian-kejadian parsial demi mencetak dalil umum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Data berurutan 4, 9, 15, 22, 31, 40, 58 ditelusuri dengan pencarian biner untuk menemukan angka 40. Sesudah data tengah diperiksa sekali, bagian mana yang masih dicari?",
+        "options": [
+          "15, 22, 31",
+          "4, 9, 15",
+          "31, 40, 58",
+          "40, 58"
+        ],
+        "answer_index": 2,
+        "explanation": "Data tengahnya 22, lebih kecil daripada 40. Karena itu separuh kiri dibuang dan pencarian berlanjut di separuh kanan, yaitu 31, 40, dan 58. Angka 31 baru tersingkir pada pemeriksaan berikutnya.",
+        "evidence_quote": "Kalau lebih kecil, separuh kiri dibuang dan pencarian berlanjut di separuh kanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memakai pencarian biner pada daftar nilai yang belum diurutkan. Risiko apa yang muncul setiap kali ia membuang separuh daftar?",
+        "options": [
+          "Data tengahnya menjadi sulit ditentukan lagi",
+          "Nilai yang dicari bisa berada di bagian yang dibuang",
+          "Jumlah pemeriksaannya sama dengan mengecek satu per satu",
+          "Pencariannya berputar terus di bagian yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Separuh daftar aman dibuang karena datanya tersusun dari kecil ke besar. Tanpa urutan itu, data tengah tidak memberi tahu letak nilai yang dicari. Pencariannya tetap berakhir, sebab daftarnya terus menyusut.",
+        "evidence_quote": "lihat data yang berada tepat di tengah tumpukan, yang tersusun dari nilai terkecil sampai terbesar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Beban pencarian biner mengikuti pola T(n) = T(n/2) + c. Jumlah data berurutan naik dari 1.000 menjadi 2.000. Kira-kira apa yang terjadi pada bebannya?",
+        "options": [
+          "Bertambah sebanyak seribu pemeriksaan",
+          "Berkurang menjadi separuhnya",
+          "Bertambah sebanyak satu kali pembelahan",
+          "Bertambah menjadi dua kali lipat"
+        ],
+        "answer_index": 2,
+        "explanation": "Isi n dengan 2.000: T(2.000) = T(1.000) + c. Artinya hanya ada satu langkah tambahan sebelum masalahnya kembali sebesar 1.000 data. Tambahan seribu pemeriksaan cocok untuk pengecekan satu per satu.",
+        "evidence_quote": "Beban pencarian dipangkas menjadi separuhnya di setiap langkah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa kesamaan cara berpikir antara praktisi hukum yang membaca tumpukan berkas dan analis yang melacak persebaran epidemi?",
+        "options": [
+          "Dalil yang sudah pasti diturunkan menjadi kasus khusus",
+          "Peluang kerugian dihitung dari rasio dan statistik",
+          "Gaya yang bekerja diseimbangkan supaya jumlahnya nol",
+          "Informasi yang berserakan disusun menjadi pegangan yang utuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Praktisi hukum menyusun fakta yang tersebar menjadi argumen, sedangkan analis merangkum jutaan data mentah menjadi panduan langkah. Menghitung risiko dari rasio adalah contoh dari dunia keuangan.",
+        "evidence_quote": "Praktisi hukum bertugas menyusun fakta yang tersebar di tumpukan berkas menjadi argumen yang saling mengikat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perhatikan deret 5, 8, 14, 23, 35. Berapa angka berikutnya kalau pola selisihnya berlanjut?",
+        "options": [
+          "50",
+          "53",
+          "47",
+          "58"
+        ],
+        "answer_index": 0,
+        "explanation": "Selisihnya 3, 6, 9, 12, jadi selisih berikutnya 15 dan 35 + 15 = 50. Jawaban 47 muncul kalau selisih terakhir diulang, padahal selisihnya terus bertambah.",
+        "evidence_quote": "Polanya terlihat dari selisih antarangka.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kecerdasan-spasial.html": [
+      {
+        "question": "Kecerdasan spasial ditopang persepsi akurat dan transformasi mental. Kegiatan mana yang paling mengandalkan transformasi mental?",
+        "options": [
+          "Membayangkan sofa diputar agar muat melewati pintu",
+          "Membedakan dua warna cat yang nyaris serupa",
+          "Mengenali bentuk atap masjid dari kejauhan",
+          "Menyadari lukisan di dinding sedikit miring ke kiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Transformasi mental berarti mengolah gambar di dalam kepala, misalnya memutar benda yang belum digerakkan. Tiga kegiatan lain mengandalkan persepsi, yaitu mengenali bentuk, garis, dan warna yang memang sedang dilihat.",
+        "evidence_quote": "keahlian memanipulasi gambar di dalam kepala tanpa perlu melihat wujud fisiknya secara langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memutar denah di dalam kepalanya dengan lancar, tetapi hasilnya salah karena sejak awal ia mengira semua dindingnya sejajar. Bagian mana yang perlu ia benahi lebih dulu?",
+        "options": [
+          "Kelancaran memutar gambar tanpa melihat bendanya",
+          "Ketelitian mengenali garis dan hubungan antarruang",
+          "Kebiasaan membuat model sebelum membaca denah",
+          "Kemampuan mengingat denah dalam bentuk kata-kata"
+        ],
+        "answer_index": 1,
+        "explanation": "Transformasi bekerja pada apa yang sudah ditangkap persepsi. Kalau garisnya keliru dikenali, putaran yang lancar tetap menghasilkan gambar yang keliru. Kemampuan memutarnya sendiri sudah baik.",
+        "evidence_quote": "mempersepsikan dunia visual-spasial secara akurat serta melakukan transformasi pada persepsi tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Posisi sebuah lampu ditulis v = 3i + 4j + 0k. Sumbu x dan y terbentang di lantai, sedangkan sumbu z mengukur ketinggian. Di mana lampu itu?",
+        "options": [
+          "Empat satuan di atas permukaan lantai",
+          "Tepat di permukaan lantai",
+          "Di titik temu ketiga sumbu ruangan",
+          "Tiga satuan di atas permukaan lantai"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka di depan k menunjukkan posisi pada sumbu z, dan nilainya nol. Jadi lampu itu berada di lantai, bergeser 3 satuan pada x dan 4 satuan pada y. Titik temu sumbu baru berlaku kalau ketiga angkanya nol.",
+        "evidence_quote": "mampu memproyeksikan posisi titik tersebut dalam ruang tiga dimensi secara mental",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memberi petunjuk jalan kepada teman yang kecenderungan spasialnya kuat. Petunjuk mana yang paling mudah ia ingat?",
+        "options": [
+          "Belok kiri setelah menara air bergaris merah",
+          "Belok kiri di persimpangan ketiga dari sini",
+          "Belok kiri kira-kira lima menit dari sini",
+          "Belok kiri setelah berjalan 350 meter"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang dengan kecenderungan ini biasanya lebih mudah mengingat patokan visual daripada jarak dalam satuan meter. Hitungan persimpangan dan perkiraan waktu juga bersandar pada angka, tanpa ciri khas yang bisa dibayangkan.",
+        "evidence_quote": "Mereka jauh lebih mudah mengingat patokan visual seperti gedung biru yang besar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam operasi laparoskopi, dokter melihat layar sambil menggerakkan alat di dalam tubuh pasien. Apa tantangan spasial yang khas dari pekerjaan ini?",
+        "options": [
+          "Menjaga kedua tangan tetap stabil sepanjang operasi",
+          "Mengingat urutan tindakan yang harus dikerjakan",
+          "Memadankan gambar datar dengan gerak di ruang nyata",
+          "Membedakan warna jaringan yang tampak serupa"
+        ],
+        "answer_index": 2,
+        "explanation": "Layarnya dua dimensi, sedangkan alatnya bergerak dalam ruang tiga dimensi. Tangan yang stabil juga penting, tetapi itu soal kendali gerak, sementara yang ditanyakan adalah tantangan spasialnya.",
+        "evidence_quote": "Mereka mengamati layar 2D sambil menggerakkan instrumen bedah di dalam tubuh pasien dalam ruang 3D yang sebenarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemain mengeluh sering berputar-putar di level baru sebuah gim. Hal apa yang perlu ditinjau ulang lebih dulu oleh perancang level?",
+        "options": [
+          "Tingkat kesulitan lawan di setiap ruangan",
+          "Ketajaman warna dan bayangan pada setiap objek",
+          "Pergerakan pemain dari satu ruang ke ruang lain",
+          "Kemiripan bangunan di gim dengan bangunan aslinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Perancang level mempertimbangkan pergerakan pemain agar navigasi terasa intuitif. Gambar yang lebih tajam tidak menyelesaikan keluhan ini, karena yang bermasalah adalah cara pemain menemukan jalan.",
+        "evidence_quote": "mempertimbangkan pergerakan pemain di dalam ruang virtual agar navigasi terasa intuitif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa menjaga orientasi ruang menjadi tuntutan besar bagi kapten kapal di laut lepas?",
+        "options": [
+          "Tujuan perjalanannya sering berganti di tengah jalan",
+          "Jarak tempuhnya terlalu panjang untuk diingat",
+          "Laju kapalnya terlalu lambat untuk dirasakan",
+          "Batas fisik di sekitarnya tidak tampak jelas"
+        ],
+        "answer_index": 3,
+        "explanation": "Laut lepas dan langit luas tidak punya batas fisik yang jelas, sehingga kapten dan pilot harus terus mengorientasikan diri. Jarak yang jauh memang bagian dari pelayaran, tetapi tuntutan ini bersumber dari ruang yang tanpa batas itu.",
+        "evidence_quote": "harus terus mengorientasikan diri di ruang tanpa batas fisik yang jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah latihan, kamu mendengar penjelasan tentang tata letak kamar, lalu menggambarnya. Kemampuan apa yang terutama dilatih?",
+        "options": [
+          "Menghafal kata kunci dari sebuah keterangan lisan",
+          "Membangun gambaran ruang di dalam pikiran",
+          "Menilai apakah sebuah tata letak nyaman dihuni",
+          "Menghaluskan garis dan bayangan pada gambar"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi sebagian orang, latihan ini efektif untuk visualisasi, karena ruangnya harus dibayangkan hanya dari deskripsi. Gambarnya dipakai untuk menuangkan bayangan itu, jadi kehalusan garisnya tidak menjadi sasaran utama.",
+        "evidence_quote": "mendengarkan deskripsi detail mengenai tata letak sebuah ruangan lalu mencoba menggambarkannya kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Komputer menggambar kerangka bola dari pasangan sudut u dan v. Rentang kedua sudutnya tetap, tetapi jumlah pasangannya diperbanyak. Apa dampaknya pada gambar?",
+        "options": [
+          "Titik di permukaannya lebih rapat",
+          "Bentuk bola menjadi lebih lonjong",
+          "Ukuran bola menjadi lebih besar",
+          "Bagian dalam bola menjadi lebih terisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap pasangan sudut menghasilkan satu titik di permukaan bola, jadi pasangan yang lebih banyak berarti titik yang lebih banyak di permukaan itu. Tidak ada titik yang jatuh di bagian dalam bola.",
+        "evidence_quote": "Setiap pasangan sudut menghasilkan satu titik $(x, y, z)$ di permukaan bola.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti tersesat di hutan. Ia mengamati kemiringan tanah, teringat peta topografi di kamp, lalu memilih jalur memutari bukit. Kapan ia mulai mengolah gambar ruang di dalam kepalanya?",
+        "options": [
+          "Ketika ia sadar bahwa ia sudah keluar dari jalur semula",
+          "Ketika kakinya mulai menapaki jalur yang memutari bukit",
+          "Ketika kemiringan tanah di sekitarnya diamati satu per satu",
+          "Ketika peta dalam ingatannya dicocokkan dengan medan"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengamati tanah masih tahap menangkap keadaan sekitar. Pengolahan mental mulai saat ia membayangkan peta dan memadukannya dengan situasi nyata. Kalau kamu sungguh tersesat, utamakan mencari bantuan.",
+        "evidence_quote": "proses transformasi mental terjadi ketika ia membayangkan peta topografi yang sempat dibacanya di kamp",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kecerdasan-kinestetik-jasmani.html": [
+      {
+        "question": "Seorang pemahat mengayunkan palu besar untuk membelah batu, sedangkan rekannya mengukir kelopak mata patung. Apa yang paling membedakan keterampilan motorik keduanya?",
+        "options": [
+          "Kelompok otot yang menjadi andalan",
+          "Lamanya waktu untuk menyelesaikan karya",
+          "Kerasnya bahan yang dikerjakan",
+          "Banyaknya alat yang dipegang tangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengayunkan palu besar termasuk motorik kasar yang mengandalkan otot besar. Mengukir detail termasuk motorik halus yang berpusat pada otot kecil di tangan dan jari. Bahannya bisa sama kerasnya, tetapi otot yang diandalkan berbeda.",
+        "evidence_quote": "keterampilan motorik halus (*fine motor skills*) yang presisi, berpusat pada otot-otot kecil di tangan dan jari",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penari pemula hafal urutan geraknya dan ototnya kuat, tetapi tariannya terlihat kaku. Kalau tubuh diibaratkan orkestra, apa yang terjadi?",
+        "options": [
+          "Dirigen dan instrumennya belum selaras",
+          "Dirigennya belum mengenal lagunya",
+          "Instrumennya kurang kuat untuk lagu itu",
+          "Instrumennya bermain tanpa butuh dirigen"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam analogi ini otak adalah dirigen dan otot adalah instrumennya. Penari itu sudah kenal lagunya dan instrumennya kuat, jadi yang kurang adalah komunikasi di antara keduanya.",
+        "evidence_quote": "Ketika komunikasi antara dirigen dan instrumen kurang selaras, gerakan yang muncul terasa kaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Melihat pesenam bergerak ringan, seorang penonton menyimpulkan otaknya nyaris beristirahat. Apa yang luput dari kesimpulan itu?",
+        "options": [
+          "Ototnya sudah mengambil alih kerja otak",
+          "Otaknya terus menghitung ruang di bawah sadar",
+          "Pikiran sadarnya menghitung setiap gerakan satu per satu",
+          "Otaknya menyimpan tenaga untuk gerakan yang meleset"
+        ],
+        "answer_index": 1,
+        "explanation": "Gerakan yang tampak tanpa beban muncul saat instruksi otak diterjemahkan secara presisi. Perhitungan ruang dan fisikanya tetap berjalan, hanya saja di bawah sadar, sehingga pesenam tidak perlu memikirkannya satu per satu.",
+        "evidence_quote": "otak terus-menerus melakukan perhitungan ruang dan fisika secara presisi di bawah sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana pengalaman yang paling tepat menggambarkan proprioception?",
+        "options": [
+          "Merasakan permukaan meja kasar lewat ujung jarimu",
+          "Menangkap bola karena matamu mengikuti arah datangnya",
+          "Mengulang koreografi lama tanpa memikirkan urutannya",
+          "Tahu sedalam apa lututmu menekuk saat mata terpejam"
+        ],
+        "answer_index": 3,
+        "explanation": "Proprioception adalah kemampuan merasakan posisi anggota tubuh tanpa melihatnya. Mengulang koreografi memakai ingatan otot, menangkap bola memakai koordinasi mata dan tangan, sedangkan meraba meja memberi tahu tentang benda di luar tubuh.",
+        "evidence_quote": "kemampuan merasakan posisi anggota tubuh tanpa perlu melihatnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jarimu lancar menekan kode pintu, padahal kamu sulit menyebutkan angkanya. Suatu hari letak angka di papan tombol itu diacak. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Kamu tersendat, sebab pola gerak jarimu tak cocok lagi",
+          "Kamu tetap lancar, sebab jarimu menyimpan urutan angkanya",
+          "Kamu tetap lancar, sebab ingatan otot menyesuaikan tata letaknya",
+          "Kamu tersendat, sebab ingatan ototmu hilang begitu tombol diacak"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam kasus seperti ini yang lebih diingat adalah pola pergerakan jari, lebih daripada deretan angkanya. Begitu letak tombol berubah, pola gerak yang sama menghasilkan angka yang salah.",
+        "evidence_quote": "banyak orang lebih mengingat pola pergerakan jemari di atas tombol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang atlet lompat galah berlari dua kali lebih cepat daripada biasanya dengan massa tubuh yang sama. Berdasarkan Ek = ½mv², apa yang terjadi pada energi kinetiknya?",
+        "options": [
+          "Tetap, karena massanya sama",
+          "Menjadi empat kali lipat",
+          "Menjadi dua kali lipat",
+          "Menjadi setengahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecepatan dikuadratkan dalam rumus itu, jadi 2² = 4. Energi inilah yang kemudian diubah menjadi energi potensial gravitasi saat atlet terangkat. Jawaban dua kali lipat muncul kalau kuadratnya terlewat.",
+        "evidence_quote": "E_k = \\frac{1}{2}mv^2 \\rightarrow E_p = m \\cdot g \\cdot h",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teknisi senior menyentuh rumah mesin yang bergetar, lalu tahu komponen mana yang rusak. Mengapa hal ini bisa disebut kecerdasan kinestetik?",
+        "options": [
+          "Ingatannya menyimpan urutan membongkar mesin",
+          "Telinganya mengenali irama dari bunyi mesin",
+          "Tubuhnya menjadi alat untuk memecahkan masalah",
+          "Gerak tangannya cepat saat mengganti komponen"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecerdasan ini menyangkut kerja sama otak dan tubuh untuk memecahkan masalah atau membuat karya. Teknisi itu belum membongkar atau mengganti apa pun, ia baru membaca getaran lewat sentuhan.",
+        "evidence_quote": "cara otak berkoordinasi bersama seluruh anggota tubuh untuk memecahkan masalah atau merancang sebuah karya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu meniru ayunan raket seorang pelatih. Setelah mengamati dan membayangkannya, kamu mencoba dengan kecepatan penuh dan geraknya patah-patah. Langkah mana yang sesuai dengan teknik mirroring?",
+        "options": [
+          "Berhenti bergerak dan membayangkan ayunannya sampai terasa mulus",
+          "Melambat dan bertahan di kecepatan itu sampai geraknya terasa otomatis",
+          "Mengulang di kecepatan penuh sampai tubuhmu terbiasa dengan iramanya",
+          "Melambat sampai transisi sendi mulus, lalu mempercepat bertahap"
+        ],
+        "answer_index": 3,
+        "explanation": "Teknik ini dimulai dari gerakan yang sangat lambat, sekitar 10% dari kecepatan normal, dengan transisi sendi yang mulus. Kecepatannya lalu dinaikkan sedikit demi sedikit seiring terbangunnya ingatan otot.",
+        "evidence_quote": "Kecepatan ini bisa dinaikkan sedikit demi sedikit seiring terbangunnya ingatan otot di tangan kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lengan robot mulai dari posisi 0 menuju sasaran di posisi 20. Pada setiap langkah ia bergerak sepersepuluh dari sisa jaraknya. Di mana posisinya setelah dua langkah?",
+        "options": [
+          "2,2",
+          "4",
+          "3,8",
+          "3,6"
+        ],
+        "answer_index": 2,
+        "explanation": "Langkah pertama 20/10 = 2, jadi posisinya 2 dan sisa jaraknya 18. Langkah kedua 18/10 = 1,8, sehingga posisinya 3,8. Jawaban 4 muncul kalau langkah kedua dianggap sama besar dengan yang pertama.",
+        "evidence_quote": "pada setiap langkah lengan hanya bergerak sepersepuluh dari sisa jarak ke sasaran",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah lengan robot bertugas mengambil telur. Pembuatnya menghapus perlambatan menjelang sasaran supaya kerjanya lebih singkat. Masalah apa yang paling mungkin muncul?",
+        "options": [
+          "Capitnya kehilangan informasi tentang letak telur",
+          "Capitnya berhenti terlalu jauh dari letak telur",
+          "Capitnya mencengkeram telur dengan tenaga terlalu kecil",
+          "Capitnya menyentuh telur dengan benturan keras"
+        ],
+        "answer_index": 3,
+        "explanation": "Perlambatan atau damping menghindarkan benturan kasar dan membantu objek dikendalikan dengan akurat. Tangan manusia bekerja mirip ketika mengambil gelas: lajunya turun menjelang jari menyentuh kaca.",
+        "evidence_quote": "kecepatan tangan otomatis turun drastis demi menghindari benturan kasar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_kecerdasan-musikal.html": [
+      {
+        "question": "Seseorang tidak bisa memainkan alat musik apa pun. Kebiasaan mana yang tetap menunjukkan kecerdasan musikal dalam pengertian Gardner?",
+        "options": [
+          "Ia menangkap pola irama dari deru mesin jahit",
+          "Ia hafal riwayat hidup para komponis terkenal",
+          "Ia mengoleksi rekaman musik dari berbagai negara",
+          "Ia menyetel musik keras setiap kali bekerja"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecerdasan musikal mencakup kemampuan berpikir dalam bentuk suara, ritme, dan melodi. Mengoleksi rekaman atau menghafal riwayat komponis menunjukkan minat pada musik, tetapi belum tentu mengolah suaranya.",
+        "evidence_quote": "kemampuan berpikir dalam bentuk suara, ritme, dan melodi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penyetel piano pertama perlu mendengar garpu tala dulu. Penyetel kedua langsung menyebut nada bel sekolah begitu bel itu berbunyi. Apa yang dimiliki penyetel kedua?",
+        "options": [
+          "Relative pitch, sebab ia mengenali nada dari ingatan",
+          "Perfect pitch, sebab ia mengenali sumber bunyinya",
+          "Relative pitch, sebab ia mengenali nada tanpa garpu tala",
+          "Perfect pitch, sebab ia mengenali nada tanpa acuan"
+        ],
+        "answer_index": 3,
+        "explanation": "Perfect pitch berarti mengenali nada tanpa referensi. Tahu bahwa bunyi itu berasal dari bel adalah urusan timbre atau warna suara, dan itu berbeda dari mengenali tinggi nadanya.",
+        "evidence_quote": "perfect pitch (mengenali nada tanpa referensi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah metronom berdenyut setiap 0,5 detik. Jarak antardenyutnya lalu dipendekkan menjadi 0,25 detik. Apa yang terjadi pada frekuensinya?",
+        "options": [
+          "Naik dari 2 menjadi 8 denyut per detik",
+          "Naik dari 2 menjadi 4 denyut per detik",
+          "Turun dari 4 menjadi 2 denyut per detik",
+          "Turun dari 0,5 menjadi 0,25 denyut per detik"
+        ],
+        "answer_index": 1,
+        "explanation": "Frekuensi adalah kebalikan periode: 1/0,5 = 2 dan 1/0,25 = 4. Periode yang lebih pendek berarti denyut yang lebih sering. Angka 0,5 dan 0,25 adalah periodenya.",
+        "evidence_quote": "frekuensi denyut $f$ berhubungan terbalik dengan periode $T$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga penyanyi membunyikan tiga nada berbeda secara serentak. Setelah itu satu penyanyi melantunkan nada-nada itu satu demi satu sebagai lagu pendek. Apa yang kamu dengar berturut-turut?",
+        "options": [
+          "Melodi, lalu harmoni",
+          "Harmoni, lalu melodi",
+          "Timbre, lalu ritme",
+          "Harmoni, lalu timbre"
+        ],
+        "answer_index": 1,
+        "explanation": "Beberapa nada yang dibunyikan bersamaan membentuk harmoni, sedangkan urutan nada yang menjadi satu kesatuan disebut melodi. Nada yang dipakai bisa sama, dan yang membedakan adalah cara membunyikannya.",
+        "evidence_quote": "Melodi merupakan urutan nada yang membentuk kesatuan, sementara harmoni adalah beberapa nada yang dimainkan bersamaan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di balik tirai, biola dan seruling bergantian memainkan nada yang sama dengan irama yang sama. Kamu tetap tahu mana yang biola. Apa yang kamu tangkap?",
+        "options": [
+          "Melodi kedua permainan",
+          "Ritme kedua permainan",
+          "Timbre kedua alat musik",
+          "Pitch kedua alat musik"
+        ],
+        "answer_index": 2,
+        "explanation": "Nada dan iramanya dibuat sama, jadi pembedanya tinggal karakteristik suara, yaitu timbre. Kemampuan yang sama dipakai saat kamu mengenali suara teman di telepon dari satu kata saja.",
+        "evidence_quote": "Kamu bisa mengenali suara teman kamu di telepon meskipun dia hanya mengucapkan satu kata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mendengar lagu yang benar-benar baru baginya, tetapi tebakannya tentang nada berikutnya sering tepat. Apa penjelasan yang paling sesuai?",
+        "options": [
+          "Ia mengenali penyanyinya dari warna suara",
+          "Ia mengingat lirik lagu itu lebih cepat dari orang lain",
+          "Ia mendengar nada tinggi yang luput dari orang lain",
+          "Ia menangkap pola yang membentuk lagu itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pikiran musikal peka terhadap pola dan mengurai struktur lagu secara otomatis. Dari situ arah melodi bisa diperkirakan. Lagunya baru, jadi ingatan akan lagu itu tidak bisa menjadi penjelasannya.",
+        "evidence_quote": "Mereka bisa memprediksi ke mana arah melodi selanjutnya berbekal pemahaman intuitif tentang teori harmoni.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut rumus Sabine, waktu dengung sebanding dengan volume ruang dan berbanding terbalik dengan total penyerapan suara. Sebuah aula diberi panel sehingga penyerapannya dua kali lipat. Bagaimana waktu dengungnya?",
+        "options": [
+          "Tetap, sebab volumenya tidak berubah",
+          "Menjadi seperempat dari semula",
+          "Menjadi dua kali dari semula",
+          "Menjadi setengah dari semula"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyerapan ada di bagian penyebut, jadi ketika nilainya dua kali lipat, waktu dengungnya tinggal setengah. Volume memang tetap, tetapi ia hanya salah satu dari dua hal yang menentukan hasilnya.",
+        "evidence_quote": "dengan $V$ adalah volume ruangan dan $\\text{S}\\_a$ adalah total penyerapan suara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang editor film tidak menggubah musik sama sekali. Untuk bagian kerja mana ia tetap bergantung pada kecerdasan musikal?",
+        "options": [
+          "Mengatur alur adegan mengikuti ritme percakapan",
+          "Memeriksa izin pemakaian lagu latar filmnya",
+          "Menyamakan warna gambar pada setiap adegan",
+          "Memastikan urutan adegan cocok dengan naskah"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecerdasan musikal bisa dipakai di luar musik, misalnya untuk merasakan ritme dialog saat menyusun adegan. Mengurus izin lagu memang menyangkut musik, tetapi tidak memerlukan kepekaan terhadap ritme.",
+        "evidence_quote": "mengatur alur adegan berdasarkan harmoni visual serta ritme dialog",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa membaca buku biologi sambil memutar musik instrumental. Temannya mengubah istilah biologi menjadi sajak berirama. Untuk apa unsur musik dipakai oleh mereka?",
+        "options": [
+          "Siswa itu dan temannya sama-sama untuk menjaga fokus",
+          "Siswa itu untuk mengikat hafalan, temannya untuk menjaga fokus",
+          "Siswa itu untuk menjaga fokus, temannya untuk mengikat hafalan",
+          "Siswa itu dan temannya sama-sama untuk mengikat hafalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Musik tanpa lirik bisa membantu mengelola ritme fokus, tetapi materinya sendiri tidak berubah. Pada sajak, istilahnya ikut menjadi pola bunyi, sehingga unsur musik menempel langsung pada hal yang dihafal.",
+        "evidence_quote": "Mendengarkan musik tanpa lirik, seperti instrumen ambient atau klasik, bisa membantu mengelola ritme fokus pikiran.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim membayangkan catatan kerja aplikasinya diubah menjadi rangkaian bunyi. Bagaimana gagasan ini bisa membantu mereka menemukan bug?",
+        "options": [
+          "Bunyi yang janggal terdengar menyimpang dari pola biasanya",
+          "Bunyi yang berulang menandai langkah yang perlu dihapus",
+          "Bunyi yang pelan menandai bagian program yang jarang dipakai",
+          "Bunyi yang paling keras menunjukkan letak eror yang paling parah"
+        ],
+        "answer_index": 0,
+        "explanation": "Telinga yang terbiasa menyimak ritme bisa menangkap pola yang janggal, dan kejanggalan itu berfungsi seperti alarm. Petunjuknya terletak pada penyimpangan itu, sedangkan bunyi yang berulang justru membentuk polanya.",
+        "evidence_quote": "Pola bunyi yang janggal secara otomatis menjadi semacam alarm intuitif",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_kecerdasan-interpersonal.html": [
+      {
+        "question": "Usai rapat yang tegang, seorang ketua tim merenung. Pikiran mana yang memakai kecerdasan interpersonal?",
+        "options": [
+          "\"Aku takut dinilai gagal oleh atasanku\"",
+          "\"Aku cepat marah kalau pendapatku diabaikan\"",
+          "\"Aku ternyata lebih nyaman memimpin kelompok kecil\"",
+          "\"Rekanku tadi mendadak diam setelah idenya dipotong\""
+        ],
+        "answer_index": 3,
+        "explanation": "Kecerdasan interpersonal ibarat lensa yang diarahkan ke luar untuk menangkap keadaan orang lain. Pikiran lainnya menelaah perasaan dan kebiasaan diri sendiri, seperti cermin, dan itu wilayah intrapersonal.",
+        "evidence_quote": "kecerdasan interpersonal beroperasi seperti lensa yang diarahkan ke luar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa pendiam jarang ikut acara ramai, lalu dianggap rendah kecerdasan interpersonalnya. Fakta mana yang paling kuat membantah anggapan itu?",
+        "options": [
+          "Ia punya banyak kenalan dari berbagai kegiatan sekolah",
+          "Ia lancar berpidato di depan ratusan orang tanpa gugup",
+          "Ia peka saat temannya sedih dan tahu cara menanggapinya",
+          "Ia paham betul apa yang membuat dirinya sendiri gelisah"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang menentukan adalah ketepatan membaca emosi orang lain dan menanggapinya secara pas. Banyak kenalan atau berani tampil lebih dekat ke ekstroversi, yang sering disamakan dengan kecerdasan ini.",
+        "evidence_quote": "seorang introvert pun bisa memiliki radar sosial yang tajam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menawarkan rencana baru. Rekanmu berkata, \"Aku setuju, kok,\" tetapi nadanya datar dan ia menghindari tatapanmu. Apa sikap yang paling tepat terhadap isyarat itu?",
+        "options": [
+          "Menganggapnya petunjuk bahwa ada hal yang belum terucap",
+          "Membalasnya dengan nada datar agar suasananya setara",
+          "Mengabaikannya karena persetujuannya sudah jelas terucap",
+          "Menganggapnya bukti bahwa ia berbohong kepadamu"
+        ],
+        "answer_index": 0,
+        "explanation": "Celah antara ucapan dan bahasa tubuh memberi petunjuk tambahan tentang apa yang sedang terjadi. Petunjuk itu masih perlu ditafsirkan: ia bisa keberatan, bisa juga sekadar lelah.",
+        "evidence_quote": "Mengamati perubahan postur atau arah pandangan bisa memberikan petunjuk ekstra tentang apa yang sebenarnya sedang terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan interpersonal bisa diurai menjadi observasi, interpretasi, dan respons. Catatan mana tentang seorang teman yang masih murni observasi?",
+        "options": [
+          "Ia kelelahan sesudah lembur semalaman",
+          "Suaranya memelan dan matanya menatap lantai",
+          "Ia kecewa karena usulnya tidak dipilih",
+          "Ia ingin percakapan ini segera berakhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Observasi mengumpulkan data mentah seperti nada suara dan ekspresi wajah. Kecewa, ingin selesai, dan lelah adalah makna yang diberikan pada data itu, jadi sudah masuk tahap interpretasi.",
+        "evidence_quote": "Fase observasi melibatkan pengumpulan data mentah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah model menulis kecerdasan interpersonal sebagai (observasi + interpretasi) × respons yang tepat. Seseorang membaca suasana dengan teliti, tetapi responsnya bernilai nol. Apa arti model itu baginya?",
+        "options": [
+          "Hasilnya berkurang sepertiga, karena satu bagian hilang",
+          "Hasilnya tinggal separuh, karena respons setara dua bagian lain",
+          "Hasilnya nol, karena respons menjadi pengali",
+          "Hasilnya tetap tinggi, karena dua bagian lain kuat"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai apa pun yang dikalikan nol menjadi nol. Model ini menggambarkan bahwa pengamatan dan penafsiran yang jitu belum membawa situasi ke arah lebih baik selama tidak ada tindakan yang pas.",
+        "evidence_quote": "(\\text{Observasi} + \\text{Interpretasi}) \\times \\text{Respons yang Tepat}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer memuji setiap anggota timnya di depan umum. Sebagian makin bersemangat, tetapi seorang teknisi justru tampak tidak nyaman. Hal apa yang luput dari manajer itu?",
+        "options": [
+          "Pujian terbuka membuat anggota tim saling bersaing",
+          "Orang teknis kurang membutuhkan perhatian dari atasan",
+          "Pujian baru berpengaruh kalau disertai hadiah nyata",
+          "Setiap anggota tim digerakkan oleh hal yang berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Ada anggota yang menyukai pujian terbuka, ada pula yang lebih menghargai ruang tenang untuk menyelesaikan tantangan. Pemimpin yang peka membaca dorongan tiap orang, tanpa menyamaratakannya berdasarkan jenis pekerjaan.",
+        "evidence_quote": "Ia memahami bahwa setiap anggota tim punya dorongan yang berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon klien ragu membeli perangkat lunak yang kamu tawarkan. Langkah pembuka mana yang paling mencerminkan negosiator yang kuat secara interpersonal?",
+        "options": [
+          "Menanyakan kesulitan yang ia hadapi di pekerjaannya",
+          "Menjelaskan fitur yang membedakan produkmu dari pesaing",
+          "Menawarkan potongan harga dengan batas waktu yang jelas",
+          "Menunjukkan testimoni dari klien yang usahanya serupa"
+        ],
+        "answer_index": 0,
+        "explanation": "Praktisi yang ulung menggali masalah klien dulu, lalu menawarkan solusi. Fitur, testimoni, dan harga bisa menyusul, tetapi tanpa tahu masalahnya kamu hanya menebak apa yang ia perlukan.",
+        "evidence_quote": "praktisi yang ulung berfokus menggali masalah yang dialami klien dan menawarkan solusi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Percabangan respons sosial membedakan orang yang marah besar dari orang yang marah dengan intensitas lebih rendah. Seorang pelanggan kesal, tetapi suaranya masih terkendali. Respons mana yang disarankan?",
+        "options": [
+          "Menawarkan dukungan, lalu memberinya waktu untuk bersedih",
+          "Mengakui kekesalannya, lalu mengajaknya bicara pelan",
+          "Melanjutkan percakapan secara terbuka seperti biasa",
+          "Mendengarkan aktif dan menunda bantahan sampai ia reda"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada kemarahan berintensitas lebih rendah, perasaannya divalidasi dulu, lalu ia diajak bicara pelan. Mendengarkan aktif sambil menunda bantahan disarankan untuk intensitas yang sangat tinggi, sedangkan tawaran dukungan ditujukan bagi orang yang sedih.",
+        "evidence_quote": "Kalau ia marah tetapi intensitasnya lebih rendah, validasi perasaannya, lalu ajak bicara pelan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu baru bercerita dua kalimat, dan kamu sudah sibuk menyusun nasihat di kepala. Apa kerugian utamanya bagi percakapan itu?",
+        "options": [
+          "Nasihatmu terlalu matang, sehingga temanmu merasa digurui",
+          "Bahasa tubuhmu berubah, sehingga temanmu mengira kamu setuju",
+          "Jawabanmu terlambat, sehingga temanmu kehilangan minat",
+          "Perhatianmu terbagi, sehingga ceritanya tak kamu tangkap utuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Mendengarkan aktif berarti menahan dorongan meracik jawaban dan memberi fokus penuh pada cerita. Nasihat yang disusun terlalu dini hanya bertumpu pada dua kalimat pertama.",
+        "evidence_quote": "tahan dorongan untuk meracik jawaban di dalam kepala",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin melatih radar sosial. Mengapa menjadi sukarelawan di lingkungan baru bisa lebih melatih daripada berkumpul dengan teman lama?",
+        "options": [
+          "Kamu lebih berani mencoba karena kesalahanmu cepat dilupakan",
+          "Kamu bisa mengulang gaya bicara yang sama kepada lebih banyak orang",
+          "Kamu harus menyesuaikan cara bicara dengan orang yang beragam",
+          "Kamu bertemu lebih banyak orang sehingga kenalanmu bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Lingkungan baru mempertemukanmu dengan orang dari berbagai latar belakang, sehingga kemampuan adaptasi komunikasimu terasah. Kenalanmu bisa ikut bertambah, tetapi yang dilatih adalah kemampuan menyesuaikan diri itu.",
+        "evidence_quote": "mengasah kemampuan adaptasi komunikasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_kecerdasan-intrapersonal.html": [
+      {
+        "question": "Gardner menggambarkan kecerdasan intrapersonal sebagai kemampuan membangun model mental tentang diri sendiri. Model seperti apa yang ia maksud?",
+        "options": [
+          "Gambaran diri yang sejalan dengan penilaian orang dekat",
+          "Gambaran diri yang ingin dicapai di masa depan",
+          "Gambaran diri yang sesuai dengan keadaan sebenarnya",
+          "Gambaran diri yang menumbuhkan rasa percaya diri"
+        ],
+        "answer_index": 2,
+        "explanation": "Ukurannya adalah akurat dan nyata, termasuk saat isinya kurang menyenangkan. Gambaran yang membesarkan hati bisa saja meleset dari keadaan diri yang sebenarnya.",
+        "evidence_quote": "mendefinisikan kecerdasan ini sebagai kemampuan untuk membangun model mental yang akurat dan nyata tentang diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, \"Aku sedih,\" setelah rencana liburannya batal. Kalimat lanjutan mana yang paling menunjukkan pengenalan emosi yang tajam?",
+        "options": [
+          "Rasanya berat sekali, lebih sedih daripada bulan lalu",
+          "Teman-temanku juga sedih, tadi suara mereka terdengar lesu",
+          "Rasanya lebih ke kecewa, aku sudah lama menunggu hari ini",
+          "Aku mau jalan sore saja, biar sedihnya cepat hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengenalan emosi yang tajam memilah rasa sedih menjadi perasaan yang lebih spesifik, misalnya kesepian, kekecewaan, atau rasa bersalah. Menyebut kadarnya lebih berat belum menjelaskan jenis perasaannya.",
+        "evidence_quote": "mampu membedakan dengan lebih spesifik apakah perasaan itu berupa kesepian, kekecewaan, atau rasa bersalah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua karyawan didesak rekan-rekannya untuk mempercantik angka laporan. Yang satu goyah, yang lain tetap menolak dengan tenang. Dari sudut kecerdasan intrapersonal, apa yang paling menjelaskan karyawan kedua?",
+        "options": [
+          "Ia yakin dirinya lebih unggul dari mereka",
+          "Ia paham betul prinsip yang ia pegang",
+          "Ia pandai membaca maksud rekan-rekannya",
+          "Ia terbiasa menyisihkan perasaannya saat bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemahaman nilai diibaratkan jangkar yang menahan seseorang saat tekanan sosial datang. Membaca maksud orang lain termasuk wilayah interpersonal, sedangkan merasa unggul lebih dekat dengan ego.",
+        "evidence_quote": "ia otomatis memiliki jangkar yang kuat saat menghadapi berbagai bentuk tekanan sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam analogi navigasi, kecerdasan intrapersonal disamakan dengan sistem algoritma di dalam GPS. Tindakan mana yang paling setara dengan kerja sistem itu?",
+        "options": [
+          "Mengingat letak semua ruangan pada hari pertama bekerja",
+          "Menunda tugas tambahan karena merasa tenaganya menipis",
+          "Bertanya kepada senior cara menghadapi klien yang sulit",
+          "Menghitung sisa jam kerja sebelum tenggat proyek tiba"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem itu membaca keadaan diri untuk menilai apakah perjalanan jauh masih sanggup ditempuh atau perlu istirahat. Bertanya kepada senior setara dengan meminta petunjuk jalan, yaitu kecerdasan interpersonal.",
+        "evidence_quote": "ia tahu apakah kendaraan tersebut sanggup menempuh perjalanan jauh atau perlu beristirahat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menulis, \"Murid ini sering memilih duduk sendirian saat istirahat, jadi ia antisosial.\" Mengapa kesimpulan itu lemah?",
+        "options": [
+          "Sikap antisosial baru terlihat ketika seorang murid diberi tugas kelompok",
+          "Murid yang menyendiri di sekolah biasanya punya banyak teman di luar sekolah",
+          "Waktu sendiri di sekolah lebih sering terjadi karena murid dijauhi temannya",
+          "Waktu sendiri bisa dipakai untuk mengolah pikiran dan memulihkan energi"
+        ],
+        "answer_index": 3,
+        "explanation": "Menghargai waktu sendirian termasuk ciri orang yang menonjol secara intrapersonal. Kebiasaan itu saja belum menandakan bahwa seseorang menolak pergaulan.",
+        "evidence_quote": "Menghargai waktu sendirian untuk memproses pikiran dan mengisi ulang energi. Kebiasaan ini tidak berarti mereka antisosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pakai rumus Keputusan = (Kebutuhan × Nilai) − (Ego + Tekanan Luar) dengan angka latihan: kebutuhan 4, nilai 5, ego 6, tekanan luar 2. Berapa hasilnya jika ego berhasil diturunkan menjadi 1?",
+        "options": [
+          "6",
+          "21",
+          "12",
+          "17"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebutuhan dikali nilai menghasilkan 20, lalu dikurangi jumlah ego dan tekanan luar, yaitu 1 + 2 = 3. Angka 12 adalah hasil sebelum ego diturunkan, dan 21 muncul bila tekanan luar malah ditambahkan.",
+        "evidence_quote": "\\text{Keputusan}_{\\text{Optimal}} = (\\text{Kebutuhan} \\times \\text{Nilai}) - (\\text{Ego} + \\text{Tekanan Luar})",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang punya beberapa alasan untuk kuliah lagi. Alasan mana yang termasuk ego dalam rumus keputusan versi kecerdasan intrapersonal?",
+        "options": [
+          "Ia ingin tampak paling hebat saat reuni sekolah nanti",
+          "Ia memegang prinsip bahwa ilmu perlu terus ditambah",
+          "Ia perlu merasa mampu supaya tenang di tempat kerjanya",
+          "Orang tuanya sudah lama menunggu ia meraih gelar itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ego adalah hasrat terlihat hebat di mata orang lain. Harapan orang tua juga melibatkan orang lain, tetapi arahnya berupa tuntutan dari luar sehingga masuk tekanan luar.",
+        "evidence_quote": "**Ego:** Hasrat untuk terlihat hebat di mata orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah acara yang ia pimpin berantakan, seseorang berkata, \"Aku malu. Semua yang kukerjakan memang jelek.\" Apa yang masih kurang agar ucapan itu menjadi audit batin?",
+        "options": [
+          "Penundaan penilaian sampai perasaannya benar-benar reda",
+          "Penelusuran kesalahan panitia lain yang ikut terlibat",
+          "Pemilahan bagian yang lemah dan bagian yang kuat",
+          "Pengakuan atas perasaan yang muncul sesudah gagal"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia sudah mengenali rasa malunya, lalu tergelincir ke generalisasi berlebihan. Audit batin melihat dengan rinci bagian mana yang kurang teliti, bagian mana yang sudah baik, dan apa yang akan diperbaiki.",
+        "evidence_quote": "Kegagalan ini terjadi karena saya kurang teliti di bagian teknis, tetapi saya tahu saya kuat di bagian konsep.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat meditasi kesadaran penuh, terlintas pikiran, \"Besok pasti repot.\" Respons mana yang paling sesuai dengan latihan mengamati pikiran?",
+        "options": [
+          "Menilai dulu apakah pikiran itu masuk akal atau tidak",
+          "Menyadari kehadirannya, lalu membiarkannya lewat",
+          "Menggantinya dengan kalimat yang lebih menyemangati",
+          "Mengalihkan perhatian sampai pikiran itu menghilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Latihannya adalah mengamati pikiran yang berlalu-lalang tanpa buru-buru melabelinya. Mengganti atau menilai pikiran berarti sudah mengolahnya, sedangkan tahap ini cukup dengan menyadarinya.",
+        "evidence_quote": "Berlatih mengamati isi pikiran yang berlalu-lalang tanpa buru-buru melabelinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan intrapersonal sering diposisikan sebagai kecerdasan utama (the master intelligence). Apa alasan di balik sebutan itu?",
+        "options": [
+          "Ia mengatur ke arah mana kemampuan lain dipakai",
+          "Ia paling menentukan hasil belajar di sekolah",
+          "Ia berkembang lebih awal daripada kemampuan lain",
+          "Ia bisa menggantikan kemampuan lain yang lemah"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pandangan itu, kecerdasan intrapersonal bertindak layaknya pengatur dalam diri. Orang yang sangat tajam berhitung tetap bisa tidak puas bila ia belum menyadari bahwa ia membenci rutinitas akuntansi, jadi kemampuan lain tetap diperlukan dan perlu diarahkan.",
+        "evidence_quote": "kecerdasan ini bertindak layaknya seorang pengatur dalam diri manusia",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_kecerdasan-naturalis.html": [
+      {
+        "question": "Empat orang mendaki gunung yang sama. Siapa yang paling menunjukkan inti kecerdasan naturalis?",
+        "options": [
+          "Pendaki yang mengajak teman-temannya memungut sampah di sepanjang jalur itu",
+          "Pendaki yang menyimpulkan ada air di dekatnya dari perubahan jenis tumbuhan",
+          "Pendaki yang sanggup menyebut puluhan nama Latin pohon dari buku panduannya",
+          "Pendaki yang naik gunung setiap bulan karena hatinya tenteram di dalam hutan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecerdasan ini tampak saat seseorang mengenali, mengelompokkan, dan menarik kesimpulan dari unsur lingkungan. Rasa cinta pada alam dan hafalan nama Latin belum menunjukkan kemampuan membaca hubungan di dalamnya.",
+        "evidence_quote": "memungkinkan seseorang mengenali, mengklasifikasikan, dan menarik kesimpulan dari elemen-elemen lingkungan sekitarnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan naturalis baru masuk ke teori Gardner pada tahun 1995. Pertimbangan apa yang mendorong Gardner menambahkannya?",
+        "options": [
+          "Kemampuan itu melandasi tujuh kecerdasan yang lebih dulu ada",
+          "Kemampuan itu berakar pada biologi dan bernilai dalam evolusi",
+          "Kemampuan itu banyak diminta oleh dunia kerja yang modern",
+          "Kemampuan itu makin mendesak karena lingkungan makin rusak"
+        ],
+        "answer_index": 1,
+        "explanation": "Gardner melihat bahwa kemampuan membedakan flora dan fauna serta memahami fenomena alam punya dasar biologis dan nilai evolusioner. Kegunaannya bagi profesi modern adalah penerapan, sedangkan alasan penambahannya ada pada asal-usul kemampuan itu.",
+        "evidence_quote": "memiliki akar biologis dan nilai evolusioner yang nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pikiran seorang naturalis diibaratkan perpustakaan berisi katalog. Saat ia dan seorang turis memandang hutan yang sama, apa beda utamanya?",
+        "options": [
+          "Ia menyimpan pemandangan itu lebih lama dalam ingatan",
+          "Ia mencocokkan hutan itu dengan buku yang pernah dibaca",
+          "Ia memilah isi hutan itu ke dalam kelompok yang tertata",
+          "Ia menangkap hutan itu sebagai satu kesan yang utuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang lain hanya melihat hutan yang rimbun, sedangkan naturalis melihat rak yang terorganisir: jenis pohon, lapisan tajuk, kelembapan tanah, dan jejak hewan. Perumpamaan perpustakaan menonjolkan susunan kategorinya, sehingga lama ingatan atau banyaknya bacaan tidak menjadi pembeda.",
+        "evidence_quote": "seorang naturalis melihat rak-rak yang terorganisir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak kota cepat sekali membedakan merek mobil dari bentuk lampunya. Bagaimana kemampuan ini dihubungkan dengan kecerdasan naturalis?",
+        "options": [
+          "Sirkuit saraf baru terbentuk karena manusia kini hidup di kota",
+          "Kecerdasan naturalis belum bekerja sebelum anak itu mengenal alam",
+          "Kecerdasan naturalis memudar lalu digantikan kecerdasan spasial",
+          "Sirkuit saraf pembeda makhluk hidup dipakai untuk benda buatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Sirkuit saraf yang dulu membantu leluhur membedakan tumbuhan dan jejak hewan disebut kerap dipakai untuk membedakan merek mobil atau gaya busana. Jadi, tinggal di kota tidak otomatis membuat kemampuan ini menganggur.",
+        "evidence_quote": "sirkuit saraf yang sama kerap digunakan untuk membedakan merek mobil, gaya busana, atau pola data dalam riset saintifik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan naturalis digambarkan berkembang dari pemula ke ahli. Apa yang menandai naiknya seseorang dari tahap awal ke tingkat menengah?",
+        "options": [
+          "Ia merasa makin dekat secara batin dengan makhluk hidup",
+          "Ia memetakan pengaruh mikroorganisme tanah terhadap hutan",
+          "Ia mengenali lebih banyak jenis hewan dan bunga yang umum",
+          "Ia memahami siklus hidup makhluk dan menyesuaikan tindakannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Contoh tingkat menengah adalah petani yang memilih waktu tanam dari pola cuaca. Mengenali jenis yang umum masih tahap awal, sedangkan memetakan interaksi rumit dalam tanah dan hutan sudah masuk tingkat yang lebih tinggi.",
+        "evidence_quote": "ia mampu mencerna siklus hidup organisme dan menyesuaikan tindakannya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kegiatan chef mana yang paling mengandalkan ketajaman naturalis?",
+        "options": [
+          "Menimbang bumbu dengan tepat sesuai resep",
+          "Menata sayuran di piring seperti taman mini",
+          "Memilih mangga dari aroma dan warna kulitnya",
+          "Menceritakan asal-usul hidangan kepada tamu"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketajaman naturalis di dapur terlihat saat chef menilai mutu bahan lewat tekstur, aroma, atau warna, dan tahu kapan musim terbaiknya. Menata piring seperti taman memakai tema alam tanpa membaca keadaan bahannya.",
+        "evidence_quote": "Ia menilai kualitas bahan makanan lewat sentuhan tekstur, aroma, atau gradasi warna",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tim peneliti sudah punya data statistik bahwa populasi sejenis burung hutan merosot. Apa yang ditambahkan oleh peneliti yang mengamati langsung di dalam hutan?",
+        "options": [
+          "Petunjuk dari beberapa unsur yang bisa dirangkai menjadi penjelasan",
+          "Satu tanda mencolok yang langsung menunjuk ke penyebabnya",
+          "Perbandingan dengan populasi burung sejenis di hutan yang lain",
+          "Hitungan jumlah burung yang lebih teliti daripada data sebelumnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengamatan berlapis mengumpulkan petunjuk dari serangga, tanaman, dan air sungai, lalu menghubungkannya. Satu tanda yang mencolok baru menjadi penjelasan setelah dikaitkan dengan unsur lain dalam ekosistem.",
+        "evidence_quote": "Kemampuan inilah yang disebut sebagai menyambungkan titik-titik dalam sebuah ekosistem.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kisah penyelidikan di Kalimantan, pembukaan lahan di kejauhan mengubah iklim mikro di lantai hutan, lalu jumlah burung anjlok. Mata rantai apa yang menghubungkan keduanya?",
+        "options": [
+          "Waktu menetas serangga yang dimakan burung bergeser",
+          "Tanaman invasif menutup pohon tempat burung bersarang",
+          "Suhu tanah yang naik membuat telur burung gagal menetas",
+          "Air sungai menjadi keruh sehingga burung sulit minum"
+        ],
+        "answer_index": 0,
+        "explanation": "Iklim mikro yang berubah menggeser siklus menetas serangga, padahal serangga itu pakan utama burung. Tanaman invasif dan air keruh memang ikut dicatat sebagai pengamatan, tetapi kesimpulan akhirnya bertumpu pada pakan.",
+        "evidence_quote": "telah menggeser siklus menetas serangga yang menjadi pakan utama burung tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu punya sepetak tanah di pekarangan dan waktu sepuluh menit sehari. Cara mana yang paling sesuai dengan latihan observasi mikro?",
+        "options": [
+          "Mengamati petak yang berbeda setiap hari agar jenisnya beragam",
+          "Merapikan petak itu setiap hari agar tanamannya tumbuh subur",
+          "Memotret petak itu sekali lalu mencari nama setiap tanamannya",
+          "Mengamati petak yang sama setiap hari dan melihat perubahannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Latihannya memilih satu petak kecil, lalu mengikuti interaksi kehidupan di sana hari demi hari. Berpindah petak menambah jumlah jenis yang dilihat, tetapi perubahan dari hari ke hari jadi luput.",
+        "evidence_quote": "lalu amati interaksi kehidupan di sana selama sepuluh menit setiap hari untuk melihat perubahannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin melatih kecerdasan naturalis dengan mengelompokkan koleksi buku di rumah. Dasar pengelompokan mana yang paling cocok?",
+        "options": [
+          "Ketebalan, bahan sampul, dan bentuk jilidnya",
+          "Seberapa sering buku itu dibaca atau dipinjam",
+          "Kegunaannya untuk kerja, sekolah, dan hiburan",
+          "Topik, genre, dan tingkat kesulitan isinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dilatih adalah kejelian pada detail bentuk dan ciri fisik benda, terlepas dari fungsi utamanya. Mengelompokkan menurut topik terasa wajar untuk buku, tetapi dasarnya adalah isi.",
+        "evidence_quote": "berdasarkan detail bentuk dan karakteristik spesifiknya, terlepas dari fungsi utamanya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_kecerdasan-eksistensial.html": [
+      {
+        "question": "Bagaimana kedudukan kecerdasan eksistensial dalam teori Gardner?",
+        "options": [
+          "Anggota kedelapan yang ditambahkan pada tahun 1995",
+          "Cabang dari kecerdasan intrapersonal yang lebih dalam",
+          "Calon anggota kesembilan dalam daftar kecerdasan",
+          "Salah satu dari tujuh kecerdasan yang pertama diusulkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecerdasan ini disebut sebagai kandidat kecerdasan kesembilan. Fokusnya beririsan dengan intrapersonal, tetapi keduanya dibedakan karena yang satu menyelami diri sendiri dan yang lain menelaah kondisi manusia secara umum.",
+        "evidence_quote": "Sebagai kandidat kecerdasan kesembilan dalam teorinya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah komunitas akan membangun sekolah di desa. Pertanyaan mana yang paling mencerminkan kecerdasan eksistensial?",
+        "options": [
+          "Bagaimana agar murid betah belajar?",
+          "Untuk apa sebenarnya manusia belajar?",
+          "Apa yang kurasakan saat mengajar nanti?",
+          "Siapa yang paling cocok menjadi guru?"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecerdasan ini terus mengejar alasan dan makna di balik sesuatu. Cara membuat murid betah adalah pertanyaan tentang bagaimana sesuatu bekerja, sedangkan perasaan pribadi saat mengajar masuk wilayah intrapersonal.",
+        "evidence_quote": "kecerdasan eksistensial terus menuntut jawaban atas \"mengapa\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecerdasan eksistensial diibaratkan teleskop. Apa yang tersirat dari perumpamaan itu tentang cara kerjanya?",
+        "options": [
+          "Gambaran utuh diutamakan, rincian teknis di dekatnya dilewati",
+          "Persoalan besar dipecah menjadi bagian kecil yang bisa diukur",
+          "Pertanyaan yang jauh didekatkan sampai jawabannya menjadi pasti",
+          "Perasaan dan motivasi pribadi diperbesar agar terlihat rinci"
+        ],
+        "answer_index": 0,
+        "explanation": "Teleskop mengarah jauh untuk menangkap gambaran utuh tentang keberadaan manusia dan mengabaikan detail teknis di depan mata. Memperbesar perasaan pribadi adalah kerja mikroskop, perumpamaan untuk kecerdasan intrapersonal.",
+        "evidence_quote": "mengabaikan detail teknis di depan mata untuk menangkap gambaran utuh tentang eksistensi manusia di semesta",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang menonjol dalam kecerdasan eksistensial cenderung peduli pada keberlanjutan bumi. Cara pandang apa yang menumbuhkan kepedulian itu?",
+        "options": [
+          "Mencari kepastian tentang apa yang terjadi di masa depan",
+          "Melihat alam dan peradaban terhubung dalam skala besar",
+          "Merasa lebih damai saat berada jauh dari keramaian kota",
+          "Mengenali perubahan kecil pada tumbuhan di sekitarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pandangan mereka cenderung holistik, dan dari situ tumbuh kepedulian pada kemanusiaan, bumi, dan etika masa depan. Kejelian pada perubahan kecil tumbuhan lebih dekat dengan kecerdasan naturalis.",
+        "evidence_quote": "Mereka melihat gambaran besar tentang bagaimana alam dan peradaban saling terhubung di tingkat makro.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai dengan kepekaan eksistensial tinggi merasa hampa karena setiap hari memasukkan data yang sama. Apa yang paling mungkin mengurangi rasa hampa itu?",
+        "options": [
+          "Mengetahui nilai lebih besar yang dilayani pekerjaan itu",
+          "Mendapat target harian yang lebih menantang daripada biasanya",
+          "Mendapat jenis tugas lain supaya harinya lebih bervariasi",
+          "Mendapat rekan semeja yang lebih ramah dan suka bercerita"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi mereka, rutinitas terasa hampa saat gagal disandarkan pada nilai yang lebih tinggi. Variasi tugas mengurangi pengulangan, tetapi pertanyaan tentang makna pekerjaannya tetap terbuka.",
+        "evidence_quote": "Rutinitas berulang bisa terasa amat hampa bagi mereka jika gagal disandarkan pada sebuah nilai yang lebih tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menulis di jurnalnya, \"Mengapa aku iri pada kakakku?\" Bagaimana pertanyaan itu berubah bila digeser ke skala eksistensial?",
+        "options": [
+          "Apakah kakakku juga iri kepadaku?",
+          "Bagaimana agar iriku cepat reda?",
+          "Mengapa manusia memiliki rasa iri?",
+          "Mengapa keluargaku mudah saling iri?"
+        ],
+        "answer_index": 2,
+        "explanation": "Skala eksistensial berada di tingkat kemanusiaan, sehingga yang ditelaah adalah kondisi manusia secara umum. Tiga pertanyaan lain tetap berkisar pada satu orang dan keluarganya.",
+        "evidence_quote": "| **Skala** | Mikro pada level individu | Makro pada level kemanusiaan dan alam semesta |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa Gardner memakai istilah \"eksistensial\" dan menghindari istilah \"spiritual\"?",
+        "options": [
+          "Agar konsepnya diterima di kalangan ahli filsafat",
+          "Agar konsepnya lebih mudah diukur dengan sebuah tes",
+          "Agar konsepnya mencakup emosi pribadi seseorang",
+          "Agar konsepnya tidak condong ke pandangan agama"
+        ],
+        "answer_index": 3,
+        "explanation": "Label spiritual dihindari supaya tidak muncul bias teologi. Karena itu, seorang agnostik pun sangat mungkin memiliki kecerdasan ini, asalkan ia rutin bergumul mencari arti keberadaannya.",
+        "evidence_quote": "Label spiritual sengaja tidak diangkat untuk menghindari bias teologi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laboratorium menyatakan teknik rekayasa genetikanya sudah akurat dan siap dipakai. Hal apa yang masih akan dipersoalkan seorang pemikir eksistensial?",
+        "options": [
+          "Apakah akurasinya masih dapat ditingkatkan lagi",
+          "Apakah hasilnya dapat diulang di laboratorium lain",
+          "Apakah izin resmi untuk memakainya sudah terbit",
+          "Apakah pemakaiannya sejalan dengan moral kemanusiaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemikir eksistensial membedakan mampu membuat dari pantas membuat. Izin resmi dan akurasi menjawab soal aturan dan teknik, sedangkan pertanyaan mereka mengarah ke batas etis inovasi itu.",
+        "evidence_quote": "apakah inovasi itu sejalan dengan esensi moral kemanusiaan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah klub diskusi ingin melatih kepekaan eksistensial anggotanya. Aturan main mana yang paling mendukung tujuan itu?",
+        "options": [
+          "Diskusi boleh berakhir dengan pertanyaan yang masih terbuka",
+          "Setiap pendapat dalam diskusi perlu didukung data yang terukur",
+          "Diskusi ditutup dengan pemungutan suara atas jawaban terbaik",
+          "Setiap peserta diskusi hanya membahas pengalaman hidupnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dialog panjang tanpa paksaan mencari satu jawaban mutlak melatih otak menoleransi ketidakpastian. Pemungutan suara terasa rapi, tetapi memaksa percakapan berhenti pada satu jawaban.",
+        "evidence_quote": "Membiasakan diri dalam dialog panjang tanpa paksaan mencari satu jawaban mutlak merupakan langkah latihan yang kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jumlah bintang di alam semesta teramati diperkirakan 10²² hingga 10²⁴. Apa yang dipicu angka sebesar itu pada kecerdasan eksistensial?",
+        "options": [
+          "Rasa ingin tahu untuk menghitung jumlahnya dengan lebih tepat",
+          "Rasa kecil yang membuat kehidupan manusia tampak sepele",
+          "Rasa gentar yang membuat pertanyaan besar lebih baik dihindari",
+          "Rasa takjub yang mengingatkan bahwa kehidupan itu berharga"
+        ],
+        "answer_index": 3,
+        "explanation": "Besarnya kosmos memicu awe (perasaan takjub) dan mengingatkan pada berharganya kehidupan. Rasa takut pada hal yang belum diketahui pun diolah menjadi pencarian makna tentang tempat kita di semesta.",
+        "evidence_quote": "Besarnya kosmos itu mengingatkan betapa berharganya kehidupan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_implementasi-teori-kecerdasan-majemuk.html": [
+      {
+        "question": "Seorang guru merasa kewalahan karena mengira teori kecerdasan majemuk menuntut pelajaran terpisah untuk tiap kecerdasan. Apa yang sebenarnya perlu ia sediakan?",
+        "options": [
+          "Materi berbeda untuk setiap kelompok siswa di kelas",
+          "Satu metode baru yang cocok bagi seluruh siswa",
+          "Beberapa jalan masuk menuju satu materi yang sama",
+          "Delapan kegiatan singkat dalam setiap pertemuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang beragam adalah pintu masuknya, sedangkan materinya tetap satu. Delapan kegiatan dalam setiap pertemuan pun tidak diminta, sebab guru dianjurkan tidak memaksakan seluruh jenis kecerdasan dalam satu sesi.",
+        "evidence_quote": "berarti menyediakan \"pintu masuk\" yang beragam ke dalam satu materi yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Survei di awal semester menunjukkan seorang siswa paling menonjol dalam musik. Pemakaian hasil survei mana yang paling selaras dengan semangat teori kecerdasan majemuk?",
+        "options": [
+          "Menambahkan lagu sebagai salah satu jalan belajar di kelasnya",
+          "Mengurangi tugas menulisnya karena bidang itu kurang ia kuasai",
+          "Memasukkannya ke kelompok khusus siswa musikal sepanjang tahun",
+          "Memberinya tugas berbentuk lagu untuk semua mata pelajaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil survei membantu guru mengenali kelas dan membuka lebih banyak jalan belajar. Memberi tugas lagu di semua pelajaran tampak menghargai siswa itu, padahal ia jadi terkurung dalam satu kotak.",
+        "evidence_quote": "Tujuannya membuka lebih banyak jalan bagi siswa untuk memahami dunia, tanpa mengotak-ngotakkan mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru membuka topik demokrasi dengan pertanyaan, \"Apa artinya satu suara di antara jutaan suara?\" Titik masuk mana yang ia pakai?",
+        "options": [
+          "Fondasional",
+          "Logis-kuantitatif",
+          "Estetik",
+          "Naratif"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan itu menggali makna dan sisi filosofis topik, yang menjadi ciri titik masuk fondasional atau eksistensial. Kata jutaan memang berupa angka, tetapi guru tidak meminta siswa membandingkan atau mengolahnya.",
+        "evidence_quote": "pendekatan fondasional atau eksistensial yang menelaah aspek filosofis dan makna dari suatu topik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin membuka pelajaran tentang daun lewat titik masuk estetik. Kegiatan mana yang paling tepat?",
+        "options": [
+          "Menanam biji dalam pot lalu merawatnya setiap hari",
+          "Menikmati pola tulang daun dan gradasi warnanya",
+          "Membandingkan panjang dan lebar dari sepuluh daun",
+          "Menyimak cerita rakyat tentang pohon tua di desa"
+        ],
+        "answer_index": 1,
+        "explanation": "Titik masuk estetik menekankan sensori, keindahan, dan bentuk artistik. Menanam biji termasuk eksperiensial, membandingkan ukuran termasuk logis-kuantitatif, dan cerita rakyat termasuk naratif.",
+        "evidence_quote": "Titik masuk estetik menitikberatkan pada aspek sensori, keindahan, maupun format artistik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa menunjukkan pemahaman topik yang sama, satu lewat esai dan satu lewat video. Apa peran rubrik dalam keadaan ini?",
+        "options": [
+          "Memberi nilai lebih pada bentuk tugas yang lebih kreatif",
+          "Mengarahkan keduanya agar kembali ke bentuk yang seragam",
+          "Menentukan bentuk tugas yang paling cocok bagi keduanya",
+          "Menjaga ukuran kompetensi tetap setara bagi keduanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Bentuk tugas boleh bervariasi, sedangkan standar kompetensinya tetap dijaga lewat rubrik yang terukur. Rubrik menilai kemampuan yang ditunjukkan, jadi video tidak otomatis unggul karena tampak lebih kreatif.",
+        "evidence_quote": "Rubrik penilaian yang terukur sangat diperlukan agar standar kompetensi tetap terjaga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa diminta menyiapkan preparat, lalu mengamatinya dengan mikroskop di depan guru. Alat penilaian mana yang paling sesuai untuk tugas seperti ini?",
+        "options": [
+          "Rubrik perkembangan proses",
+          "Skor akurasi dan logika",
+          "Daftar periksa keterampilan",
+          "Penilaian sejawat dan panel"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugas itu berupa demonstrasi langsung, sehingga guru menandai keterampilan yang terlihat satu per satu. Rubrik perkembangan proses dipasangkan dengan portofolio, dan skor akurasi dengan analisis data atau laporan.",
+        "evidence_quote": "| Demonstrasi Langsung | Kinestetik | Daftar periksa keterampilan (*Checklist*) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa memperagakan siklus air dengan tubuh mereka sebagai partikel air. Gerakan apa yang menggambarkan kondensasi?",
+        "options": [
+          "Berbaris lalu berjalan ke satu arah",
+          "Saling mendekat sampai berkumpul rapat",
+          "Bergerak cepat sampai saling menjauh",
+          "Berputar di tempat dengan jarak tetap"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam simulasi ini, kondensasi digambarkan dengan berkumpul rapat. Bergerak cepat menjauh dipakai untuk kebalikannya, yaitu evaporasi.",
+        "evidence_quote": "mensimulasikan proses kondensasi (berkumpul rapat) dan evaporasi (bergerak cepat menjauh)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah modul Revolusi Industri bertujuan agar siswa mampu memetakan dampak sosial dan teknologinya. Aktivitas tambahan mana yang paling menjaga tujuan itu?",
+        "options": [
+          "Membuat kartu berisi nama penemu dan tahun kelahirannya",
+          "Membuat miniatur mesin uap dan menamai bagian-bagiannya",
+          "Membuat poster ajakan agar teman gemar belajar sejarah",
+          "Memerankan keluarga perajin sesudah pabrik berdiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Bentuk aktivitas boleh apa saja selama siswa tetap menelaah dampak zaman itu, seperti perubahan hidup perajin. Miniatur mesin memang berkaitan dengan teknologi, tetapi menamai bagian mesin belum menyentuh dampaknya.",
+        "evidence_quote": "Siswa mampu memetakan dampak sosial dan teknologi dari era Revolusi Industri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru ingin mulai menerapkan kecerdasan majemuk minggu depan. Rencana mana yang paling sesuai dengan saran untuk pemula?",
+        "options": [
+          "Mengganti seluruh ujian dan tugas di kelas sekaligus",
+          "Mencoba dua metode baru dalam minggu itu",
+          "Merancang satu sesi yang memuat semua kecerdasan",
+          "Menunggu sampai semua pojok tematik di kelas siap"
+        ],
+        "answer_index": 1,
+        "explanation": "Perubahan dianjurkan mulai dari langkah kecil, misalnya dua atau tiga metode baru dalam seminggu. Pojok tematik juga disarankan, tetapi dibangun bertahap sehingga guru tidak perlu menunggunya selesai.",
+        "evidence_quote": "mempraktikkan dua atau tiga metode baru dalam seminggu tanpa harus memaksakan seluruh jenis kecerdasan pada satu sesi pertemuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru memasukkan musik ke pelajaran metamorfosis kupu-kupu. Kegiatan mana yang paling memenuhi tujuan penerapan kecerdasan majemuk?",
+        "options": [
+          "Siswa menonton video musik bergambar kupu-kupu sesudah ulangan",
+          "Siswa menebak judul lagu bertema hewan untuk mengumpulkan poin",
+          "Siswa menyusun irama yang berubah dari tahap telur hingga dewasa",
+          "Siswa menyanyikan lagu kupu-kupu yang ceria sebagai pembuka kelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Tujuannya adalah pembelajaran yang bermakna, jadi musik perlu dipakai untuk mengolah isi materi. Lagu bertema kupu-kupu terdengar nyambung, tetapi tanpa mengolah tahap metamorfosis fungsinya baru sebatas hiburan.",
+        "evidence_quote": "Mengubah kelas menjadi ajang \"hiburan\" belum memenuhi tujuan itu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_kritik-evaluasi-masa-depan.html": [
+      {
+        "question": "Ahli psikometri mengetes lima kemampuan pada ratusan siswa. Hasil mana yang paling menguatkan kritik mereka terhadap teori Gardner?",
+        "options": [
+          "Skor satu kemampuan tidak bisa dipakai untuk menebak skor kemampuan lain",
+          "Siswa yang unggul di satu kemampuan cenderung unggul juga di yang lain",
+          "Skor satu kemampuan naik setelah siswa berlatih di kemampuan tersebut",
+          "Siswa yang unggul di satu kemampuan cenderung lemah di kemampuan lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Kritiknya menyasar anggapan bahwa kecerdasan-kecerdasan itu benar-benar terpisah. Skor yang naik bersama menandakan hubungan antarkemampuan, sedangkan skor yang tidak bisa saling menebak malah mendukung keterpisahan.",
+        "evidence_quote": "sebagian besar penelitian menunjukkan adanya korelasi positif yang kuat antara berbagai kemampuan mental",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rumus I = g + s, seorang siswa mendapat performa musik (I) 80 dan kecerdasan umumnya (g) 50. Menurut kritikus, bagian mana yang disebut Gardner sebagai kecerdasan musikal?",
+        "options": [
+          "130, yaitu gabungan keduanya",
+          "50, yaitu kecerdasan umumnya",
+          "80, yaitu seluruh performa musiknya",
+          "30, yaitu kemampuan spesifiknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kritikus menilai yang disebut kecerdasan oleh Gardner hanyalah faktor s atau bakat. Dari rumus itu, s = 80 − 50 = 30, sedangkan angka 80 masih memuat kecerdasan umum.",
+        "evidence_quote": "Kritikus berpendapat bahwa apa yang disebut Gardner sebagai kecerdasan sebenarnya hanyalah faktor $s$ atau sekadar bakat (*talents*).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebagian ahli keberatan bila kemampuan interpersonal disebut kecerdasan. Apa dasar keberatan mereka?",
+        "options": [
+          "Kemampuan itu diragukan keberadaannya pada manusia",
+          "Kemampuan itu sudah tercakup dalam tes IQ yang lama",
+          "Kemampuan itu dinilai lebih mirip ciri kepribadian",
+          "Kemampuan itu hanya tumbuh di lingkungan yang ramai"
+        ],
+        "answer_index": 2,
+        "explanation": "Mereka melihatnya lebih dekat dengan ciri seperti extraversion atau agreeableness daripada kemampuan kognitif murni. Yang dipersoalkan adalah label kecerdasannya, sedangkan kemampuan itu sendiri diakui ada.",
+        "evidence_quote": "kecerdasan interpersonal dan intrapersonal lebih tepat dikategorikan sebagai ciri kepribadian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lembaga menawarkan tes sekali duduk untuk menentukan tipe kecerdasan anak. Dari pandangan Gardner, apa keberatan utamanya?",
+        "options": [
+          "Anak perlu berlatih dulu agar hasilnya lebih tinggi",
+          "Anak akan mendapat hasil yang sama dengan tes IQ",
+          "Anak baru boleh mengikutinya di bawah psikolog klinis",
+          "Anak bisa mendapat label baru dari hasil tes tersebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Gardner menolak pembuatan tes semacam ini karena khawatir muncul pelabelan baru pada anak. Sampai saat ini juga belum ada tes kecerdasan majemuk yang diakui secara universal di ranah klinis, siapa pun yang memberikannya.",
+        "evidence_quote": "menolak ide pembuatan tes semacam ini karena khawatir akan memunculkan pelabelan baru pada anak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa memetakan profil kecerdasan majemuk seorang anak jauh lebih mahal dan lama daripada memberinya tes tertulis?",
+        "options": [
+          "Soalnya perlu disusun khusus untuk tiap anak",
+          "Ia perlu diamati di berbagai situasi sehari-hari",
+          "Hasilnya perlu disepakati oleh sejumlah psikolog",
+          "Ia perlu mengulang tes yang sama beberapa kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Profil lengkap menuntut observasi jangka panjang dalam berbagai situasi. Mengulang tes tertulis tidak menggantikannya, sebab kemampuan seperti musikal dan kinestetik jauh lebih sulit dinilai lewat pilihan ganda.",
+        "evidence_quote": "mengukur profil kecerdasan lengkap seorang individu membutuhkan observasi jangka panjang dalam berbagai situasi nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gardner memandang kecerdasan sebagai potensi biopsikologis. Bagaimana pandangan itu menjelaskan anak yang kemampuan musiknya muncul setelah ia pindah ke keluarga pemusik?",
+        "options": [
+          "Lingkungan baru mengaktifkan kapasitas yang telah ada",
+          "Lingkungan baru membentuk kapasitas yang semula kosong",
+          "Kapasitasnya muncul sendiri tanpa pengaruh lingkungan",
+          "Gaya belajarnya berubah mengikuti kebiasaan keluarga itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Potensi biopsikologis berarti ada kapasitas saraf yang bisa diaktifkan oleh budaya atau lingkungan. Jadi, dua hal bekerja bersama: dasar biologis dan lingkungan yang membangunkannya.",
+        "evidence_quote": "kecerdasan merepresentasikan kapasitas saraf yang bisa diaktifkan oleh budaya atau lingkungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gardner membedakan kecerdasan dari gaya belajar. Kalimat mana yang menggambarkan kecerdasan?",
+        "options": [
+          "Ia bisa menemukan letak kesalahan pada sebuah denah",
+          "Ia lebih senang membaca buku yang banyak gambarnya",
+          "Ia lebih nyaman belajar sambil mendengarkan musik",
+          "Ia memilih berdiskusi dulu sebelum mulai menulis"
+        ],
+        "answer_index": 0,
+        "explanation": "Menurut Gardner, kecerdasan adalah kemampuan memecahkan masalah, sedangkan gaya belajar adalah cara yang disukai saat mendekati materi. Senang pada buku bergambar menunjukkan kesukaan dan belum menunjukkan kemampuan spasial.",
+        "evidence_quote": "kecerdasan adalah kemampuan memecahkan masalah, sementara gaya belajar adalah cara pendekatan yang disukai seseorang terhadap materi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "AI kini cepat mengerjakan tugas logika dan bahasa. Kemampuan pekerja mana yang diprediksi menjadi jauh lebih berharga?",
+        "options": [
+          "Merangkum laporan panjang dalam waktu singkat",
+          "Menyusun jadwal dari ratusan data pesanan",
+          "Menerjemahkan surat resmi ke beberapa bahasa",
+          "Menangkap kegelisahan rekan yang tidak terucap"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang diprediksi naik nilainya adalah empati dari kecerdasan interpersonal dan pencarian makna dari kecerdasan eksistensial. Merangkum, menerjemahkan, dan mengolah data termasuk wilayah bahasa dan logika yang dikerjakan AI dengan cepat.",
+        "evidence_quote": "kecerdasan manusia yang lebih kompleks seperti empati dari kecerdasan interpersonal dan pencarian makna dari kecerdasan eksistensial diprediksi akan menjadi jauh lebih berharga di dunia kerja",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah sekolah berbasis kecerdasan majemuk sukses mengembangkan bakat seni dan sosial siswanya, tetapi peringkat ujian standarnya merosot. Apa penyebab yang paling masuk akal?",
+        "options": [
+          "Kurikulum itu baru diterapkan pada sebagian pelajaran di sekolah",
+          "Ujian itu menilai seni dan kecakapan sosial dengan ukuran yang lebih ketat",
+          "Ujian itu mengukur bidang yang berbeda dari yang dikembangkan",
+          "Bakat seni dan sosial menghambat kemampuan logika para siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Ujian terstandar bertumpu pada kemampuan logis-matematis dan linguistik, sedangkan keberhasilan sekolah ada di bidang lain. Penurunan itu menunjukkan ukuran yang berbeda dan tidak berarti seni merusak logika.",
+        "evidence_quote": "mereka kurang berhasil memenuhi tuntutan standar sistem pendidikan yang masih berpusat pada parameter konvensional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa kuat dalam gerak tubuh, tetapi kesulitan memahami besar sudut untuk ujian. Langkah mana yang merupakan bridge mapping?",
+        "options": [
+          "Mengganti nilai ujian geometrinya dengan nilai olahraga",
+          "Menambah jam olahraganya agar rasa percaya dirinya naik",
+          "Memintanya membentuk berbagai sudut dengan kedua lengan",
+          "Memberinya lebih banyak latihan soal sudut secara tertulis"
+        ],
+        "answer_index": 2,
+        "explanation": "Bridge mapping memakai kekuatan siswa sebagai jembatan menuju materi yang diujikan. Latihan tertulis mengejar materinya tanpa jembatan, sedangkan mengganti nilai ujian meninggalkan materinya.",
+        "evidence_quote": "sebagai jembatan untuk membantu siswa menguasai materi yang diujikan seperti geometri",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/13_melihat-kacamata-kritis.html": [
+      {
+        "question": "Temuan mana yang paling menjawab keberatan psikolog kognitif terhadap teori kecerdasan majemuk?",
+        "options": [
+          "Hasil tes yang memperlihatkan tiap kecerdasan berdiri sendiri",
+          "Laporan sekolah bahwa siswanya kini merasa lebih percaya diri",
+          "Pengamatan baru tentang ragam kecerdasan di berbagai budaya",
+          "Survei yang memperlihatkan guru puas memakai teori itu di kelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Keberatan mereka adalah minimnya data terukur bahwa kecerdasan-kecerdasan itu terpisah. Pengamatan antropologis sudah banyak dipakai Gardner, sedangkan kepuasan guru menunjukkan popularitas teorinya dan belum menguji isinya.",
+        "evidence_quote": "Minim data kuantitatif yang mendukung pemisahan delapan kecerdasan secara independen.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kritik terhadap teori Gardner memakai analogi ponsel: prosesor yang lemah ikut menurunkan kinerja kamera. Apa yang diwakili kedua bagian itu?",
+        "options": [
+          "Kamera mewakili bakat bawaan, prosesor mewakili hasil latihan",
+          "Kamera mewakili satu kemampuan, prosesor mewakili faktor g",
+          "Kamera mewakili kepribadian, prosesor mewakili kecerdasan",
+          "Kamera mewakili faktor g, prosesor mewakili satu kemampuan"
+        ],
+        "answer_index": 1,
+        "explanation": "Prosesor adalah sistem pusat yang memengaruhi bagian lain, dan dalam psikologi perannya disamakan dengan faktor g. Kamera dan baterai tampak terpisah, seperti kemampuan yang tampak berdiri sendiri padahal bergantung pada pusat yang sama.",
+        "evidence_quote": "Dalam psikologi, sistem pusat ini sering disebut sebagai faktor $g$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan persamaan Skor Tes = g + s, apa yang diperkirakan terjadi pada orang yang nilai g-nya lebih tinggi daripada orang lain, sementara s keduanya sama?",
+        "options": [
+          "Skornya tinggi di satu tes, rendah di tes lain",
+          "Skornya sama karena g berada di luar tes",
+          "Skornya lebih tinggi di berbagai jenis tes",
+          "Skornya lebih tinggi hanya di tes logika"
+        ],
+        "answer_index": 2,
+        "explanation": "g adalah kecerdasan umum yang ikut masuk ke setiap skor, sehingga pengaruhnya menyebar ke banyak tes. Keunggulan di satu jenis tes saja lebih cocok dijelaskan oleh s, yaitu kemampuan spesifik.",
+        "evidence_quote": "orang yang unggul dalam tes logika cenderung juga memiliki kemampuan verbal yang baik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penari andal disebut \"cerdas kinestetik\". Apa yang dipertanyakan para pengkritik Gardner dari sebutan itu?",
+        "options": [
+          "Apa gunanya menari di dunia pendidikan",
+          "Apakah kemahiran penari itu sungguh nyata",
+          "Apakah menari dapat dipelajari orang dewasa",
+          "Apa bedanya sebutan itu dengan keterampilan fisik"
+        ],
+        "answer_index": 3,
+        "explanation": "Para pengkritik tidak menyangkal kemahiran si penari. Mereka mempertanyakan mengapa hal yang lazim disebut bakat atau keterampilan fisik perlu diberi nama kecerdasan.",
+        "evidence_quote": "para pengkritik mempertanyakan letak perbedaan antara kecerdasan dan keterampilan fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagian ahli khawatir terjadi \"inflasi istilah\" pada kata kecerdasan. Apa yang mereka takutkan?",
+        "options": [
+          "Jumlah jenis tes kecerdasan bertambah sampai sulit dibandingkan",
+          "Kata bakat makin dihargai sehingga kecerdasan terasa kurang penting",
+          "Arti khusus kata itu memudar karena hampir semua hal dinamai demikian",
+          "Skor tes kecerdasan terus naik dari satu generasi ke generasi lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketika segalanya disebut kecerdasan, makna asli yang berkaitan dengan pemrosesan kognitif dan pemecahan masalah abstrak bisa memudar. Yang mengalami inflasi di sini adalah pemakaian katanya, sedangkan naiknya skor tes adalah soal lain.",
+        "evidence_quote": "Ketika segalanya disebut sebagai kecerdasan, makna asli kata tersebut yang berkaitan dengan pemrosesan kognitif dan pemecahan masalah abstrak bisa memudar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah poster menggambar otak dengan delapan ruang bersekat, satu untuk setiap kecerdasan Gardner. Apa masalah poster itu dari sisi neurosains?",
+        "options": [
+          "Ukuran ruangnya mestinya mengikuti kecerdasan dominan",
+          "Ruang untuk kecerdasan eksistensial belum digambar",
+          "Letak setiap ruang di otak berbeda pada tiap orang",
+          "Bagian otak bekerja terpadu tanpa sekat sekaku gambar itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Penelitian belum menemukan area otak yang terisolasi sepenuhnya dan cocok dengan delapan kecerdasan itu. Menggeser letak atau mengubah ukuran ruang tidak menyelesaikan masalahnya, karena anggapan adanya sekat tetap dipertahankan.",
+        "evidence_quote": "Otak manusia bekerja secara integratif. Bagian-bagiannya tidak terpisah kaku seperti laci lemari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mengajarkan perkalian hanya lewat tarian kepada murid yang ia anggap bergaya belajar kinestetik, dengan alasan mengikuti Gardner. Apa kelemahan alasannya?",
+        "options": [
+          "Gagasan gaya belajar itu sendiri ditolak oleh Gardner",
+          "Gaya belajar murid itu belum dipastikan lewat tes",
+          "Gardner menyarankan gaya visual untuk pelajaran berhitung",
+          "Gaya belajar kinestetik lebih cocok untuk pelajaran seni"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru itu mencampur kecerdasan majemuk dengan gaya belajar, lalu memakai Gardner untuk membenarkan metode tanpa dasar bukti. Tes gaya belajar pun tidak memperbaiki alasannya, sebab gagasan dasarnya ditolak Gardner.",
+        "evidence_quote": "Gardner sendiri menolak gagasan Gaya Belajar tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan memilih manajer karena tes musiknya cemerlang dan mengabaikan skor logika serta verbalnya. Mengapa cara ini berisiko?",
+        "options": [
+          "Tes musik baru berguna bila digabungkan dengan tes naturalis dan kinestetik",
+          "Kemampuan umum lebih andal untuk memperkirakan kinerja kerja kompleks",
+          "Tes musik baru adil bila semua calon pernah mendapat pelajaran musik",
+          "Orang yang unggul dalam musik cenderung lemah dalam menganalisis laporan"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor logika dan verbal menjadi inti faktor g, yang sering kali andal untuk memprediksi performa pada pekerjaan kompleks. Keragaman bakat tetap dihargai dalam tim, dan unggul di musik tidak berarti lemah di analisis.",
+        "evidence_quote": "sering kali menjadi indikator andal untuk memprediksi performa pada pekerjaan kompleks",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengulas menulis, \"Ada satu pola yang terus muncul dalam tes kemampuan manusia, dan teori ini melewatinya begitu saja.\" Kritik jenis apa yang ia sampaikan terhadap Gardner?",
+        "options": [
+          "Terminologi, karena bakat ikut disebut kecerdasan",
+          "Teoretis, karena temuan faktor g diabaikan",
+          "Empiris, karena data pemisahannya minim",
+          "Praktis, karena metode mengajarnya lemah bukti"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola yang terus muncul itu adalah faktor g, dan mengabaikannya termasuk kritik teoretis. Kritik empiris berdekatan, tetapi sasarannya adalah kurangnya data dari Gardner untuk mendukung pemisahan kecerdasan.",
+        "evidence_quote": "Mengabaikan faktor $g$ (*general intelligence*) yang lazim ditemukan dalam pengukuran psikometri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah menimbang semua kritik ilmiah, bagaimana nilai teori kecerdasan majemuk paling tepat dirangkum?",
+        "options": [
+          "Berguna di sekolah, sehingga pemisahan kecerdasannya ikut terbukti",
+          "Keliru secara ilmiah, sehingga manfaatnya bagi guru dan orang tua ikut gugur",
+          "Berguna secara sosial, sedangkan pemisahan kecerdasannya kurang terbukti",
+          "Berguna secara ilmiah, sedangkan manfaat sosialnya belum terlihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Gagasan ini membuka jalan untuk lebih menghargai sisi unik setiap individu. Dari kacamata sains, kemampuan kognitif saling berkaitan, jadi manfaat sosialnya tidak bisa dipakai sebagai bukti ilmiah.",
+        "evidence_quote": "Secara sosial, gagasan ini telah membuka jalan bagi pendidik dan orang tua untuk lebih menghargai sisi unik setiap individu. Namun dari kacamata sains, kemampuan kognitif manusia adalah entitas yang saling berkaitan dan bekerja bersama, melampaui pengelompokan yang sepenuhnya terpisah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/14_strategi-mengembangkan.html": [
+      {
+        "question": "Kamu ingin mengenali kekuatanmu lewat kondisi flow. Kegiatan mana yang paling layak dicatat sebagai petunjuk?",
+        "options": [
+          "Menulis laporan yang paling banyak memakan jam kerjamu",
+          "Menyusun data sampai kamu tidak sadar hari sudah sore",
+          "Memasak hidangan yang paling sering dipuji keluargamu",
+          "Merapikan arsip yang bisa kamu selesaikan paling cepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanda yang dicari adalah hilangnya jejak waktu karena terlalu asyik. Pekerjaan yang memakan banyak jam bisa saja terasa panjang, dan pujian orang lain tidak menunjukkan apa yang kamu alami saat melakukannya.",
+        "evidence_quote": "Amati baik-baik saat-saat ketika kamu merasa kehilangan jejak waktu karena terlalu asyik dengan suatu aktivitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam jurnal mingguan berskala 1 sampai 10, seseorang memberi skor 9 untuk memperbaiki sepeda dan 3 untuk menulis pidato. Apa yang bisa ia baca dari dua skor itu?",
+        "options": [
+          "Memperbaiki sepeda lebih sering ia lakukan",
+          "Memperbaiki sepeda lebih gampang ia kuasai",
+          "Memperbaiki sepeda lebih berguna bagi hidupnya",
+          "Memperbaiki sepeda adalah tipe tetap dirinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor jurnal itu mencatat tingkat kemudahan menguasai tugas. Hasilnya dipakai sebagai peta tanpa memasang label permanen, jadi kemampuan menulis pidatonya masih bisa dikembangkan.",
+        "evidence_quote": "berikan skor 1 sampai 10 berdasarkan tingkat kemudahan dalam menguasai tugas tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Dari dulu aku lemah berhitung, jadi percuma berlatih.\" Gagasan mana yang paling langsung membantah ucapannya?",
+        "options": [
+          "Otak punya jalur tercepat yang berbeda-beda pada setiap orang",
+          "Otak akan mengimbangi bidang lemah dengan bidang yang kuat",
+          "Otak dapat membentuk koneksi saraf baru lewat latihan berulang",
+          "Otak menyimpan kemampuan berhitung yang akan muncul sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemampuan otak ini disebut neuroplastisitas, dan pemicunya adalah pengalaman serta latihan berulang. Adanya jalur tercepat yang berbeda hanya menjelaskan kekuatan seseorang, belum menjawab apakah bidang lemahnya bisa berkembang.",
+        "evidence_quote": "kemampuan untuk membentuk koneksi saraf baru berdasarkan pengalaman dan latihan berulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mempelajari satu kosakata baru setiap hari untuk melatih kecerdasan linguistik. Langkah lanjutan mana yang dianjurkan?",
+        "options": [
+          "Memakainya saat mengobrol dengan orang lain",
+          "Menelusuri asal-usulnya lewat kamus besar",
+          "Menulisnya berulang kali di buku catatan",
+          "Mengujinya sendiri dengan kartu hafalan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata baru perlu dipaksa masuk ke percakapan nyata supaya terpakai. Menulis berulang dan kartu hafalan berhenti pada mengingat kata, sedangkan yang dilatih di sini adalah penggunaannya.",
+        "evidence_quote": "membiasakan diri mempelajari satu kosakata baru setiap hari, lalu memaksakan diri menggunakannya dalam percakapan nyata",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kemajuan latihan digambarkan dengan P = I × K², dengan I intensitas dan K konsistensi. Rencana latihan mana yang memberi nilai P terbesar?",
+        "options": [
+          "Intensitas 9 dan konsistensi 2",
+          "Intensitas 20 dan konsistensi 1",
+          "Intensitas 5 dan konsistensi 3",
+          "Intensitas 3 dan konsistensi 4"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari yang terbesar, hasilnya 3 × 16 = 48, 5 × 9 = 45, 9 × 4 = 36, dan 20 × 1 = 20. Rumus ini hanya ilustrasi bahwa konsistensi lebih berdampak daripada latihan ekstrem yang jarang. Bila K lupa dikuadratkan, urutannya terbalik.",
+        "evidence_quote": "Konsistensi jauh lebih berdampak ketimbang latihan ekstrem yang jarang dilakukan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin melatih orientasi ruang saat pergi ke museum yang belum pernah kamu kunjungi. Cara mana yang paling melatihnya?",
+        "options": [
+          "Bertanya kepada warga di setiap persimpangan sampai tiba di sana",
+          "Menulis daftar belokan, lalu membacanya langkah demi langkah",
+          "Mempelajari peta dahulu, lalu menempuh rutenya dari ingatan",
+          "Mengikuti arahan GPS sambil menghafal nama jalan yang dilewati"
+        ],
+        "answer_index": 2,
+        "explanation": "Latihan ini mengandalkan ingatan visual atas peta fisik yang dipelajari sebelum berangkat. Mengikuti GPS atau membaca daftar belokan membuat arah datang dari luar, sehingga gambaran ruang di kepala kurang dipakai.",
+        "evidence_quote": "cukup dengan mempelajari peta fisik sebelum berangkat dan mengandalkan ingatan visual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk melatih kecerdasan musikal, kamu memutar lagu dari genre yang asing bagimu. Apa yang sebaiknya kamu lakukan sambil mendengarkan?",
+        "options": [
+          "Mengulang lagunya sampai terasa enak di telinga",
+          "Menghafal liriknya sampai bisa ikut bernyanyi lancar",
+          "Mengurai alat musik apa saja yang berbunyi di latar",
+          "Mencari tahu sejarah genre itu dan para pemainnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tantangannya adalah membedah lagu dan mengidentifikasi instrumen yang dimainkan di latar belakang. Mengulang lagu sampai terbiasa membuatnya akrab, tetapi telinga belum tentu dilatih memilah bunyi.",
+        "evidence_quote": "cobalah membedah dan mengidentifikasi instrumen apa saja yang dimainkan di latar belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menelusuri jejak masa lalu, kamu ingat teman-teman sering datang untuk curhat. Apa yang membuat kebiasaan itu menjadi sinyal kecerdasan interpersonal?",
+        "options": [
+          "Mereka merasa dipahami ketika bercerita kepadamu",
+          "Mereka menganggap hidupmu lebih teratur daripada mereka",
+          "Mereka terhibur karena kamu pandai mencairkan suasana",
+          "Mereka percaya kamu punya banyak waktu untuk mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang menjadi petunjuk adalah alasan mereka datang: di dekatmu mereka merasa dipahami. Pandai mencairkan suasana memang menyenangkan, tetapi belum menunjukkan bahwa kamu menangkap apa yang mereka rasakan.",
+        "evidence_quote": "Apakah teman-teman sering menjadikanmu tempat curhat utama karena merasa dipahami?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang insinyur yang canggung berbicara menjelaskan arah proyek kepada timnya lewat flowchart. Seorang pelukis sulit berhitung. Langkah mana yang memakai strategi serupa?",
+        "options": [
+          "Memilih proyek kecil yang berjalan tanpa anggaran",
+          "Menyerahkan urusan anggarannya kepada seorang teman",
+          "Mengikuti kursus pembukuan setiap akhir pekan",
+          "Menggambar anggarannya sebagai balok berwarna"
+        ],
+        "answer_index": 3,
+        "explanation": "Insinyur itu memakai kekuatannya untuk menopang bidang yang lemah, seperti pelukis yang membaca angka lewat warna. Kursus juga bisa mengembangkan bidang lemah, tetapi caranya melatih langsung tanpa memanfaatkan kekuatan yang sudah ada.",
+        "evidence_quote": "Untuk menutupi kecanggungan verbal, ia mengandalkan *flowchart* atau diagram arsitektur ketika harus menjelaskan arah proyek kepada tim",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang desainer kuat di bidang visual, kurang peka nada, dan sering kehilangan klien karena gugup berpresentasi. Rencana mana yang paling sesuai dengan gagasan pribadi polimatis?",
+        "options": [
+          "Melatih nada dan presentasi sampai setara dengan desainnya",
+          "Memperdalam desain sambil melatih presentasi secukupnya",
+          "Memperdalam desain dan melatih kepekaan nada secukupnya",
+          "Memusatkan seluruh latihan pada presentasi sampai mahir"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada dua arah: mengasah kekuatan utama dan menambal titik lemah yang menghambat. Presentasi menghambat kariernya sehingga perlu ditambal, sedangkan kepekaan nada tidak menjadi batu sandungan dalam pekerjaannya.",
+        "evidence_quote": "Kembangkan secukupnya kecerdasan yang selama ini menjadi batu sandungan utama dalam keseharian atau kariermu.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
