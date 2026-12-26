@@ -30,7 +30,7 @@ Jika ketidakpastian tentang masa depan tinggi dan harapan (dari diri sendiri ata
 
 - **Overthinking Kronis:** Menghabiskan waktu berjam-jam memikirkan "Bagaimana jika saya gagal?" atau "Bagaimana jika saya salah mengambil jurusan/pekerjaan?".
 - **Gangguan Tidur:** Kesulitan tidur karena otak terus memutar skenario-skenario buruk tentang masa depan yang belum terjadi.
-- **Gejala Fisik:** Jantung berdebar, keringat dingin, atau sesak napas ringan saat memikirkan jenjang karier atau status sosial.
+- **Gejala Fisik:** Jantung berdebar, keringat dingin, atau sesak napas ringan saat memikirkan jenjang karier atau status sosial. Kalau keluhan ini berulang, periksakan ke dokter karena penyebabnya bisa penyakit tubuh. Kalau dada terasa nyeri atau sesaknya berat dan datang mendadak, segera ke IGD rumah sakit terdekat.
 
 ### 3. Hilangnya Motivasi (Loss of Motivation)
 

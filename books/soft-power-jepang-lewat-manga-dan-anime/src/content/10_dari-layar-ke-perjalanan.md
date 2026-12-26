@@ -34,7 +34,7 @@ Bedanya, taman dan museum dirancang untuk menampung pengunjung. Ada tiket, jalur
 
 Kembali ke Kamakura. Kerumunan di perlintasan itu makin besar setelah film *Slam Dunk* dirilis pada Desember 2022. Padahal tempat itu jalur kereta dan jalan yang dipakai warga setiap hari. Inilah wajah lain wisata anime yang sering disebut *overtourism*. Kota menerima tamu sekaligus menanggung beban yang tidak tercatat dalam angka belanja.
 
-Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
+Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan. Kalau kamu ke sana, jangan berdiri di rel atau di badan jalan demi sebuah foto, dan tunggu di belakang palang begitu tanda peringatan berbunyi.
 
 ### Gagasan Utama
 
