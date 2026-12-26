@@ -1,0 +1,1589 @@
+{
+  "book": "neurobiologi-motivasi-dopamin",
+  "chapters": {
+    "content/01_mengapa-kita-melakukan-apa-yang-kita-lakukan.html": [
+      {
+        "question": "Seorang pegawai sudah sarapan dan badannya bugar. Namun sejak pagi ia hanya memandangi laporan yang belum dimulai. Jika tubuhnya diibaratkan mobil, bagian mana yang paling masuk akal diperiksa?",
+        "options": [
+          "Bahan bakar, yang memasok daya ke setiap sel tubuhnya",
+          "Mesin, yang memberi tenaga untuk menggerakkan seluruh badan",
+          "Mesin dan bahan bakar, yang bersama-sama menentukan arah laju",
+          "Navigasi dan gas, yang mengarahkan serta memantik tindakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem motivasi berperan seperti navigasi dan gas. Pegawai itu punya mesin (otot) dan bahan bakar (metabolisme) yang cukup, tetapi mobil tetap diam selama tidak ada perintah untuk bergerak menuju tujuan.",
+        "evidence_quote": "kendaraan itu tetap diam di garasi karena tidak ada perintah untuk bergerak menuju tujuan tertentu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang berkata, \"Aku membuka kulkas begitu saja, tanpa menghitung untung rugi.\" Mengapa ucapan itu tidak membantah gagasan bahwa motivasi adalah kalkulasi biaya dan imbalan?",
+        "options": [
+          "Kalkulasi itu baru dimulai setelah makanan dicicipi",
+          "Kalkulasi itu dilewati kalau imbalannya sudah pasti",
+          "Kalkulasi itu berlangsung di bawah sadar",
+          "Kalkulasi itu hanya dipakai untuk keputusan besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak menimbang biaya dan imbalan terus-menerus tanpa kita sadari. Karena itu, tidak merasa menghitung belum berarti tidak ada perhitungan. Prosesnya juga berjalan untuk tindakan kecil seperti membuka kulkas.",
+        "evidence_quote": "yang berlangsung secara terus-menerus di bawah sadar kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Otak membuat makan dan memecahkan masalah terasa menyenangkan. Kalau dilihat dari apa yang dijaga otak selama evolusi, bagaimana kedudukan rasa senang itu?",
+        "options": [
+          "Tujuan akhir otak, dengan makan sebagai salah satu jalannya",
+          "Keadaan dasar yang diusahakan otak agar bertahan sepanjang hari",
+          "Imbalan yang menyertai perilaku pendukung kelangsungan hidup",
+          "Hasil sampingan yang muncul terpisah dari urusan bertahan hidup"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugas otak adalah menjaga kelangsungan hidup. Sistem imbalan memberi rasa menyenangkan saat kita melakukan hal yang mendukung tugas itu. Kebahagiaan yang konstan tidak pernah menjadi sasarannya.",
+        "evidence_quote": "otak mengembangkan sistem imbalan internal yang memberikan perasaan menyenangkan saat kita melakukan aktivitas yang mendukung kelangsungan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mencium bau sate dari seberang jalan dan ingin membelinya. Ia melihat hujan deras, lalu tetap duduk di teras. Di tahap mana alur dorongan bertindaknya terhenti?",
+        "options": [
+          "Evaluasi nilai, karena rasa lapar dari dalam tubuh belum terdeteksi",
+          "Evaluasi nilai, karena upaya menembus hujan terasa tidak sepadan",
+          "Deteksi sinyal, karena hujan membuat bau sate tidak tertangkap otaknya",
+          "Inisiasi motorik, karena sinyal gerak terkirim lalu ditahan oleh ototnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bau sate sudah tertangkap, jadi tahap deteksi terlewati. Saat menimbang energi dan imbalan, otaknya menilai upaya menembus hujan terlalu besar. Sinyal ke sistem motorik baru dikirim kalau imbalan dinilai sepadan dengan upayanya.",
+        "evidence_quote": "Jika imbalan dinilai sepadan dengan upayanya, otak akan mengirimkan sinyal ke sistem motorik untuk mulai bergerak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Begitu melewati garis akhir, seorang pelari merasa lega dan senang. Temannya berkata, \"Itulah yang namanya motivasi.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Motivasi bekerja selama ia menuju garis akhir, sedangkan lega muncul sesudahnya",
+          "Motivasi dan rasa senang itu satu proses, yang berbeda hanya kekuatannya",
+          "Motivasi memang baru terbentuk setelah garis akhir, sebagai bekal lomba berikutnya",
+          "Motivasi adalah rasa senangnya, sedangkan rasa lega berasal dari ototnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Motivasi adalah dorongan saraf yang menggerakkan kita menuju tujuan. Lega dan senang di garis akhir muncul setelah tujuan tercapai, jadi keduanya perlu dibedakan walaupun terjadi berurutan.",
+        "evidence_quote": "Motivasi adalah dorongan saraf yang menggerakkan kita *menuju* tujuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kekuatan dorongan dirumuskan V = (R × p) / (1 + k × D) − C. Untuk sebuah tugas, R = 100, p = 0,5, k = 0,1, D = 10, dan C = 20. Berapa nilai V?",
+        "options": [
+          "V = 30",
+          "V = 80",
+          "V = 15",
+          "V = 5"
+        ],
+        "answer_index": 3,
+        "explanation": "Imbalan dikali peluang menghasilkan 50. Penundaan membaginya dengan 1 + 0,1 × 10 = 2, sehingga tersisa 25, lalu dikurangi biaya 20. Hasil 15 muncul kalau biaya dikurangkan sebelum dibagi, dan 30 muncul kalau penundaan atau peluangnya terlupa.",
+        "evidence_quote": "Nilai total atau kekuatan dorongan untuk bertindak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa sanggup berlatih gitar tiga jam sehari, tetapi selalu menunda soal matematika. Ia menyimpulkan bahwa dirinya pemalas. Penjelasan mana yang lebih sesuai dengan neurobiologi motivasi?",
+        "options": [
+          "Otaknya menilai imbalan dari matematika belum sebanding dengan upayanya",
+          "Otaknya belum menangkap soal matematika sebagai sinyal dari lingkungan",
+          "Otaknya kehabisan daya seluler karena metabolismenya terpakai bermain gitar",
+          "Otaknya kekurangan keteguhan mental untuk tugas yang berlangsung lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Kondisi yang disebut malas biasanya terjadi saat imbalan suatu tugas tidak terlihat cukup besar atau upayanya dianggap terlalu melelahkan. Latihan gitar tiga jam menunjukkan bahwa ia sanggup bertekun, jadi label pemalas kurang menjelaskan.",
+        "evidence_quote": "Tidak melihat imbalan yang cukup besar dari suatu tugas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gudang yang berantakan sudah lama dibiarkan pemiliknya. Hari ini ia sepakat dengan dirinya untuk merapikan selama 2 menit saja, dan ia pun mulai. Apa yang berubah dalam hitungan dorongannya (V)?",
+        "options": [
+          "k mengecil, sehingga V naik walaupun C tetap",
+          "D memendek, sehingga V naik walaupun C tetap",
+          "R membesar, sehingga V naik walaupun C tetap",
+          "C mengecil, sehingga V naik walaupun R tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan 2 menit memperkecil skala tugas, jadi yang turun adalah biaya (C). Imbalan dari gudang yang rapi (R) tidak bertambah. Karena C dikurangkan dalam rumus, nilai V naik ketika C turun.",
+        "evidence_quote": "Dengan memperkecil skala tugas, kamu menurunkan variabel **Cost ($C$)** secara nyata dalam kalkulasi otak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berniat menulis dua menit saja, lalu keterusan sampai setengah jam. Bagaimana gagasan inersia menjelaskan kejadian ini?",
+        "options": [
+          "Gerak yang dipertahankan lebih berat, jadi tekadnya ikut menguat",
+          "Gerak yang berjalan makin cepat, jadi waktunya terasa lebih singkat",
+          "Bagian terberat ada di awal, dan bagian itu sudah ia lewati",
+          "Beban tugas menyusut selama tugas itu dibiarkan diam"
+        ],
+        "answer_index": 2,
+        "explanation": "Benda diam cenderung tetap diam, dan menggerakkannya biasanya lebih berat daripada menjaga geraknya. Otak diumpamakan serupa: begitu tindakan pertama terjadi, sering kali kita terdorong untuk meneruskannya.",
+        "evidence_quote": "Menggerakkan benda yang diam biasanya terasa lebih berat daripada mempertahankan gerakannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin rutin membaca sebelum tidur, tetapi semangatnya naik turun. Langkah mana yang paling sejalan dengan cara otak menghitung dorongan?",
+        "options": [
+          "Menyiapkan hadiah besar untuk dirinya setelah sepuluh buku tamat",
+          "Menaruh buku di atas bantal dan mulai dari satu halaman",
+          "Melatih diri memunculkan rasa semangat setiap menjelang tidur",
+          "Menetapkan satu jam membaca tiap malam supaya hasilnya terasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Perasaan tidak selalu bisa kita kendalikan, sedangkan lingkungan dan cara menyajikan tugas bisa kita kelola. Buku yang sudah ada di bantal dan porsi kecil menurunkan biaya memulai. Porsi satu jam menaikkan biaya itu, dan nilai hadiah yang jauh menyusut karena penundaan.",
+        "evidence_quote": "Lingkungan dan cara kita menyajikan tugas kepada otak bisa kita kelola untuk memicu dorongan bertindak yang tepat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_anatomi-sistem-reward-otak.html": [
+      {
+        "question": "Bayangkan neuron di VTA berhenti memasok dopamin, sedangkan NAc dan PFC tetap utuh. Dalam analogi kendaraan, akibat mana yang paling mungkin?",
+        "options": [
+          "Pedal gas membuat pasokannya sendiri, sehingga dorongan tetap bertahan",
+          "Kemudi mengambil alih pasokan, sehingga arah tujuan menjadi lebih jelas",
+          "Rem kehilangan pasokan, sehingga tindakan impulsif justru menguat",
+          "Pedal gas kehilangan pasokan, sehingga dorongan mengejar imbalan melemah"
+        ],
+        "answer_index": 3,
+        "explanation": "VTA adalah rumah neuron yang memproduksi dopamin, seperti pabrik bahan bakar. NAc menerima dopamin itu dan mengubahnya menjadi tindakan. Tanpa kiriman dari VTA, pedal gas kekurangan dopamin untuk diubah menjadi dorongan.",
+        "evidence_quote": "VTA menyediakan energi dan bahan bakar motivasi agar kendaraan tersebut bisa bergerak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sedang menggebu-gebu dengan ide usaha baru. Ia berkata, \"VTA-ku sedang memilihkan tujuan yang tepat untukku.\" Di mana letak kekeliruannya?",
+        "options": [
+          "VTA menahan dorongan, sedangkan semangat dipasok oleh PFC",
+          "VTA menyimpan tujuan lama, sedangkan tujuan baru dipilih NAc",
+          "VTA memasok dorongan, sedangkan arah diurus bagian lain",
+          "VTA memilih tujuan, tetapi terbatas pada kebutuhan fisik"
+        ],
+        "answer_index": 2,
+        "explanation": "Semangat besar menandakan VTA aktif mengirim dopamin. Namun VTA hanya pabrik bahan bakar. Menentukan apakah dorongan itu layak diikuti adalah pekerjaan PFC, si kemudi dan rem.",
+        "evidence_quote": "Arah laju kendaraan tidak ia tentukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pasar, seseorang tertarik pada buah yang belum pernah ia lihat, lalu tangannya bergerak mengambilnya. Bagaimana dua kejadian itu dikaitkan dengan dua bagian NAc?",
+        "options": [
+          "Ketertarikan terkait shell, gerakan mengambil terkait core",
+          "Keduanya terkait core, karena shell bertugas membuat dopamin",
+          "Ketertarikan terkait core, gerakan mengambil terkait shell",
+          "Keduanya terkait shell, karena core bertugas menahan impuls"
+        ],
+        "answer_index": 0,
+        "explanation": "Shell berhubungan dengan emosi, rasa senang, dan pencarian hal baru, sehingga cocok dengan rasa tertarik pada buah asing. Core berperan dalam keputusan motorik dan eksekusi langsung, yaitu saat tangan bergerak.",
+        "evidence_quote": "Berperan aktif dalam pengambilan keputusan motorik dan eksekusi tindakan langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tawaran lewat di depan seseorang. Yang pertama hanya ia lirik, yang kedua membuatnya langsung berdiri dan menghampiri. Perbedaan apa yang paling mungkin terjadi di sirkuit imbalannya?",
+        "options": [
+          "Pada tawaran kedua, NAc menerima sinyal dopamin yang lebih kuat dari VTA",
+          "Pada tawaran kedua, NAc mengirim sinyal dopamin yang lebih kuat ke VTA",
+          "Pada tawaran kedua, PFC memberi kendali yang lebih kuat atas NAc",
+          "Pada tawaran kedua, NAc mulai memproduksi dopaminnya sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "NAc menilai seberapa kuat sinyal dopamin yang datang dari VTA. Kalau cukup kuat, NAc memicu dorongan fisik untuk bertindak. Aliran dopamin ini bergerak dari VTA ke NAc.",
+        "evidence_quote": "Jika sinyal dopamin yang diterima cukup kuat, NAc memicu dorongan fisik untuk bertindak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perilaku mana yang paling jelas menunjukkan kerja prefrontal cortex (PFC)?",
+        "options": [
+          "Menunda membeli tiket konser karena iuran sekolah jatuh tempo besok",
+          "Merasa tegang karena melihat tangga tempat dulu pernah terjatuh",
+          "Bergegas ke dapur karena tercium bau gorengan yang baru matang",
+          "Kembali ke sebuah warung karena ingat porsinya pernah besar"
+        ],
+        "answer_index": 0,
+        "explanation": "PFC memperkirakan akibat di masa depan dan menahan impuls demi tujuan yang lebih penting. Bergegas mengejar bau makanan lebih dekat dengan kerja NAc. Muatan emosi terkait amygdala, dan ingatan tempat imbalan terkait hippocampus.",
+        "evidence_quote": "PFC bertanggung jawab atas fungsi eksekutif, meliputi perencanaan strategis, penilaian moral, prediksi konsekuensi masa depan, dan pengendalian impuls.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah model sederhana menulis: Motivasi impulsif = Sinyal VTA × Aktivitas NAc / Kontrol PFC. Setelah begadang, kontrol PFC seseorang turun menjadi setengahnya, sedangkan dua besaran lain tetap. Apa ramalan model ini?",
+        "options": [
+          "Dorongan impulsifnya berkurang menjadi setengahnya",
+          "Dorongan impulsifnya menjadi satu setengah kali semula",
+          "Dorongan impulsifnya tetap, karena sinyal VTA tidak berubah",
+          "Dorongan impulsifnya menjadi dua kali lipat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kontrol PFC berada di penyebut. Membagi dengan angka yang tinggal setengahnya memberi hasil dua kali lebih besar. Jadi dorongan impulsif bisa menguat tanpa tambahan sinyal dari VTA, cukup karena remnya melemah.",
+        "evidence_quote": "maka penyebut dalam persamaan ini mengecil sehingga nilai motivasi untuk tindakan impulsif akan meningkat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seandainya hippocampus seseorang bekerja baik tetapi amygdala-nya terganggu, apa yang paling mungkin terjadi setelah ia menemukan warung soto yang enak?",
+        "options": [
+          "Ia terkesan oleh warungnya, tetapi sulit menunda untuk kembali",
+          "Ia ingat letak warungnya, tetapi kesan emosinya kurang tertanam",
+          "Ia terkesan oleh warungnya, tetapi sulit mengingat letaknya",
+          "Ia ingat letak warungnya, tetapi rasa laparnya berhenti muncul"
+        ],
+        "answer_index": 1,
+        "explanation": "Hippocampus mencatat konteks dan lokasi imbalan, sedangkan amygdala memberi muatan emosi pada pengalaman itu. Kalau hanya amygdala yang terganggu, catatan tempat masih ada, tetapi cap emosinya melemah.",
+        "evidence_quote": "Menandai pengalaman imbalan dengan muatan emosional: apakah hal tersebut menyenangkan, menakutkan, atau bernilai.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Foto nasi goreng yang sama terasa biasa saja sesudah makan siang, tetapi sangat menggoda ketika perut kosong. Mekanisme mana yang paling menjelaskan perbedaan itu?",
+        "options": [
+          "Hippocampus mencatat foto itu sebagai memori baru saat tubuh lapar",
+          "Lateral hypothalamus ikut mengaktifkan VTA saat tubuh lapar",
+          "PFC memperkuat rem terhadap dorongan makan saat tubuh lapar",
+          "NAc mengambil alih produksi dopamin dari VTA saat tubuh lapar"
+        ],
+        "answer_index": 1,
+        "explanation": "Lateral hypothalamus mengatur kebutuhan dasar seperti lapar dan haus. Ketika kebutuhan itu belum terpenuhi, ia mengaktifkan VTA, sehingga isyarat makanan lebih mudah menjadi dorongan.",
+        "evidence_quote": "Mengatur kebutuhan dasar seperti rasa lapar dan haus, yang mengaktifkan VTA saat kebutuhan fisik belum terpenuhi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kamu belajar, muncul pemberitahuan komentar baru dan jarimu bergerak membukanya. Urutan peran mana yang sesuai dengan sirkuit imbalan?",
+        "options": [
+          "PFC menangkap potensi imbalan, NAc memicu gerakan jari, VTA mencoba menahan",
+          "VTA menangkap potensi imbalan, PFC memicu gerakan jari, NAc mencoba menahan",
+          "VTA menangkap potensi imbalan, NAc memicu gerakan jari, PFC mencoba menahan",
+          "NAc menangkap potensi imbalan, VTA memicu gerakan jari, PFC mencoba menahan"
+        ],
+        "answer_index": 2,
+        "explanation": "VTA merespons kemungkinan validasi sosial dan mengirim dopamin. NAc mengubahnya menjadi gerakan jari. PFC adalah pihak yang memberi peringatan bahwa ada tugas lain, sehingga perannya menahan.",
+        "evidence_quote": "Nucleus Accumbens menerima lonjakan dopamin dan menginstruksikan jari kamu untuk terus melakukan gerakan menggulir",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Forum lama menampilkan kiriman per halaman, dan pembaca harus menekan tombol untuk lanjut. Dari sisi sirkuit otak, mengapa forum seperti ini lebih mudah ditinggalkan daripada infinite scroll?",
+        "options": [
+          "Pergantian halaman memindahkan tugas menggulir dari NAc ke hippocampus",
+          "Pergantian halaman memberi celah bagi PFC untuk mengambil kendali",
+          "Pergantian halaman membuat VTA berhenti menganggap kiriman sebagai imbalan",
+          "Pergantian halaman menambah dopamin sehingga pembaca lebih cepat puas"
+        ],
+        "answer_index": 1,
+        "explanation": "Infinite scroll dapat menstimulasi VTA terus-menerus tanpa jeda. Batas halaman menciptakan jeda itu, sehingga PFC sempat menimbang apakah kamu masih mau lanjut. Kiriman berikutnya sendiri tetap menawarkan potensi imbalan.",
+        "evidence_quote": "dapat menstimulasi VTA secara terus-menerus tanpa memberikan jeda waktu bagi PFC untuk mengambil alih kendali",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_mengenal-dopamin-molekul-motivasi.html": [
+      {
+        "question": "Temanmu mengunyah cokelat pelan-pelan sambil berkata, \"Rasa nikmat di mulut ini kerja dopamin.\" Ralat mana yang paling tepat?",
+        "options": [
+          "Rasa nikmat saat mengunyah baru melibatkan dopamin kalau kita lapar",
+          "Rasa nikmat saat mengunyah diperantarai sistem opioid endogen",
+          "Rasa nikmat saat mengunyah berasal dari dopamin yang terus memuncak",
+          "Rasa nikmat saat mengunyah adalah sisa dopamin dari aroma cokelatnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dopamin berurusan dengan pengejaran, misalnya saat kamu tergoda aroma dan mendekat. Ketika makanan sudah dikunyah, sensasi lezatnya diperantarai opioid endogen, termasuk endorfin.",
+        "evidence_quote": "Sensasi nikmat dan lezat yang kamu rasakan saat mengunyah sebenarnya diperantarai oleh sistem **opioid endogen**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tikus yang dopaminnya hampir habis tetap menunjukkan tanda menikmati saat cairan gula diteteskan ke mulutnya. Namun ia tidak melangkah ke makanan yang berjarak beberapa sentimeter. Apa yang ditunjukkan percobaan ini?",
+        "options": [
+          "Menyukai makanan bergantung pada dopamin lebih dari menginginkannya",
+          "Menginginkan makanan muncul dengan sendirinya selama rasa suka masih ada",
+          "Menginginkan dan menyukai bisa terpisah di dalam otak",
+          "Menginginkan dan menyukai melemah bersama ketika dopamin berkurang"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa suka (liking) pada tikus itu masih utuh, sedangkan dorongan mengejar (wanting) lumpuh. Kalau keduanya satu proses, hilangnya dopamin mestinya melemahkan dua-duanya.",
+        "evidence_quote": "tetap bisa menikmati cairan gula yang diteteskan langsung ke mulutnya (*liking* masih utuh)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bayangkan dopamin seseorang bekerja normal, tetapi sistem opioid endogennya melemah. Apa yang paling mungkin terjadi saat ada kue kesukaannya?",
+        "options": [
+          "Ia tetap terdorong mengambil kuenya dan lebih menikmati rasanya",
+          "Ia tetap terdorong mengambil kuenya, tetapi kurang menikmati rasanya",
+          "Ia enggan mengambil kuenya, tetapi tetap menikmatinya kalau disuapi",
+          "Ia enggan mengambil kuenya dan juga kurang menikmati rasanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dopamin mengatur sirkuit menginginkan, jadi dorongan ke arah kue masih ada. Opioid endogen mengatur sirkuit menyukai, jadi yang berkurang adalah kenikmatannya. Enggan mengambil tetapi tetap menikmati adalah pola yang muncul saat dopaminnya yang terganggu.",
+        "evidence_quote": "Dopamin mengatur sirkuit *wanting* (menginginkan), sedangkan molekul kimiawi lain seperti opioid endogen mengatur sirkuit *liking* (menyukai).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Berminggu-minggu seseorang antusias menyusun rencana liburan. Di hari kedua liburan yang berjalan lancar, antusiasme itu sudah reda. Apa penjelasan yang paling sesuai?",
+        "options": [
+          "Dopamin baru meningkat setelah liburan usai, saat kenangannya terbentuk",
+          "Opioid endogen menonjol selama menanti, lalu dopamin menggantikannya",
+          "Dopamin dan opioid memuncak bersama selama menanti, lalu habis bersama",
+          "Dopamin menonjol selama menanti dan mereda setelah hal itu didapat"
+        ],
+        "answer_index": 3,
+        "explanation": "Dopamin bekerja pada fase antisipasi, ketika imbalan masih dikejar. Setelah imbalan ada di tangan, dorongan itu mereda walaupun liburannya baik-baik saja. Opioid endogen justru berperan saat imbalan dinikmati.",
+        "evidence_quote": "dopamin bekerja pada proses antisipasi dan mereda begitu barangnya sudah kamu miliki",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa memilih belajar bahasa Jepang dan sama-sama giat di minggu pertama. Begitu bertemu ratusan kanji, yang satu lanjut berbulan-bulan, yang lain berhenti. Peran dopamin mana yang membedakan mereka?",
+        "options": [
+          "Arah, yaitu sasaran yang dipilih untuk diperhatikan",
+          "Antisipasi, yaitu bayangan akan hasil yang disukai",
+          "Intensitas, yaitu besarnya tenaga yang dikerahkan",
+          "Persistensi, yaitu daya tahan menghadapi rintangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Arah mereka sama karena memilih bahasa yang sama, dan intensitas di awal juga sama. Yang berbeda adalah seberapa lama mereka bertahan saat terhambat dan lelah, yaitu persistensi.",
+        "evidence_quote": "Menentukan seberapa lama kamu mampu bertahan di tengah hambatan dan rasa lelah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelamar masih menginginkan sebuah pekerjaan, tetapi menurut perkiraannya ia tidak akan diterima. Dalam analogi keledai yang mengejar wortel gantung, bagian mana yang lebih dulu goyah?",
+        "options": [
+          "Tongkat pengikat, yang melambangkan ekspektasi",
+          "Wortel, yang melambangkan imbalan yang diinginkan",
+          "Keledai yang lapar, yang melambangkan kebutuhan",
+          "Langkah kaki, yang melambangkan dorongan motorik"
+        ],
+        "answer_index": 0,
+        "explanation": "Wortelnya masih ada karena pekerjaan itu tetap ia inginkan. Yang berubah adalah perkiraannya tentang masa depan, dan dalam analogi ini perkiraan dilambangkan oleh tongkat pengikat.",
+        "evidence_quote": "Adalah ekspektasi dan kalkulasi masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu selalu membuka ponsel begitu ada titik merah, padahal isinya kebanyakan iklan yang tidak kamu nikmati. Mengapa dorongan itu bisa tetap muncul?",
+        "options": [
+          "Yang memicunya adalah harapan akan sesuatu yang baru",
+          "Yang memicunya adalah rasa puas dari iklan yang dibuka sebelumnya",
+          "Yang memicunya adalah endorfin yang dilepas saat titik merah terlihat",
+          "Yang memicunya adalah turunnya dopamin setiap kali ponsel berbunyi"
+        ],
+        "answer_index": 0,
+        "explanation": "Notifikasi memicu dopamin karena menawarkan kemungkinan informasi baru. Dorongan membuka sering datang dari antisipasi itu, jadi ia bisa muncul walaupun kontennya sendiri jarang memberi kenikmatan.",
+        "evidence_quote": "memicu lonjakan dopamin karena menawarkan potensi \"informasi baru\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa menunda satu bab skripsi selama berminggu-minggu. Setelah dikerjakan, ternyata bab itu selesai dalam sehari dan tidak rumit. Apa yang paling mungkin menahannya selama ini?",
+        "options": [
+          "Tugas yang tidak rumit memberi tantangan yang terlalu kecil bagi otaknya",
+          "Rasa puas dari bab sebelumnya masih bertahan sehingga ia berhenti mengejar",
+          "Bayangan akan lelah dan bosan menekan dorongannya sebelum mulai",
+          "Harapan akan hasil yang bagus menekan dopaminnya sebelum mulai"
+        ],
+        "answer_index": 2,
+        "explanation": "Penundaan sering berawal dari antisipasi terhadap rasa lelah atau bosan, yang menekan pelepasan dopamin. Tugasnya sendiri belum tentu terlalu sulit, seperti terlihat dari bab yang selesai dalam sehari.",
+        "evidence_quote": "penundaan berawal dari **antisipasi** terhadap rasa lelah atau kebosanan yang menekan pelepasan dopamin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengganti target \"selesaikan laporan\" dengan delapan langkah kecil yang bisa dicentang. Bagaimana cara ini membantu dari sisi dopamin?",
+        "options": [
+          "Setiap centang mengalihkan tugas dari dopamin ke sistem opioid endogen",
+          "Pelepasan dopamin tertahan dan baru terjadi ketika langkah kedelapan selesai",
+          "Setiap centang memuaskan keinginan sehingga otak boleh berhenti mengejar",
+          "Setiap centang memberi sinyal kemajuan yang menyokong langkah berikutnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyelesaikan satu langkah kecil memberi otak sinyal kemajuan yang ikut memicu pelepasan dopamin. Energi itu dipakai untuk langkah berikutnya, jadi dorongan tidak perlu menunggu sampai seluruh laporan selesai.",
+        "evidence_quote": "otak menerima sinyal kemajuan (*progress signal*) yang melepaskan dopamin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelompok purba sama-sama mendapat buruan besar. Kelompok pertama kembali mencari makanan beberapa hari kemudian, sedangkan kelompok kedua menetap sampai persediaannya habis. Sifat dopamin mana yang tampak pada kelompok pertama?",
+        "options": [
+          "Rasa puas atas target sebelumnya bertahan lama dan menjadi tenaga",
+          "Rasa nikmat saat makan tersimpan dan berubah menjadi dorongan mencari",
+          "Dorongan mencari muncul lagi walaupun target sebelumnya tercapai",
+          "Dorongan mencari muncul lagi karena target sebelumnya mengecewakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Dopamin tidak terpuaskan secara permanen, sehingga pencarian berlanjut setelah satu keberhasilan. Bagi manusia purba, sifat ini membantu mereka tetap punya makanan saat musim dingin tiba.",
+        "evidence_quote": "Ia mendorong manusia untuk terus mencari dan menjelajahi hal-hal baru.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_dopamin-tonik-vs-fasik.html": [
+      {
+        "question": "Alat ukur mencatat dua pola dopamin. Pola X naik sesaat setelah bel berbunyi dan hilang dalam dua detik. Pola Y hampir rata dari pagi sampai siang. Bagaimana keduanya digolongkan?",
+        "options": [
+          "X adalah dopamin fasik, Y adalah dopamin tonik",
+          "Keduanya dopamin tonik, yang satu terganggu dan yang satu normal",
+          "Keduanya dopamin fasik, yang satu kuat dan yang satu lemah",
+          "X adalah dopamin tonik, Y adalah dopamin fasik"
+        ],
+        "answer_index": 0,
+        "explanation": "Dopamin fasik muncul mendadak sebagai respons terhadap pemicu dan bertahan milidetik hingga detik. Dopamin tonik adalah kadar latar yang stabil selama berjam-jam hingga berhari-hari.",
+        "evidence_quote": "Bertahan dalam hitungan milidetik hingga detik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam perumpamaan laut dan kapal, level dopamin tonik sedang sangat rendah. Lalu datang satu pemicu yang menggembirakan. Gambaran mana yang cocok?",
+        "options": [
+          "Air surut, sehingga gelombang tidak bisa muncul dan kapal tetap diam",
+          "Air surut, sehingga gelombang yang datang belum tentu mengangkat kapal",
+          "Air surut, sehingga gelombang yang datang lebih mudah mengangkat kapal",
+          "Air surut, lalu satu gelombang membuat permukaannya pasang berhari-hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Permukaan air melambangkan level tonik, dan pemicu yang menggembirakan adalah gelombang fasik. Gelombangnya tetap bisa muncul, tetapi kalau permukaannya terlalu rendah, dorongannya mungkin tidak cukup. Gelombang bersifat sementara, jadi ia tidak menggantikan permukaan air.",
+        "evidence_quote": "Jika baseline kamu terlalu rendah, gelombang setinggi apa pun mungkin tidak cukup untuk membuat kamu bergerak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama sebulan, empat orang menjalankan kebiasaan yang berbeda. Kebiasaan siapa yang paling menyasar dopamin tonik?",
+        "options": [
+          "Yang tidur dan bangun pada jam yang sama setiap hari",
+          "Yang merayakan tiap bab selesai dengan camilan lezat",
+          "Yang mencoba tempat makan baru setiap pulang kerja",
+          "Yang menyalakan notifikasi berita dari pagi sampai malam"
+        ],
+        "answer_index": 0,
+        "explanation": "Level tonik dipengaruhi pola hidup seperti tidur, nutrisi, dan ritme sirkadian. Camilan lezat, hal baru, dan notifikasi adalah pemicu fasik. Mengulangnya setiap hari tetap menghasilkan lonjakan yang sementara.",
+        "evidence_quote": "Pola hidup, tidur, nutrisi, ritme sirkadian, paparan cahaya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sedang membaca dengan tenang. Terdengar ketukan di pintu, dan ia langsung menoleh lalu berdiri. Kerja dopamin mana yang paling tampak?",
+        "options": [
+          "Tonik, yang menarik perhatian dan memicu tindakan segera",
+          "Fasik, yang menarik perhatian dan memicu tindakan segera",
+          "Tonik, yang menetapkan ambang kesiapan untuk bergerak",
+          "Fasik, yang menjaga suasana hati tetap rata sepanjang hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Reaksi cepat terhadap satu isyarat adalah ciri dopamin fasik: perhatian beralih, lalu tindakan menyusul. Dopamin tonik mengatur ambang kesiapan dan suasana hati secara umum, tanpa terikat pada satu ketukan.",
+        "evidence_quote": "Mengalihkan perhatian kita pada sesuatu yang dianggap penting oleh otak dan memicu tindakan segera.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana otak menanggapi lonjakan dopamin yang sangat besar? Pilih perumpamaan yang paling sesuai dengan prinsip homeostasis.",
+        "options": [
+          "Bola salju yang makin besar selama terus menggelinding menuruni lereng",
+          "Baterai yang menyimpan kelebihan daya supaya bisa dipakai keesokan harinya",
+          "Pegas yang aus dan kehilangan tenaga setelah terlalu sering ditekan",
+          "Keran otomatis yang mengecil saat air di tangki naik terlalu tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Homeostasis berarti otak berusaha menyeimbangkan kadar dopamin, sehingga lonjakan besar ditanggapi dengan kompensasi ke arah sebaliknya. Baterai menyimpan kelebihan, bola salju memperbesarnya, dan pegas yang aus hanya rusak tanpa menyeimbangkan apa pun.",
+        "evidence_quote": "Otak selalu berusaha menyeimbangkan kadar dopamin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seseorang minum kopi supaya lebih segar dari biasanya. Kini, setelah lama minum banyak kopi, ia membutuhkannya hanya supaya merasa biasa. Dugaan mana yang paling menjelaskan perubahan itu?",
+        "options": [
+          "Keadaan dasarnya naik, sehingga kopi tidak lagi mampu menambah kesegaran",
+          "Keadaan dasarnya tetap, sedangkan efek setiap cangkir bertahan makin lama",
+          "Keadaan dasarnya tetap, sedangkan lonjakan dari setiap cangkir makin besar",
+          "Keadaan dasarnya turun, sehingga kopi hanya mengembalikannya ke tingkat lama"
+        ],
+        "answer_index": 3,
+        "explanation": "Kopi dapat meningkatkan sinyal dopamin, dan otak diduga mengimbanginya dengan menurunkan titik awal. Akibatnya secangkir kopi terpakai untuk kembali ke keadaan semula. Kalau titik awalnya naik, ia mestinya sudah segar tanpa kopi.",
+        "evidence_quote": "kamu butuh kopi hanya untuk merasa \"normal\" (kembali ke baseline lama)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pelajar punya esai yang berat dan ingin juga membuka media sosial. Ia disarankan menulis esai lebih dulu di pagi hari. Apa alasan di balik urutan itu?",
+        "options": [
+          "Di pagi hari ia belum terpapar rentetan lonjakan cepat dari layar",
+          "Baseline tonik baru terbentuk setelah tugas berat pertama diselesaikan",
+          "Esai yang selesai membuat media sosial berhenti memicu lonjakan fasik",
+          "Lonjakan fasik dari menulis bertahan seharian dan menjadi baseline baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas berat dianjurkan saat kondisi masih segar, sebelum terpapar stimulus fasik dari gawai. Setelah berjam-jam menggulir layar, memulai tugas yang menuntut fokus terasa jauh lebih sulit.",
+        "evidence_quote": "saat baseline tonik kamu masih segar (biasanya pagi hari) sebelum terpapar stimulus fasik dari gadget",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cahaya matahari pagi termasuk cara merawat dopamin tonik. Apa alasan utamanya?",
+        "options": [
+          "Cahaya pagi menyediakan bahan baku untuk membuat dopamin",
+          "Cahaya pagi membantu mengatur ritme harian tubuh (sirkadian)",
+          "Cahaya pagi memicu lonjakan yang lebih tinggi daripada notifikasi",
+          "Cahaya pagi menahan munculnya dopamin fasik sampai sore hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Cahaya pagi membantu mengatur ritme sirkadian, dan ritme itu termasuk hal yang memengaruhi level tonik. Level tonik ditandai oleh kestabilannya, jadi tingginya lonjakan sesaat tidak menentukan. Bahan baku dopamin datang dari makanan yang mengandung tirosin.",
+        "evidence_quote": "membantu mengatur ritme sirkadian dan baseline siang hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menambah makanan yang kaya tirosin, sejenis asam amino. Apa kaitan tirosin dengan dopamin?",
+        "options": [
+          "Tubuh menyerapnya sebagai dopamin yang sudah siap pakai",
+          "Tubuh memakainya untuk membersihkan sisa dopamin di otak",
+          "Tubuh memakainya sebagai bahan untuk membuat dopamin",
+          "Tubuh memakainya untuk memperpanjang lonjakan dopamin fasik"
+        ],
+        "answer_index": 2,
+        "explanation": "Tirosin adalah bahan baku, jadi tubuh masih perlu mengolahnya menjadi dopamin. Perannya ada pada pembuatan dopamin, sedangkan lonjakan fasik dipicu isyarat atau imbalan.",
+        "evidence_quote": "sebagai bahan baku pembuat dopamin",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap kali malas, seseorang menonton video motivasi. Semangatnya melonjak sebentar lalu padam, dan ia mencari video berikutnya. Bagaimana kebiasaan ini dibaca dengan pasangan ketahanan dan kecepatan?",
+        "options": [
+          "Ia sedang mengurangi kecepatan, karena semangatnya cepat padam",
+          "Ia terus menambah ketahanan, padahal kecepatannya belum dibangun",
+          "Ia terus menambah kecepatan, padahal ketahanannya belum dibangun",
+          "Ia sedang memupuk ketahanan, karena semangatnya muncul berulang kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Lonjakan singkat dari video adalah dopamin fasik, yang diibaratkan kecepatan. Ketahanan diibaratkan level tonik, yang dirawat lewat pola hidup. Mengulang lonjakan sesaat tidak sama dengan menaikkan level dasar yang stabil.",
+        "evidence_quote": "Dopamin tonik adalah **ketahanan (resilience)** kamu, sedangkan dopamin fasik adalah **kecepatan (acceleration)** kamu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_reward-prediction-error.html": [
+      {
+        "question": "Empat karyawan menerima bonus. Pada siapa otak paling mungkin menghasilkan lonjakan dopamin saat amplopnya dibuka?",
+        "options": [
+          "Yang menerima 6 juta dan menduga akan mendapat 9 juta",
+          "Yang menerima 5 juta dan menduga akan mendapat 7 juta",
+          "Yang menerima 2 juta dan menduga akan mendapat 1 juta",
+          "Yang menerima 4 juta dan menduga akan mendapat 4 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dihitung otak adalah selisih antara hasil dan harapan. Hanya bonus 2 juta yang melampaui dugaan, sehingga selisihnya positif. Bonus 6 juta lebih besar jumlahnya, tetapi selisihnya negatif.",
+        "evidence_quote": "selisih antara imbalan yang kita **terima** dengan imbalan yang kita **harapkan**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seekor hewan sudah terlatih bahwa bunyi bel diikuti jus. Suatu kali bel berbunyi, tetapi jusnya tidak datang. Apa yang terjadi pada neuron dopamin di VTA ketika jus seharusnya tiba?",
+        "options": [
+          "Menembak lebih cepat, karena hasilnya di luar dugaan",
+          "Menembak lebih cepat, untuk mendorong hewan mencari jus lain",
+          "Berhenti menembak sejenak, dan dopamin turun di bawah level dasar",
+          "Menembak seperti biasa, karena tidak ada imbalan yang masuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Imbalan yang diharapkan tetapi tidak datang menghasilkan selisih negatif, dan neuron dopamin berhenti sejenak. Hasil di luar dugaan hanya memicu tembakan cepat kalau hasil itu lebih baik daripada harapan.",
+        "evidence_quote": "neuron-neuron ini akan berhenti menembak sejenak (*pause*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap Jumat seseorang makan di warung yang rasanya selalu sama enaknya. Ia tidak lagi antusias seperti dulu, tetapi tetap datang tanpa banyak berpikir. Keadaan mana yang paling cocok?",
+        "options": [
+          "Hasil menyamai dugaan, dan otaknya mulai menghindari warung itu",
+          "Hasil melampaui dugaan, dan ia berhenti menyadari kejutannya",
+          "Hasil menyamai dugaan, dan kunjungannya sudah menjadi kebiasaan",
+          "Hasil di bawah dugaan, dan ia datang untuk menebus rasa kecewa"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketika hasil sama dengan harapan, selisihnya nol. Tidak ada lonjakan dopamin, level dasar terjaga, dan perilaku berjalan otomatis. Kecenderungan menghindar muncul pada selisih yang negatif.",
+        "evidence_quote": "Kamu merasa puas tetapi tidak terkejut. Perilaku menjadi kebiasaan otomatis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah berkali-kali puas dengan sebuah kedai es krim, seseorang datang lagi dan rasanya sama enaknya seperti biasa. Kapan dopaminnya mulai dilepaskan?",
+        "options": [
+          "Saat es krim dicicipi, karena imbalannya baru nyata di lidah",
+          "Saat es krim habis, karena otak baru bisa menghitung selisihnya",
+          "Saat es krim datang sesuai pesanan, karena dugaannya terbukti",
+          "Saat papan nama terlihat, karena otak sudah menduga imbalannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanda yang sudah dikaitkan dengan imbalan membuat otak melepaskan dopamin berdasarkan ekspektasi awal. Es krim yang datang persis sesuai dugaan tidak menambah kejutan, jadi selisihnya nol.",
+        "evidence_quote": "otak mulai melepaskan dopamin berdasarkan ekspektasi awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru terus memberi soal yang jawabannya sudah dikuasai seluruh kelas. Nilai mereka sempurna, tetapi pemahaman mereka tidak bertambah. Apa yang hilang menurut teori prediksi imbalan?",
+        "options": [
+          "Selisih antara dugaan dan hasil, yang dipakai otak untuk belajar",
+          "Pengulangan dalam jumlah besar, yang dipakai otak untuk menduga",
+          "Kepastian bahwa hasilnya baik, yang dipakai otak sebagai imbalan",
+          "Selisih negatif yang tajam, yang dipakai otak untuk menguatkan ingatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau semuanya berjalan persis sesuai dugaan, otak tidak perlu mencermati hal baru. Selisih itulah sinyal pembelajarannya. Tantangan yang pas menghadirkan kejutan positif kecil tanpa perlu kegagalan yang tajam.",
+        "evidence_quote": "Otak menggunakan selisih ini sebagai sinyal pembelajaran utama untuk memperbarui peta dunia di dalam kepala kita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permainan X memberi satu koin tepat setiap sepuluh kali tekan. Permainan Y memberi koin secara acak, dengan rata-rata yang sama. Mana yang lebih kuat menahan orang untuk terus menekan, dan mengapa?",
+        "options": [
+          "Keduanya setara, karena rata-rata koinnya sama",
+          "Y, karena kemunculan koin berikutnya sulit ditebak",
+          "X, karena koin berikutnya pasti datang tepat waktu",
+          "Y, karena jumlah koin yang terkumpul lebih banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Jadwal imbalan variabel membuat kejutan positif berikutnya tidak bisa diduga, sehingga selisih prediksi terus aktif. Pada X, koin segera menjadi hal yang sudah diperkirakan. Jumlah koin rata-rata keduanya sama.",
+        "evidence_quote": "Ketidakpastian jadwal inilah yang menjaga RPE terus aktif dan membuat kadar dopamin bergejolak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi antar makanan ramai berkat promo besar dan layanan prima. Setelah promo usai, layanannya ikut memburuk dan banyak pelanggan pergi. Bagaimana kepergian itu dijelaskan?",
+        "options": [
+          "Harapan ikut turun bersama layanan, sehingga mereka merasa netral",
+          "Kejutan di awal menguras dopamin untuk pengalaman berikutnya",
+          "Kejutan di awal terus berulang, sehingga mereka menjadi bosan",
+          "Harapan yang terbentuk di awal tidak lagi terpenuhi"
+        ],
+        "answer_index": 3,
+        "explanation": "Promo menghadirkan kejutan positif. Ketika layanan merosot, hasil jatuh di bawah harapan dan muncul selisih negatif, yang membuat orang kecewa dan cenderung menghindar. Seandainya harapan ikut turun, selisihnya nol dan tidak ada kekecewaan.",
+        "evidence_quote": "pelanggan mengalami **Negative Prediction Error** yang tajam hingga akhirnya pergi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menerima jam mahal yang sudah lama ia minta, dan di hari lain sebungkus kue kecil dari sahabatnya tanpa alasan khusus. Mana yang lebih mungkin memicu selisih prediksi positif?",
+        "options": [
+          "Jam, karena lama menunggu memperbesar kejutannya",
+          "Jam, karena nilai imbalannya jauh lebih besar",
+          "Kue, karena hadiah kecil lebih mudah dinikmati",
+          "Kue, karena kedatangannya tidak ia perkirakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jam itu sudah masuk ke dalam harapan, sehingga menerimanya hanya memenuhi dugaan. Kue datang saat ia tidak menduga apa pun. Ukuran hadiah saja tidak menentukan, sebab yang dihitung adalah selisihnya.",
+        "evidence_quote": "memicu RPE positif yang jauh lebih berkesan dibandingkan memberikan hadiah mewah yang sudah lama diminta atau direncanakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Buku pertama seorang penulis terjual 1.000 eksemplar dan ia sangat gembira. Buku kelimanya terjual 10.000, tetapi perasaannya datar. Apa penjelasan yang paling sesuai?",
+        "options": [
+          "Dugaannya turun, sehingga angka 10.000 tidak lagi ia perhatikan",
+          "Dugaannya ikut naik, sehingga angka 10.000 hanya menyamainya",
+          "Dugaannya tetap di 1.000, sehingga angka 10.000 terasa berlebihan",
+          "Dugaannya jauh melampaui 10.000, sehingga dopaminnya melonjak"
+        ],
+        "answer_index": 1,
+        "explanation": "Terbiasa dengan pencapaian besar menaikkan ambang harapan. Kalau hasil dan harapan sama besar, selisihnya nol dan rasanya netral. Seandainya dugaannya masih 1.000, angka 10.000 akan menjadi kejutan besar.",
+        "evidence_quote": "apabila ekspektasimu sudah terpatri di angka 100, perasaan yang muncul hanyalah netral",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Lari pagi yang rutin mulai terasa jenuh, padahal badan dan jadwalmu baik-baik saja. Langkah mana yang paling sesuai dengan teori prediksi imbalan?",
+        "options": [
+          "Sesekali mengganti rute atau musik pengiringnya",
+          "Membayangkan bentuk tubuh ideal setiap sebelum berlari",
+          "Berlari lebih sering supaya kebiasaannya makin otomatis",
+          "Meyakinkan diri bahwa lari besok pasti jauh lebih seru"
+        ],
+        "answer_index": 0,
+        "explanation": "Kejenuhan ini cocok dengan keadaan tanpa selisih prediksi, ketika setiap bagian lari sudah bisa ditebak. Sedikit variasi memunculkan lagi hal yang belum terduga. Membayangkan hasil yang muluk atau menaikkan harapan malah berisiko memunculkan kecewa saat kenyataannya biasa saja.",
+        "evidence_quote": "ubah sedikit cara atau suasana saat menjalankannya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_jebakan-kesenangan-instan-di-era-digital.html": [
+      {
+        "question": "Ketertarikan kuat pada rasa manis membantu manusia pemburu-pengumpul, tetapi bisa merugikan kita sekarang. Apa yang membuat hasilnya berbalik?",
+        "options": [
+          "Lingkungan berubah jauh lebih cepat daripada otak",
+          "Kepekaan otak pada imbalan baru muncul di zaman modern",
+          "Otak berubah jauh lebih cepat daripada lingkungan",
+          "Kepekaan otak pada imbalan sudah hilang di zaman modern"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak kita terbentuk di lingkungan yang langka sumber daya, ketika makanan manis sulit didapat. Evolusi biologi berjalan lambat, sedangkan teknologi melaju cepat, sehingga kepekaan lama itu kini bertemu makanan yang berlimpah.",
+        "evidence_quote": "evolusi biologi berjalan sangat lambat, sementara evolusi teknologi berjalan sangat cepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca soal kecanduan layar, seseorang menulis, \"Dopamin adalah musuh, jadi harus ditekan serendah mungkin.\" Bantahan mana yang paling tepat?",
+        "options": [
+          "Yang perlu diatur adalah kecepatan, kemudahan, dan intensitas rangsangannya",
+          "Yang perlu ditekan adalah rasa ingin, sebab rasa puas saja sudah cukup untuk bertindak",
+          "Yang perlu diatur adalah kepekaan bawaan otak terhadap makanan dan pergaulan",
+          "Yang perlu ditekan adalah dopamin dari layar, sebab jenisnya berbeda dari dopamin lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Dopamin sendiri tidak bermasalah. Sumber masalahnya adalah rangsangan digital yang terlalu cepat, mudah, dan intens. Karena itu sasarannya adalah cara rangsangan itu sampai kepada kita.",
+        "evidence_quote": "Kecepatan, kemudahan, dan intensitas stimulasi yang kita terima di era digital itulah sumber masalahnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang lama asyik dengan gim merasa belajar untuk ujian begitu hambar. Perbedaan mana yang paling menjelaskannya?",
+        "options": [
+          "Belajar menahan otak di fase ingin, sedangkan gim membawanya ke fase puas",
+          "Imbalan belajar butuh waktu lama, sedangkan hadiah gim kerap melampaui dugaan",
+          "Belajar menuntut kerja striatum, sedangkan gim menuntut kerja prefrontal cortex",
+          "Imbalan belajar sulit ditebak, sedangkan hadiah gim mudah diperkirakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Hadiah dalam gim datang seketika dan sering melampaui dugaan, sehingga sirkuit dopamin terpicu berlebihan. Hasil belajar butuh waktu lama. Fase ingin yang terus-menerus justru ciri gim, dan prefrontal cortex adalah pusat perencanaan serta kendali diri.",
+        "evidence_quote": "memicu sirkuit dopamin secara berlebihan dibandingkan dengan pencapaian di dunia nyata yang membutuhkan waktu lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berulang kali membuka grup alumni. Ia tidak pernah menulis di sana dan tidak menunggu tanggapan siapa pun, tetapi gelisah kalau belum membaca kabar terbaru. Pendorong mana yang paling cocok?",
+        "options": [
+          "Validasi sosial, karena ia ingin dianggap penting",
+          "Dopamine loop, karena ia mengejar kenaikan level",
+          "FOMO, karena ia takut tertinggal kabar",
+          "Hyperbolic discounting, karena ia menunda membalas"
+        ],
+        "answer_index": 2,
+        "explanation": "FOMO adalah rasa takut ketinggalan informasi, yang membuat orang terus mengecek. Validasi sosial berkaitan dengan like, komentar, atau pengikut baru, sedangkan orang ini tidak menanti tanggapan apa pun.",
+        "evidence_quote": "takut ketinggalan informasi yang bisa krusial bagi kelangsungan hidup, membuat kita terus mengecek notifikasi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pembuat aplikasi belajar bahasa ingin meniru dopamine loop dari video game. Rancangan mana yang paling mendekati?",
+        "options": [
+          "Bacaan bebas tanpa tantangan yang bisa dibuka kapan saja",
+          "Ujian besar di akhir semester dengan sertifikat yang bergengsi",
+          "Modul panjang yang nilainya diumumkan setelah satu bulan belajar",
+          "Soal pendek yang langsung disusul lencana atau suara kemenangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Loop pada gim menggabungkan tantangan kecil dengan imbalan yang datang seketika. Sertifikat bergengsi memang imbalan besar, tetapi jaraknya terlalu jauh, seperti pencapaian dunia nyata yang butuh waktu lama.",
+        "evidence_quote": "Mereka memberikan tantangan kecil yang diikuti oleh imbalan instan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sesudah makan siang yang cukup, seseorang masih terus mengambil keripik gurih, padahal ia berhenti setelah dua potong semangka. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Semangka memberi sinyal dopamin lebih kuat, sehingga ia cepat puas",
+          "Rangsangan kuat dari keripik dapat melemahkan sinyal kenyang",
+          "Sinyal kenyang hanya dikirim tubuh ketika makanannya alami",
+          "Reseptor rasa kurang terangsang oleh keripik, sehingga ia menambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Makanan dengan paduan lemak, gula, dan garam yang tinggi merangsang reseptor rasa secara berlebihan. Sinyal dopaminnya lebih kuat daripada makanan alami, dan ini dapat melemahkan sinyal kenyang.",
+        "evidence_quote": "Stimulasi dopamin yang masif dapat melemahkan sinyal kenyang, sehingga kita terus makan meskipun sebenarnya sudah cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai imbalan tertunda dirumuskan V = A / (1 + kD). Pilihannya 40 ribu hari ini atau 100 ribu sepuluh hari lagi (D = 10). Orang pertama punya k = 0,1 dan orang kedua k = 0,4. Apa yang diramalkan?",
+        "options": [
+          "Keduanya menunggu, karena 100 ribu lebih besar",
+          "Orang pertama menunggu, orang kedua mengambil hari ini",
+          "Orang pertama mengambil hari ini, orang kedua menunggu",
+          "Keduanya mengambil hari ini, karena penundaannya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi orang pertama, 100 ribu bernilai 100 / 2 = 50, di atas 40. Bagi orang kedua, nilainya 100 / 5 = 20, di bawah 40. Makin besar k, makin kecil imbalan masa depan terasa.",
+        "evidence_quote": "semakin kecil nilai imbalan masa depan di mata mereka",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang berniat menonton satu video pendek sebelum belajar, dan baru berhenti dua jam kemudian. Mengapa satu video tidak membuatnya cukup?",
+        "options": [
+          "Akhir video memulihkan kendali dirinya, sehingga ia merasa aman lanjut",
+          "Akhir video memberi rasa puas yang bertahan sepanjang dua jam itu",
+          "Akhir video menunda lonjakan dopamin sampai video terakhir selesai",
+          "Akhir video memunculkan keinginan akan rangsangan berikutnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dopamin melonjak saat video dibuka, lalu otak menginginkan lonjakan lagi setelah video berakhir. Dengan begitu niat logis di prefrontal cortex kalah oleh dorongan. Kalau rasa puasnya bertahan dua jam, ia tidak perlu mencari video berikutnya.",
+        "evidence_quote": "Setelah video berakhir, otaknya menginginkan lonjakan lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin mengurangi main gim di ponsel dengan cara menambah gesekan (friction). Tindakan mana yang termasuk cara itu?",
+        "options": [
+          "Menyimpan ponsel di laci kamar lain selama jam kerja",
+          "Memilih gim yang lebih pendek supaya sesi bermainnya singkat",
+          "Mengingat pekerjaan yang tersisa setiap kali ingin bermain",
+          "Mencatat lama bermain setiap malam sebelum pergi tidur"
+        ],
+        "answer_index": 0,
+        "explanation": "Gesekan berarti membuat kesenangan instan lebih sulit dijangkau, dan jarak ke laci kamar lain melakukannya. Mengingat pekerjaan, mencatat, atau memilih gim yang pendek tidak mengubah mudahnya ponsel dijangkau.",
+        "evidence_quote": "Jadikan kesenangan instan lebih sulit diakses.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mematikan semua notifikasi non-manusia. Notifikasi mana yang tetap menyala?",
+        "options": [
+          "Temanmu dan dua belas orang lain menyukai fotomu",
+          "Kanal yang kamu ikuti baru mengunggah video",
+          "Adikmu mengirim pesan menanyakan jam pulang",
+          "Aplikasi menyarankan akun yang mungkin kamu kenal"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dipertahankan hanya pesan langsung dari manusia nyata. Pemberitahuan like memang menyebut nama teman, tetapi tidak berisi pesan yang ia tulis langsung kepadamu, sama seperti kabar unggahan baru dan saran akun.",
+        "evidence_quote": "Matikan semua notifikasi kecuali pesan langsung dari manusia nyata.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_adaptasi-neurobiologis.html": [
+      {
+        "question": "Otak bisa diumpamakan punya termostat. Dalam sistem reward yang dibanjiri dopamin, apa yang berperan seperti AC yang menyala saat ruangan terlalu panas?",
+        "options": [
+          "Kenaikan intensitas stimulus yang dicari",
+          "Penurunan jumlah dan kepekaan reseptor",
+          "Pemulihan kepekaan reseptor yang sempat turun",
+          "Pelepasan dopamin tambahan dari sel otak"
+        ],
+        "answer_index": 1,
+        "explanation": "AC bekerja melawan panas supaya suhu kembali stabil. Di sistem reward, penyesuaian yang melawan banjir dopamin adalah downregulation. Dopamin tambahan malah menambah panasnya.",
+        "evidence_quote": "Untuk melindungi dirinya dari stimulasi berlebih yang dapat merusak neuron, otak melakukan proses penyesuaian yang disebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dopamin diibaratkan kunci dan reseptor diibaratkan lubang kunci. Gambaran mana yang paling cocok untuk downregulation?",
+        "options": [
+          "Lubang kunci bertambah supaya semua kunci bisa tertampung",
+          "Kunci berubah bentuk sehingga tidak cocok dengan lubangnya",
+          "Lubang kunci berkurang, dan yang tersisa lebih sukar terbuka",
+          "Kunci berkurang, sedangkan jumlah lubang kuncinya tetap sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang berubah pada downregulation adalah sisi penerima: reseptor di permukaan sel berkurang dan yang tersisa menurun kepekaannya. Dopamin sebagai kunci tidak berubah bentuk.",
+        "evidence_quote": "**Menurunkan sensitivitas** reseptor yang tersisa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah model sederhana menulis S = D × R, dengan S efektivitas sinyal, D jumlah dopamin, dan R jumlah reseptor. Mula-mula D = 10 dan R = 8. Lalu D naik menjadi 40 secara kronis. Berapa R yang membuat S tetap seperti semula?",
+        "options": [
+          "32",
+          "2",
+          "20",
+          "4"
+        ],
+        "answer_index": 1,
+        "explanation": "Sinyal awalnya 10 × 8 = 80. Supaya hasilnya tetap 80 saat D menjadi 40, R harus 80 ÷ 40 = 2. Angka 32 muncul kalau R ikut dinaikkan sebanding dengan D, padahal penyesuaiannya berlawanan arah.",
+        "evidence_quote": "(reseptor) untuk menjaga agar efektivitas sinyal $S$ tetap berada dalam batas garis basal normal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang memakai penyumbat telinga karena radio terlalu keras. Volume lalu kembali normal, tetapi penyumbatnya belum dilepas. Keadaan apa dalam sistem reward yang digambarkan?",
+        "options": [
+          "Kegiatan biasa terasa hambar selagi reseptor masih berkurang",
+          "Kegiatan biasa terasa hambar setelah persediaan dopamin habis",
+          "Stimulus kuat terasa pas setelah reseptor menyesuaikan diri",
+          "Stimulus kuat terasa berlebihan setelah kepekaan reseptor pulih"
+        ],
+        "answer_index": 0,
+        "explanation": "Penyumbat telinga mewakili reseptor yang berkurang, dan volume normal mewakili kegiatan sehari-hari. Sinyalnya tetap ada, hanya penerimanya yang masih tertutup. Kalau persediaannya yang habis, padanannya adalah radio yang mati.",
+        "evidence_quote": "Karena kamu masih memakai penyumbat telinga, kamu hampir tidak bisa mendengar musiknya sama sekali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan mana yang paling menunjukkan toleransi pada seorang pemain gim?",
+        "options": [
+          "Dulu puas dengan satu jam, kini perlu tiga jam untuk kepuasan serupa",
+          "Dulu puas dengan satu jam, kini satu jam terasa jauh lebih seru",
+          "Dulu bermain satu jam, kini tiga jam karena waktunya lebih luang",
+          "Dulu bermain satu jam, kini tiga jam dan kepuasannya ikut berlipat"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanda toleransi adalah takaran yang naik untuk tingkat kepuasan yang sama. Waktu bermain yang bertambah saja belum cukup: kalau penyebabnya waktu luang atau kepuasannya ikut berlipat, takaran untuk kepuasan yang sama tidak berubah.",
+        "evidence_quote": "hanya untuk mendapatkan tingkat kepuasan yang sama seperti saat pertama kali memulainya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stimulus lama mulai terasa hambar, lalu seseorang menaikkan intensitasnya. Apa langkah berikutnya dalam siklus toleransi?",
+        "options": [
+          "Dopamin berhenti dilepas dan stimulusnya tidak lagi dicari",
+          "Reseptor bertambah lagi karena stimulusnya terasa seperti baru",
+          "Reseptor berhenti berkurang karena kebutuhan otak terpenuhi",
+          "Reseptor makin ditekan dan rasa puas makin sulit dicapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Menaikkan intensitas berarti menambah stimulasi, sehingga otak menekan reseptor lebih dalam. Ambang kenikmatan pun naik. Dari situ terlihat mengapa menambah takaran memperpanjang siklusnya.",
+        "evidence_quote": "Ambang batas kenikmatan semakin tinggi dan sulit dicapai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang berada pada tahap anhedonia ringan tetap mencari aktivitas berdopamin tinggi. Apa yang sering kali ia kejar?",
+        "options": [
+          "Rangsangan kuat yang memulihkan reseptor",
+          "Rasa senang yang lebih tinggi dari biasanya",
+          "Perasaan normal dan jeda dari rasa hampa",
+          "Kejutan baru yang belum pernah dirasakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada tahap ini alasannya sering bergeser: aktivitas itu dilakukan supaya terasa biasa saja, dan rasa senang yang tinggi sudah tidak menjadi tujuan. Rasa hampa yang menetap perlu dibicarakan dengan dokter atau psikolog.",
+        "evidence_quote": "hanya untuk merasa \"normal\" atau sekadar menghindari perasaan hampa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keadaan mana yang paling dekat dengan anhedonia ringan?",
+        "options": [
+          "Satu gim terasa membosankan, sedangkan obrolan dan buku tetap dinikmati",
+          "Hati sedih seusai bertengkar, lalu lega begitu hubungan membaik",
+          "Semangat meluap di pagi hari, lalu amarah mudah terpancing di sore hari",
+          "Obrolan dengan sahabat, senja, dan buku kesukaan sama-sama terasa datar"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada anhedonia ringan, banyak kepuasan sederhana kehilangan rasanya sekaligus. Bosan pada satu gim saja belum menunjukkan spektrum emosi yang datar. Kalau rasa datar ini bertahan, bicarakan dengan dokter atau psikolog.",
+        "evidence_quote": "suatu keadaan ketika spektrum emosimu terasa datar atau abu-abu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada episode kesembilan, seorang penonton mempercepat tayangan sambil membuka media sosial. Apa yang paling cocok menjelaskan perilakunya?",
+        "options": [
+          "Rangsangan awal terasa hambar, lalu ia menambah rangsangan",
+          "Kepekaannya naik, lalu rangsangan kecil sudah terasa cukup",
+          "Rangsangannya terlalu kuat, lalu ia berusaha meredamnya",
+          "Ceritanya makin mendalam, lalu ia ingin cepat tahu akhirnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada episode akhir, cerita yang tadinya memberi kejutan besar tidak lagi terasa mendalam. Mempercepat tayangan dan membuka media sosial bisa dibaca sebagai usaha menambah rangsangan, sejalan dengan tahap menaikkan intensitas dalam siklus toleransi.",
+        "evidence_quote": "Ceritanya tidak lagi terasa mendalam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah mengurangi hiburan yang berlebihan, seseorang merasa sangat bosan. Tanggapan mana yang sejalan dengan proses pemulihan?",
+        "options": [
+          "Menganggap rasa bosan sebagai bukti bahwa reseptornya sudah pulih",
+          "Memberi ruang pada bosan sebagai kemungkinan masa penyesuaian",
+          "Mengisi rasa bosan dengan hiburan singkat supaya otak tidak kaget",
+          "Membaca rasa bosan sebagai tanda bahwa reseptornya makin berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebosanan bisa jadi bagian dari masa transisi ketika otak menyesuaikan diri kembali, jadi belum membuktikan bahwa pemulihannya selesai. Hiburan singkat membawa stimulasi instan masuk lagi.",
+        "evidence_quote": "Kebosanan bisa jadi tanda bahwa otakmu sedang menyesuaikan diri kembali",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_siklus-adiksi-wanting-vs-liking.html": [
+      {
+        "question": "Penelitian Kent Berridge mengubah cara pandang para ilmuwan tentang imbalan. Anggapan lama mana yang paling digoyahkannya?",
+        "options": [
+          "Isyarat di sekitar kita bisa memicu dorongan kuat",
+          "Dopamin berperan dalam dorongan mengejar imbalan",
+          "Rasa nikmat muncul saat imbalan sedang dinikmati",
+          "Orang menginginkan sesuatu karena ia menyukainya"
+        ],
+        "answer_index": 3,
+        "explanation": "Berridge menemukan bahwa keinginan dan kenikmatan diatur sistem saraf yang berbeda. Karena itu orang bisa sangat menginginkan sesuatu yang tidak lagi ia nikmati. Peran dopamin dalam dorongan dan kepekaan pada isyarat justru sejalan dengan pemisahan ini.",
+        "evidence_quote": "para ilmuwan menganggap bahwa kita menginginkan sesuatu karena kita menyukainya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Suara mesin capit kini langsung memicu keinginan seseorang untuk bermain. Sementara itu, ia butuh lebih banyak koin supaya terasa seseru dulu. Apa sebutan untuk kedua perubahan ini?",
+        "options": [
+          "Keinginan dari suara adalah sensitisasi, kebutuhan koin adalah toleransi",
+          "Keduanya sensitisasi, karena dorongan dan kenikmatannya sama-sama naik",
+          "Keinginan dari suara adalah toleransi, kebutuhan koin adalah sensitisasi",
+          "Keduanya toleransi, karena mesinnya sudah terlalu sering ia mainkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada siklus adiksi, wanting makin peka terhadap petunjuk seperti suara mesin, dan itu disebut sensitisasi. Liking justru menurun, sehingga takarannya perlu naik untuk kenikmatan yang sama, dan itu disebut toleransi. Dua sistem ini bisa berubah ke arah yang berlawanan.",
+        "evidence_quote": "| **Kondisi Dalam Adiksi** | Meningkat (*Sensitisasi*) | Menurun (*Toleransi*) |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Nucleus accumbens (NAc) terlibat dalam wanting dan juga dalam liking. Bagian NAc mana yang terkait dengan liking?",
+        "options": [
+          "Titik-titik kecil di dalamnya yang memakai opioid dan endokanabinoid",
+          "Ujung jalur mesolimbik yang menerima dopamin kiriman dari VTA",
+          "Ujung jalur mesolimbik yang mengirim opioid kembali ke VTA",
+          "Titik-titik kecil di dalamnya yang memakai dopamin kiriman dari VTA"
+        ],
+        "answer_index": 0,
+        "explanation": "Kenikmatan saat imbalan dinikmati terutama melibatkan opioid endogen dan endokanabinoid di titik-titik kecil bernama hedonic hotspots, di dalam NAc dan ventral pallidum. Dopamin yang mengalir dari VTA ke NAc lewat jalur mesolimbik terkait dengan wanting.",
+        "evidence_quote": "*\"Hedonic Hotspots\"* yang kecil di dalam *Nucleus Accumbens* dan *Ventral Pallidum*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membeli sepatu baru lewat toko daring. Momen mana yang paling didominasi oleh liking?",
+        "options": [
+          "Membayangkan nyamannya jalan sore dengan sepatu itu",
+          "Berdebar senang saat kurir mengabarkan sudah dekat",
+          "Merasakan empuknya sepatu itu pada langkah pertama",
+          "Bersemangat membandingkan warna sebelum memesannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Liking muncul di masa sekarang, saat imbalannya sedang dinikmati. Berdebar menunggu kurir dan membayangkan nyamannya juga terasa menyenangkan, tetapi keduanya masih mengarah ke masa depan, jadi lebih dekat ke wanting.",
+        "evidence_quote": "Fokus pada masa sekarang, kepuasan, dan konsumsi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah lama memakai sebuah aplikasi, seseorang merasakan dorongan kuat hanya karena melihat ikonnya. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Sirkuit wanting melemah sehingga ia mencari pengganti yang mudah",
+          "Sirkuit wanting makin peka pada petunjuk yang terkait aplikasi itu",
+          "Sirkuit liking makin peka sehingga ikonnya sendiri terasa nikmat",
+          "Reseptornya bertambah sehingga petunjuk kecil terasa memuaskan"
+        ],
+        "answer_index": 1,
+        "explanation": "Inilah sensitisasi: petunjuk yang terkait dengan objeknya sudah cukup untuk memicu dorongan, bahkan sebelum aplikasinya dibuka. Dorongan yang kuat tidak berarti ikonnya memberi kenikmatan.",
+        "evidence_quote": "sirkuit ini menjadi semakin peka terhadap petunjuk (*cues*) yang berkaitan dengan objek tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perumpamaan menulis Kepuasan = Liking − Wanting. Keadaan mana yang paling menggambarkan dorongan obsesif tanpa kepuasan?",
+        "options": [
+          "Liking 9, wanting 8",
+          "Liking 3, wanting 9",
+          "Liking 9, wanting 3",
+          "Liking 3, wanting 2"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasilnya 3 − 9 = −6: dorongannya jauh melampaui rasa nikmatnya. Pada liking 9 dan wanting 8 dorongannya memang besar, tetapi kenikmatannya masih mengimbangi. Rumus ini hanya ilustrasi.",
+        "evidence_quote": "yang tersisa hanyalah **dorongan obsesif tanpa kepuasan**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menyeruput teh pelan-pelan sambil memperhatikan aroma dan hangatnya. Apa yang terutama dilatih lewat cara ini?",
+        "options": [
+          "Penghilangan isyarat, karena ia menjauhi pemicu dorongan",
+          "Sirkuit wanting, karena ia menantikan tegukan berikutnya",
+          "Interupsi pola, karena ia memberi jeda pada dorongannya",
+          "Sirkuit liking, karena ia hadir penuh pada sensasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hadir penuh dan merasakan sensasi fisiknya membantu memperkuat sirkuit liking. Interupsi pola memakai jeda fisik saat terjebak dalam siklus, sedangkan penghilangan isyarat membereskan lingkungan.",
+        "evidence_quote": "Ini membantu memperkuat sirkuit *liking* yang sehat dan alami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bertanya mengapa saudaranya yang kecanduan suatu zat begitu sulit berhenti mencarinya. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Sistem liking makin peka, sehingga zat itu terasa makin nikmat",
+          "Sistem wanting dan liking naik bersama setiap kali zat itu dicari",
+          "Sistem wanting melemah, sehingga ia mencari zat untuk memulihkannya",
+          "Sistem wanting makin peka, sedangkan liking tidak ikut naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada adiksi, dorongan mencari dan rasa nikmat berjalan terpisah, sehingga orang bisa sangat terdorong pada sesuatu yang tidak lagi membuatnya bahagia. Berhenti dari zat perlu direncanakan bersama dokter atau tenaga kesehatan lain, jangan sendirian.",
+        "evidence_quote": "sementara sistem *Liking* tidak ikut meningkat, bahkan dapat melemah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin mengurangi belanja online tengah malam. Langkah mana yang bekerja dengan menghilangkan isyarat?",
+        "options": [
+          "Memakai barang yang sudah dimiliki dengan penuh perhatian",
+          "Berjalan kaki dua menit begitu ingin membuka toko",
+          "Mematikan notifikasi promo dan menyembunyikan ikon toko",
+          "Menyebut dalam hati bahwa dorongan ini akan lewat"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem wanting sangat reaktif terhadap lingkungan, jadi notifikasi dan ikon adalah pemicunya. Berjalan kaki dua menit juga bisa membantu, tetapi itu interupsi pola: isyaratnya masih ada dan sudah telanjur memicu.",
+        "evidence_quote": "Hilangkan isyarat visual untuk menenangkan sirkuit dopaminmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat ingin mengecek ponsel, seseorang berkata dalam hati, \"Ini sistem wanting-ku yang sedang aktif.\" Apa yang diharapkan dari kalimat itu?",
+        "options": [
+          "Rasa bersalah muncul sehingga ponselnya tidak jadi dibuka",
+          "Kenikmatan saat membuka ponsel terasa lebih penuh dan dalam",
+          "Dorongan terpisah dari perkiraan bahwa hasilnya akan nikmat",
+          "Isyarat yang memicu dorongan hilang dari lingkungan sekitarnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Dengan menamai dorongan sebagai sinyal, kamu diingatkan bahwa ingin belum tentu akan menikmati. Isyaratnya sendiri masih ada, jadi langkah ini berbeda dari membereskan lingkungan. Untuk ketergantungan zat, dampingan tenaga kesehatan tetap perlu.",
+        "evidence_quote": "Memisahkan dorongan dari prediksi kenikmatan dapat melemahkan kekuatan adiksi tersebut.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_strategi-dopamine-fasting.html": [
+      {
+        "question": "Seorang teman mengira puasa dopamin berarti mengosongkan otak dari dopamin. Penjelasan mana yang meluruskannya?",
+        "options": [
+          "Yang dikurangi adalah dopamin di jalur reward, sedangkan jalur gerak tetap",
+          "Yang dikosongkan adalah dopamin yang berasal dari gim dan media sosial",
+          "Yang dikurangi adalah rangsangan luar yang berlebihan dan impulsif",
+          "Yang diturunkan adalah kepekaan reseptor supaya dopamin tidak berlebih"
+        ],
+        "answer_index": 2,
+        "explanation": "Dopamin selalu ada di otak dan tidak bisa dipuasakan. Yang bisa kamu atur adalah stimulasi dari luar. Kepekaan reseptor justru diharapkan pulih, jadi menurunkannya berlawanan dengan tujuannya.",
+        "evidence_quote": "**mengurangi stimulasi eksternal yang berlebihan dan impulsif**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang diperkirakan terjadi kalau otak seseorang tidak punya dopamin?",
+        "options": [
+          "Ia akan sangat sulit bergerak dan berpikir",
+          "Ia bebas dari dorongan impulsif dan lebih fokus",
+          "Ia bergerak lancar, hanya kehilangan rasa senang",
+          "Ia kembali menikmati kegiatan yang sederhana"
+        ],
+        "answer_index": 0,
+        "explanation": "Dopamin penting untuk fungsi motorik dan kognitif dasar, jadi perannya jauh lebih luas daripada urusan senang. Karena itu, menghilangkannya tidak mungkin menjadi tujuan puasa dopamin.",
+        "evidence_quote": "Tanpa dopamin sama sekali, kamu akan sangat sulit bergerak atau berpikir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mata seseorang terbiasa dengan silau lampu konser, sehingga ruangan biasa tampak gelap baginya. Dalam perumpamaan puasa dopamin, tindakan mana yang mewakili puasanya?",
+        "options": [
+          "Bertahan di konser sampai mata tidak terganggu oleh silaunya",
+          "Menutup mata rapat-rapat supaya tidak ada cahaya yang masuk",
+          "Menambah lampu ruangan biasa sampai seterang panggung konser",
+          "Meninggalkan konser dan memberi mata waktu menyesuaikan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Puasa dopamin diumpamakan keluar dari konser: rangsangan yang berlebihan dikurangi supaya hal yang redup bisa dinikmati lagi. Menutup mata mirip dengan meniadakan dopamin, padahal itu tidak mungkin dan tidak menjadi tujuannya.",
+        "evidence_quote": "agar mata (otak) kamu bisa kembali melihat cahaya yang redup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model sederhana K = S × R, K adalah kepuasan, S stimulasi, dan R kepekaan. Bagi seseorang, membaca bernilai S = 4 dan gim S = 20. Kepekaannya turun dari R = 1 menjadi R = 0,25. Apa akibatnya?",
+        "options": [
+          "K membaca tetap 4 dan K gim menjadi 5",
+          "K membaca menjadi 1 dan K gim menjadi 5",
+          "K membaca menjadi 1 dan K gim tetap 20",
+          "K membaca menjadi 16 dan K gim menjadi 80"
+        ],
+        "answer_index": 1,
+        "explanation": "Kepekaan yang turun mengalikan semua kegiatan: 4 × 0,25 = 1 dan 20 × 0,25 = 5. Kepuasan dari kegiatan bernilai S rendah menjadi sangat kecil, sehingga membaca terasa membosankan.",
+        "evidence_quote": "menjadi sangat kecil sehingga kamu merasa bosan dan tidak termotivasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kegiatan mana yang termasuk tingkat puasa dopamin yang paling berkelanjutan?",
+        "options": [
+          "Libur tiga hari dengan membaca buku fisik tanpa layar",
+          "Hari Minggu penuh tanpa internet, gim, dan belanja online",
+          "Ponsel dan televisi mati sejak pulang kerja sampai esok sore",
+          "Sarapan tanpa ponsel, lalu bekerja satu jam tanpa notifikasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Tingkat yang paling berkelanjutan adalah mikro-fasting, yaitu sesi harian selama satu sampai dua jam. Ponsel yang mati dari sore sampai esok sore sudah mencapai 24 jam, jadi termasuk 24-Hour Reset.",
+        "evidence_quote": "Ini adalah metode yang paling berkelanjutan untuk menjaga kesehatan sirkuit imbalan setiap hari.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di tengah 24-Hour Reset, seseorang ingin mengisi waktu sore. Pilihan mana yang masih sesuai aturannya?",
+        "options": [
+          "Menulis renungan tentang tujuan hidup di buku tulis",
+          "Menulis renungan tentang tujuan hidup di aplikasi ponsel",
+          "Membaca berita pagi itu lewat portal yang dipercaya",
+          "Menonton film dokumenter tentang alam di televisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dihindari mencakup penggunaan internet, ponsel, portal berita, dan televisi. Isi yang bermanfaat tidak mengubah hal itu. Jurnal dengan kertas dan pena termasuk kegiatan yang dibolehkan.",
+        "evidence_quote": "Menulis di jurnal analog (menggunakan kertas dan pena).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mencatat bahwa keinginannya membuka ponsel paling kuat ketika ia kesepian di malam hari. Langkah reset mana yang sedang ia jalankan?",
+        "options": [
+          "Menyiapkan lingkungan",
+          "Mengenali pemicu",
+          "Merangkul rasa bosan",
+          "Mengevaluasi nilai"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia sedang mencari perasaan yang mendahului dorongannya. Merangkul rasa bosan berarti bertahan di dalam rasa itu, sedangkan evaluasi nilai menimbang aktivitas mana yang bermakna jangka panjang.",
+        "evidence_quote": "Kenali perasaan apa yang membuatmu ingin mencari stimulasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Puasa seharian sudah selesai. Apa yang paling menentukan supaya usahanya tetap berguna?",
+        "options": [
+          "Kembali ke kesenangan instan secara bertakar",
+          "Memperpanjang puasa berikutnya sampai bosan hilang",
+          "Mengganti waktu hiburan yang hilang selama puasa",
+          "Menghentikan semua kesenangan instan untuk seterusnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuncinya adalah re-entry yang terkontrol. Kesenangan instan masih boleh ada dalam porsi kecil, jadi ia tidak harus hilang untuk seterusnya. Kembali ke kebiasaan lama secara ekstrem membuat puasanya tidak berguna.",
+        "evidence_quote": "Kuncinya adalah **re-entry** yang terkontrol.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya sepuluh jam luang pada akhir pekan. Pembagian mana yang paling sesuai dengan aturan 80/20?",
+        "options": [
+          "8 jam tidur siang dan melamun, 2 jam bermain gim",
+          "8 jam bermain gim, 2 jam berlatih musik dan olahraga",
+          "5 jam berlatih musik dan olahraga, 5 jam bermain gim",
+          "8 jam berlatih musik dan olahraga, 2 jam bermain gim"
+        ],
+        "answer_index": 3,
+        "explanation": "Porsi 80% diisi kegiatan yang memberi dopamin lewat usaha, seperti olahraga, belajar, dan berkarya. Tidur siang dan melamun memang tenang, tetapi tidak termasuk kegiatan yang menuntut usaha.",
+        "evidence_quote": "Berikan 80% waktumu untuk aktivitas yang menghasilkan dopamin melalui usaha",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sulit mulai bekerja, lalu duduk diam sepuluh menit tanpa melakukan apa pun. Mengapa cara ini bisa membantunya mulai?",
+        "options": [
+          "Tubuh yang beristirahat mendapat kembali tenaganya",
+          "Dopamin yang tersimpan selama diam dilepas saat bekerja",
+          "Bekerja jadi tampak lebih menarik dibandingkan berdiam diri",
+          "Pikiran yang tenang sempat menyusun rencana kerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembandingnya yang berubah: setelah sepuluh menit yang membosankan, pekerjaan terlihat lebih menarik. Yang dimanfaatkan di sini adalah rasa bosannya, sedangkan istirahat dan perencanaan tidak menjadi alasannya.",
+        "evidence_quote": "aktivitas bekerja akan terlihat lebih menarik daripada tidak melakukan apa-apa",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mengelola-delayed-gratification.html": [
+      {
+        "question": "Seseorang berniat belajar, tetapi akhirnya bermain gim lagi. Ia menyimpulkan karakternya lemah. Penjelasan mana yang lebih sesuai menurut model PFC dan sistem limbik?",
+        "options": [
+          "Sistem limbiknya kurang aktif memberi dorongan",
+          "Sistem limbiknya sedang mengungguli PFC-nya",
+          "PFC-nya sedang mengungguli sistem limbiknya",
+          "PFC dan sistem limbiknya sama-sama kurang aktif"
+        ],
+        "answer_index": 1,
+        "explanation": "PFC berperan sebagai rem dan sistem limbik sebagai pedal gas. Saat dorongan sesaat menang, remnya sedang kalah kuat. Kejadian ini tidak membuktikan karaktermu lemah.",
+        "evidence_quote": "Sistem Limbik kamu sedang membajak Prefrontal Cortex kamu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penunggang tahu jalan yang benar, tetapi gajahnya berbelok ke setumpuk tebu. Pelajaran apa yang dibawa perumpamaan ini tentang kendali diri?",
+        "options": [
+          "Tahu tujuan yang benar belum cukup untuk menahan dorongan",
+          "Dorongan muncul karena tujuan jangka panjangnya kurang jelas",
+          "Dorongan mereda sendiri begitu tujuan yang benar diketahui",
+          "Tujuan jangka panjang lahir dari dorongan yang paling kuat"
+        ],
+        "answer_index": 0,
+        "explanation": "Penunggang mewakili PFC dan gajah mewakili sistem limbik. Arahnya sudah diketahui, tetapi si penunggang tetap kesulitan kalau kendalinya kurang kuat. Itulah sebabnya kendali dilatih.",
+        "evidence_quote": "si Penunggang yang kecil akan kesulitan menahannya kecuali ia memiliki kendali yang sangat kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keadaan mana yang paling menggambarkan temporal discounting?",
+        "options": [
+          "Bonus sejuta terasa kurang menarik kalau dipotong menjadi separuh",
+          "Bonus sejuta terasa kurang menarik kalau rekan lain mendapat lebih",
+          "Bonus sejuta terasa kurang menarik setelah bertahun-tahun diterima",
+          "Bonus sejuta terasa kurang menarik kalau dibayar tahun depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Temporal discounting adalah turunnya nilai sebuah imbalan di mata kita karena waktu tunggunya lama, padahal jumlahnya tetap. Terbiasa menerima, membandingkan dengan orang lain, atau jumlah yang dipotong menurunkan daya tarik lewat sebab lain.",
+        "evidence_quote": "Otak secara otomatis menurunkan nilai sebuah imbalan jika imbalan tersebut baru akan diterima lama kemudian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rumus V = A ÷ (1 + kD), A adalah besar hadiah, D waktu tunggu, dan k tingkat ketidaksabaran. Apa yang dituju oleh latihan menunda kepuasan?",
+        "options": [
+          "Memperbesar A supaya hadiahnya lebih layak ditunggu",
+          "Menaikkan k supaya hadiah yang jauh terasa lebih mendesak",
+          "Menurunkan k supaya hadiah yang jauh tetap terasa berharga",
+          "Memperpendek D supaya hadiahnya datang lebih cepat"
+        ],
+        "answer_index": 2,
+        "explanation": "A dan D menggambarkan hadiah dan waktu tunggunya, sedangkan k menggambarkan orangnya. Kalau k dinaikkan, penyebut membesar dan hadiah yang jauh terasa makin kecil.",
+        "evidence_quote": "sehingga kita tetap merasa bahwa hadiah di masa depan itu berharga meskipun harus menunggu lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memilih 30 poin sekarang daripada 90 poin dengan waktu tunggu D = 5. Ia memilih nilai V yang lebih besar, dengan V = A ÷ (1 + kD). Nilai k mana yang cocok dengan pilihannya?",
+        "options": [
+          "k = 1",
+          "k = 0,1",
+          "k = 0,2",
+          "k = 0"
+        ],
+        "answer_index": 0,
+        "explanation": "Dengan k = 1, hadiah 90 poin terasa sebesar 90 ÷ 6 = 15, lebih kecil dari 30. Pada k = 0,2 nilainya masih 90 ÷ 2 = 45, jadi orang itu semestinya memilih menunggu.",
+        "evidence_quote": "Konstanta impulsivitas individu (seberapa tidak sabar kamu).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Ketika ingin membeli barang yang tidak perlu, seseorang berkata, \"Boleh, tapi tunggu 10 menit.\" Apa kegunaan utama jeda itu?",
+        "options": [
+          "Memberi sistem limbik waktu menimbang untung dan ruginya",
+          "Memberi PFC kesempatan menilai sebelum dorongan mengambil alih",
+          "Menghabiskan dorongan itu supaya tidak muncul lagi esok hari",
+          "Mengarahkan dorongan ke tindakan pengganti yang sudah disiapkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda singkat membuat PFC sempat mengevaluasi, dan sering kali intensitas keinginannya menurun. Tindakan pengganti yang sudah disiapkan adalah ciri rencana jika-maka. Menimbang untung rugi adalah tugas PFC.",
+        "evidence_quote": "Jeda ini memaksa PFC untuk \"bangun\" dan mengevaluasi situasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sering memesan makanan lewat aplikasi saat lembur, padahal sudah membawa bekal. Kalimat mana yang paling sesuai dengan if-then planning?",
+        "options": [
+          "Saya tidak memesan makanan lewat aplikasi selama lembur",
+          "Saat lembur nanti, saya akan lebih kuat menahan keinginan",
+          "Jika ingin memesan saat lembur, maka saya buka bekal dulu",
+          "Jika minggu ini berhemat, maka saya boleh memesan dua kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Rencana jika-maka memasangkan situasi godaan dengan tindakan yang jelas. Kalimat tentang berhemat memang memakai kata jika dan maka, tetapi isinya janji hadiah, tanpa tindakan saat godaan datang.",
+        "evidence_quote": "Buatlah skenario otomatis untuk menghadapi godaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membayangkan dirinya sepuluh tahun lagi, lalu menulis surat pendek untuknya. Lewat jalan apa latihan ini diharapkan membantu menunda kepuasan?",
+        "options": [
+          "Rasa bersalah atas kesenangan hari ini menjadi lebih kuat",
+          "Ikatan emosional dengan dirinya kelak menjadi lebih erat",
+          "Rencana tindakan untuk tiap godaan menjadi lebih rinci",
+          "Waktu tunggu menuju hadiahnya menjadi lebih singkat"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang merasa terhubung dengan dirinya di masa depan cenderung lebih baik dalam menabung dan menjaga kesehatan. Suratnya mempererat hubungan itu. Rencana rinci untuk godaan adalah tugas latihan jika-maka.",
+        "evidence_quote": "Tulislah surat singkat untuk diri kamu di masa depan untuk mempererat ikatan emosional ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa kalimat \"Saya tidak begadang di hari kerja\" lebih dianjurkan daripada \"Saya tidak bisa begadang di hari kerja\"?",
+        "options": [
+          "Kalimat pertama terdengar sebagai pilihan yang ia pegang sendiri",
+          "Kalimat pertama mengakui batas kemampuannya dengan jujur",
+          "Kalimat pertama terdengar sebagai aturan yang wajib ia patuhi",
+          "Kalimat pertama memberinya ruang untuk pengecualian sesekali"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata \"tidak\" menyatakan identitas dan kendali, sedangkan \"tidak bisa\" terdengar seperti larangan atau keterbatasan. Isi tindakannya sama, tetapi cara memandang dirinya berbeda.",
+        "evidence_quote": "Gunakan bahasa yang menunjukkan kendali, dan hindari kalimat yang terdengar seperti keterbatasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berlatih enam bulan untuk lomba lari jarak jauh, dan semangatnya mulai turun. Hadiah kecil mana yang paling sesuai untuk bertahan sampai akhir?",
+        "options": [
+          "Menonton satu episode serial sebelum mulai berlari",
+          "Membayangkan medali yang menunggu di hari lomba",
+          "Membeli camilan manis setiap kali selesai berlatih",
+          "Menandai setiap jarak baru yang berhasil ia capai"
+        ],
+        "answer_index": 3,
+        "explanation": "Hadiah kecil yang dianjurkan berasal dari pencapaian di tengah jalan. Tontonan dan camilan memberi dopamin dari konsumsi, sedangkan medali baru datang di ujung perjalanan.",
+        "evidence_quote": "mulailah mencari dopamin dari **pencapaian kecil** (*milestones*)",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_membangun-fondasi-dopamin.html": [
+      {
+        "question": "Otak diumpamakan mobil, dan niat adalah sopirnya. Seseorang bertekad kuat dan makan dengan baik, tetapi sudah beberapa malam begadang. Gambaran mana yang paling cocok?",
+        "options": [
+          "Mesinnya baik, tetapi sopirnya kurang bertekad",
+          "Sopirnya baik, tetapi sistem kelistrikannya mati",
+          "Sopirnya baik, tetapi mesinnya panas berlebih",
+          "Sopirnya baik, tetapi tangki bahan bakarnya kosong"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam perumpamaan ini, kurang tidur membuat mesin panas berlebih. Tangki kosong mewakili nutrisi buruk, dan kelistrikan mati mewakili kurangnya paparan cahaya. Niat yang baik tidak menggantikan ketiganya.",
+        "evidence_quote": "mesinnya panas berlebih (kurang tidur)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Andaikan langkah pengubahan L-Tirosin menjadi L-DOPA terhambat. Zat mana yang pembentukannya ikut berkurang?",
+        "options": [
+          "L-Fenilalanin dan L-DOPA",
+          "L-DOPA dan dopamin",
+          "L-Tirosin dan dopamin",
+          "L-Fenilalanin dan L-Tirosin"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutannya L-Fenilalanin, L-Tirosin, L-DOPA, lalu dopamin. Hambatan di tengah mengurangi semua yang dibuat sesudahnya. L-Tirosin berada sebelum hambatan, jadi pembentukannya tidak ikut terhenti.",
+        "evidence_quote": "\\text{L-Fenilalanin} \\rightarrow \\text{L-Tirosin} \\rightarrow \\text{L-DOPA} \\rightarrow \\text{Dopamin}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Menu mana yang paling banyak menyumbang bahan baku utama dopamin?",
+        "options": [
+          "Sereal manis dan potongan buah",
+          "Roti manis dan teh manis",
+          "Telur dadar dan tempe",
+          "Pisang matang dan alpukat"
+        ],
+        "answer_index": 2,
+        "explanation": "Bahan baku utamanya adalah L-Tirosin, yang terutama datang dari protein hewani dan nabati seperti telur, tempe, ikan, dan tahu. Pisang dan alpukat memang mengandung tirosin, tetapi hanya sedikit.",
+        "evidence_quote": "Sumber **L-Tirosin** utama untuk bahan baku dopamin",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah semalam tidak tidur, seseorang tidak merasa terdorong mengerjakan apa pun. Penjelasan mana yang sejalan dengan penelitian tentang reseptor D2?",
+        "options": [
+          "Reseptor yang tersedia berkurang sehingga sinyal kurang tertangkap",
+          "Reseptor yang tersedia bertambah sehingga sinyal terlalu ramai",
+          "Bahan baku habis semalaman sehingga dopamin berhenti dibuat",
+          "Dopamin berlebih sehingga otak meredam seluruh dorongannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kurang tidur ibarat antena ponsel yang patah: sinyalnya ada, tetapi penerimanya terganggu. Habisnya bahan baku adalah soal nutrisi. Sulit tidur yang berulang sebaiknya dibicarakan dengan dokter.",
+        "evidence_quote": "satu malam tanpa tidur dapat menurunkan ketersediaan reseptor dopamin tipe $D_2$ di otak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari-hari kurang tidur, seseorang lebih sering mencari camilan manis dan video pendek. Apa yang paling menjelaskan pola itu?",
+        "options": [
+          "Otaknya perlu rangsangan lebih kuat untuk merasa biasa saja",
+          "Otaknya kehabisan tirosin sehingga ia mencari bahan bakunya",
+          "Otaknya menghemat energi dengan memilih rangsangan yang lemah",
+          "Otaknya lebih peka sehingga rangsangan kecil terasa istimewa"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika reseptor kurang sensitif, rangsangan biasa terasa kurang, lalu otak menuntut yang lebih kuat. Kurang tidur juga mengganggu keseimbangan dengan kendali impuls di prefrontal cortex.",
+        "evidence_quote": "otak kamu akan menuntut rangsangan yang lebih kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selain untuk melihat, cahaya yang masuk ke mata juga ikut mengatur jam tubuh. Bagaimana jalurnya?",
+        "options": [
+          "SCN menangkap cahaya, lalu mengirim sinyal ke retina",
+          "Sel ganglion di retina mengirim sinyal cahaya ke SCN",
+          "Reseptor D2 di retina mengirim sinyal cahaya ke SCN",
+          "Sel ganglion di retina melepas melatonin ke aliran darah"
+        ],
+        "answer_index": 1,
+        "explanation": "Retina memiliki sel ganglion yang sensitif terhadap cahaya. Sinyalnya diteruskan ke Suprachiasmatic Nucleus (SCN) di otak. Setelah menerima sinyal itu, SCN mengatur waktu pelepasan melatonin untuk belasan jam kemudian.",
+        "evidence_quote": "ia memicu sel ganglion retina yang sensitif terhadap cahaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah rutin terkena cahaya pagi, kantuk seseorang datang lebih teratur di malam hari. Apa hubungan keduanya?",
+        "options": [
+          "Cahaya pagi memicu pelepasan melatonin pada saat itu juga",
+          "Cahaya pagi menghabiskan dopamin sehingga tubuh cepat lelah",
+          "Cahaya pagi menahan pelepasan kortisol sampai malam tiba",
+          "Cahaya pagi menyetel waktu pelepasan melatonin untuk malamnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Sinyal cahaya pagi bekerja seperti pengatur waktu: melatonin baru dilepas belasan jam kemudian. Kortisol dan jalur dopaminergik justru dirangsang pada pagi hari untuk membangunkan tubuh.",
+        "evidence_quote": "Mengatur *timer* biologis untuk pelepasan melatonin (hormon tidur) sekitar 14-16 jam kemudian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menatap layar ponsel yang sangat terang pada pukul satu dini hari. Dampak mana yang paling mungkin menyertainya?",
+        "options": [
+          "Produksi melatonin tetap, tetapi kortisolnya turun sampai pagi",
+          "Produksi melatonin naik dan jam sirkadiannya maju lebih awal",
+          "Produksi melatonin tertekan dan jam sirkadiannya terganggu",
+          "Produksi melatonin tertekan, tetapi jam sirkadiannya tetap teratur"
+        ],
+        "answer_index": 2,
+        "explanation": "Cahaya terang di tengah malam memberi sinyal yang keliru kepada jam tubuh sekaligus menekan melatonin, sehingga tidur terganggu. Kedua dampak itu datang bersama.",
+        "evidence_quote": "Menekan produksi melatonin (tidur terganggu)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rutinitas mana yang paling lengkap mendukung fondasi dopamin?",
+        "options": [
+          "Ke teras setelah bangun, sarapan sereal manis, lampu redup sebelum tidur",
+          "Ke teras setelah bangun, sarapan telur, lampu redup sebelum tidur",
+          "Membaca pesan di kasur setelah bangun, sarapan telur, lampu redup sebelum tidur",
+          "Ke teras setelah bangun, sarapan telur, membalas pesan di kasur sampai tidur"
+        ],
+        "answer_index": 1,
+        "explanation": "Rutinitas ini menyentuh ketiga pilar: cahaya di pagi hari, nutrisi lewat sarapan berprotein, dan tidur yang disiapkan dengan lampu redup. Rutinitas lain masing-masing melewatkan satu bagian. Saat mencari cahaya pagi, jangan menatap matahari secara langsung.",
+        "evidence_quote": "Matikan atau redupkan lampu di rumah kamu 1 jam sebelum tidur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu sering begadang dan lesu. Katanya, ia akan memperbaiki tidurnya setelah motivasinya kembali. Saran mana yang paling sejalan dengan gagasan fondasi dopamin?",
+        "options": [
+          "Mulai dari hiburannya, karena rasa senang mengembalikan energi",
+          "Mulai dari tujuannya, karena tujuan yang jelas memulihkan dopamin",
+          "Mulai dari disiplinnya, karena tidur yang baik lahir dari niat kuat",
+          "Mulai dari tidurnya, karena kondisi tubuh ikut membentuk motivasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Motivasi muncul lewat interaksi tubuh dengan lingkungannya, jadi menunggu motivasi dulu membalik urutannya. Kalau lesu bertahan walau tidur sudah membaik, periksakan ke dokter.",
+        "evidence_quote": "Perbaiki biologinya, maka psikologinya akan mengikuti.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_neuroplastisitas-merancang-ulang-otak.html": [
+      {
+        "question": "Dahulu para ilmuwan percaya otak berhenti berkembang setelah masa kanak-kanak. Pengamatan mana yang paling langsung membantah kepercayaan itu?",
+        "options": [
+          "Otak anak membentuk koneksi baru dengan sangat cepat",
+          "Otak orang dewasa menyimpan koneksi dari masa kecil",
+          "Otak anak memangkas koneksi yang tidak digunakan",
+          "Otak orang lanjut usia masih membentuk koneksi baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang dibantah adalah gagasan bahwa perubahan berhenti sesudah masa kecil, jadi buktinya harus datang dari usia sesudahnya. Menyimpan koneksi lama cocok dengan otak yang tidak berubah lagi.",
+        "evidence_quote": "hingga usia tua pun, otak kita terus membentuk koneksi baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah bertahun-tahun tidak dipakai, bahasa asing yang dulu lancar terasa sukar diucapkan. Penjelasan sinaptik mana yang paling sesuai?",
+        "options": [
+          "Jalur yang jarang dipakai melemah lewat LTD",
+          "Jalur yang jarang dipakai menguat lewat LTP",
+          "Jalur yang sering dipakai melemah lewat LTD",
+          "Jalur yang sering dipakai menguat lewat LTP"
+        ],
+        "answer_index": 0,
+        "explanation": "LTD adalah pelemahan koneksi, seperti jalan setapak yang ditumbuhi semak setelah ditinggalkan. Jalur yang sering dipakai memang menguat lewat LTP, tetapi bahasa ini sudah lama tidak digunakan.",
+        "evidence_quote": "Jika sebuah jalur saraf jarang digunakan, sinapsisnya akan melemah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa hubungan Donald Hebb dan Carla Shatz dengan rima \"cells that fire together, wire together\"?",
+        "options": [
+          "Gagasan dan rimanya diperkenalkan oleh Shatz",
+          "Gagasannya dari Shatz, rimanya diperkenalkan Hebb",
+          "Gagasannya dari Hebb, rimanya diperkenalkan Shatz",
+          "Gagasan dan rimanya diperkenalkan oleh Hebb"
+        ],
+        "answer_index": 2,
+        "explanation": "Hebb mengemukakan pada 1949 bahwa hubungan dua neuron menguat ketika yang satu berulang kali ikut memicu yang lain. Kalimat berimanya baru diperkenalkan Shatz pada 1992, jadi mengutipnya sebagai ucapan Hebb keliru.",
+        "evidence_quote": "adalah varian dari rima yang diperkenalkan Carla Shatz (1992)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut prinsip Hebb, keadaan mana yang paling mungkin memperkuat hubungan dari neuron A ke neuron B?",
+        "options": [
+          "Neuron B berulang kali aktif selagi neuron A diam",
+          "Neuron A berulang kali ikut memicu neuron B aktif",
+          "Neuron A dan B aktif bergantian tanpa saling memicu",
+          "Neuron A berulang kali aktif selagi neuron B diam"
+        ],
+        "answer_index": 1,
+        "explanation": "Penguatan bergantung pada aktivitas yang sinkron antara keduanya. Seberapa pun aktifnya satu neuron sendirian, tanpa keterlibatan pasangannya syarat itu belum terpenuhi.",
+        "evidence_quote": "hubungan antara dua neuron menguat ketika satu neuron berulang kali ikut memicu aktivitas neuron lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Baru tiga hari mengganti ponsel dengan buku, seseorang terus gelisah dan ingin berhenti. Bagaimana kegelisahan itu dijelaskan lewat jalur saraf?",
+        "options": [
+          "Jalur lamanya sudah terpangkas dan meninggalkan kekosongan",
+          "Otak menariknya kembali ke jalur lama yang masih kuat",
+          "Jalur barunya sudah terlalu kuat dan menguras tenaganya",
+          "Otak menolak jalur baru karena sudah dewasa dan kaku"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalur kesenangan instan masih seperti jalan tol, sedangkan jalur membaca baru berupa jalan setapak. Rasa tidak nyaman pada awal kebiasaan baru sejalan dengan tarikan itu dan tidak berarti usahanya gagal.",
+        "evidence_quote": "Ini adalah tanda bahwa otak sedang mencoba memaksa kamu kembali ke jalur saraf yang lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang sama-sama berlatih gitar lima jam dalam sebulan. Pola latihan mana yang paling mendukung perubahan di otak?",
+        "options": [
+          "2,5 jam pada dua akhir pekan",
+          "75 menit setiap pekan",
+          "5 jam pada satu hari",
+          "10 menit setiap hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Total waktunya sama, jadi yang membedakan adalah seberapa sering jalurnya diulang. Otak berubah lewat pengulangan kecil yang konsisten, dan satu sesi besar tidak cukup menggantikannya.",
+        "evidence_quote": "Otak berubah lewat pengulangan kecil yang konsisten.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah lama diulang, sebuah kebiasaan terasa ringan dan nyaris otomatis. Apa peran myelin dalam perubahan itu?",
+        "options": [
+          "Menandai neuron sehingga otak tahu bagian yang harus berubah",
+          "Memangkas sinapsis sehingga sinyal saraf tidak bercabang",
+          "Menambah dopamin sehingga usahanya terasa menyenangkan",
+          "Membungkus akson sehingga sinyal saraf berjalan lebih cepat"
+        ],
+        "answer_index": 3,
+        "explanation": "Myelin adalah lapisan lemak yang bekerja seperti isolasi kabel listrik. Memangkas sinapsis terkait dengan LTD, sedangkan menandai neuron yang harus berubah adalah peran asetilkolin.",
+        "evidence_quote": "Myelin berfungsi seperti lapisan isolasi pada kabel listrik dan mempercepat transmisi sinyal saraf.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah menghapus aplikasi media sosialnya, lalu menunggu keinginannya hilang sendiri. Bagian mana dari pelatihan ulang otak yang belum ia kerjakan?",
+        "options": [
+          "Melemahkan jalur lama dengan mengurangi pemakaiannya",
+          "Mempertebal myelin pada jalur lama supaya terasa ringan",
+          "Menguatkan jalur baru dengan kegiatan bermakna yang diulang",
+          "Menunggu jalur lama terpangkas habis sebelum mulai berlatih"
+        ],
+        "answer_index": 2,
+        "explanation": "Menghapus aplikasi menyentuh sisi pelemahan jalur lama. Jalur pengganti baru terbentuk kalau ada kegiatan yang dilakukan berulang. Kalau kecanduan terasa berat, minta dampingan psikolog atau dokter.",
+        "evidence_quote": "Melakukan aktivitas bermakna (belajar hal baru, olahraga) setiap hari pada jam yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang belajar keras sampai larut, lalu tidak tidur. Manfaat apa yang paling terancam hilang?",
+        "options": [
+          "Pelepasan asetilkolin selama ia memusatkan perhatian",
+          "Produksi BDNF dari olahraga yang ia lakukan sorenya",
+          "Pemantapan perubahan sinapsis hasil belajarnya",
+          "Pemangkasan sinapsis yang sudah lama tidak dipakai"
+        ],
+        "answer_index": 2,
+        "explanation": "Perubahan struktural pada sinapsis dapat dimantapkan saat tidur nyenyak. Asetilkolin dilepas ketika ia fokus, jadi tahap itu sudah berlangsung sebelum waktu tidurnya.",
+        "evidence_quote": "Perubahan struktural pada sinapsis (LTP) dapat dimantapkan saat tidur nyenyak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja dewasa mempelajari keterampilan baru sambil terus membalas pesan. Unsur mana yang paling kurang dari cara belajarnya?",
+        "options": [
+          "Asetilkolin yang menandai neuron mana yang harus berubah",
+          "Myelin yang mempercepat sinyal pada kebiasaan lama",
+          "BDNF yang mempermudah pertumbuhan neuron baru",
+          "Tidur nyenyak yang memantapkan koneksi yang terbentuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuroplastisitas pada orang dewasa memerlukan perhatian penuh, dan asetilkolin dilepas saat fokusnya intens. BDNF terkait dengan latihan aerobik, sedangkan tidur bekerja setelah belajar selesai.",
+        "evidence_quote": "Saat kamu fokus secara intens, otak melepaskan asetilkolin yang menandai neuron mana yang harus berubah.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

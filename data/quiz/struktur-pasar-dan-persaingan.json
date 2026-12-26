@@ -1,0 +1,1589 @@
+{
+  "book": "struktur-pasar-dan-persaingan",
+  "chapters": {
+    "content/01_pengantar-dan-klasifikasi-struktur-pasar.html": [
+      {
+        "question": "Temanmu ingin tahu struktur pasar helm di kotanya. Kumpulan data mana yang paling langsung menjawabnya?",
+        "options": [
+          "Jumlah penjual, omzet tiap toko, dan lama berdirinya usaha mereka",
+          "Jumlah pembeli, harga rata-rata helm, dan laba bersih setiap toko",
+          "Letak toko, luas ruang pamer, dan jarak antara satu toko dan toko lain",
+          "Jumlah penjual, perbedaan antarproduk, dan mudah tidaknya toko baru masuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Struktur pasar dibaca dari jumlah perusahaan, jenis produk, kemudahan masuk, dan penguasaan informasi. Omzet, laba, dan umur usaha menggambarkan keadaan tiap toko, sedangkan letak toko hanya menyentuh sisi fisik pasar.",
+        "evidence_quote": "**Struktur pasar** ditentukan oleh jumlah perusahaan, jenis produk, kemudahan akses masuk, dan penguasaan informasi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Satu dari ribuan peternak ayam memutuskan berhenti menjual telur selama sebulan. Telur dari semua peternak dianggap sama. Apa yang terjadi pada harga telur di pasar?",
+        "options": [
+          "Turun, karena pembelinya kini beralih ke peternak lain",
+          "Naik, karena peternak lain melihat peluang menaikkan harga",
+          "Tetap, karena porsi satu peternak terlalu kecil bagi pasar",
+          "Naik sedikit, karena jumlah penjual telur berkurang satu"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketika pelakunya sangat banyak, tindakan satu orang tidak menggerakkan harga pasar. Pasokan memang berkurang, tetapi bagiannya terlalu kecil untuk terasa.",
+        "evidence_quote": "tindakan satu individu tidak akan memengaruhi harga pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua toko menjual emas murni dengan kadar yang sama. Toko pertama memasang harga lebih tinggi dan spanduk bertuliskan \"emas terbaik\". Bagaimana perkiraan sikap pembeli?",
+        "options": [
+          "Mereka terbagi rata, sebab tiap toko emas punya pelanggan sendiri",
+          "Mereka memilih toko kedua, sebab barangnya sama dan lebih murah",
+          "Mereka memilih toko pertama, sebab harga tinggi menandakan mutu tinggi",
+          "Mereka memilih toko pertama, sebab spanduk membangun citra yang unik"
+        ],
+        "answer_index": 1,
+        "explanation": "Emas murni termasuk produk homogen, sehingga pembeli tidak peduli siapa penjualnya selama harganya murah. Citra berpengaruh pada produk terdiferensiasi, misalnya sepatu bermerek, sedangkan emas di kedua toko ini sama saja.",
+        "evidence_quote": "Konsumen tidak peduli membeli dari siapa selama harganya murah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga perusahaan memasok hampir seluruh semen di sebuah negara. Semen mereka nyaris sama, dan mendirikan pabrik butuh modal besar. Temanmu menolak menyebutnya oligopoli karena produknya tidak dibedakan. Tanggapan mana yang tepat?",
+        "options": [
+          "Oligopoli boleh menjual produk homogen, jadi sebutan itu tetap cocok",
+          "Modal pabrik yang besar menjadikannya monopoli, walaupun penjualnya tiga",
+          "Produk homogen menandakan persaingan sempurna, berapa pun jumlah penjualnya",
+          "Tiga penjual sudah termasuk banyak, jadi lebih cocok persaingan monopolistik"
+        ],
+        "answer_index": 0,
+        "explanation": "Produk oligopoli bisa homogen atau terdiferensiasi. Penandanya di sini adalah penjual yang sedikit dan hambatan masuk yang tinggi. Persaingan sempurna juga berproduk homogen, tetapi penjualnya sangat banyak dan tanpa hambatan masuk.",
+        "evidence_quote": "| **Jenis Produk** | Identik (Homogen) | Terdiferensiasi | Homogen atau Terdiferensiasi | Unik (Tanpa Substitusi) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasar P dan pasar Q sama-sama menguntungkan. Pemain baru di P harus menguasai teknologi yang dirahasiakan, sedangkan di Q cukup membeli peralatan sederhana. Di mana perusahaan lama menghadapi persaingan yang lebih ringan?",
+        "options": [
+          "Sama ringannya, karena kedua pasar sama-sama menguntungkan",
+          "Di Q, karena biaya memulai usahanya lebih rendah",
+          "Di Q, karena pendatang baru memperluas jumlah pembeli",
+          "Di P, karena calon pesaing sulit ikut masuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Teknologi rahasia adalah hambatan masuk, dan hambatan yang tinggi memperkecil persaingan bagi perusahaan lama. Modal ringan di Q memang enak bagi pemula, tetapi itu juga membuka pintu bagi pesaing.",
+        "evidence_quote": "Semakin tinggi hambatan masuk, semakin kecil persaingan yang dihadapi perusahaan lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penjual motor bekas tahu mesin motornya pernah terendam banjir. Pembeli hanya mendengar bahwa motor itu \"terawat\". Unsur struktur pasar mana yang paling tampak dalam kejadian ini?",
+        "options": [
+          "Jumlah pelaku, karena hanya ada satu penjual dan satu pembeli",
+          "Penguasaan informasi, karena pengetahuan kedua pihak timpang",
+          "Hambatan masuk, karena pembeli tertahan sebelum bertransaksi",
+          "Sifat produk, karena setiap motor bekas punya riwayat berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Keadaan ketika satu pihak tahu lebih banyak daripada pihak lain disebut asimetri informasi. Hambatan masuk menyangkut perusahaan baru yang ingin bergabung dalam industri, sehingga tidak menjelaskan posisi pembeli ini.",
+        "evidence_quote": "sering terjadi **asimetri informasi**, ketika salah satu pihak tahu lebih banyak daripada pihak lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pasar K punya empat penjual dan hambatan masuk tinggi. Pasar L punya satu penjual. Pasar M punya ribuan penjual produk identik. Pasar N punya puluhan penjual dengan ciri khas masing-masing. Urutkan dari kekuatan harga penjual yang terkecil.",
+        "options": [
+          "M, N, K, L",
+          "N, M, K, L",
+          "L, K, N, M",
+          "M, K, N, L"
+        ],
+        "answer_index": 0,
+        "explanation": "M adalah persaingan sempurna tanpa kekuatan harga, N persaingan monopolistik dengan kekuatan kecil, K oligopoli dengan kekuatan besar, dan L monopoli dengan kekuatan sangat besar. Ciri khas produk di N memberi sedikit kendali, tetapi masih di bawah kendali empat penjual di K.",
+        "evidence_quote": "| **Kekuatan Harga** | Tidak Ada (*Price Taker*) | Kecil | Besar | Sangat Besar (*Price Maker*) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan menetapkan sendiri harga Rp9.000 untuk barang yang biaya marginalnya Rp5.000, dan pembelinya tetap bertahan. Di struktur pasar mana keadaan ini paling sulit terjadi?",
+        "options": [
+          "Oligopoli",
+          "Monopoli",
+          "Persaingan monopolistik",
+          "Persaingan sempurna"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam persaingan sempurna harga dibentuk oleh pasar, jadi satu perusahaan tidak bisa menetapkannya sendiri. Persaingan monopolistik sudah punya kekuatan harga walaupun kecil, dan kekuatan itu makin besar pada oligopoli dan monopoli.",
+        "evidence_quote": "Dalam Persaingan Sempurna, harga ditentukan oleh pasar melalui rumus keseimbangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kota ada puluhan pangkalan becak. Pengemudi baru cukup mudah bergabung, dan tiap pangkalan punya wilayah serta langganan sendiri. Struktur pasar mana yang paling mendekati?",
+        "options": [
+          "Oligopoli, karena tiap wilayah hanya dilayani beberapa pengemudi",
+          "Persaingan sempurna, karena penjualnya banyak dan jasanya sama-sama antar",
+          "Persaingan monopolistik, karena penjualnya banyak dan jasanya sedikit berbeda",
+          "Monopoli, karena tiap pangkalan menguasai wilayahnya sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Penjualnya banyak, tetapi langganan dan wilayah membuat jasa mereka tidak sepenuhnya sama, seperti ojek pangkalan. Monopoli kurang cocok karena pangkalan lain tetap ada dan pengemudi baru mudah masuk.",
+        "evidence_quote": "masing-masing memiliki \"wilayah\" atau langganan sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat usaha berikut sama-sama untung besar tahun ini. Usaha mana yang laba ekonominya paling cenderung mendekati nol dalam jangka panjang?",
+        "options": [
+          "Jasa cuci motor: hasilnya serupa di mana-mana, modalnya kecil",
+          "Depot gas: hasilnya serupa di mana-mana, izinnya dijatah",
+          "Operator satelit: layanannya khas, modalnya raksasa",
+          "Pabrik baja lembaran: hasilnya serupa di mana-mana, modalnya raksasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Laba terkikis paling kuat saat dua hal bertemu: produk mirip dengan produk pesaing dan perusahaan baru mudah masuk. Baja lembaran dan gas juga serupa di mana-mana, tetapi modal raksasa dan izin yang dijatah menahan pendatang.",
+        "evidence_quote": "Semakin mirip sebuah produk dengan produk pesaingnya, dan semakin mudah perusahaan baru masuk ke pasar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pasar-persaingan-sempurna-standar-ideal-dunia-ekonomi.html": [
+      {
+        "question": "Seorang petani kacang hijau di pasar persaingan sempurna memasang harga sedikit di bawah harga pasar agar lebih menarik. Apa akibatnya bagi dia?",
+        "options": [
+          "Pendapatannya bertambah, karena pembeli berpindah kepadanya",
+          "Pendapatannya tetap, karena petani lain segera menyamai harganya",
+          "Pendapatannya berkurang, karena di harga pasar pun stoknya laku semua",
+          "Pendapatannya bertambah, karena harga pasar ikut turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Petani itu sudah bisa menjual seluruh stoknya pada harga pasar, jadi potongan harga hanya mengurangi uang yang ia terima. Pembeli tambahan tidak menolong, karena stok yang bisa dijual tetap sama.",
+        "evidence_quote": "dia hanya akan merugi karena dia bisa menjual seluruh stoknya pada harga pasar yang berlaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa berkata, \"Tidak ada pasar yang memenuhi semua syarat persaingan sempurna, jadi model ini tidak ada gunanya.\" Apa jawaban yang tepat?",
+        "options": [
+          "Model ini memberi contoh pasar yang banyak melahirkan produk baru",
+          "Model ini terpenuhi seluruhnya di pasar beras dan jagung",
+          "Model ini menjadi tolok ukur untuk menilai pasar yang nyata",
+          "Model ini menggambarkan bentuk akhir yang dituju setiap pasar"
+        ],
+        "answer_index": 2,
+        "explanation": "Persaingan sempurna lebih sering dipakai sebagai pembanding daripada sebagai gambaran kenyataan. Pasar komoditas pertanian pun hanya mendekatinya. Dengan pembanding itu, kita bisa melihat bagaimana persaingan yang sehat menekan harga.",
+        "evidence_quote": "model ini lebih sering berfungsi sebagai tolok ukur (benchmark) daripada realitas yang mutlak.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ribuan penjual menawarkan tepung tapioka curah yang identik. Perubahan mana yang paling mungkin memberi salah satu penjual ruang untuk menentukan harga sendiri?",
+        "options": [
+          "Ia menggandakan jumlah tepung yang dibawanya ke pasar",
+          "Penjual baru berdatangan dengan tepung yang sama",
+          "Pembeli mulai menganggap tepungnya berbeda dari yang lain",
+          "Pembeli mengetahui harga di setiap penjual dengan lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Perusahaan menjadi penerima harga karena produknya identik dan penjualnya banyak. Jika keidentikan itu hilang, ia mulai punya ruang. Menggandakan produksi tidak cukup, karena porsinya di antara ribuan penjual tetap kecil.",
+        "evidence_quote": "Karena produknya identik dan penjualnya banyak, perusahaan tidak memiliki kekuatan untuk menentukan harga sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pasar persaingan sempurna, seorang penjual jagung pipil diam-diam menawarkan harga lebih tinggi kepada pembeli dari luar kota. Ciri mana yang langsung menggagalkan siasatnya?",
+        "options": [
+          "Banyak pembeli, karena kehilangan satu orang tidak terasa baginya",
+          "Informasi sempurna, karena pembeli itu tahu harga yang berlaku",
+          "Bebas masuk dan keluar, karena penjual itu bisa berhenti kapan saja",
+          "Produk homogen, karena pembeli itu tidak bisa menilai mutu jagungnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Siasat ini hanya bisa jalan bila pembeli tidak tahu harga pasar. Dengan informasi sempurna, pembeli dari mana pun mengetahuinya. Produk homogen berarti mutunya sama, dan pembeli juga tahu soal itu.",
+        "evidence_quote": "Tidak ada penjual yang bisa mematok harga lebih tinggi secara diam-diam karena pembeli tahu persis harga pasar yang berlaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah industri, siapa pun boleh membuka usaha. Namun, usaha yang tutup tetap harus melunasi sewa mesin selama sepuluh tahun. Syarat persaingan sempurna mana yang tidak terpenuhi?",
+        "options": [
+          "Produk homogen, karena semua usaha menyewa mesin yang sama",
+          "Informasi sempurna, karena beban sewa baru terasa saat tutup",
+          "Penerima harga, karena biaya sewa ikut menentukan harga jual",
+          "Kebebasan keluar, karena berhenti beroperasi terlalu mahal"
+        ],
+        "answer_index": 3,
+        "explanation": "Persaingan sempurna menuntut jalan yang longgar di dua arah: masuk dan berhenti. Pintu masuknya terbuka, tetapi biaya besar saat tutup membuat perusahaan yang merugi sulit pergi.",
+        "evidence_quote": "atau bagi perusahaan lama untuk berhenti beroperasi jika mereka mengalami kerugian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga pasar kedelai Rp8.000 per kg. Seorang petani menaikkan penjualannya dari 40 kg menjadi 41 kg. Berapa pendapatan marginal (MR) dari kilogram ke-41 dan pendapatan rata-ratanya (AR)?",
+        "options": [
+          "MR Rp328.000 dan AR Rp8.000",
+          "MR di bawah Rp8.000 dan AR Rp8.000",
+          "MR Rp8.000 dan AR Rp200",
+          "MR Rp8.000 dan AR Rp8.000"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendapatan total naik dari Rp320.000 menjadi Rp328.000, jadi tambahannya Rp8.000. Rata-ratanya Rp328.000 dibagi 41, yaitu Rp8.000. Angka Rp328.000 adalah pendapatan total, sedangkan MR hanya menghitung tambahannya.",
+        "evidence_quote": "Tambahan pendapatan dari menjual satu unit tambahan. Karena harga tetap, maka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kurva permintaan yang dihadapi seorang penjual berupa garis mendatar pada harga Rp12.000. Apa arti garis itu bagi penjualannya?",
+        "options": [
+          "Di atas Rp12.000 ia masih bisa menjual, asalkan jumlahnya sedikit",
+          "Pada Rp12.000 ia bisa menjual berapa pun, di atas itu nol",
+          "Di bawah Rp12.000 ia harus turun terus agar bisa menjual lebih banyak",
+          "Pada Rp12.000 jumlah yang laku sudah dipatok, berapa pun produksinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Garis mendatar berarti permintaan elastis sempurna: semua jumlah laku pada harga pasar, dan tidak satu unit pun laku di atasnya. Menjual sedikit dengan harga lebih tinggi hanya mungkin bila kurvanya miring.",
+        "evidence_quote": "perusahaan dapat menjual berapa pun jumlah barang pada harga pasar yang berlaku, tetapi tidak akan laku satu unit pun jika menaikkan harga di atas itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manajer sebuah usaha garam curah di pasar persaingan sempurna menyiapkan empat agenda rapat. Agenda mana yang keputusannya benar-benar ada di tangannya?",
+        "options": [
+          "Selisih harga dengan penjual di sebelah",
+          "Jumlah ton yang diproduksi bulan depan",
+          "Harga jual per ton untuk bulan depan",
+          "Tarif khusus bagi pembeli dari luar kota"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga jual sudah ditentukan pasar, sehingga yang tersisa bagi manajer adalah berapa banyak yang diproduksi. Selisih harga dan tarif khusus menuntut kekuatan harga, padahal ia penerima harga.",
+        "evidence_quote": "satu-satunya keputusan yang bisa diambil oleh manajer perusahaan adalah **berapa banyak",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Harga di pasar persaingan sempurna rendah dan sumber dayanya terpakai dengan baik. Meski begitu, perusahaan di sana jarang terdorong mendanai riset produk baru. Apa sebabnya?",
+        "options": [
+          "Produknya harus tetap sama dengan produk pesaing",
+          "Labanya sudah cukup besar tanpa produk baru",
+          "Hambatan teknologinya terlalu tinggi untuk ditembus",
+          "Pembelinya terlalu sedikit untuk menutup biaya riset"
+        ],
+        "answer_index": 0,
+        "explanation": "Karena produknya harus homogen, perusahaan tidak punya insentif untuk riset dan pengembangan. Pasar ini justru punya banyak pembeli dan tidak memiliki hambatan teknologi yang besar.",
+        "evidence_quote": "Karena produk harus homogen, tidak ada insentif untuk riset dan pengembangan (R&D).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa toko online menjual voucher gim yang sama dengan harga berdekatan. Banyak pembeli tetap memilih toko berulasan bagus walau sedikit lebih mahal. Bagaimana menilai pasar ini?",
+        "options": [
+          "Mendekati persaingan sempurna, tetapi kepercayaan membedakan penjualnya",
+          "Jauh dari persaingan sempurna, karena penjual sebanyak itu saling meniru",
+          "Sudah persaingan sempurna, karena ulasan melengkapi informasi pembeli",
+          "Sudah persaingan sempurna, karena voucher dan harganya hampir sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Voucher yang sama dan harga berdekatan memang mirip persaingan sempurna. Namun, faktor branding dan kepercayaan toko membuat pembeli rela membayar lebih, padahal penjual yang benar-benar setara akan langsung ditinggalkan bila lebih mahal.",
+        "evidence_quote": "Sebagai petunjuk, pertimbangkan faktor branding dan kepercayaan toko.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_mekanisme-harga-di-persaingan-sempurna-harmoni-antara-permintaan-dan-penawaran.html": [
+      {
+        "question": "Seorang pedagang di pasar persaingan sempurna berkata, \"Kami semua cuma penerima harga.\" Kalau begitu, dari mana harga itu berasal?",
+        "options": [
+          "Dari kesepakatan para penjual agar semuanya untung",
+          "Dari pertemuan permintaan dan penawaran seluruh pasar",
+          "Dari biaya rata-rata masing-masing penjual ditambah laba",
+          "Dari penjual terbesar, yang lalu diikuti penjual kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga lahir dari kekuatan pasar secara keseluruhan, yaitu jutaan keputusan pembeli dan penjual. Penjual besar pun hanya satu butir pasir di timbangan itu, jadi ia tidak bisa memimpin harga.",
+        "evidence_quote": "harga ditentukan oleh **kekuatan pasar secara keseluruhan** (permintaan pasar dan penawaran pasar)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Permintaan pasar sebuah barang adalah Qd = 120 − 4P dan penawarannya Qs = 20 + 6P. Berapa harga dan jumlah keseimbangannya?",
+        "options": [
+          "P = 14 dan Q = 64",
+          "P = 10 dan Q = 60",
+          "P = 50 dan Q = 320",
+          "P = 10 dan Q = 80"
+        ],
+        "answer_index": 3,
+        "explanation": "Samakan keduanya: 120 − 4P = 20 + 6P, sehingga 100 = 10P dan P = 10. Masukkan ke salah satu fungsi: 120 − 40 = 80. Hasil Q = 60 muncul bila angka 20 pada fungsi penawaran terlupa.",
+        "evidence_quote": "ketika jumlah barang yang diminta oleh konsumen sama dengan jumlah barang yang ditawarkan oleh produsen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan di pasar persaingan sempurna menghadapi harga P = 60. Biaya totalnya TC = 2Q² + 12Q + 30. Berapa unit yang memaksimalkan labanya?",
+        "options": [
+          "12 unit",
+          "18 unit",
+          "24 unit",
+          "15 unit"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya marginal adalah turunan TC, yaitu 4Q + 12. Samakan dengan harga: 60 = 4Q + 12, sehingga Q = 12. Hasil 24 muncul bila Q² diturunkan menjadi Q tanpa dikali dua, dan 15 muncul bila angka 12 diabaikan.",
+        "evidence_quote": "Cari $\\text{MC}$ (*Marginal Cost*) dari turunan $\\text{TC}$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Biaya marginal sebuah usaha arang naik seiring produksinya, dan labanya sedang maksimum. Lalu harga pasar arang turun sedikit. Penyesuaian mana yang menjaga labanya tetap setinggi mungkin?",
+        "options": [
+          "Mempertahankan harga lama dan menerima penjualan yang berkurang",
+          "Menambah produksi untuk menutup turunnya pendapatan per unit",
+          "Mengurangi produksi sampai biaya marginal turun ke harga baru",
+          "Mempertahankan produksi karena struktur biayanya tidak berubah"
+        ],
+        "answer_index": 2,
+        "explanation": "Laba maksimum tercapai saat MR = MC, dan di pasar ini MR sama dengan harga. Ketika harga turun, unit terakhir berbiaya lebih besar daripada harganya, jadi jumlahnya perlu dikurangi. Harga lama tidak bisa dipertahankan karena pembeli akan pindah.",
+        "evidence_quote": "\\text{Keuntungan Maksimum tercapai saat } \\text{MR} = \\text{MC}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pasar memenuhi semua syarat persaingan sempurna, kecuali satu: izin usahanya dibatasi sehingga pemain baru tidak bisa masuk. Saat ini labanya supernormal. Apa yang berbeda dalam jangka panjang?",
+        "options": [
+          "Laba berubah menjadi rugi, karena perusahaan lama tidak bisa keluar",
+          "Laba supernormal bisa bertahan, karena tidak ada pendatang baru",
+          "Laba tetap turun ke normal, karena harga dibentuk oleh pasar",
+          "Laba tetap turun ke normal, karena perusahaan lama tetap penerima harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Laba kembali normal karena pendatang masuk, penawaran bergeser ke kanan, dan harga turun. Jika pintu masuk ditutup, rangkaian itu tidak berjalan. Menjadi penerima harga saja tidak cukup untuk menghapus laba.",
+        "evidence_quote": "Hal ini disebabkan oleh tidak adanya hambatan untuk masuk dan keluar pasar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga batu bata jatuh, banyak pembuatnya merugi, dan sebagian menutup usaha. Permintaan tidak berubah. Bagaimana nasib pembuat bata yang bertahan?",
+        "options": [
+          "Harga naik sampai mereka tetap menikmati laba supernormal",
+          "Harga tetap karena satu perusahaan tidak memengaruhi pasar",
+          "Harga naik sampai mereka kembali ke laba normal",
+          "Harga turun lagi karena penawaran bergeser ke kanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Keluarnya banyak penjual menggeser penawaran pasar ke kiri, sehingga harga naik sampai titik laba normal. Satu perusahaan memang tidak berpengaruh, tetapi di sini yang pergi banyak.",
+        "evidence_quote": "Harga akan terus naik sampai perusahaan yang tersisa kembali ke titik **Laba Normal**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendatang baru terus masuk ke sebuah pasar persaingan sempurna yang menguntungkan. Pada titik mana arus masuk itu kehilangan alasannya?",
+        "options": [
+          "Saat harga turun ke biaya rata-rata terendah",
+          "Saat harga menyamai biaya marginal perusahaan lama",
+          "Saat harga turun sampai menyamai biaya tetap",
+          "Saat jumlah penjual menyamai jumlah pembeli"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama harga di atas biaya rata-rata terendah, masih ada laba supernormal yang mengundang pendatang. Harga yang sama dengan biaya marginal saja belum cukup, sebab keadaan itu juga berlaku saat perusahaan masih untung besar dalam jangka pendek.",
+        "evidence_quote": "keseimbangan di PPS terjadi pada titik terendah Kurva Biaya Rata-rata",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga pasar sebuah barang 40. Sebuah perusahaan berproduksi saat biaya marginalnya 40 dan biaya rata-ratanya 34. Biaya rata-rata terendah yang bisa ia capai adalah 28. Efisiensi apa yang sudah tercapai?",
+        "options": [
+          "Efisiensi produktif saja",
+          "Efisiensi alokatif saja",
+          "Efisiensi alokatif dan produktif",
+          "Belum keduanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Efisiensi alokatif menuntut P = MC, dan 40 memang sama dengan 40. Efisiensi produktif menuntut produksi pada biaya per unit terendah, sedangkan 34 masih di atas 28. Laba yang positif tidak dengan sendirinya berarti kedua efisiensi tercapai.",
+        "evidence_quote": "(harga yang mereka bayar) sama dengan biaya marginal untuk memproduksinya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemilik usaha penggilingan jagung hanya memperoleh laba normal. Temanmu berkata, \"Berarti ia bekerja keras tanpa mendapat apa-apa.\" Apa yang ia lewatkan?",
+        "options": [
+          "Laba normal masih menyisakan kelebihan di atas seluruh biaya ekonomi",
+          "Laba normal belum memuat gaji pemilik, yang baru dibayar di jangka panjang",
+          "Laba normal hanya berlaku sebentar sebelum laba supernormal kembali",
+          "Gaji pemilik dan imbal hasil modalnya sudah ikut diperhitungkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam ilmu ekonomi, laba normal sudah mencakup gaji pemilik dan pengembalian yang wajar atas modal. Kelebihan di atas itu namanya laba supernormal, dan kelebihan itulah yang hilang dalam jangka panjang.",
+        "evidence_quote": "sudah memperhitungkan gaji untuk pemilik dan tingkat pengembalian (*return*) yang wajar atas modal yang ditanamkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bunga krisan mendadak populer dan permintaannya bertahan tinggi. Petani bunga lain bebas beralih menanam krisan. Bagaimana gerak harga krisan dari awal sampai beberapa musim kemudian?",
+        "options": [
+          "Naik perlahan, lalu melonjak",
+          "Tetap, lalu naik saat pendatang masuk",
+          "Melonjak, lalu berangsur turun",
+          "Melonjak, lalu bertahan di puncak"
+        ],
+        "answer_index": 2,
+        "explanation": "Lonjakan permintaan menaikkan harga dan memberi laba supernormal. Laba itu menarik petani lain, pasokan bertambah, dan harga turun kembali. Permintaan yang tetap tinggi tidak menahan harga di puncak, karena penawarannya ikut bertambah.",
+        "evidence_quote": "Karena semakin banyak orang menanam gandum, pasokan melimpah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_pasar-monopoli-kekuatan-tunggal.html": [
+      {
+        "question": "Sebuah kota hanya punya satu pemasok gas rumah tangga. Namun, hampir semua warga bisa beralih ke kompor listrik tanpa keluar biaya lebih besar. Seberapa kuat kendali harga pemasok gas itu?",
+        "options": [
+          "Lemah, karena warga punya pengganti yang setara",
+          "Penuh, karena seluruh permintaan gas dipenuhinya sendiri",
+          "Lemah, karena pembelinya banyak dan tersebar",
+          "Penuh, karena jaringan gas sulit dibangun pesaing baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Monopoli menuntut produk tanpa barang substitusi dekat, dan penjual tunggal saja belum cukup. Bila harga gas naik, warga pindah ke kompor listrik. Banyaknya pembeli tidak melemahkannya, sebab monopoli memang punya satu penjual dan banyak pembeli.",
+        "evidence_quote": "Produk bersifat unik tanpa pengganti langsung yang setara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jaringan kabel di sebuah kota butuh biaya tetap Rp900 juta per perusahaan dan Rp2 juta untuk tiap pelanggan. Ada 100 pelanggan. Berapa biaya rata-rata per pelanggan bila dilayani satu perusahaan, dan bila dibagi rata ke dua perusahaan?",
+        "options": [
+          "Rp11 juta bila satu, Rp11 juta bila dua",
+          "Rp11 juta bila satu, Rp20 juta bila dua",
+          "Rp11 juta bila satu, Rp6,5 juta bila dua",
+          "Rp9 juta bila satu, Rp18 juta bila dua"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu perusahaan: 900/100 + 2 = 11. Dua perusahaan: masing-masing menanggung biaya tetap penuh untuk 50 pelanggan, jadi 900/50 + 2 = 20. Inilah pola monopoli alami: biaya per unit turun ketika satu jaringan melayani semua orang.",
+        "evidence_quote": "ketika satu perusahaan mampu melayani seluruh pasar dengan biaya per unit yang lebih rendah dibanding jika dilayani oleh dua atau lebih perusahaan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Selama 20 tahun hanya satu pabrik yang membuat sebuah mesin jahit khusus. Pada tahun ke-21, lima pabrik lain langsung membuatnya dengan modal ringan, bahan yang mudah dibeli, dan biaya per unit yang sama. Apa yang paling mungkin menahan mereka sebelumnya?",
+        "options": [
+          "Modal awal yang terlalu besar bagi pabrik lain",
+          "Penguasaan pabrik pertama atas bahan baku langka",
+          "Skala ekonomis yang menekan biaya pabrik pertama",
+          "Hak eksklusif pabrik pertama yang dilindungi hukum"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesaing muncul serentak setelah jangka waktu tertentu, pola yang cocok dengan paten yang habis masa berlakunya. Modal yang ringan, bahan yang mudah dibeli, dan biaya per unit yang sama menyingkirkan ketiga dugaan lainnya.",
+        "evidence_quote": "Pemerintah memberikan hak eksklusif kepada inovator untuk memproduksi temuannya selama periode tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang monopolis bisa menjual 5 unit per hari pada harga 100. Agar laku 6 unit, harga semua unit harus turun menjadi 95. Berapa pendapatan marginal dari unit keenam?",
+        "options": [
+          "70",
+          "65",
+          "−5",
+          "95"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendapatan total naik dari 5 × 100 = 500 menjadi 6 × 95 = 570, jadi tambahannya 70. Unit keenam memang terjual 95, tetapi lima unit lain kini masing-masing kehilangan 5. Karena itu MR monopolis lebih rendah daripada harga.",
+        "evidence_quote": "Jika produsen ingin menjual lebih banyak unit barang, mereka harus **menurunkan harga jual**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang monopolis menemukan bahwa MR = MC = 40 terjadi pada produksi 200 unit. Kurva permintaan menunjukkan bahwa 200 unit akan terserap habis pada harga 75. Harga berapa yang memaksimalkan labanya?",
+        "options": [
+          "75",
+          "115",
+          "40",
+          "Setinggi mungkin di atas 75"
+        ],
+        "answer_index": 0,
+        "explanation": "Syarat MR = MC menentukan jumlah produksi, lalu harganya dibaca dari kurva permintaan. Angka 40 adalah biaya marginal pada 200 unit, sedangkan harga monopolis berada di atas biaya marginalnya. Di atas 75, pembeli tidak akan menyerap 200 unit itu.",
+        "evidence_quote": "produsen akan melihat kurva permintaan pasar untuk menentukan harga maksimum yang bersedia dibayar oleh konsumen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah monopoli mengeluarkan biaya 20 untuk tiap unit. Perkiraan penjualannya: harga 90 laku 10, harga 70 laku 24, harga 50 laku 45, dan harga 30 laku 80. Harga mana yang memberi laba tertinggi?",
+        "options": [
+          "Harga 70",
+          "Harga 90",
+          "Harga 50",
+          "Harga 30"
+        ],
+        "answer_index": 2,
+        "explanation": "Laba = (P − 20) × Q, sehingga hasilnya 700 pada harga 90, 1.200 pada 70, 1.350 pada 50, dan 800 pada 30. Harga 90 punya selisih per unit terbesar dan harga 30 punya pendapatan terbesar, tetapi keduanya kalah dalam laba total.",
+        "evidence_quote": "Monopolis harus menemukan titik keseimbangan optimum antara harga jual dan volume penjualan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan monopoli dan perusahaan di persaingan sempurna sama-sama mencari laba terbesar lewat MR = MC. Mengapa harga monopoli berakhir di atas biaya marginal?",
+        "options": [
+          "Monopolis menambahkan laba tetap di atas MR",
+          "MR monopolis berada di bawah harganya",
+          "Biaya marginal monopolis lebih rendah daripada MR",
+          "Monopolis berhenti berproduksi sebelum MR = MC"
+        ],
+        "answer_index": 1,
+        "explanation": "Kurva permintaan monopolis miring ke bawah, sehingga MR lebih rendah daripada harga. Saat MR disamakan dengan MC, harga otomatis berada di atas keduanya. Di persaingan sempurna harga sama dengan MR, jadi harga juga sama dengan MC.",
+        "evidence_quote": "selalu lebih rendah daripada Harga barang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah perusahaan menjadi satu-satunya penjual batu hias biru karena memiliki satu-satunya tambang batu itu. Perubahan mana yang paling langsung meruntuhkan dasar monopolinya?",
+        "options": [
+          "Biaya per unitnya turun karena produksinya makin besar",
+          "Paten atas mesin potong batunya habis masa berlakunya",
+          "Permintaan batu biru di kota-kota lain naik dua kali lipat",
+          "Batu yang sama ditemukan di lahan milik pihak lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Monopoli ini bertumpu pada penguasaan bahan baku yang tidak dimiliki pihak lain, jadi sumber kedua langsung meruntuhkan dasarnya. Mesin potong yang bebas ditiru tidak memberi pesaing batu untuk dijual. Biaya per unit yang terus turun adalah ciri monopoli alami, jadi tidak melemahkan posisinya.",
+        "evidence_quote": "Satu perusahaan mengontrol pasokan bahan baku utama yang tidak dimiliki pihak lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan sebuah monopoli listrik milik negara mulai mengambil keputusan seperti swasta yang hanya mengejar laba. Tujuan mana yang paling terancam?",
+        "options": [
+          "Penghematan karena jaringan kabel tidak dibuat ganda",
+          "Kendali atas harga jual listrik di seluruh pasar",
+          "Pasokan listrik yang merata sampai ke pelosok",
+          "Insentif bagi penemu teknologi listrik yang baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Daerah pelosok kurang menguntungkan secara komersial, jadi pengejar laba akan mudah melewatkannya. Kendali harga dan jaringan tunggal tetap ada selama penjualnya satu, siapa pun yang mengelolanya.",
+        "evidence_quote": "Menjamin keterjangkauan harga dan pemerataan pasokan hingga ke pelosok daerah yang secara komersial kurang menguntungkan bagi swasta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Biaya membuat satu unit barang Rp40.000, dan monopolis menjualnya Rp90.000. Seseorang yang bersedia membayar paling tinggi Rp60.000 batal membeli. Bagaimana keadaan ini dinilai dari efisiensi alokatif?",
+        "options": [
+          "Tidak efisien, karena harga jual belum menutup seluruh biayanya",
+          "Efisien, karena barang jatuh ke pembeli yang paling menghargainya",
+          "Efisien, karena monopolis sudah mencapai laba terbesarnya",
+          "Tidak efisien, karena nilai barang bagi orang itu melebihi biayanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang itu menilai barang Rp60.000, sedangkan membuatnya hanya butuh Rp40.000. Transaksi yang bermanfaat itu hilang karena harga ditahan di atas biaya marginal, dan kerugian ini termasuk beban bobot hilang (deadweight loss). Laba terbesar bagi monopolis tidak sama dengan efisien bagi masyarakat.",
+        "evidence_quote": "Sebagian konsumen yang sejatinya rela membayar di atas biaya produksi tetap tidak bisa mengakses produk tersebut.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_diskriminasi-harga-dalam-monopoli-seni-menangkap-surplus-konsumen.html": [
+      {
+        "question": "Harga sebuah barang atau jasa bisa berbeda karena berbagai sebab. Kejadian mana yang tergolong diskriminasi harga?",
+        "options": [
+          "Kursi kereta kelas utama lebih mahal daripada kursi kelas biasa",
+          "Harga cabai naik bagi semua pembeli setelah panen gagal",
+          "Ongkos kirim paket yang sama lebih mahal untuk alamat yang jauh",
+          "Tiket masuk kebun binatang yang sama lebih murah bagi pelajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Diskriminasi harga berarti barang yang sama dijual dengan harga berbeda kepada konsumen berbeda, tanpa perbedaan biaya produksi. Ongkos ke alamat jauh dan kursi kelas utama punya biaya atau layanan yang berbeda, sedangkan harga cabai berubah untuk semua orang.",
+        "evidence_quote": "menjual barang atau jasa yang sama kepada konsumen yang berbeda dengan harga yang berbeda, dan perbedaan harga tersebut tidak disebabkan oleh perbedaan biaya produksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga pembeli bersedia membayar paling tinggi 90, 60, dan 40 untuk satu unit barang. Biaya membuatnya 20 per unit. Berapa laba monopolis yang bisa menagih setiap orang tepat sebesar kemauan membayarnya?",
+        "options": [
+          "80",
+          "130",
+          "190",
+          "170"
+        ],
+        "answer_index": 1,
+        "explanation": "Labanya (90 − 20) + (60 − 20) + (40 − 20) = 130. Angka 190 adalah pendapatan sebelum dikurangi biaya, dan 170 hanya mengurangi biaya satu unit. Dengan harga tunggal, laba terbaiknya 80, yaitu dua unit pada harga 60.",
+        "evidence_quote": "menagih masing-masing pembeli sesuai kemauan membayar maksimal mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko menjual kalkulator dengan harga pelajar dan harga umum. Dalam sebulan, pembelian pelajar melonjak sampai belasan unit per orang, sedangkan penjualan umum hampir habis. Syarat diskriminasi harga mana yang gagal dipenuhi?",
+        "options": [
+          "Mencegah barang murah dijual kembali",
+          "Memisahkan pelajar dari pembeli umum",
+          "Memiliki kekuatan menentukan harga",
+          "Mengenali kelompok yang peka harga"
+        ],
+        "answer_index": 0,
+        "explanation": "Pelajar yang membeli belasan unit kemungkinan menjualnya lagi kepada pembeli umum, sehingga tarif umum tidak laku. Ini disebut arbitrase. Toko itu sudah bisa memisahkan pelajar dari pembeli umum, karena harga pelajar hanya diambil pelajar.",
+        "evidence_quote": "tidak menjual kembali produk tersebut kepada konsumen yang seharusnya membayar harga mahal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang monopolis semula memakai satu harga untuk semua. Kini ia berhasil menjalankan diskriminasi harga tingkat pertama secara sempurna. Apa yang terjadi pada jumlah produksi dan surplus konsumen?",
+        "options": [
+          "Produksi tetap, surplus konsumen berkurang separuh",
+          "Produksi bertambah, surplus konsumen habis",
+          "Produksi bertambah, surplus konsumen ikut naik",
+          "Produksi berkurang, surplus konsumen habis"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia melayani pembeli sampai harga sama dengan biaya marginal, termasuk mereka yang dulu tidak jadi membeli karena harganya terlalu tinggi. Namun, tiap orang membayar tepat sebesar kemauannya, sehingga tidak ada surplus yang tersisa bagi konsumen.",
+        "evidence_quote": "Surplus konsumen menjadi nol. Semua surplus ekonomi berpindah ke produsen.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kolam renang menjual tiket sekali masuk Rp30.000 dan kartu sepuluh kali masuk Rp200.000. Siapa pun boleh membeli yang mana saja. Tingkat diskriminasi harga mana yang dipakai?",
+        "options": [
+          "Tingkat pertama, karena tiap orang membayar sesuai kemauannya",
+          "Tidak ada, karena pilihannya terbuka untuk semua orang",
+          "Tingkat ketiga, karena perenang rutin adalah kelompok tersendiri",
+          "Tingkat kedua, karena harga per kunjungan bergantung pada jumlahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Harga per kunjungan turun dari Rp30.000 menjadi Rp20.000 untuk pembelian banyak, dan pembeli memilah dirinya sendiri. Tingkat ketiga membedakan harga menurut ciri kelompok, misalnya status pelajar, sedangkan kartu ini bisa dibeli siapa saja.",
+        "evidence_quote": "Konsumen memilah diri mereka sendiri ke dalam kelompok harga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Biaya marginal sebuah layanan Rp30.000. Elastisitas permintaan kelompok umum 2 dan kelompok lansia 3 (nilai mutlak). Dengan aturan (P − MC)/P = 1/|ε|, berapa harga untuk masing-masing kelompok?",
+        "options": [
+          "Umum Rp45.000, lansia Rp40.000",
+          "Umum Rp60.000, lansia Rp90.000",
+          "Umum Rp60.000, lansia Rp45.000",
+          "Umum Rp45.000, lansia Rp60.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk umum, selisih harga dan biaya marginal adalah setengah dari harga, jadi P = Rp60.000. Untuk lansia, selisih itu sepertiga dari harga, jadi P = Rp45.000. Hasil Rp45.000 dan Rp40.000 muncul bila bagian itu dihitung dari biaya, padahal pembaginya adalah harga.",
+        "evidence_quote": "lebih rendah akan dikenakan harga lebih tinggi sesuai aturan *Inverse Elasticity Rule*",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah produk dijual di pasar A dan B, dan biaya marginalnya sama. Dengan pembagian barang sekarang, pendapatan marginal di A 50 dan di B 30. Jumlah barang tidak ditambah. Langkah mana yang menaikkan laba?",
+        "options": [
+          "Memindahkan sebagian barang dari A ke B",
+          "Menyamakan jumlah barang di A dan di B",
+          "Memindahkan sebagian barang dari B ke A",
+          "Mempertahankan pembagian yang sekarang"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu unit yang dipindah dari B ke A menukar pendapatan 30 dengan 50, jadi laba naik. Pemindahan berhenti ketika pendapatan marginal di kedua pasar sama. Yang disamakan adalah pendapatan marginalnya, sedangkan jumlah barangnya boleh berbeda.",
+        "evidence_quote": "Perusahaan akan mengalokasikan output sehingga Pendapatan Marginal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah rental menarik tarif lebih tinggi untuk pesanan yang masuk sehari sebelum pemakaian. Mobil dan biaya penyiapannya sama saja dengan pesanan jauh hari. Dugaan apa yang mendasari tarif itu?",
+        "options": [
+          "Pemesan mendadak kurang peka terhadap harga",
+          "Pemesan mendadak lebih mudah menunda perjalanan",
+          "Pemesan mendadak lebih peka terhadap harga",
+          "Pemesan mendadak menyewa mobil lebih banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Maskapai memakai pola yang sama: pemesan mendadak biasanya pelancong bisnis dengan permintaan inelastis, sehingga dikenai harga tinggi. Orang yang peka harga atau mudah menunda justru akan batal bila tarifnya dinaikkan.",
+        "evidence_quote": "Penumpang yang memesan mendadak biasanya adalah pelancong bisnis (permintaan inelastis), sehingga dikenakan harga tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembuat aplikasi desain memberi pelajar lisensi yang jauh lebih murah daripada lisensi perusahaan. Selain karena pelajar peka terhadap harga, keuntungan apa yang diincarnya?",
+        "options": [
+          "Pelajar meneruskan lisensinya ke perusahaan",
+          "Pelajar terbiasa dengan ekosistem produknya",
+          "Biaya pembuatan versi pelajar jadi lebih kecil",
+          "Harga lisensi perusahaan bisa ikut diturunkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Diskon edukasi membuat pelajar dan guru terbiasa dengan ekosistem produk itu, sementara perusahaan tetap membayar penuh. Lisensi yang diteruskan ke perusahaan justru merusak strategi ini, karena pembeli mahal akan beralih ke lisensi murah.",
+        "evidence_quote": "agar mereka terbiasa dengan ekosistem produk tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Operator feri menutup tarif murah warga pulau dengan tarif tinggi dari penumpang bisnis. Lalu muncul usul agar semua penumpang membayar satu tarif di tengah-tengah. Risiko mana yang paling perlu ditimbang?",
+        "options": [
+          "Sebagian warga pulau tidak lagi mampu membayar",
+          "Sebagian warga pulau menjual ulang tiketnya ke penumpang bisnis",
+          "Surplus penumpang bisnis beralih kepada operator feri",
+          "Sebagian penumpang bisnis tidak lagi mampu membayar"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga yang dibedakan memungkinkan kelompok berpendapatan rendah memakai layanan yang tidak terjangkau bila harganya seragam. Penumpang bisnis membayar lebih murah dari sebelumnya, dan penjualan ulang tidak menguntungkan bila semua tarif sama.",
+        "evidence_quote": "memungkinkan kelompok berpendapatan rendah mengakses produk yang jika harganya diseragamkan tidak akan mampu mereka beli.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_pasar-persaingan-monopolistik-antara-monopoli-dan-persaingan-sempurna.html": [
+      {
+        "question": "Sebuah kota punya 60 studio foto dengan gaya yang khas, dan studio baru mudah dibuka. Temanmu menyebutnya persaingan sempurna. Fakta mana yang paling jelas membantahnya?",
+        "options": [
+          "Pelanggan bebas membandingkan tarif antarstudio",
+          "Studio baru bisa dibuka dengan modal ringan",
+          "Hasil foto tiap studio punya gaya sendiri",
+          "Satu studio tutup tidak mengguncang studio lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Diferensiasi produk adalah ciri paling utama persaingan monopolistik, sedangkan persaingan sempurna menuntut produk identik. Kemudahan masuk dan kecilnya pengaruh satu usaha tidak membantah, karena keduanya juga cocok dengan persaingan sempurna.",
+        "evidence_quote": "Ini adalah ciri paling utama. Produk dibedakan melalui kualitas, desain, lokasi, atau merek.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Merek teh celup A menaikkan harga sedikit. Sebagian pembelinya pindah ke merek B, sebagian lagi tetap membeli A. Apa yang ditunjukkan kejadian ini tentang kedua merek itu?",
+        "options": [
+          "Keduanya produk homogen yang berbeda kemasan saja",
+          "Keduanya substitusi sempurna bagi pembeli teh",
+          "Keduanya substitusi dekat yang belum sempurna",
+          "Keduanya produk unik yang tidak saling menggantikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ada yang pindah, jadi B bisa menggantikan A. Ada yang bertahan, jadi penggantian itu tidak sempurna. Seandainya keduanya substitusi sempurna atau homogen, pembeli A akan pergi semua begitu harganya lebih mahal.",
+        "evidence_quote": "yang tidak sampai menjadi **substitusi sempurna**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kios di dalam terminal menjual air mineral bermerek sama dengan yang ada di supermarket. Harganya sedikit lebih tinggi, tetapi tetap laku. Jenis diferensiasi apa yang bekerja?",
+        "options": [
+          "Lokasi, karena kios itu dekat dengan calon penumpang",
+          "Layanan, karena penumpang mendapat pelayanan yang ramah",
+          "Fisik, karena air di kios dianggap lain dari supermarket",
+          "Citra, karena harga lebih tinggi memberi kesan mewah"
+        ],
+        "answer_index": 0,
+        "explanation": "Airnya sama persis, jadi yang dibayar lebih adalah kenyamanan jarak. Toko kelontong dekat rumah juga bisa mematok harga sedikit lebih mahal dengan alasan yang sama. Kesan mewah tidak berlaku, karena mereknya sama di kedua tempat.",
+        "evidence_quote": "bisa mematok harga sedikit lebih mahal daripada supermarket besar karena faktor kenyamanan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Puluhan merek pasta gigi beredar dengan rasa dan janji manfaat yang berbeda, dan jarang saling membanting harga. Mengapa mereka memilih jalan itu?",
+        "options": [
+          "Harga sudah ditetapkan pasar dan tidak bisa diubah",
+          "Harga yang turun membuat pembeli makin sulit berpindah",
+          "Harga yang turun hanya mungkin bila produknya identik",
+          "Perang harga akan menggerus laba mereka semua"
+        ],
+        "answer_index": 3,
+        "explanation": "Perang harga menghabiskan keuntungan semua produsen, sehingga mereka bersaing lewat perbedaan produk. Mereka sebenarnya punya sedikit kendali atas harga, berbeda dengan penerima harga di persaingan sempurna.",
+        "evidence_quote": "Perang harga hanya akan menghabiskan keuntungan semua orang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek parfum beriklan selama setahun untuk mengubah kurva permintaannya. Pengamatan mana yang menandakan iklan itu mencapai tujuannya?",
+        "options": [
+          "Harga naik sedikit, dan pembeli lama pindah merek",
+          "Harga naik sedikit, dan pembeli lama tetap datang",
+          "Harga turun sedikit, dan penjualannya melonjak tajam",
+          "Harga tetap, dan pesaing menambah iklan mereka"
+        ],
+        "answer_index": 1,
+        "explanation": "Iklan bertujuan membuat permintaan lebih inelastis, yaitu pembeli tidak langsung pergi saat harga naik. Lonjakan penjualan karena potongan kecil menandakan sebaliknya: pembelinya masih sangat peka terhadap harga.",
+        "evidence_quote": "ketika perusahaan menaikkan harga, konsumen yang sudah loyal tidak akan langsung kabur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tahun pertama, sebuah studio pilates menjual 200 sesi dengan harga 80 dan biaya total rata-rata 65. Tahun ketiga, setelah banyak pesaing masuk, ia menjual 150 sesi dengan harga 72 dan biaya total rata-rata 72. Bagaimana perubahan labanya?",
+        "options": [
+          "Turun dari 16.000 menjadi 10.800, masih di atas laba normal",
+          "Turun dari 3.000 menjadi minus 1.200, yaitu rugi",
+          "Turun dari 3.000 menjadi 1.200, masih di atas laba normal",
+          "Turun dari 3.000 menjadi 0, yaitu laba normal"
+        ],
+        "answer_index": 3,
+        "explanation": "Laba = (P − ATC) × Q. Tahun pertama (80 − 65) × 200 = 3.000, dan tahun ketiga (72 − 72) × 150 = 0. Angka 16.000 dan 10.800 adalah pendapatan, sebelum dikurangi biaya. Laba nol di sini berarti laba normal, belum rugi.",
+        "evidence_quote": "perusahaan di pasar ini cenderung hanya mendapatkan **laba normal** (break-even)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko donat kentang pertama di sebuah kota laris dan untung besar. Dua tahun kemudian berdiri sepuluh toko donat dengan racikan masing-masing. Apa yang cenderung terjadi pada permintaan yang dihadapi toko pertama?",
+        "options": [
+          "Tetap, karena toko baru melayani pembeli yang berbeda",
+          "Tetap, karena racikan khasnya sudah punya penggemar",
+          "Bertambah, karena toko baru ikut mengenalkan donat",
+          "Berkurang, karena pembeli terbagi ke lebih banyak toko"
+        ],
+        "answer_index": 3,
+        "explanation": "Hambatan masuk yang rendah membuat keuntungan mengundang pemain baru, lalu permintaan terbagi ke lebih banyak pesaing. Racikan khas memang menahan sebagian pelanggan, tetapi donat lain tetap menjadi pengganti yang dekat.",
+        "evidence_quote": "karena permintaan akan terbagi ke lebih banyak pesaing.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek sabun mandi menaikkan harga 3% dan hampir semua pembelinya bertahan. Pemiliknya lalu berencana menaikkan 60%, dengan alasan pembelinya sudah terbukti setia. Apa yang keliru?",
+        "options": [
+          "Kendali harganya penuh, tetapi iklannya harus ditambah",
+          "Kendali harganya kecil, dan merek lain mudah dipilih",
+          "Kendali harganya tidak ada, dan harga dibentuk pasar",
+          "Kendali harganya penuh, tetapi biayanya akan ikut naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Keunikan produk memberi sedikit kendali atas harga, dan kenaikan 3% masih berada di dalamnya. Kenaikan yang terlalu besar membuat pembeli pindah ke merek lain. Kendali itu memang ada, terbukti dari pembeli yang bertahan, tetapi terbatas.",
+        "evidence_quote": "Namun, jika harga terlalu mahal, konsumen akan dengan mudah pindah ke merek lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Merek pelembap menghabiskan banyak uang untuk iklan, sedangkan penjual beras kualitas standar hampir tidak beriklan. Perbedaan apa yang menjelaskannya?",
+        "options": [
+          "Beras standar identik, sehingga tidak ada keunikan yang ditonjolkan",
+          "Penjual beras standar bebas menentukan harga tanpa bantuan iklan",
+          "Pasar beras standar sulit dimasuki, sehingga pesaingnya sedikit",
+          "Pembeli beras standar sudah terikat secara emosional pada penjualnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Di persaingan sempurna iklan tidak diperlukan karena produknya identik. Di persaingan monopolistik iklan sangat penting untuk menonjolkan perbedaan, walaupun perbedaan teknisnya tipis. Ikatan emosional justru dibangun oleh merek seperti pelembap.",
+        "evidence_quote": "| **Iklan** | Tidak diperlukan | **Sangat Penting** | Terbatas (Hanya informasi) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik merek tas baru berkata, \"Biaya produksiku paling hemat, jadi aku pasti menang.\" Pasar tas itu berisi banyak merek dengan gaya berbeda. Apa kelemahan utama rencananya?",
+        "options": [
+          "Ia belum menutup jalan bagi merek baru untuk masuk",
+          "Ia belum menyamakan tasnya dengan tas milik pesaing",
+          "Ia belum memberi pembeli alasan untuk memilih tasnya",
+          "Ia belum memastikan harga pasar yang wajib diikutinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Di pasar persaingan monopolistik, efisiensi biaya saja tidak cukup karena kuncinya adalah tampil beda di mata pembeli. Menyamakan produk dengan pesaing justru menghapus keunikan itu, dan harga pasar tunggal yang wajib diikuti hanya ada di persaingan sempurna.",
+        "evidence_quote": "Mengandalkan efisiensi biaya saja tidak cukup.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pasar-oligopoli-dan-interdependensi-tarian-strategis-para-raksasa.html": [
+      {
+        "question": "Di sebuah pasar pelumas ada 40 penjual dengan merek masing-masing. Tiga di antaranya menguasai 92% penjualan, dan sisanya dibagi 37 penjual kecil. Struktur pasar mana yang paling cocok?",
+        "options": [
+          "Oligopoli, sebab penjualannya didominasi segelintir perusahaan besar",
+          "Persaingan sempurna, sebab 40 penjual cukup banyak untuk saling bersaing",
+          "Monopoli, sebab hampir seluruh penjualan terkumpul di kelompok teratas",
+          "Persaingan monopolistik, sebab penjualnya puluhan dan mereknya berbeda-beda"
+        ],
+        "answer_index": 0,
+        "explanation": "Oligopoli ditandai dominasi sejumlah kecil perusahaan besar, jadi yang penting adalah siapa yang menguasai penjualan. Hitungan 40 penjual menyesatkan karena 37 di antaranya hanya berbagi 8% pasar. Tiga penguasa pun belum membuatnya monopoli.",
+        "evidence_quote": "struktur pasar yang didominasi oleh sejumlah kecil perusahaan besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keputusan mana yang paling jelas memperlihatkan interdependensi antarperusahaan?",
+        "options": [
+          "Produsen lilin menaikkan harga setelah pemasok parafin mengumumkan tarif baru yang lebih mahal",
+          "Satu-satunya operator kapal di sebuah pulau menaikkan tarif setelah menghitung penumpangnya",
+          "Penjual cabai memasang harga yang sama dengan ribuan penjual lain di pasar induk",
+          "Produsen ban membatalkan kenaikan harga setelah menduga dua saingannya akan bertahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Interdependensi berarti hasil keputusanmu bergantung pada reaksi pesaing, sehingga reaksi itu dihitung sejak awal. Penjual cabai hanya menerima harga pasar, operator tunggal tidak punya saingan, dan produsen lilin menanggapi pemasoknya.",
+        "evidence_quote": "Keputusan satu perusahaan sangat memengaruhi keuntungan perusahaan lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petani di pasar persaingan sempurna tidak pernah bertanya, \"Kalau hargaku naik, apakah petani sebelah ikut naik?\" Direktur pabrik baja di pasar oligopoli selalu menanyakannya. Dari mana perbedaan itu muncul?",
+        "options": [
+          "Petani tidak punya saingan yang berarti, sedangkan pabrik baja dikelilingi sangat banyak penjual",
+          "Petani menerima harga pasar, sedangkan pabrik baja memilih harga yang akan dibalas saingan",
+          "Petani bebas menentukan harga sendiri, sedangkan pabrik baja harus mengikuti harga pasar",
+          "Petani menjual produk seragam, sedangkan pabrik baja menjual produk yang unik bagi tiap pembeli"
+        ],
+        "answer_index": 1,
+        "explanation": "Perusahaan di persaingan sempurna adalah price taker (penerima harga), jadi reaksi satu tetangga tidak perlu ditebak. Di oligopoli, perusahaan adalah pemain strategis. Keseragaman produk tidak menjelaskan perbedaan ini, sebab baja pun bisa sangat mirip antarpabrik.",
+        "evidence_quote": "Dalam pasar persaingan sempurna, perusahaan adalah *price taker* (penerima harga). Namun dalam oligopoli, perusahaan adalah pemain strategis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah produsen sabun di pasar oligopoli mencatat dua percobaan. Saat harganya naik 10%, penjualannya turun 30%. Saat harganya turun 10%, penjualannya hanya naik 2%. Perilaku pesaing mana yang paling cocok dengan catatan ini?",
+        "options": [
+          "Pesaing diam ketika harganya naik, dan tetap diam ketika harganya turun",
+          "Pesaing ikut naik ketika harganya naik, dan diam ketika harganya turun",
+          "Pesaing ikut naik ketika harganya naik, dan ikut turun ketika harganya turun",
+          "Pesaing diam ketika harganya naik, dan ikut turun ketika harganya turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Kenaikan yang tidak diikuti membuat pelanggan lari ke pesaing, jadi permintaan elastis. Penurunan yang diikuti semua orang hampir tidak menambah pelanggan, jadi permintaan inelastis. Kalau pesaing diam pada kedua percobaan, penurunan harga pun akan menarik banyak pembeli.",
+        "evidence_quote": "Akibatnya, semua orang menurunkan harga, dan tidak ada perusahaan yang mendapatkan tambahan pelanggan secara nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga perusahaan travel melayani rute yang sama. Masing-masing membawa 200 penumpang per hari dengan tiket Rp150.000. Satu perusahaan memangkas tiketnya menjadi Rp100.000, dan dua lainnya menyamai harga itu pada hari yang sama. Jumlah penumpang rute itu tidak bertambah. Bagaimana pendapatan harian perusahaan pertama?",
+        "options": [
+          "Naik dari Rp30 juta menjadi Rp60 juta",
+          "Tetap di angka Rp30 juta seperti semula",
+          "Turun dari Rp30 juta menjadi Rp20 juta",
+          "Naik dari Rp30 juta menjadi Rp40 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Karena kedua pesaing ikut turun, penumpangnya tetap 200 orang, sehingga pendapatannya 200 × Rp100.000 = Rp20 juta. Angka Rp60 juta hanya muncul kalau 600 penumpang pindah semua kepadanya, dan itu mengabaikan reaksi pesaing.",
+        "evidence_quote": "Jumlah penumpang tetap sama bagi ketiga maskapai, tetapi pendapatan mereka semua berkurang drastis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Model kurva permintaan patah memakai asumsi tertentu tentang pesaing. Misalkan sebuah pabrik cat menaikkan harga, lalu tiap pesaing atas pertimbangannya sendiri ikut menaikkan harga dengan besar yang sama. Apa akibatnya bagi ramalan model itu?",
+        "options": [
+          "Penurunan penjualan drastis tidak terjadi, sebab tak ada pesaing yang tetap lebih murah",
+          "Penjualan justru melonjak, sebab pelanggan pesaing akan berpindah ke pabrik yang memulai",
+          "Penurunan penjualan makin besar, sebab pelanggan kini menghadapi lebih banyak harga tinggi",
+          "Penurunan penjualan drastis tetap terjadi, sebab permintaan di atas harga semula pasti elastis"
+        ],
+        "answer_index": 0,
+        "explanation": "Permintaan sangat elastis di atas harga semula karena pesaing dianggap bertahan di harga rendah dan merebut pelanggan. Kalau asumsi itu tidak terpenuhi, alasan pelanggan untuk pindah ikut hilang. Sifat elastis tadi berasal dari reaksi pesaing, jadi tidak berlaku otomatis.",
+        "evidence_quote": "Mereka akan membiarkan harga mereka tetap rendah untuk merebut pelanggan dari perusahaan yang menaikkan harga tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua produsen deterjen hampir tidak mengubah harga selama lima tahun, tetapi iklan keduanya memenuhi layar televisi. Bacaan mana yang paling sesuai dengan sifat oligopoli?",
+        "options": [
+          "Keduanya tentu telah menyepakati harga, dan iklan dipakai untuk menutupi kesepakatan tersebut",
+          "Keduanya tetap bersaing, dan arenanya bergeser ke iklan karena mengubah harga berisiko",
+          "Keduanya sudah berhenti bersaing, dan iklannya hanya mengumumkan produk yang sudah dikenal",
+          "Keduanya menerima harga dari pasar, dan iklan menjadi cara mereka menaikkan harga pasar itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga di oligopoli cenderung kaku karena tiap perusahaan takut pada reaksi pesaing, dan iklan menjadi alat untuk mempertahankan pangsa pasar. Harga yang stabil saja belum menunjukkan persaingan hilang atau ada kesepakatan.",
+        "evidence_quote": "Harga cenderung stabil karena ketakutan akan reaksi pesaing.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan bioskop memberi satu cap untuk tiap tiket, dan kartu dengan sepuluh cap bisa ditukar satu tiket gratis. Apa fungsi utama cara bersaing ini?",
+        "options": [
+          "Menghadirkan fitur unik yang belum dimiliki jaringan bioskop lain",
+          "Membuat penonton enggan berpindah ke jaringan bioskop lain",
+          "Membangun citra bioskop yang lebih premium daripada saingannya",
+          "Memancing jaringan lain agar menurunkan harga tiketnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kartu cap adalah program loyalitas. Cap yang sudah terkumpul sayang untuk ditinggalkan, sehingga konsumen terikat pada merek itu. Membangun citra adalah tugas branding, sedangkan fitur unik termasuk diferensiasi produk.",
+        "evidence_quote": "Kartu member atau poin *reward* untuk mengunci konsumen agar tidak berpindah ke merek lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah merek kopi instan di pasar oligopoli ingin menarik pembeli baru tanpa memicu perang harga. Rencana mana yang paling sesuai?",
+        "options": [
+          "Menyamakan harga dengan merek termurah, lalu memasang papan harga di tiap toko",
+          "Memotong harga hanya di satu kota supaya merek lain lambat menyadarinya",
+          "Meluncurkan varian rasa yang belum dijual merek lain dengan harga setara produk lamanya",
+          "Memberi potongan harga besar selama dua minggu, lalu kembali ke harga semula"
+        ],
+        "answer_index": 2,
+        "explanation": "Fitur atau varian unik termasuk persaingan non-harga, yaitu menarik konsumen tanpa mengubah harga. Diskon singkat atau terbatas di satu kota tetaplah pemotongan harga, dan pesaing punya alasan kuat untuk segera menyamainya.",
+        "evidence_quote": "Mereka bersaing dengan cara lain untuk menarik konsumen tanpa mengubah harga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laba para pemain lama di sebuah industri oligopoli bertahan tinggi selama puluhan tahun. Perubahan mana yang paling mungkin mengikis laba jangka panjang itu?",
+        "options": [
+          "Teknologi baru membuat modal untuk memulai usaha di industri itu jauh lebih kecil",
+          "Pemain lama memperbesar anggaran iklan untuk menjaga pangsa pasar masing-masing",
+          "Pembeli makin setia pada merek yang sudah mereka pakai sejak kecil",
+          "Pemain lama memperpanjang masa garansi dan menambah jumlah pusat servis"
+        ],
+        "answer_index": 0,
+        "explanation": "Laba jangka panjang oligopoli terlindungi oleh hambatan masuk, misalnya kebutuhan modal besar. Kalau modal yang diperlukan menyusut, pemain baru lebih mudah datang. Kesetiaan pada merek lama bekerja ke arah sebaliknya karena mempertinggi hambatan itu.",
+        "evidence_quote": "Melindungi keuntungan jangka panjang dari pemain baru.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_teori-permainan-game-theory-dalam-oligopoli-seni-berstrategi-di-pasar-yang-sempit.html": [
+      {
+        "question": "Dua stasiun radio menimbang jam siar acara unggulan mereka. Seorang analis membuat empat catatan tentang persaingan itu. Catatan mana yang berisi imbalan (payoff)?",
+        "options": [
+          "Laba stasiun X bila keduanya memilih jam tujuh malam",
+          "Dugaan stasiun X bahwa stasiun Y tidak akan mengubah jadwal",
+          "Rencana stasiun X memindahkan acaranya ke jam delapan malam",
+          "Daftar jam siar yang masih bisa dipilih oleh stasiun X"
+        ],
+        "answer_index": 0,
+        "explanation": "Imbalan adalah keuntungan atau kerugian yang muncul setelah pilihan semua pemain lengkap, jadi catatannya harus menyebut pilihan kedua stasiun. Rencana dan daftar jam siar berkaitan dengan strategi, yaitu tindakan yang tersedia.",
+        "evidence_quote": "Keuntungan atau kerugian yang diperoleh setelah seluruh pemain menentukan keputusan mereka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam Dilema Narapidana, sama-sama diam berarti 1 tahun penjara bagi masing-masing. Pengaku tunggal bebas dan rekannya dihukum 10 tahun. Sama-sama mengaku berarti 5 tahun. Andaikan Andi yakin penuh bahwa Budi akan diam. Pilihan mana yang memberi Andi hukuman paling ringan?",
+        "options": [
+          "Diam, karena 1 tahun adalah hasil bersama yang paling ringan",
+          "Mengaku, karena hukumannya 5 tahun alih-alih 10 tahun",
+          "Diam, karena bahaya hukuman 10 tahun sudah tidak ada",
+          "Mengaku, karena ia bebas alih-alih dihukum 1 tahun"
+        ],
+        "answer_index": 3,
+        "explanation": "Bila Budi diam, Andi tinggal membandingkan bebas dengan 1 tahun, dan bebas lebih ringan. Inilah sebabnya mengaku disebut strategi dominan: pilihan itu unggul saat Budi diam dan juga saat Budi mengaku (5 tahun dibanding 10 tahun).",
+        "evidence_quote": "Jika salah satu **mengaku** dan yang lain **diam**, si pengaku **bebas** dan yang diam dipenjara **10 tahun**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Logika Dilema Narapidana dipindahkan ke pasar dengan dua perusahaan. Tindakan tersangka yang memilih diam sepadan dengan tindakan perusahaan yang mana?",
+        "options": [
+          "Mengakui adanya kesepakatan harga",
+          "Bertahan pada harga tinggi",
+          "Memotong harga lebih dahulu",
+          "Menunggu harga pesaing diumumkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Diam adalah langkah kerja sama antartersangka, dan padanannya di pasar adalah harga tinggi. Mengaku sepadan dengan harga rendah, yaitu berkhianat. Kemiripan ini hanya alat analisis, sebab kesepakatan harga dilarang hukum di banyak negara.",
+        "evidence_quote": "Pilihan strategis mereka adalah menetapkan **Harga Tinggi** (bekerja sama/kolusi) atau **Harga Rendah** (berkhianat/perang harga).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pabrik cat X dan Y masing-masing memilih iklan Besar atau Kecil. Laba (X, Y) dalam miliar rupiah: Besar-Besar (40, 35), Besar-Kecil (70, 20), Kecil-Besar (25, 60), Kecil-Kecil (60, 50). Pilihan X ditulis lebih dulu. Pasangan mana yang merupakan Keseimbangan Nash?",
+        "options": [
+          "Besar-Besar, dengan laba (40, 35)",
+          "Kecil-Kecil, dengan laba (60, 50)",
+          "Kecil-Besar, dengan laba (25, 60)",
+          "Besar-Kecil, dengan laba (70, 20)"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi X, Besar unggul atas Kecil: 40 dibanding 25 dan 70 dibanding 60. Bagi Y juga: 35 dibanding 20 dan 60 dibanding 50. Pada Kecil-Kecil laba gabungannya memang tertinggi, tetapi masing-masing masih bisa untung dengan beralih sendirian.",
+        "evidence_quote": "tercapai saat setiap pemain memilih strategi optimalnya berdasarkan perkiraan atas tindakan pemain lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua jasa cuci mobil menetapkan harga sendiri-sendiri. Laba per bulan: sama-sama tinggi 80 juta, sama-sama rendah 30 juta. Jika hanya satu yang rendah, ia mendapat 120 juta dan yang tinggi 10 juta. Berapa selisih laba gabungan antara keadaan sama-sama tinggi dan Keseimbangan Nash-nya?",
+        "options": [
+          "60 juta",
+          "50 juta",
+          "100 juta",
+          "30 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga rendah selalu lebih baik bagi masing-masing (120 dibanding 80, dan 30 dibanding 10), jadi keseimbangannya sama-sama rendah dengan laba gabungan 60 juta. Selisihnya dari 160 juta adalah 100 juta. Angka 50 juta baru menghitung satu usaha.",
+        "evidence_quote": "Karena dorongan menghindari risiko dikhianati atau keinginan mengejar untung sepihak, kedua perusahaan akhirnya sama-sama menurunkan harga.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua penyewaan tenda menetapkan harga sendiri-sendiri. Sama-sama tinggi: laba masing-masing 90. Sama-sama rendah: masing-masing 40. Jika hanya satu yang rendah, ia mendapat 80 dan yang tinggi 30. Saat ini keduanya memasang harga tinggi. Apakah ada yang terdorong memotong harga sendirian?",
+        "options": [
+          "Ada, karena harga rendah selalu menjadi strategi dominan di pasar oligopoli",
+          "Tidak ada, karena labanya akan turun dari 90 menjadi 80",
+          "Tidak ada, karena laba gabungan mereka akan turun dari 180 menjadi 110",
+          "Ada, karena pemotong tunggal mendapat 80 sedangkan saingannya hanya 30"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiap pemain membandingkan labanya sendiri: 90 bila bertahan, 80 bila memotong. Karena itu keadaan ini stabil dan tidak berpola Dilema Narapidana. Laba gabungan memang ikut turun, tetapi seorang pemain memutuskan berdasarkan imbalan bagi dirinya.",
+        "evidence_quote": "sehingga tidak ada pihak yang terdorong mengubah keputusannya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga pakan ternak dari tiga pabrik selalu naik beberapa hari setelah pabrik terbesar naik. Penyelidik semula menduga ini kolusi diam-diam. Temuan mana yang paling kuat mengubah dugaannya menjadi kartel?",
+        "options": [
+          "Laporan keuangan yang memperlihatkan laba ketiganya naik serempak",
+          "Catatan rapat satu pabrik yang memutuskan mengikuti harga pabrik terbesar",
+          "Dokumen bersama berisi harga jual dan jatah produksi tiap pabrik",
+          "Grafik yang memperlihatkan ketiganya naik dengan besaran yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kartel ditandai kesepakatan formal tentang harga dan kuota, sedangkan kolusi diam-diam cukup dengan mengikuti pemimpin harga. Grafik dan laba yang seragam bisa muncul pada keduanya. Kesepakatan penetapan harga dilarang hukum di banyak negara.",
+        "evidence_quote": "Bentuk kolusi formal ketika perusahaan-perusahaan secara terbuka bersepakat menentukan harga jual dan kuota produksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kartel runtuh dalam dua tahun, padahal semua anggotanya patuh pada harga dan kuota, dan belum ada penyelidikan hukum. Kejadian mana yang paling mungkin merusaknya?",
+        "options": [
+          "Harga bahan baku naik, lalu semua anggota menaikkan harga jual sama besar",
+          "Seorang anggota menjual melebihi jatahnya karena gudangnya sudah terlalu penuh",
+          "Pembeli mengeluh karena harga jual semua anggota kartel itu sama persis",
+          "Perusahaan luar mendirikan pabrik karena melihat laba di pasar itu sangat besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Laba kartel yang terlampau tinggi memicu pesaing baru untuk menerobos masuk. Penjualan di atas jatah adalah kecurangan internal, sehingga tidak cocok dengan anggota yang patuh. Keluhan pembeli dan kenaikan biaya yang ditanggung bersama tidak mengubah kesepakatan antaranggota.",
+        "evidence_quote": "Keuntungan kartel yang terlampau tinggi akan memicu perusahaan baru untuk menerobos masuk ke pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kios bersebelahan bergantian menyapu teras bersama. Suatu minggu tetangga absen, lalu minggu berikutnya ia kembali rajin. Tanggapan mana yang mengikuti Tit-for-Tat?",
+        "options": [
+          "Absen dua giliran, sebab hukuman perlu lebih berat daripada pelanggarannya",
+          "Ikut absen satu giliran, lalu kembali menyapu setelah tetangga rajin lagi",
+          "Tetap menyapu tiap giliran, sebab tetangga mungkin hanya lupa",
+          "Berhenti menyapu seterusnya, sebab tetangga pernah ingkar sekali"
+        ],
+        "answer_index": 1,
+        "explanation": "Tit-for-Tat meniru langkah lawan pada periode sebelumnya: ingkar dibalas pada giliran berikutnya, dan kerja sama yang pulih langsung dimaafkan. Balasannya setimpal, jadi tidak permanen dan tidak dilipatgandakan.",
+        "evidence_quote": "Jika pesaing kembali bekerja sama, kamu memaafkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa perusahaan bus antarkota saling membalas potongan tarif selama setahun. Jika polanya sama dengan perang tarif operator seluler, bagaimana hasil akhirnya?",
+        "options": [
+          "Penumpang dirugikan, dan laba industri secara keseluruhan ikut turun",
+          "Penumpang diuntungkan, dan laba industri naik karena bus terisi penuh",
+          "Penumpang diuntungkan, sedangkan laba industri secara keseluruhan turun",
+          "Penumpang dirugikan, sedangkan laba perusahaan yang memulai potongan naik"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada perang tarif seluler, konsumen menikmati harga terjangkau, tetapi profitabilitas industri menurun. Perusahaan yang memotong lebih dulu sulit mempertahankan keunggulannya karena pesaing membalas dengan promo setara atau lebih agresif.",
+        "evidence_quote": "Konsumen diuntungkan oleh harga yang terjangkau, tetapi profitabilitas industri secara keseluruhan mengalami penurunan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_hambatan-masuk-dan-keluar-pasar-sang-penjaga-gerbang-ekonomi.html": [
+      {
+        "question": "Pabrik air kemasan lama menghabiskan Rp900 juta untuk membuat 300.000 botol. Pendatang baru menghabiskan Rp120 juta untuk 20.000 botol. Harga pasar Rp4.500 per botol. Bagaimana hasil keduanya pada harga itu?",
+        "options": [
+          "Pabrik lama untung Rp1.500 per botol, sedangkan pendatang rugi Rp1.500 per botol",
+          "Keduanya untung, dan pendatang lebih unggul karena total biayanya jauh lebih kecil",
+          "Pabrik lama rugi Rp1.500 per botol, sedangkan pendatang untung Rp1.500 per botol",
+          "Keduanya untung Rp1.500 per botol, karena harga jual yang mereka terima sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya rata-rata adalah total biaya dibagi jumlah output: Rp3.000 per botol bagi pabrik lama dan Rp6.000 bagi pendatang. Total biaya pendatang memang lebih kecil, tetapi terbagi ke botol yang terlalu sedikit.",
+        "evidence_quote": "jauh lebih tinggi dibandingkan pemain lama, sehingga sulit bersaing dari segi harga",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua bengkel gitar membuat jumlah gitar yang sama tiap bulan dengan bahan serupa. Bengkel yang berdiri 25 tahun lebih lama menghabiskan biaya lebih sedikit karena hafal cara menghindari kesalahan produksi. Hambatan apa yang dihadapi bengkel baru?",
+        "options": [
+          "Persyaratan modal awal yang besar",
+          "Ekonomi skala yang dimiliki pemain lama",
+          "Keunggulan biaya mutlak pemain lama",
+          "Loyalitas pembeli pada merek lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Biaya rendah itu datang dari kurva pembelajaran, yaitu efisiensi hasil pengalaman bertahun-tahun, yang termasuk keunggulan biaya mutlak. Ekonomi skala tidak cocok karena jumlah produksi kedua bengkel sama.",
+        "evidence_quote": "Efisiensi tinggi hasil pengalaman bertahun-tahun dalam mengelola proses produksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengusaha berkata, \"Modal pabrik semikonduktor memang besar, tetapi nanti tertutup oleh penjualan.\" Mengapa modal itu tetap menyaring calon pesaing sejak awal?",
+        "options": [
+          "Dananya terus bertambah seiring naiknya jumlah produk yang terjual",
+          "Dananya sebagian besar dipakai untuk membayar pesangon saat pabrik tutup",
+          "Dananya baru dibutuhkan setelah pelanggan merek lama mulai berpindah",
+          "Dananya harus tersedia sebelum ada satu pun produk yang bisa dijual"
+        ],
+        "answer_index": 3,
+        "explanation": "Investasi pabrik semikonduktor atau kilang minyak keluar di muka, sebelum produk pertama dihasilkan. Calon pesaing yang tidak memegang dana sebesar itu gugur sebelum sempat berjualan. Pesangon saat tutup termasuk hambatan keluar.",
+        "evidence_quote": "membutuhkan dana triliunan rupiah sebelum produk pertama dihasilkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah mewajibkan semua pabrik baterai lulus sertifikasi limbah yang biayanya sangat mahal. Tujuannya melindungi lingkungan. Apa pengaruh sampingannya terhadap persaingan?",
+        "options": [
+          "Pabrik lama sudah terbiasa dengan aturan limbah, sehingga hambatan keluar turun",
+          "Semua pabrik memegang standar yang sama, sehingga hambatan masuk turun",
+          "Calon pendatang menanggung beban tambahan, sehingga hambatan masuk naik",
+          "Pemegang sertifikat mendapat hak eksklusif, sehingga pasar menjadi monopoli"
+        ],
+        "answer_index": 2,
+        "explanation": "Standar teknis dan lingkungan termasuk hambatan legal karena biaya sertifikasinya tinggi. Tujuan yang baik tidak menghapus dampaknya: calon pemain perlu menyiapkan biaya tambahan sebelum masuk. Hak eksklusif adalah ciri paten, sedangkan aturan ini berlaku bagi semua pabrik.",
+        "evidence_quote": "Regulasi keselamatan dan penanganan limbah yang membutuhkan biaya sertifikasi tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Paten sebuah obat sudah habis. Sebuah perusahaan pendatang sudah menyelesaikan riset dan uji klinis, lalu menjual obatnya dengan biaya per unit yang setara. Meski begitu, penjualannya tetap sulit naik. Hambatan mana yang paling mungkin masih bekerja?",
+        "options": [
+          "Kepercayaan konsumen terhadap merek yang lebih dulu dikenal",
+          "Skala distribusi global yang menekan biaya per unit",
+          "Hak eksklusif yang diberikan kepada penemu obat pertama",
+          "Persyaratan dari lembaga pengawas obat dan makanan"
+        ],
+        "answer_index": 0,
+        "explanation": "Paten, riset, uji klinis, dan selisih biaya sudah teratasi dalam cerita ini. Yang tersisa adalah menggeser kepercayaan konsumen terhadap merek lama. Hak eksklusif sang penemu berakhir bersama habisnya paten.",
+        "evidence_quote": "menunggu paten habis, melewati uji klinis yang rumit, dan menggeser kepercayaan konsumen terhadap merek lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perusahaan yang merugi ingin menutup usahanya. Aset mana yang paling menyulitkan pemiliknya untuk keluar dari pasar?",
+        "options": [
+          "Stok kain senilai Rp3 miliar yang bisa diserap pabrik pakaian lain",
+          "Armada truk senilai Rp9 miliar yang banyak dicari di pasar kendaraan bekas",
+          "Gedung senilai Rp6 miliar di jalan ramai yang diminati beberapa penyewa",
+          "Cetakan baja senilai Rp2 miliar untuk satu komponen yang hanya dibuat pabrik itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Aset yang terlalu khusus tidak punya pasar barang bekas, jadi nilainya hilang saat usaha ditutup. Truk, gedung, dan kain memang lebih mahal, tetapi uangnya masih bisa kembali lewat penjualan atau sewa.",
+        "evidence_quote": "Mesin khusus yang tidak memiliki nilai jual kembali karena tidak ada pasar barang bekasnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah grup usaha mempertahankan pabrik botolnya yang terus merugi. Alasan mana yang tergolong interdependensi strategis?",
+        "options": [
+          "Pabrik itu adalah usaha pertama yang dibangun pendiri grup",
+          "Mesin peniup botolnya tidak laku di pasar barang bekas",
+          "Biaya pesangon seluruh karyawannya melebihi kas perusahaan",
+          "Pabrik minuman dalam grup itu mengandalkan pasokan botolnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam hambatan keluar, interdependensi strategis berarti unit yang rugi masih dibutuhkan unit lain di grup yang sama. Pesangon adalah biaya keluar tetap, usaha pertama pendiri adalah faktor emosional, dan mesin tak laku adalah masalah aset khusus.",
+        "evidence_quote": "Unit bisnis yang rugi tetap dipertahankan karena menyuplai komponen penting bagi unit bisnis lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usaha daur ulang aki di sebuah daerah bisa dimulai dengan izin ringan dan modal kecil. Namun, saat ditutup, pemiliknya wajib membersihkan tanah dengan biaya sangat besar. Bagaimana hambatan pasarnya?",
+        "options": [
+          "Hambatan masuk tinggi, hambatan keluar rendah",
+          "Hambatan masuk rendah, hambatan keluar tinggi",
+          "Hambatan masuk tinggi, hambatan keluar tinggi",
+          "Hambatan masuk rendah, hambatan keluar rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua hambatan dinilai terpisah. Izin ringan dan modal kecil membuat orang mudah masuk, sedangkan kewajiban pembersihan membuat penutupan usaha mahal. Biaya pembersihan baru dibayar saat usaha ditutup, jadi biaya itu digolongkan sebagai hambatan keluar.",
+        "evidence_quote": "rintangan yang menyulitkan perusahaan keluar dari industri yang tidak lagi menguntungkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua industri tahun ini sama-sama menikmati laba di atas normal. Kamu ingin menebak industri mana yang labanya masih bertahan sepuluh tahun lagi. Informasi mana yang paling membantu?",
+        "options": [
+          "Seberapa banyak pembeli yang dilayani tiap industri",
+          "Seberapa sulit perusahaan baru memasuki tiap industri",
+          "Seberapa cepat harga jual tiap industri naik tahun ini",
+          "Seberapa besar laba tiap industri pada tahun ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Laba tinggi mengundang pendatang. Kalau hambatan masuknya rendah, laba ekonomis cenderung menuju nol dalam jangka panjang, sedangkan hambatan tinggi menahan pendatang. Laba besar tahun ini saja belum menunjukkan apakah ada yang melindunginya.",
+        "evidence_quote": "Perusahaan dapat mempertahankan laba di atas normal dalam jangka panjang karena hambatan di industri itu cukup tinggi untuk menahan pendatang baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik merugi Rp3 miliar per tahun, dan pemiliknya yakin kerugian itu berakhir tiga tahun lagi. Menutup pabrik sekarang menelan pesangon dan biaya pembongkaran Rp14 miliar, dibayar sekali. Jika hanya angka ini yang ditimbang, keputusan mana yang paling masuk akal?",
+        "options": [
+          "Bertahan, karena total ruginya Rp9 miliar masih di bawah biaya keluar",
+          "Menutup, karena usaha yang merugi tidak punya alasan untuk terus berjalan",
+          "Menutup, karena biaya keluar dibayar sekali sedangkan rugi datang tiap tahun",
+          "Bertahan, karena biaya keluar akan lunas sendiri selama pabrik berjalan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tiga tahun rugi berjumlah Rp9 miliar, sedangkan keluar sekarang menelan Rp14 miliar. Beginilah biaya keluar tetap menahan perusahaan di industri yang tidak menguntungkan. Biaya yang dibayar sekali tetap perlu dibandingkan jumlahnya.",
+        "evidence_quote": "Kewajiban pesangon karyawan dalam jumlah besar atau biaya pembongkaran fasilitas sesuai regulasi lingkungan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_efisiensi-ekonomi-dan-kesejahteraan-menimbang-keadilan-dan-kinerja-pasar.html": [
+      {
+        "question": "Sebuah pabrik membuat payung dengan biaya per unit serendah mungkin dan hampir tanpa bahan terbuang. Namun, gudangnya penuh karena warga lebih menginginkan jas hujan. Bagaimana efisiensinya?",
+        "options": [
+          "Efisien secara produktif dan alokatif, sebab biayanya terendah",
+          "Tidak efisien secara produktif dan alokatif, sebab gudangnya penuh",
+          "Efisien secara produktif, tetapi tidak efisien secara alokatif",
+          "Efisien secara alokatif, tetapi tidak efisien secara produktif"
+        ],
+        "answer_index": 2,
+        "explanation": "Efisiensi produktif menilai cara membuat barang: biayanya sudah paling rendah. Efisiensi alokatif menilai apakah barangnya yang paling diinginkan masyarakat. Biaya terendah tidak menjamin sumber daya dipakai untuk barang yang tepat.",
+        "evidence_quote": "Efisiensi ini tercapai ketika sumber daya dialokasikan untuk menghasilkan barang dan jasa yang paling diinginkan masyarakat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Satu-satunya pembuat es balok di sebuah pulau menjual es seharga Rp20.000 per balok. Membuat satu balok tambahan hanya menelan biaya Rp12.000. Apa arti selisih ini bagi masyarakat?",
+        "options": [
+          "Produksinya terlalu sedikit dibanding jumlah yang efisien secara alokatif",
+          "Produksinya sudah tepat, sebab penjual memperoleh laba dari tiap balok",
+          "Produksinya terlalu banyak dibanding jumlah yang efisien secara alokatif",
+          "Produksinya sudah tepat, sebab pembeli rela membayar di atas biaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga di atas biaya marjinal berarti orang menghargai balok tambahan lebih tinggi daripada biaya membuatnya, tetapi balok itu tidak dibuat. Monopoli menahan produksi demi harga tinggi. Laba bagi penjual tidak sama dengan efisiensi bagi masyarakat.",
+        "evidence_quote": "Perusahaan monopoli membatasi produksi untuk menjaga harga tetap tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembeli rela membayar tas sampai Rp90.000. Biaya minimum pembuatnya Rp45.000. Harga tas naik dari Rp60.000 menjadi Rp75.000, dan tas itu tetap terjual. Apa yang terjadi pada surplus?",
+        "options": [
+          "Rp15.000 hilang sebagai deadweight loss, sehingga surplus total turun menjadi Rp30.000",
+          "Rp15.000 berpindah dari pembeli ke pembuat, sedangkan surplus total tetap Rp45.000",
+          "Rp15.000 berpindah dari pembuat ke pembeli, sedangkan surplus total tetap Rp45.000",
+          "Rp15.000 bertambah bagi pembuat, sehingga surplus total naik menjadi Rp60.000"
+        ],
+        "answer_index": 1,
+        "explanation": "Surplus konsumen turun dari Rp30.000 menjadi Rp15.000, dan surplus produsen naik dari Rp15.000 menjadi Rp30.000. Ini transfer. Deadweight loss muncul kalau ada barang yang batal diproduksi, sedangkan tas ini tetap terjual.",
+        "evidence_quote": "Selisih antara harga yang diterima produsen dengan biaya minimum yang mereka perlukan untuk memproduksi barang tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua teman bertukar bekal karena masing-masing lebih suka isi kotak temannya. Setelah bertukar, keduanya lebih senang. Bagaimana keadaan sebelum pertukaran dilihat dari kacamata Pareto?",
+        "options": [
+          "Belum optimal, sebab ada perubahan yang menguntungkan tanpa merugikan siapa pun",
+          "Sudah optimal, sebab masing-masing memegang satu kotak yang sama banyak isinya",
+          "Sudah optimal, sebab jumlah makanan keduanya tidak bertambah setelah bertukar",
+          "Belum optimal, sebab keadaan optimal menuntut kepuasan keduanya sama besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Keadaan disebut Pareto optimal bila tidak ada pihak yang bisa menjadi lebih baik tanpa membuat pihak lain lebih buruk. Pertukaran tadi membuktikan perbaikan seperti itu masih tersedia. Pembagian yang sama banyak atau sama puas bukan syaratnya.",
+        "evidence_quote": "tidak ada satu pihak pun yang bisa menjadi lebih baik tanpa membuat pihak lain menjadi lebih buruk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu-satunya perusahaan parkir di sebuah kota mempekerjakan petugas dua kali lipat dari yang diperlukan. Biayanya membengkak, tetapi manajemennya tidak merasa perlu berbenah. Gejala apa yang paling tepat menggambarkan pemborosan ini?",
+        "options": [
+          "Transfer surplus dari konsumen ke produsen",
+          "Deadweight loss akibat harga monopoli",
+          "Kelebihan kapasitas akibat diferensiasi produk",
+          "X-inefficiency pada perusahaan monopoli"
+        ],
+        "answer_index": 3,
+        "explanation": "Monopoli berisiko beroperasi di atas biaya rata-rata terendah karena tidak ada pesaing yang memaksanya berhemat. Deadweight loss juga bisa terjadi pada monopoli, tetapi sumbernya produksi yang dibatasi, sedangkan cerita ini tentang pemborosan biaya.",
+        "evidence_quote": "Tanpa persaingan, produsen monopoli berisiko mengalami *X-Inefficiency* (beroperasi di atas biaya rata-rata terendah).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Biaya marjinal sebuah produk tetap Rp10 ribu per unit. Pada persaingan sempurna, 40 unit terjual. Setelah pasar dikuasai satu penjual, harganya Rp30 ribu dan hanya 20 unit terjual. Kurva permintaannya lurus. Berapa deadweight loss-nya?",
+        "options": [
+          "Rp400 ribu",
+          "Rp600 ribu",
+          "Rp300 ribu",
+          "Rp200 ribu"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitung ½ × (30 − 10) × (40 − 20) = 200, dalam ribuan rupiah. Angka Rp400 ribu muncul kalau lupa bahwa bentuknya segitiga. Angka Rp300 ribu muncul kalau tingginya dihitung dari harga penuh tanpa mengurangi biaya marjinal.",
+        "evidence_quote": "dapat dihitung dengan luas segitiga antara kurva permintaan dan biaya marjinal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kota A dan Kota B masing-masing punya tiga penyedia internet. Di Kota A ketiganya terbukti mengatur harga bersama. Di Kota B ketiganya bersaing harga dengan ketat. Bagaimana perkiraan efisiensi kedua pasar itu?",
+        "options": [
+          "Kota A menyerupai monopoli, dan Kota B mendekati persaingan sempurna",
+          "Kota A mendekati persaingan sempurna, dan Kota B menyerupai monopoli",
+          "Keduanya menyerupai monopoli, sebab penjualnya sama-sama hanya tiga",
+          "Keduanya setara dengan persaingan monopolistik, sebab penjualnya lebih dari satu"
+        ],
+        "answer_index": 0,
+        "explanation": "Efisiensi oligopoli bergantung pada perilaku pemainnya. Kolusi membuat hasilnya mirip monopoli yang merugikan masyarakat, sedangkan persaingan harga yang ketat mendorongnya ke arah persaingan sempurna. Jumlah penjual yang sama tidak menjamin hasil yang sama.",
+        "evidence_quote": "Jika produsen berkolusi, tingkat efisiensinya menyerupai monopoli.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Puluhan kafe di sebuah kota berada dalam persaingan monopolistik, dan harganya sedikit di atas biaya marjinal. Kompensasi apa yang didapat pengunjung atas sedikit inefisiensi di pasar ini?",
+        "options": [
+          "Output yang melebihi persaingan sempurna karena jumlah kafenya banyak",
+          "Keragaman suasana dan menu karena tiap kafe tampil berbeda",
+          "Deadweight loss nol karena tiap kafe berukuran kecil",
+          "Biaya produksi terendah karena kafe saling bersaing"
+        ],
+        "answer_index": 1,
+        "explanation": "Persaingan monopolistik sedikit tidak efisien karena harga di atas biaya marjinal, dan kompensasinya adalah keragaman produk. Biaya terendah serta deadweight loss nol adalah ciri persaingan sempurna, sedangkan pasar kafe ini masih punya kelebihan kapasitas.",
+        "evidence_quote": "Meskipun demikian, konsumen memperoleh kompensasi berupa keragaman produk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Layanan bus kota milik pemerintah dialihkan ke satu perusahaan swasta dengan hak monopoli. Seorang pejabat berkata, \"Biaya operasinya turun 20%, jadi warga pasti lebih sejahtera.\" Data apa yang paling perlu diperiksa sebelum menerima kesimpulan itu?",
+        "options": [
+          "Perubahan laba perusahaan pada tahun pertama setelah pengalihan",
+          "Perubahan tarif dan jumlah warga yang masih sanggup naik bus",
+          "Perubahan jumlah pegawai dan bahan bakar yang dihemat perusahaan",
+          "Perubahan biaya rata-rata per penumpang sesudah pengalihan"
+        ],
+        "answer_index": 1,
+        "explanation": "Penghematan menaikkan efisiensi produktif, tetapi pemegang monopoli bisa tetap menaikkan harga di atas biaya marjinal. Pada kasus air minum, akses warga berpenghasilan rendah menyempit dan surplus konsumen turun meski perusahaan lebih hemat.",
+        "evidence_quote": "sehingga Surplus Konsumen menurun, meskipun efisiensi internal perusahaan meningkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada argumen bahwa margin laba yang tinggi di industri farmasi tidak selalu merugikan masyarakat. Data mana yang paling tepat untuk menguji argumen itu pada satu perusahaan?",
+        "options": [
+          "Bagian margin yang dibagikan kepada pemegang saham",
+          "Selisih harga jual obat dengan biaya marjinalnya",
+          "Bagian margin yang dipakai untuk meneliti obat baru",
+          "Jumlah obat yang terjual dibanding perusahaan lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Argumennya bertumpu pada pemakaian margin untuk riset dan pengembangan, jadi bagian itulah yang perlu dilihat. Selisih harga dengan biaya marjinal hanya menunjukkan besarnya margin, tanpa memberi tahu ke mana uangnya mengalir.",
+        "evidence_quote": "margin keuntungan yang tinggi kerap dimanfaatkan perusahaan untuk membiayai riset dan pengembangan obat baru",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_peran-pemerintah-dan-kebijakan-anti-monopoli-wasit-dalam-pertandingan-ekonomi.html": [
+      {
+        "question": "Sebuah produsen mi tumbuh menjadi yang terbesar karena banyak orang menyukai rasanya. Seorang pesaing meminta pemerintah membatasi ukurannya. Tanggapan mana yang sejalan dengan tujuan kebijakan antimonopoli?",
+        "options": [
+          "Ukurannya perlu dibatasi, supaya pesaing yang kalah tetap bisa bertahan",
+          "Ukurannya perlu dibatasi, supaya pangsa tiap produsen menjadi seimbang",
+          "Ukurannya boleh besar, asalkan ia menjual dengan harga paling rendah",
+          "Ukurannya boleh besar, selama ia tidak menutup jalan bagi pesaing"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang dilindungi adalah proses persaingan, sehingga tumbuh besar karena disukai pembeli masih diperbolehkan. Melindungi pesaing tertentu atau menyamakan pangsa pasar adalah tujuan lain. Harga sangat rendah pun bisa bermasalah bila dipakai untuk mengusir pesaing.",
+        "evidence_quote": "Kebijakan antimonopoli hadir untuk melindungi proses persaingan. Perusahaan besar masih boleh bertumbuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pemerintah daerah menyusun aturan yang membatasi jumlah usaha angkutan. KPPU mengirim surat berisi penilaian bahwa aturan itu dapat menghambat persaingan. Tugas KPPU yang mana yang sedang dijalankan?",
+        "options": [
+          "Menyelidiki pelanggaran pelaku usaha",
+          "Memutus perkara persaingan usaha",
+          "Mengawasi penggabungan perusahaan",
+          "Memberi saran dan pertimbangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Surat itu ditujukan kepada pemerintah tentang kebijakan yang bisa menghambat persaingan, jadi termasuk saran dan pertimbangan. Penyelidikan dan putusan perkara menyangkut dugaan pelanggaran oleh pelaku usaha.",
+        "evidence_quote": "Memberikan masukan kepada pemerintah terkait kebijakan yang berpotensi menghambat persaingan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua distributor keramik yang bersaing membuat perjanjian: satu hanya melayani wilayah utara, yang lain hanya wilayah selatan. Akibatnya, pembeli di tiap wilayah tidak lagi punya pilihan lain. Dalam perjanjian itu, harga tidak pernah dibahas. Penilaian mana yang tepat?",
+        "options": [
+          "Dilarang, sebab pembagian wilayah antarpesaing menghapus persaingan",
+          "Diperbolehkan, sebab jumlah distributor yang berjualan tidak berkurang",
+          "Dilarang, sebab pembeli dipaksa membeli produk lain yang tidak diinginkan",
+          "Diperbolehkan, sebab tiap distributor tetap bebas menentukan harganya sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Larangan bagi perjanjian antarpesaing mencakup pengaturan harga, pembagian wilayah pemasaran, dan pengaturan jumlah produksi. Harga yang tidak dibahas tidak membebaskan mereka. Paksaan membeli produk lain adalah ciri tying agreement, dan itu tidak terjadi di sini.",
+        "evidence_quote": "Perjanjian antarpesaing untuk mengatur harga, membagi wilayah pemasaran, atau mengatur jumlah produksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pola harga mana yang paling kuat mengarah ke penetapan harga predator (predatory pricing)?",
+        "options": [
+          "Dijual jauh lebih murah dari pesaing, setelah mesin baru memangkas biaya produksi",
+          "Dijual murah saat perkenalan, lalu naik hingga setara dengan harga para pesaing",
+          "Dijual di bawah biaya produksi, lalu melonjak setelah para pesaing tutup",
+          "Dijual di bawah biaya produksi selama seminggu, untuk menghabiskan stok lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga predator punya dua babak: jual rugi untuk mengusir pesaing, lalu naikkan harga guna menutup kerugian. Harga murah berkat biaya rendah adalah hasil persaingan. Pada harga perkenalan tadi, para pesaing masih bertahan ketika harganya naik.",
+        "evidence_quote": "Setelah pesaing bangkrut, perusahaan tersebut menaikkan harga setinggi-tingginya untuk menutup kerugian sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko menjual proyektor dan layar. Aturan toko mana yang tergolong tying agreement?",
+        "options": [
+          "Pembeli proyektor hanya mendapat garansi bila ia menyimpan nota pembeliannya",
+          "Pembeli proyektor wajib mengambil layar, meski ia sudah punya layar di rumah",
+          "Pembeli proyektor mendapat potongan bila ia memilih mengambil layar sekaligus",
+          "Pembeli proyektor wajib melunasi pembayaran sebelum barangnya dikirim ke rumah"
+        ],
+        "answer_index": 1,
+        "explanation": "Cirinya adalah kewajiban membeli barang yang tidak diinginkan sebagai syarat mendapat barang utama. Potongan untuk paket masih memberi pilihan karena proyektornya tetap bisa dibeli sendiri. Syarat bayar dan garansi tidak menyangkut barang kedua.",
+        "evidence_quote": "Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pangsa lima perusahaan di sebuah pasar adalah 30%, 25%, 20%, 15%, dan 10%. Dua yang terkecil berencana bergabung. Dengan patokan umum bahwa HHI di atas 2.500 berarti sangat terkonsentrasi, apa akibat penggabungan itu?",
+        "options": [
+          "HHI turun dari 2.250 menjadi 1.925, sebab dua perusahaan hilang",
+          "HHI naik dari 2.250 menjadi 2.550, sehingga melewati patokan",
+          "HHI turun dari 2.250 menjadi 2.150, sebab pemainnya berkurang satu",
+          "HHI tetap 2.250, sebab jumlah seluruh pangsa tidak berubah"
+        ],
+        "answer_index": 1,
+        "explanation": "Mula-mula 900 + 625 + 400 + 225 + 100 = 2.250. Setelah bergabung, pangsa 25% menyumbang 625 menggantikan 225 + 100, sehingga totalnya 2.550. Perusahaan gabungan tetap harus dihitung dengan pangsa barunya.",
+        "evidence_quote": "Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pasar P berisi lima perusahaan dengan pangsa masing-masing 20%. Pasar Q juga berisi lima perusahaan, tetapi satu menguasai 60% dan empat lainnya masing-masing 10%. Mengapa HHI pasar Q lebih tinggi?",
+        "options": [
+          "Perusahaan yang diperhitungkan di Q lebih sedikit daripada di P",
+          "Pengkuadratan membuat pangsa yang besar menyumbang jauh lebih banyak",
+          "Pangsa rata-rata perusahaan di Q lebih tinggi daripada perusahaan di P",
+          "Penjumlahan pangsa kelima perusahaan di Q menghasilkan angka lebih besar"
+        ],
+        "answer_index": 1,
+        "explanation": "HHI P adalah 5 × 400 = 2.000, sedangkan Q 3.600 + 4 × 100 = 4.000. Jumlah pangsa, rata-rata, dan banyaknya perusahaan sama saja di kedua pasar. Perbedaannya datang dari kuadrat pangsa yang dominan.",
+        "evidence_quote": "dihitung dari jumlah kuadrat pangsa pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga tepung dari beberapa produsen naik bersamaan dan bertahan tinggi, padahal biaya produksinya turun. Bagaimana lembaga pengawas persaingan sebaiknya memandang pola ini?",
+        "options": [
+          "Sebagai alasan untuk menyelidiki apakah ada kesepakatan di antara mereka",
+          "Sebagai gejala monopoli alami, sebab biaya produksinya terus menurun",
+          "Sebagai bukti yang sudah cukup untuk menyatakan mereka membentuk kartel",
+          "Sebagai tanda harga predator, sebab harga bertahan tinggi terlalu lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada dugaan kartel tiket pesawat, pola serupa mendorong KPPU melakukan investigasi untuk memeriksa ada tidaknya kesepakatan. Harga yang seragam baru menimbulkan dugaan. Harga predator dimulai dengan harga sangat rendah, jadi polanya berbeda.",
+        "evidence_quote": "melakukan investigasi untuk memastikan tidak ada kesepakatan diam-diam antarmaskapai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota dewan mengusulkan lima perusahaan air membangun jaringan pipa masing-masing di kota yang sama. Keberatan apa yang muncul dari konsep monopoli alami?",
+        "options": [
+          "Kelima perusahaan akan bersepakat soal harga, sehingga warga tetap membayar mahal",
+          "Kelima perusahaan akan saling meniru layanan, sehingga warga tidak punya pilihan yang berbeda",
+          "Investasi awal yang sangat besar akan berulang, padahal satu jaringan lebih efisien",
+          "Kelima perusahaan sulit diawasi bersama, sehingga pemerintah tidak bisa mengatur harga air"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada monopoli alami, investasi awalnya begitu besar sehingga layanan lebih efisien bila dikelola satu perusahaan. Karena itu monopolinya dibiarkan berdiri dan harganya diatur pemerintah supaya konsumen tetap terlindungi.",
+        "evidence_quote": "yaitu industri tempat biaya investasi awalnya sangat besar sehingga lebih efisien jika hanya dikelola oleh satu perusahaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan air punya biaya tetap Rp600 juta per bulan. Biaya marginalnya selalu Rp2.000 per meter kubik, dan ia menjual 100.000 meter kubik. Pemerintah mematok harga tepat sebesar biaya marginal. Bagaimana hasil usahanya?",
+        "options": [
+          "Rugi Rp600 juta, sebesar seluruh biaya tetapnya",
+          "Impas, sebab tiap meter kubik menutup biayanya sendiri",
+          "Rugi Rp400 juta, sebab penjualan menutup sebagian biaya tetap",
+          "Laba normal, sebab harga sudah berada di tingkat efisien"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjualan Rp200 juta habis untuk biaya variabel Rp200 juta, jadi biaya tetap tidak tertutup sedikit pun. Agar impas dengan jumlah penjualan yang sama, harga perlu setara biaya rata-rata, yaitu Rp800 juta ÷ 100.000 = Rp8.000 per meter kubik.",
+        "evidence_quote": "Namun, pendekatan ini sering membuat perusahaan rugi karena tidak menutupi biaya tetap.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/12_struktur-pasar-di-era-ekonomi-digital.html": [
+      {
+        "question": "Usaha mana yang bekerja dengan model platform?",
+        "options": [
+          "Toko buku daring yang membeli stok dari penerbit, lalu mengirimnya ke pembaca",
+          "Aplikasi yang mempertemukan guru les dengan murid, lalu memotong komisi",
+          "Studio gim yang merancang gimnya sendiri, lalu menjualnya lewat situs miliknya",
+          "Katering yang menerima pesanan lewat aplikasi, lalu memasaknya di dapur sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Platform menjadi perantara yang menghubungkan dua kelompok berbeda. Toko buku, studio gim, dan katering tadi memang memakai internet, tetapi alurnya tetap linear: menyiapkan barang sendiri lalu menjualnya kepada konsumen.",
+        "evidence_quote": "Platform digital bertindak sebagai perantara yang menghubungkan dua atau lebih kelompok partisipan yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian mana yang menunjukkan efek jaringan tidak langsung?",
+        "options": [
+          "Makin banyak pengemudi memakai aplikasi parkir, makin banyak pemilik lahan yang mendaftar",
+          "Makin lama seseorang memakai aplikasi catatan, makin malas ia memindahkan isinya",
+          "Makin banyak orang mengunduh aplikasi kalkulator, makin kecil biaya pembuatannya per pengguna",
+          "Makin banyak teman memakai aplikasi panggilan video, makin berguna aplikasi itu bagimu"
+        ],
+        "answer_index": 0,
+        "explanation": "Efek tidak langsung menyeberang dari satu sisi platform ke sisi lain, di sini dari pengemudi ke pemilik lahan. Panggilan video adalah efek langsung karena penggunanya sejenis. Dua lainnya adalah skala ekonomi dan biaya berpindah.",
+        "evidence_quote": "Terjadi ketika peningkatan jumlah pengguna di satu sisi platform meningkatkan nilai bagi pengguna di sisi lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Anggap nilai jaringan sama dengan kuadrat jumlah penggunanya, sesuai Hukum Metcalfe. Sebuah aplikasi pesan ingin nilai jaringannya menjadi 16 kali nilai sekarang. Berapa kali lipat jumlah penggunanya harus tumbuh?",
+        "options": [
+          "8 kali lipat",
+          "2 kali lipat",
+          "16 kali lipat",
+          "4 kali lipat"
+        ],
+        "answer_index": 3,
+        "explanation": "Karena nilainya kuadratik, cari angka yang kuadratnya 16, yaitu 4. Melipatgandakan pengguna 2 kali baru menaikkan nilai 4 kali, sedangkan 16 kali lipat pengguna akan menaikkan nilai 256 kali.",
+        "evidence_quote": "Jika jumlah pengguna berlipat ganda, nilai jaringan naik empat kali lipat karena pertumbuhannya kuadratik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi belajar punya biaya tetap Rp500 juta. Tiap pengguna tambahan menelan biaya Rp1.000. Dengan 10.000 pengguna, biaya rata-ratanya Rp51.000. Berapa biaya rata-ratanya bila penggunanya menjadi 100.000?",
+        "options": [
+          "Rp50.000",
+          "Rp6.000",
+          "Rp5.100",
+          "Rp5.000"
+        ],
+        "answer_index": 1,
+        "explanation": "Total biayanya Rp500 juta + Rp100 juta = Rp600 juta, lalu dibagi 100.000 menjadi Rp6.000. Rp5.100 muncul bila seluruh biaya rata-rata dibagi sepuluh, padahal hanya bagian biaya tetap yang menyusut. Rp5.000 melupakan biaya marginal.",
+        "evidence_quote": "Karena biaya tetap yang besar terbagi ke semakin banyak pengguna",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Layanan mana yang paling kecil peluangnya menuju pola Winner-Takes-Most?",
+        "options": [
+          "Aplikasi pesan yang makin berguna saat lebih banyak kenalanmu ikut memakainya",
+          "Layanan peta yang rutenya makin akurat saat data perjalanan penggunanya bertambah",
+          "Jasa desain logo daring yang makin sibuk desainernya saat pesanannya bertambah",
+          "Aplikasi jual beli barang bekas yang makin ramai penjual saat pembelinya bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola itu didorong efek jaringan, biaya marginal rendah, dan kekuatan data. Jasa logo ini berjalan daring, tetapi tiap pesanan butuh kerja desainer dan nilainya tidak naik karena ada pelanggan lain. Berjualan lewat internet saja belum cukup.",
+        "evidence_quote": "Karena kombinasi efek jaringan dan biaya marginal yang rendah, pasar digital cenderung menjauh dari \"Persaingan Sempurna\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah layanan film ingin merebut pelanggan layanan lain yang enggan pindah karena sudah bertahun-tahun menata akunnya di sana. Langkah mana yang paling langsung menurunkan biaya berpindah bagi mereka?",
+        "options": [
+          "Menawarkan potongan harga bagi pelanggan yang membayar setahun di muka",
+          "Menyusun daftar film populer yang siap ditonton oleh tiap pelanggan baru",
+          "Menyediakan alat untuk memindahkan daftar tontonan lama secara otomatis",
+          "Menghubungkan akun dengan televisi dan ponsel dari merek yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Biaya berpindah di sini berupa susunan tontonan yang hilang bila pelanggan pergi, jadi memindahkan daftar itu menjawab hambatannya. Daftar film populer tidak menggantikan susunan milik pelanggan. Mengaitkan akun dengan perangkat satu merek justru memperkuat lock-in.",
+        "evidence_quote": "karena daftar putar (*playlist*) mereka sudah tersimpan rapi di sana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah layanan musik baru merekrut insinyur sehebat pemain lama dan meniru rancangan algoritmanya. Meski begitu, rekomendasi lagunya tetap kalah tepat. Penjelasan mana yang paling sesuai dengan dinamika pasar digital?",
+        "options": [
+          "Biaya untuk melayani tiap pendengar tambahannya masih jauh lebih tinggi",
+          "Biaya tetap servernya masih terbagi ke pendengar yang terlalu sedikit",
+          "Selera pendengarnya masih terlalu beragam untuk dipelajari algoritmanya",
+          "Riwayat dengar yang bisa dipelajari algoritmanya masih jauh lebih sedikit"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin banyak data yang dimiliki perusahaan, makin baik algoritmanya, dan ini menguntungkan pemain lama. Struktur biaya menentukan murah atau mahalnya layanan, sedangkan ketepatan rekomendasi bergantung pada data yang dipelajari.",
+        "evidence_quote": "Semakin banyak data yang dimiliki perusahaan, semakin baik algoritma mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hubungan mana yang paling tepat disebut co-opetition?",
+        "options": [
+          "Dua produsen kamera berebut pembeli, sementara keduanya saling meniru iklan dan promo",
+          "Dua produsen kamera berebut pembeli, dan salah satunya memasok lensa bagi yang lain",
+          "Dua produsen kamera berhenti berebut pembeli setelah menyepakati harga jual yang sama",
+          "Produsen kamera dan pemasok baterai saling bergantung, tetapi melayani pasar yang berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Co-opetition butuh dua unsur sekaligus: bersaing di produk akhir dan bekerja sama di bagian lain, misalnya rantai pasokan. Saling meniru promo hanya persaingan. Menyepakati harga menghapus persaingan, dan itu kolusi.",
+        "evidence_quote": "Mereka bersaing di pasar produk akhir, tetapi bekerja sama di rantai pasokan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi sewa alat pesta memberi promo besar kepada penyewa pada tahun pertama, meski merugi. Pemilik alat tidak diberi promo apa pun. Apa logika platform di balik langkah itu?",
+        "options": [
+          "Penyewa yang ramai akan menarik pemilik alat untuk ikut bergabung",
+          "Penyewa yang ramai memudahkan aplikasi beralih ke stok alat miliknya sendiri",
+          "Penyewa yang ramai membuat aplikasi tidak perlu lagi memungut komisi",
+          "Penyewa yang ramai membuat aplikasi lebih berguna bagi sesama penyewa"
+        ],
+        "answer_index": 0,
+        "explanation": "Ramainya satu sisi platform membuat sisi lain ingin bergabung, seperti pasar malam yang makin diminati pedagang saat pengunjungnya banyak. Manfaat ini menyeberang antarsisi, sehingga berbeda dari efek jaringan langsung di antara sesama pengguna.",
+        "evidence_quote": "Semakin ramai pembeli yang berkunjung, semakin banyak pedagang yang berminat menyewa lapak, dan berlaku pula sebaliknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Calon pesaing layanan antar makanan sudah punya aplikasi yang tampilan dan kecepatannya setara pemain lama. Bagian mana dari posisi pemain lama yang paling mahal untuk ditandingi?",
+        "options": [
+          "Banyaknya pengemudi dan pedagang yang sudah tergabung",
+          "Biaya menyalin aplikasi untuk tiap pengguna baru",
+          "Hak eksklusif dari pemerintah untuk mengantar makanan",
+          "Kepemilikan dapur dan bahan baku untuk memasak"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada super-app, hambatan masuknya adalah jaringan mitra yang sudah mapan, dan menandinginya bisa menelan modal triliunan rupiah. Menyalin aplikasi hampir tidak berbiaya, dan platform mengandalkan pedagang mitra untuk memasak.",
+        "evidence_quote": "hanya untuk menandingi jumlah mitra pengemudi dan pedagang yang sudah mapan di platform tersebut",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

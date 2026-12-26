@@ -1,0 +1,1457 @@
+{
+  "book": "strategi-manajemen-kelas-proaktif",
+  "chapters": {
+    "content/01_pengantar-manajemen-kelas-proaktif.html": [
+      {
+        "question": "Setiap usai olahraga, siswa berdesakan di pintu kelas. Tindakan guru mana yang paling mencerminkan peran arsitek lingkungan belajar?",
+        "options": [
+          "Mengajak siswa yang paling sering mendorong berbicara berdua di waktu istirahat",
+          "Memuji siswa yang mau mengalah ketika pintu kelas mulai penuh",
+          "Merancang urutan masuk kelas untuk dipakai seusai jam olahraga",
+          "Berjaga di pintu dan melerai dengan suara tenang begitu siswa berdesakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Arsitek memasang sistemnya sejak awal, sehingga peluang berdesakan mengecil sebelum siswa tiba di pintu. Melerai dengan tenang memang ramah, tetapi tetap bekerja setelah masalah muncul.",
+        "evidence_quote": "adalah memasang sistem kabel yang standar, alarm asap, dan jalur evakuasi sejak awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak awal tahun, seorang guru merancang prosedur untuk setiap kegiatan. Ia juga menyiapkan daftar sanksi supaya siswa tertib. Aspek mana dari caranya yang masih berciri reaktif?",
+        "options": [
+          "Fokus, karena ia memikirkan masalah yang belum terjadi",
+          "Respons, karena sanksinya sudah ditetapkan jauh-jauh hari",
+          "Suasana, karena prosedur membuat kelas terasa kaku",
+          "Tujuan, karena ketertiban dikejar lewat sanksi"
+        ],
+        "answer_index": 3,
+        "explanation": "Manajemen reaktif mengejar kepatuhan lewat konsekuensi atau hukuman, sedangkan yang proaktif mengejar keterlibatan lewat struktur dan hubungan. Memikirkan masalah lebih dulu dan merencanakan respons sudah termasuk ciri proaktif.",
+        "evidence_quote": "Kepatuhan melalui konsekuensi/hukuman. | Keterlibatan melalui struktur dan hubungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa di sebuah kelas menaati aturan dengan sukarela, tanpa hadiah dan tanpa ancaman. Dalam keyakinan dasar manajemen proaktif, apa fondasi kepatuhan seperti itu?",
+        "options": [
+          "Hubungan yang kuat dengan siswa",
+          "Aturan yang dijalankan konsisten",
+          "Lingkungan kelas yang terstruktur",
+          "Kurikulum yang menarik bagi siswa"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepatuhan yang sukarela bertumpu pada hubungan yang kuat. Lingkungan yang terstruktur juga termasuk keyakinan dasarnya, tetapi perannya memperkecil peluang gangguan.",
+        "evidence_quote": "Hubungan yang kuat adalah fondasi dari kepatuhan yang sukarela.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rutinitas sebuah kelas sudah rapi dan gurunya akrab dengan siswa. Namun, siswa hanya menyalin catatan sepanjang pelajaran dan mulai saling mengganggu. Dalam rumus Kp = f(S, R, K), unsur mana yang paling perlu dibenahi?",
+        "options": [
+          "Struktur, dengan mengubah susunan meja supaya siswa duduk berjauhan",
+          "Relasi, dengan menyapa dan mengobrol santai bersama siswa sebelum pelajaran",
+          "Struktur, dengan membuat aturan mencatat yang lebih rinci dan mudah diikuti",
+          "Kurikulum, dengan mengganti sebagian catatan menjadi tugas memecahkan masalah"
+        ],
+        "answer_index": 3,
+        "explanation": "K berarti kurikulum yang menarik, yang tampak dari keterlibatan aktif siswa. Struktur dan relasi di kelas itu sudah berjalan, sedangkan siswanya hanya menyalin. Menurut rumus ini, potensi gangguan meningkat jika salah satu unsurnya bernilai nol.",
+        "evidence_quote": "Kurikulum yang Menarik (Keterlibatan aktif siswa)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah prosedur kelasnya berjalan, seorang guru merasa lebih ringan padahal jam mengajarnya tetap. Penjelasan mana yang paling tepat untuk perasaan itu?",
+        "options": [
+          "Ia makin akrab dengan siswa sehingga pelanggaran dimaklumi",
+          "Siswanya merasa lebih aman sehingga bisa berpikir kritis",
+          "Ia tidak lagi terus bersiaga menghadapi keadaan darurat",
+          "Ia mendapat lebih banyak menit untuk memperdalam materi"
+        ],
+        "answer_index": 2,
+        "explanation": "Stres guru proaktif lebih rendah karena ia merasa memegang kendali dan keluar dari mode siaga darurat. Tambahan menit belajar dan rasa aman siswa juga manfaat nyata, tetapi keduanya menjelaskan keuntungan bagi belajar siswa.",
+        "evidence_quote": "mereka tidak terus-menerus berada dalam mode \"siaga darurat\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru yang ramah mengganti urutan kegiatan setiap hari supaya siswa senang. Beberapa siswa malah tampak tegang dan sulit menalar. Kaitan mana yang paling menjelaskan hal ini?",
+        "options": [
+          "Kelas sulit ditebak, sehingga rasa aman untuk berpikir kritis berkurang",
+          "Guru terlalu ramah, sehingga batas perilaku menjadi kabur bagi siswa",
+          "Kegiatan terlalu beragam, sehingga materi yang dipelajari sulit diingat",
+          "Urutan sering berubah, sehingga waktu belajar habis untuk penjelasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Siswa merasa lebih aman di kelas yang dapat diprediksi. Rasa aman menjaga amigdala tetap tenang dan memberi ruang bagi korteks prefrontal untuk berpikir kritis.",
+        "evidence_quote": "Siswa merasa lebih aman di kelas yang dapat diprediksi (mudah ditebak).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa akan berpindah dari kursi ke pojok baca. Urutan langkah guru mana yang mengikuti pendekatan proaktif?",
+        "options": [
+          "Menjelaskan cara berjalan, menunjukkan tempat tujuan, memberi aba-aba per baris",
+          "Menunjukkan tempat tujuan, memberi aba-aba per baris, mengingatkan cara berjalan",
+          "Memberi aba-aba per baris, menunjukkan tempat tujuan, menjelaskan cara berjalan",
+          "Memberi aba-aba per baris, memuji baris yang tertib, menunjukkan tempat tujuan"
+        ],
+        "answer_index": 0,
+        "explanation": "Instruksi dan gambaran tempat tujuan datang lebih dulu, baru siswa bergerak sesuai aba-aba. Kalau cara berjalan baru diingatkan belakangan, siswa sudah telanjur bergerak tanpa panduan.",
+        "evidence_quote": "Sebelum menyuruh siswa bergerak, guru memberikan instruksi yang jelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru tahu bahwa pembagian kertas gambar biasanya paling kacau, dan ia sudah menulis cara baru untuk membaginya. Apa langkah berikutnya agar persiapannya lengkap?",
+        "options": [
+          "Menyusun cara serupa untuk pembagian alat tulis lainnya",
+          "Menguji cara itu dulu, lalu menjelaskannya bila masih kacau",
+          "Mencari bagian lain dari pelajaran yang juga sering kacau",
+          "Memberi tahu siswa cara baru itu sebelum pembagian dimulai"
+        ],
+        "answer_index": 3,
+        "explanation": "Antisipasi dan standardisasi sudah dilakukan, jadi yang tersisa adalah komunikasi. Prosedur disampaikan sebelum masalah muncul; menunggu sampai kacau mengembalikan guru ke pola reaktif.",
+        "evidence_quote": "Sampaikan prosedur tersebut kepada siswa bahkan sebelum masalah muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan guru khawatir prosedur yang jelas akan mematikan kreativitas siswa. Tanggapan mana yang sejalan dengan manajemen kelas proaktif?",
+        "options": [
+          "Kekakuan wajar pada awal tahun, lalu berkurang saat siswa terbiasa",
+          "Batas yang jelas memberi ruang aman bagi siswa untuk berkreasi",
+          "Kreativitas dapat dikembangkan setelah ketertiban kelas terbentuk",
+          "Prosedur sebaiknya dilonggarkan pada pelajaran yang butuh kreativitas"
+        ],
+        "answer_index": 1,
+        "explanation": "Struktur dan kebebasan berjalan bersamaan: siswa bebas berkreasi di dalam batas yang aman dan produktif. Tiga tanggapan lain masih menganggap keduanya saling mengurangi.",
+        "evidence_quote": "Struktur yang jelas memberikan kebebasan bagi siswa untuk berkreasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengamat menulis, 'Guru ini hampir tidak terlihat mengatur siswa, tetapi kelasnya berjalan sendiri.' Tafsiran mana yang paling sesuai dengan gagasan manajemen proaktif?",
+        "options": [
+          "Siswanya memang penurut sehingga kelas tidak perlu diatur",
+          "Struktur yang disiapkan gurunya sudah bekerja dengan baik",
+          "Gurunya menahan diri karena sedang diamati oleh orang lain",
+          "Gurunya melonggarkan aturan agar siswa belajar mandiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Manajemen yang baik sering kali tidak terlihat: kelas tampak berjalan otomatis, seolah tidak ada yang mengatur. Tafsiran tentang siswa penurut atau aturan longgar melewatkan struktur yang sudah dibangun guru.",
+        "evidence_quote": "Manajemen kelas yang baik sering kali tidak terlihat.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_perancangan-lingkungan-fisik-kelas.html": [
+      {
+        "question": "Aturan sebuah kelas sudah jelas, tetapi buku menumpuk di lantai dan kotak alat tidak berlabel. Siswanya cenderung bertingkah kacau. Bagaimana gagasan 'guru ketiga' menjelaskannya?",
+        "options": [
+          "Ruangan itu ikut memberi pesan tentang cara berperilaku",
+          "Barang yang banyak membuat siswa bingung saat memilih",
+          "Aturan tertulis kurang kuat dibandingkan teguran langsung",
+          "Siswa belum melihat guru memberi contoh merapikan barang"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru ketiga adalah lingkungan fisik, yang mengirim pesan nonverbal tentang perilaku yang diharapkan. Teladan dan teguran datang dari guru, jadi keduanya tidak menjelaskan peran ruang.",
+        "evidence_quote": "Lingkungan fisik mengirimkan pesan nonverbal kepada siswa tentang bagaimana mereka harus berperilaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menyiapkan meja khusus untuk membaca dan menulis dengan tenang. Menurut prinsip distraksi minimal, bagian kelas mana yang paling perlu dijauhkan dari meja itu?",
+        "options": [
+          "Papan tulis yang dipakai untuk instruksi utama",
+          "Jendela yang memasukkan cahaya alami",
+          "Tempat rautan pensil yang dipakai seisi kelas",
+          "Pojok berkarpet untuk siswa yang butuh ketenangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Distraksi minimal menyangkut area yang padat dikunjungi, seperti tempat rautan atau loker. Cahaya alami justru dianjurkan, dan papan tulis perlu tetap terlihat oleh setiap siswa.",
+        "evidence_quote": "Area dengan kepadatan tinggi (seperti tempat rautan pensil atau loker) harus diletakkan jauh dari area konsentrasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Susunan meja seorang guru sangat berhasil untuk debat. Ia berniat memakai susunan yang sama untuk ujian lusa. Masukan mana yang paling tepat?",
+        "options": [
+          "Tinjau ulang, karena susunan meja perlu diganti secara berkala",
+          "Pertahankan, karena susunan itu sudah terbukti cocok bagi siswanya",
+          "Pertahankan, karena susunan yang tetap membuat siswa merasa aman",
+          "Tinjau ulang, karena susunan meja mengikuti tujuan kegiatannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tidak ada satu susunan untuk segala kegiatan, dan ujian punya tujuan yang berbeda dari debat. Mengganti meja sekadar karena sudah waktunya juga melewatkan patokan utamanya, yaitu tujuan instruksional.",
+        "evidence_quote": "Tata letak meja harus mengikuti **tujuan instruksional** kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada dua jalur ke rak buku. Jalur jendela berjarak 6 dengan hambatan 1, sedangkan jalur tengah berjarak 3 dengan hambatan 3. Jika E ∝ 1/(d·o), dengan d jarak dan o hambatan, jalur mana yang lebih efisien?",
+        "options": [
+          "Jalur tengah, karena hasil kalinya 9 dan jalur jendela 6",
+          "Jalur jendela, karena hasil kalinya 6 dan jalur tengah 9",
+          "Jalur tengah, karena jaraknya hanya separuh jalur jendela",
+          "Sama efisien, karena jarak dan hambatannya saling menutupi"
+        ],
+        "answer_index": 1,
+        "explanation": "Efisiensi berbanding terbalik dengan jarak dikali hambatan, jadi hasil kali yang kecil lebih baik. Jalur tengah memang pendek, tetapi hambatannya membuat hasil kalinya lebih besar.",
+        "evidence_quote": "Semakin besar jarak dan hambatan, semakin rendah efisiensi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru menentukan letak rak buku, tempat sampah, dan meja guru. Ia ingin mengurangi gangguan saat siswa bergerak. Penempatan mana yang paling sesuai?",
+        "options": [
+          "Disebar di antara kursi siswa, walau jalurnya jadi lebih sempit",
+          "Dikumpulkan di belakang, supaya papan tulis tidak terhalang",
+          "Disebar ke beberapa sudut, walau letaknya jadi berjauhan",
+          "Dikumpulkan di sudut guru, supaya mudah diawasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga tujuan yang sering didatangi di satu sudut membentuk titik macet, padahal gangguan sering terjadi saat siswa bergerak. Menaruhnya di antara kursi mempersempit jalur yang perlu tetap cukup luas.",
+        "evidence_quote": "Jangan letakkan rak buku, tempat sampah, dan meja guru di sudut yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari depan, seorang guru bisa melihat wajah setiap siswa. Untuk sampai ke deret belakang ia memutari tiga meja selama sekitar 12 detik. Bagaimana menilai tata letak itu?",
+        "options": [
+          "Belum memadai, karena meja guru perlu dipindahkan ke deret belakang",
+          "Belum memadai, karena guru perlu tiba dalam waktu kurang dari 5 detik",
+          "Memadai, karena waktu tempuhnya masih di bawah 15 detik",
+          "Memadai, karena wajah setiap siswa sudah terlihat dari depan kelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Visibilitas kelas itu sudah baik, sedangkan prinsip proximity belum terpenuhi. Guru perlu bisa menghampiri siswa mana pun dalam waktu kurang dari 5 detik.",
+        "evidence_quote": "untuk berjalan ke arah siswa mana pun dalam waktu kurang dari 5 detik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panduan mengumpulkan tugas sudah ditempel di papan pengumuman dekat pintu, tetapi siswa masih sering bertanya caranya. Perbaikan mana yang paling sesuai dengan prinsip pengingat visual?",
+        "options": [
+          "Membacakan isi panduan itu setiap awal pelajaran",
+          "Memperbesar tulisan panduan di papan pengumuman itu",
+          "Memindahkan panduan itu ke atas kotak pengumpulan",
+          "Menunjuk seorang siswa untuk menjelaskan isi panduan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengingat visual diletakkan tepat di tempat prosedurnya dilakukan, sehingga siswa menemukannya saat membutuhkannya. Membacakan ulang atau menunjuk penjelas masih membuat siswa bergantung pada orang lain.",
+        "evidence_quote": "tepat di atas kotak pengumpulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menyimpan pensil cadangan di lacinya dan meminjamkannya dengan senang hati, tetapi pelajaran sering terputus. Perubahan mana yang menerapkan gagasan stasiun mandiri?",
+        "options": [
+          "Menetapkan waktu khusus untuk meminjam pensil kepada guru",
+          "Menaruh pensil di area yang boleh didatangi siswa tanpa izin",
+          "Membagikan satu pensil cadangan kepada tiap siswa setiap pagi",
+          "Menunjuk petugas yang meminjamkan pensil atas nama guru"
+        ],
+        "answer_index": 1,
+        "explanation": "Stasiun mandiri memutus ketergantungan pada izin untuk hal kecil, sehingga siswa tidak perlu mengangkat tangan. Petugas atau jadwal pinjam hanya memindahkan antreannya, sedangkan siswa tetap menunggu orang lain.",
+        "evidence_quote": "mengambil pensil, kertas, atau pelubang kertas tanpa harus meminta izin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seluruh dinding kelas tertutup poster pelajaran yang bagus, dan beberapa siswa tampak kewalahan. Penataan mana yang paling sesuai dengan anjuran untuk dinding kelas?",
+        "options": [
+          "Mengisi seluruh dinding, tetapi hanya dengan karya siswa sendiri",
+          "Mengisi seluruh dinding, tetapi rapi menurut mata pelajaran",
+          "Membiarkan sekitar tiga perempat dinding kosong dan netral",
+          "Membiarkan sekitar seperempat dinding kosong dan netral"
+        ],
+        "answer_index": 3,
+        "explanation": "Dinding yang penuh dapat membebani indra sebagian siswa, jadi 20-30% dibiarkan kosong dan sisanya tetap boleh dipakai. Menata rapi atau mengganti isinya masih membuat setiap bagian dinding terisi.",
+        "evidence_quote": "Sisakan 20-30% ruang dinding tetap kosong (putih/netral).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sudut kelas ada karpet kecil dan kursi empuk yang disebut area 'cool down'. Siswa mana yang paling sesuai dengan tujuan area itu?",
+        "options": [
+          "Siswa yang hampir menangis saat diskusi kelompoknya memanas",
+          "Siswa yang tugasnya selesai lebih awal dan ingin membaca",
+          "Siswa yang ingin bekerja sama dengan teman dari meja lain",
+          "Siswa yang mengantuk karena semalam tidur terlalu larut"
+        ],
+        "answer_index": 0,
+        "explanation": "Area ini disediakan bagi siswa yang kewalahan secara emosional. Membaca, menahan kantuk, atau berdiskusi adalah keperluan lain, walaupun kursinya sama-sama nyaman dipakai.",
+        "evidence_quote": "untuk siswa yang merasa kewalahan secara emosional",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_penetapan-norma-dan-kontrak-sosial.html": [
+      {
+        "question": "Sebuah kelas ingin mengubah aturan 'Jangan berlari di kelas' menjadi norma. Kalimat mana yang paling memenuhi ciri norma?",
+        "options": [
+          "Kita dilarang berlari di kelas karena bisa mengganggu teman",
+          "Kita berjalan pelan di kelas agar tidak ditegur oleh guru",
+          "Kita berjalan pelan di kelas agar semua orang merasa aman",
+          "Setiap siswa wajib berjalan pelan agar semua orang merasa aman"
+        ],
+        "answer_index": 2,
+        "explanation": "Norma bersifat kolaboratif, berfokus pada nilai positif, dan diikuti karena tanggung jawab sosial. Larangan dan rasa takut ditegur masih berciri aturan. Kalimat 'setiap siswa wajib' menyebut nilai yang baik, tetapi bunyinya masih seperti perintah dari atas.",
+        "evidence_quote": "Bersifat kolaboratif, fokus pada nilai-nilai positif, dan diikuti karena rasa tanggung jawab sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas tertib selama guru di depan, lalu gaduh begitu guru keluar sebentar. Langkah mana yang paling menyentuh akar masalahnya?",
+        "options": [
+          "Mengajak siswa merumuskan sendiri kesepakatan kelas mereka",
+          "Memberi penghargaan bila kelas tetap tenang saat ditinggal",
+          "Menjelaskan kembali aturan beserta konsekuensinya dengan rinci",
+          "Menunjuk siswa tepercaya untuk mengawasi saat guru keluar"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketertiban yang hilang tanpa pengawasan adalah kepatuhan. Komitmen muncul dari dalam diri dan bersifat menetap, dan rasa memiliki atas kesepakatan membantu siswa sampai ke sana.",
+        "evidence_quote": "Kepatuhan (compliance) bersifat sementara dan hanya muncul saat ada pengawasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru membuka penyusunan kontrak sosial dengan berkata, 'Silakan, terserah kalian.' Diskusi melebar dan tidak menghasilkan apa-apa. Apa yang ia lewatkan?",
+        "options": [
+          "Rancangan norma perlu ia siapkan dahulu untuk disetujui siswa",
+          "Siswa baru siap dilibatkan setelah terbiasa menaati aturan",
+          "Kesepakatan perlu diputuskan lewat suara terbanyak sejak awal",
+          "Pelibatan siswa tetap berlangsung dalam tahapan yang ia arahkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyusun kontrak bersama siswa adalah proses fasilitasi yang terstruktur, dan guru memegang arahnya. Menyodorkan rancangan jadi untuk disetujui akan mengembalikannya menjadi aturan sepihak.",
+        "evidence_quote": "adalah proses fasilitasi yang terstruktur, dan guru yang memegang arahnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertanyaan mana yang paling cocok untuk membuka tahap pertama penyusunan kontrak sosial?",
+        "options": [
+          "Aturan apa saja yang menurutmu perlu ada di kelas kita?",
+          "Kelas seperti apa yang membuatmu betah dan berani belajar?",
+          "Konsekuensi apa yang adil untuk siswa yang mengganggu teman?",
+          "Perilaku teman seperti apa yang paling mengganggu belajarmu?"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahap pertama menggali nilai lewat bayangan tentang kelas impian. Pertanyaan tentang gangguan, aturan, atau konsekuensi langsung mengarah ke larangan sebelum siswa tahu nilai yang ingin dijaga.",
+        "evidence_quote": "Mulailah dengan pertanyaan reflektif. Mintalah siswa membayangkan kelas impian mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas memilih nilai 'tanggung jawab' dan ingin menurunkannya menjadi norma dengan rumus Nilai + Tindakan. Rumusan mana yang paling berhasil?",
+        "options": [
+          "Kita bertanggung jawab atas barang milik bersama di kelas",
+          "Kita mengembalikan buku pinjaman ke rak sebelum pulang",
+          "Kita menjadi siswa yang dapat dipercaya oleh guru dan teman",
+          "Kita peduli pada kebersihan kelas setiap hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Norma yang baik memuat tindakan yang bisa diamati: buku itu kembali ke rak atau tidak. Tiga rumusan lain terdengar baik, tetapi masih berupa nilai yang abstrak bagi sebagian siswa.",
+        "evidence_quote": "Kita perlu menurunkannya menjadi perilaku yang bisa diamati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena bercanda, seorang siswa menyenggol rak buku kelas sampai isinya berserakan. Tindak lanjut mana yang paling tepat disebut konsekuensi logis?",
+        "options": [
+          "Meminta maaf di depan kelas",
+          "Menjalani piket tambahan seminggu",
+          "Menata kembali isi rak itu",
+          "Pindah tempat duduk sementara"
+        ],
+        "answer_index": 2,
+        "explanation": "Konsekuensi logis mendidik dan berkaitan dengan akibat perbuatannya, seperti siswa yang mencoret meja lalu membersihkannya. Meminta maaf di depan kelas berisiko mempermalukan siswa, sedangkan pindah tempat duduk dipakai untuk siswa yang mengganggu teman.",
+        "evidence_quote": "Membersihkan meja tersebut sampai bersih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah penjelasan, seorang guru mengangkat dua jari untuk mengajak siswa kembali fokus. Siswa hanya saling pandang. Apa yang paling mungkin belum dilakukan?",
+        "options": [
+          "Menyepakati arti isyarat itu bersama siswa sebelumnya",
+          "Mengucapkan norma yang dimaksud setiap kali memberi isyarat",
+          "Menghentikan penjelasan saat memberi isyarat",
+          "Memilih gerakan yang lebih besar supaya terlihat dari belakang"
+        ],
+        "answer_index": 0,
+        "explanation": "Sinyal tangan bekerja karena artinya sudah disepakati bersama. Menambah ucapan atau menghentikan penjelasan menghilangkan kegunaannya, yaitu mengingatkan norma tanpa memutus alur.",
+        "evidence_quote": "Gunakan sinyal tangan nonverbal yang disepakati untuk mengingatkan norma tanpa memutus alur penjelasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru SMA hendak memulai penyusunan norma kelas. Kalimat pembuka mana yang paling cocok untuk jenjang itu?",
+        "options": [
+          "Si Kancil sedih karena ucapannya tidak didengar. Apa yang bisa kita lakukan untuknya?",
+          "Ini protokol komunikasi untuk kelas kita. Bagian mana yang perlu saya jelaskan?",
+          "Tim proyek yang baik itu disiplin. Siapa yang siap mengikuti protokol dari saya?",
+          "Kelas ini tim proyek kita. Cara berkomunikasi apa yang ingin kalian sepakati?"
+        ],
+        "answer_index": 3,
+        "explanation": "Untuk kelas menengah, guru memakai pendekatan profesional seperti kontrak kerja, dan isinya tetap ditetapkan siswa. Cerita Kancil cocok untuk kelas dasar, sedangkan protokol jadi dari guru menghapus unsur kesepakatan.",
+        "evidence_quote": "Guru menggunakan pendekatan profesional seperti kontrak kerja di perusahaan teknologi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pertengahan semester, sekolah mulai memakai tablet dan muncul masalah yang belum disebut dalam kontrak sosial. Tindakan mana yang paling sesuai dengan sifat kontrak itu?",
+        "options": [
+          "Menyepakati soal tablet secara lisan karena kontrak sudah ditandatangani",
+          "Menambahkan aturan tablet, lalu menjelaskan alasannya kepada siswa",
+          "Mencatat masalah tablet untuk kontrak semester berikutnya",
+          "Mengajak siswa merevisi kontrak supaya memuat hal baru ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Kontrak sosial adalah dokumen hidup yang ditinjau berkala, termasuk ketika muncul masalah baru. Menambahkan aturan sendiri, walau disertai alasan, melewatkan siswa sebagai pembuat kesepakatan.",
+        "evidence_quote": "ajak siswa untuk merevisi kontrak tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kontrak sosial sebuah kelas memuat butir 'yang terlambat membantu merapikan kelas saat pulang'. Hari ini gurunya terlambat karena macet. Tindakan mana yang paling membangun kepercayaan?",
+        "options": [
+          "Merapikan kelas sepulang sekolah bersama siswa",
+          "Menjelaskan soal kemacetan supaya siswa memahami",
+          "Meminta maaf dan mengganti waktu belajar yang hilang",
+          "Mengajak siswa membahas pengecualian untuk kemacetan"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru ikut menandatangani kontrak dan bersama siswa menjaganya, jadi konsekuensinya berlaku juga baginya. Permintaan maaf itu baik, tetapi belum memenuhi kesepakatan yang tertulis.",
+        "evidence_quote": "guru juga harus bersedia menerima konsekuensi yang telah disepakati",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_prosedur-dan-rutinitas-harian.html": [
+      {
+        "question": "Setelah seminggu, siswa masih keliru mengikuti urutan menyimpan alat praktikum. Tindakan guru mana yang paling sesuai dengan sifat prosedur?",
+        "options": [
+          "Mempraktikkan kembali urutannya bersama siswa di kelas",
+          "Menunda praktikum sampai siswa hafal urutannya",
+          "Menerapkan konsekuensi ringan yang telah disepakati",
+          "Menegur secara pribadi siswa yang masih keliru"
+        ],
+        "answer_index": 0,
+        "explanation": "Prosedur mengatur bagaimana sesuatu dilakukan, sehingga kegagalannya dijawab dengan latihan ulang. Konsekuensi biasanya melekat pada aturan, yang berkaitan dengan perilaku dan nilai moral.",
+        "evidence_quote": "Prosedur yang belum berjalan lancar membutuhkan **latihan ulang**, tanpa konsekuensi hukuman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas punya prosedur masuk ruangan. Tanda mana yang menunjukkan bahwa prosedur itu telah menjadi rutinitas?",
+        "options": [
+          "Guru telah menerapkannya setiap hari selama satu bulan",
+          "Siswa menjalankannya dengan rapi setelah diberi aba-aba",
+          "Siswa menjalankannya begitu saja saat tiba di kelas",
+          "Siswa dapat menyebutkan setiap langkahnya dengan urut"
+        ],
+        "answer_index": 2,
+        "explanation": "Rutinitas adalah prosedur yang sudah menjadi kebiasaan otomatis bagi siswa. Hafal langkahnya atau rapi setelah diberi aba-aba menunjukkan prosedurnya dikenal, tetapi belum otomatis.",
+        "evidence_quote": "Rutinitas adalah prosedur yang telah menjadi kebiasaan otomatis bagi siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas berganti kegiatan 4 kali sehari, masing-masing memakan 5 menit. Setelah dilatih, tiap pergantian hanya butuh 2 menit. Dalam 180 hari, berapa jam yang dihemat?",
+        "options": [
+          "9 jam",
+          "36 jam",
+          "24 jam",
+          "60 jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap transisi menghemat 3 menit: 3 × 4 × 180 = 2.160 menit, atau 36 jam. Angka 60 jam adalah total waktu sebelum dilatih, 24 jam adalah waktu yang masih terpakai, dan 9 jam muncul kalau jumlah transisi per hari terlupa.",
+        "evidence_quote": "Jika kamu kehilangan 5 menit per transisi dan terdapat 5 transisi dalam sehari",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru membunyikan bel kecil, lalu menghitung mundur dari 10 dengan tenang. Siswa bergegas, tetapi di hitungan nol isi meja mereka masih berbeda-beda. Bagian mana dari teknik Numbered Cues yang terlewat?",
+        "options": [
+          "Sinyal yang menarik perhatian sebelum transisi dimulai",
+          "Pujian bagi siswa yang lebih dulu siap di mejanya",
+          "Instruksi tentang barang yang disimpan dan diambil",
+          "Hitungan yang lebih panjang supaya siswa sempat bersiap"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutannya adalah sinyal perhatian, instruksi 'Clear Out', lalu hitungan mundur. Hitungan dari 10 sudah sesuai, tetapi tanpa instruksi siswa merasakan urgensi tanpa tahu apa yang disimpan dan diambil.",
+        "evidence_quote": "Simpan buku matematika kamu, ambil buku catatan IPA.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam prosedur 'Pass to the Left', siswa menggeser kertas ke kiri dan siswa di ujung menyerahkan tumpukannya. Masalah mana yang paling langsung diatasi?",
+        "options": [
+          "Siswa berkerumun di sekitar meja guru",
+          "Tugas dikumpulkan melewati batas waktu",
+          "Tugas tercampur antarmata pelajaran",
+          "Siswa lupa menulis nama dan tanggal"
+        ],
+        "answer_index": 0,
+        "explanation": "Kertasnya yang bergerak, sedangkan siswa tetap duduk, sehingga meja guru tidak dikerumuni. Tugas yang tercampur diatasi dengan map warna, dan nama yang terlupa dengan langkah pengecekan.",
+        "evidence_quote": "Jangan biarkan siswa mengerumuni meja kamu untuk mengumpulkan tugas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sudah mengecek nama dan tanggal, lalu memasukkan tugasnya ke folder yang sesuai. Teman-temannya masih bekerja. Apa langkahnya setelah itu dalam alur pengumpulan tugas?",
+        "options": [
+          "Melapor kepada guru supaya tugasnya segera diperiksa",
+          "Kembali ke kursi dan memulai kegiatan pengayaan",
+          "Duduk tenang sambil menunggu instruksi tambahan",
+          "Mendatangi teman yang belum selesai untuk membantunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa yang selesai kembali ke tempat duduk dan mengerjakan pengayaan, sehingga ia tidak menganggur. Menunggu instruksi tambahan adalah langkah pada cabang siswa yang belum selesai.",
+        "evidence_quote": "kembali ke tempat duduk, lalu memulai aktivitas pengayaan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru menulis tugas pembuka di papan, lalu menghabiskan 10 menit pertama untuk menjelaskan cara mengerjakannya. Mengapa ini kurang sesuai dengan fungsi bell ringer?",
+        "options": [
+          "Guru tetap tidak sempat mengurus presensi dan administrasi kelas",
+          "Siswa yang datang belakangan akan tertinggal penjelasannya",
+          "Siswa perlu waktu luang sejenak sebelum mulai mengerjakan soal",
+          "Tugas pembuka seharusnya disampaikan secara lisan kepada siswa"
+        ],
+        "answer_index": 0,
+        "explanation": "Bell ringer adalah tugas singkat 3-5 menit yang dikerjakan siswa selagi guru melakukan presensi atau administrasi. Kalau guru sibuk menjelaskan, waktu itu habis terpakai.",
+        "evidence_quote": "Ini memberikan waktu bagi guru untuk melakukan presensi atau mengurus administrasi tanpa kehilangan kendali kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas menerapkan 'Tanya Tiga Teman'. Pertanyaan mana yang seharusnya diajukan kepada tiga teman dulu sebelum kepada guru?",
+        "options": [
+          "Mengapa hasil bagi pecahan bisa lebih besar?",
+          "Tugas ini ditulis di buku atau di kertas lepas?",
+          "Apakah alasan di paragraf saya sudah kuat?",
+          "Mengapa tokoh ini memilih pergi dari desanya?"
+        ],
+        "answer_index": 1,
+        "explanation": "Prosedur ini berlaku untuk pertanyaan tentang prosedur atau instruksi. Tiga pertanyaan lain menyangkut materi pelajaran, dan untuk itulah waktu guru disimpan.",
+        "evidence_quote": "Sebelum bertanya pada guru mengenai prosedur atau instruksi, siswa harus sudah bertanya kepada tiga teman di sekitarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mengajarkan cara merapikan meja dengan metode T-R-R. Ucapan mana yang termasuk tahap Reinforce?",
+        "options": [
+          "Meja yang rapi membuat kelompok berikutnya bisa langsung bekerja",
+          "Ayo kita coba merapikan meja dalam 20 detik. Siap? Mulai!",
+          "Kelompok tengah, periksa lagi. Masih ada kertas di bawah meja",
+          "Kelompok tengah sudah rapi dalam 20 detik. Kerja bagus!"
+        ],
+        "answer_index": 3,
+        "explanation": "Reinforce berarti memperkuat lewat umpan balik positif atas hal yang sudah dilakukan siswa. Ajakan mencoba adalah Rehearse, sedangkan alasan pentingnya prosedur termasuk Teach.",
+        "evidence_quote": "Berikan umpan balik positif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat pindah ke karpet, siswa membalas isyarat tangan guru dan memasukkan kursinya dengan tenang. Namun, di perjalanan kelompok-kelompok bercampur dan saling memotong jalan. Unsur mana yang paling perlu ditambahkan?",
+        "options": [
+          "Pengingat untuk memasukkan kursi sebelum anggota kelompok berjalan",
+          "Hitungan mundur dengan suara tenang selama siswa menuju ke karpet",
+          "Isyarat angkat tangan dari guru yang dibalas dan diikuti seluruh siswa",
+          "Pemandu dari tiap kelompok yang membawa rekannya lewat jalur tertentu"
+        ],
+        "answer_index": 3,
+        "explanation": "Peran 'Kapten Navigasi' menjaga kelompok tetap bersama di jalur yang ditentukan. Isyarat tangan menenangkan siswa dan kursi yang rapat mengurangi hambatan, dan keduanya sudah beres di kelas ini.",
+        "evidence_quote": "yang memandu anggota kelompoknya berjalan di jalur yang ditentukan menuju karpet",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_membangun-hubungan-positif-guru-siswa.html": [
+      {
+        "question": "Selama 10 hari berturut-turut, seorang guru mengobrol 2 menit dengan siswa yang paling menantang tentang nilai matematikanya. Apa yang belum sesuai dengan strategi 2x10?",
+        "options": [
+          "Siswa pendiam seharusnya didahulukan daripada dia",
+          "Waktunya terlalu singkat untuk membangun kedekatan",
+          "Harinya perlu diberi jeda supaya terasa wajar",
+          "Topik percakapannya masih berkisar pada urusan sekolah"
+        ],
+        "answer_index": 3,
+        "explanation": "Strategi ini memang singkat, berturut-turut, dan ditujukan kepada siswa yang paling menantang. Yang meleset adalah topiknya, karena percakapan itu seharusnya mengenal dirinya di luar sekolah.",
+        "evidence_quote": "berbicara dengan siswa yang paling menantang tentang topik **di luar sekolah**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa mendapat teguran yang sama dari guru yang sama. Yang satu menerimanya, yang lain melawan. Bagaimana gagasan 'rekening bank emosional' menjelaskan perbedaan ini?",
+        "options": [
+          "Siswa kedua belum memahami alasan di balik teguran tersebut",
+          "Siswa kedua ditegur pada saat perasaannya sedang tidak baik",
+          "Siswa pertama punya lebih banyak pengalaman positif dengan guru itu",
+          "Siswa pertama lebih khawatir terhadap konsekuensi dari guru itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Teguran adalah penarikan, dan dampaknya bergantung pada setoran berupa interaksi positif. Saldo yang terus ditarik tanpa diisi membuat hubungan 'bangkrut', yang tampak sebagai perlawanan atau sikap apatis.",
+        "evidence_quote": "Jika kamu terus-menerus menarik saldo tanpa pernah menabung, hubungan akan \"bangkrut\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru salah menulis rumus di papan, lalu mengakuinya dengan santai. Dalam gagasan 'kerentanan terukur', apa yang ditunjukkan sikap itu kepada siswa?",
+        "options": [
+          "Keliru itu wajar selama orang sedang belajar",
+          "Guru dan siswa sama-sama berhak menentukan pelajaran",
+          "Guru menyimak ucapan siswa dengan penuh perhatian",
+          "Guru menepati apa yang pernah ia katakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengakui kesalahan dengan santai menunjukkan bahwa belajar boleh diwarnai kesalahan. Menepati ucapan termasuk konsistensi dan menyimak termasuk mendengarkan aktif, dua komponen kepercayaan yang lain.",
+        "evidence_quote": "Ini menunjukkan bahwa belajar adalah proses yang boleh diwarnai kesalahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa berkata, 'Aku malas ikut kelompok itu, usulku tidak pernah dipakai.' Balasan guru mana yang memakai teknik mirroring?",
+        "options": [
+          "Jadi, kamu enggan ikut karena usulmu terasa diabaikan, ya?",
+          "Ibu mengerti, dulu Ibu juga pernah mengalaminya",
+          "Usul apa yang kamu sampaikan pada pertemuan terakhir kemarin?",
+          "Coba sampaikan usulmu dengan lebih jelas di pertemuan berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Mirroring mengulang kembali inti pembicaraan siswa untuk menunjukkan pemahaman. Berbagi pengalaman, bertanya rincian, dan memberi saran bisa terdengar peduli, tetapi tidak memantulkan isi ucapannya.",
+        "evidence_quote": "(mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin tahu apakah keamanan emosional sudah tumbuh di kelasnya. Pengamatan mana yang paling kuat menunjukkannya?",
+        "options": [
+          "Siswa duduk tenang dan mengikuti arahan dengan tertib",
+          "Siswa sering bercanda akrab dengan guru saat istirahat",
+          "Siswa memperoleh nilai ulangan yang merata dan tinggi",
+          "Siswa mencoba soal sulit di papan meski belum yakin"
+        ],
+        "answer_index": 3,
+        "explanation": "Keamanan emosional tampak saat siswa berani mengambil risiko akademik tanpa takut dipermalukan. Kelas yang tenang atau bernilai tinggi belum tentu berisi siswa yang berani salah.",
+        "evidence_quote": "siswa merasa berani mengambil risiko akademik (seperti menjawab pertanyaan sulit) tanpa takut dipermalukan jika salah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kesiapan belajar diilustrasikan dengan K = (D + P) / Kz. Mula-mula dukungan guru D = 4, penerimaan teman P = 2, dan kecemasan Kz = 3. Perubahan mana yang menghasilkan K tertinggi?",
+        "options": [
+          "P naik menjadi 3",
+          "Kz turun menjadi 2",
+          "D naik menjadi 5 dan P menjadi 3",
+          "D naik menjadi 6"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan Kz = 2, K = 6 / 2 = 3. Menaikkan D menjadi 6, atau D menjadi 5 dan P menjadi 3, hanya memberi 8 / 3, sekitar 2,7. Kecemasan berada di penyebut, jadi penurunannya menaikkan K.",
+        "evidence_quote": "Semakin rendah nilai kecemasan ($Kz$), semakin tinggi kesiapan belajar ($K$).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa memberanikan diri menjawab, tetapi jawabannya keliru. Tanggapan guru mana yang paling sesuai dengan langkah 'rayakan kesalahan'?",
+        "options": [
+          "Hampir tepat. Siapa yang mau membantu temanmu memperbaiki jawabannya?",
+          "Terima kasih sudah mencoba. Dari sini kita tahu bagian yang membingungkan",
+          "Tidak apa-apa keliru, Ibu yakin lain kali kamu pasti bisa menjawabnya",
+          "Kamu berani sekali. Sekarang kita dengarkan jawaban dari teman yang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Merayakan kesalahan berarti menghargai usaha sekaligus memakai jawabannya untuk melihat letak kebingungan. Tanggapan lain terdengar ramah, tetapi melewati jawaban itu tanpa mengambil pelajaran darinya.",
+        "evidence_quote": "jawabanmu membantu kita melihat di mana letak kebingungan umum dalam konsep ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa merobek kertas tugasnya karena kesal. Ucapan guru mana yang paling mengikuti urutan validasi perasaan?",
+        "options": [
+          "Kamu tampak kesal sekali. Tidak apa-apa, luapkan saja sampai kamu lega",
+          "Ayo tenang dulu. Tugas ini masih bisa kamu perbaiki di kertas yang baru",
+          "Kamu tampak kesal sekali. Kertas tidak boleh dirobek, ayo kita bicara",
+          "Kertas tidak boleh dirobek. Setelah itu, ceritakan apa yang membuatmu kesal"
+        ],
+        "answer_index": 2,
+        "explanation": "Emosinya diakui dulu, lalu perilakunya diberi batas. Kalau batas disebut lebih dulu, urutannya terbalik, dan kalau hanya perasaannya yang diterima, koreksinya hilang.",
+        "evidence_quote": "Sebelum mengoreksi perilaku, validasi emosinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa yang biasanya aktif hari ini menunduk dan tidak mau menulis. Tindakan guru mana yang paling sesuai dengan prinsip 'Connect Before Correct'?",
+        "options": [
+          "Menghampirinya, bertanya pelan ada apa, lalu menawarkan dua pilihan",
+          "Mengingatkan dampaknya pada nilai dengan lembut, lalu bertanya ada apa",
+          "Membiarkannya sampai pelajaran usai supaya ia punya ruang untuk sendiri",
+          "Bertanya ada apa dari depan kelas supaya teman-temannya ikut peduli"
+        ],
+        "answer_index": 0,
+        "explanation": "Koneksi didahulukan lewat percakapan yang menjaga privasi, lalu siswa diberi pilihan untuk mulai lagi. Mengingatkan nilai dengan lembut tetap menaruh koreksi di depan, dan bertanya dari depan kelas menghilangkan privasinya.",
+        "evidence_quote": "Dekati Budi dengan suara rendah (privasi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah mengisi lembar profil interaksi, seorang guru melihat catatannya penuh untuk ketua kelas dan siswa yang sering ditegur, sedangkan sisanya kosong. Kesimpulan mana yang paling sesuai dengan kegunaan lembar itu?",
+        "options": [
+          "Catatan untuk ketua kelas perlu dikurangi",
+          "Siswa yang sering ditegur perlu didahulukan",
+          "Siswa yang kosong catatannya sudah mandiri",
+          "Siswa yang jarang menonjol belum terjangkau"
+        ],
+        "answer_index": 3,
+        "explanation": "Lembar ini dibuat agar hubungan guru menjangkau setiap siswa, termasuk yang tidak populer dan tidak bermasalah. Baris kosong menandai siapa yang perlu didekati berikutnya.",
+        "evidence_quote": "selain yang populer atau yang paling bermasalah, gunakan format pelacakan sederhana",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_strategi-keterlibatan-siswa-aktif.html": [
+      {
+        "question": "Siswa diminta mewarnai peta persis seperti contoh di papan. Kelas sunyi dan setiap siswa bekerja sampai bel berbunyi. Mengapa kegiatan ini belum mencapai tujuan strategi keterlibatan aktif?",
+        "options": [
+          "Kegiatannya dikerjakan sendiri, padahal keterlibatan menuntut kerja kelompok",
+          "Siswanya sibuk, padahal keterlibatan menuntut pikiran yang terhubung dengan materi",
+          "Waktunya terlalu lama, padahal keterlibatan membutuhkan kegiatan yang singkat",
+          "Hasilnya tidak dinilai, padahal keterlibatan memerlukan penghargaan langsung"
+        ],
+        "answer_index": 1,
+        "explanation": "Tujuannya adalah siswa terkoneksi secara kognitif dan emosional dengan materi. Sekadar sibuk belum cukup, sekalipun kelasnya sunyi dan setiap siswa bekerja.",
+        "evidence_quote": "Membuat mereka sekadar \"sibuk\" belum cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peluang gangguan dimodelkan sebagai P(G) = 1/(E × K), dengan E keterlibatan dan K kejelasan instruksi. Kelas mana yang peluang gangguannya paling kecil?",
+        "options": [
+          "Kelas dengan E = 3 dan K = 3",
+          "Kelas dengan E = 4 dan K = 2",
+          "Kelas dengan E = 6 dan K = 1",
+          "Kelas dengan E = 1 dan K = 7"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil kali terbesar memberi peluang terkecil: 3 × 3 = 9, sehingga P(G) = 1/9. E = 6 memang paling tinggi, tetapi instruksi yang kurang jelas menahan hasil kalinya di angka 6.",
+        "evidence_quote": "Semakin tinggi keterlibatan siswa, semakin rendah peluang terjadinya perilaku yang menyimpang.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru mengajukan pertanyaan terbuka dan langsung meminta siswa berdiskusi berpasangan. Di banyak pasangan, satu siswa bicara dan temannya hanya mengangguk. Bagian mana dari Think-Pair-Share yang terlewat?",
+        "options": [
+          "Pemanggilan pasangan secara acak untuk membagikan hasil",
+          "Waktu bagi tiap siswa untuk berpikir dan menyusun jawabannya sendiri",
+          "Penjelasan singkat dari guru tentang arah jawaban yang dicari",
+          "Pergantian pasangan supaya siswa mendengar pandangan lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahap Think memberi 30-60 detik untuk berpikir atau menulis sendiri, sehingga setiap siswa membawa bahan ke diskusi. Pemanggilan acak juga bagian dari teknik ini, tetapi tempatnya setelah diskusi berpasangan.",
+        "evidence_quote": "beri waktu 30-60 detik bagi setiap siswa untuk berpikir/menulis jawaban sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin melihat dalam sekejap siswa mana yang sudah mampu menulis kalimat pasif. Teknik mana yang paling cocok?",
+        "options": [
+          "Setiap siswa memberi jempol ke atas, samping, atau bawah",
+          "Beberapa siswa bergantian menulis di papan tulis besar",
+          "Siswa berdiskusi berdua, lalu pasangan terpilih membagikan kalimatnya",
+          "Setiap siswa menulis di papan mini dan mengangkatnya serentak"
+        ],
+        "answer_index": 3,
+        "explanation": "Papan mini membuat setiap siswa menghasilkan jawaban yang bisa dilihat bersamaan. Jempol juga cepat dan melibatkan seluruh kelas, tetapi hanya menunjukkan perasaan paham, ragu, atau butuh bantuan.",
+        "evidence_quote": "semua siswa tetap fokus karena mereka harus menghasilkan output",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kerja kelompok, anggota lain sering mengandalkan satu siswa terpandai sebagai juru bicara. Bagian mana dari 'Numbered Heads Together' yang paling mencegah kebiasaan ini?",
+        "options": [
+          "Setiap siswa bernomor, sehingga pembagian tugasnya berbeda-beda",
+          "Anggotanya sedikit, sehingga tiap suara mudah didengar",
+          "Jawabannya dibahas bersama, sehingga yang pandai bisa mengajari",
+          "Nomor dipanggil acak, sehingga siapa pun harus siap menjawab"
+        ],
+        "answer_index": 3,
+        "explanation": "Karena nomor yang dipanggil tidak bisa ditebak, keberhasilan kelompok bergantung pada kesiapan setiap anggota. Pembahasan bersama membantu pemahaman, tetapi tanpa panggilan acak siswa lain masih bisa mengandalkan satu juru bicara.",
+        "evidence_quote": "Guru memanggil satu nomor secara acak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelas menerima materi yang sama. Siswa di kelas pagi banyak mengobrol, sedangkan siswa di kelas siang tampak frustrasi lalu berhenti mencoba. Dugaan mana yang paling masuk akal tentang pacing pelajarannya?",
+        "options": [
+          "Kelas pagi terlalu cepat, kelas siang juga terlalu cepat",
+          "Kelas pagi terlalu lambat, kelas siang juga terlalu lambat",
+          "Kelas pagi terlalu lambat, kelas siang terlalu cepat",
+          "Kelas pagi terlalu cepat, kelas siang terlalu lambat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pelajaran yang terlalu lambat mengundang obrolan, sedangkan yang terlalu cepat membuat siswa frustrasi dan menyerah. Gejalanya berbeda, jadi penyesuaian kecepatannya pun berlawanan.",
+        "evidence_quote": "yang terlalu cepat akan membuat mereka frustrasi dan menyerah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru menjelaskan selama 12 menit, memberi kuis cepat 3 menit, lalu pindah ke topik baru. Jika memakai struktur Chunk-Chew-Check, apa yang perlu ia sisipkan?",
+        "options": [
+          "Kegiatan mengolah materi, misalnya membuat diagram, sebelum kuis",
+          "Penjelasan tambahan dengan contoh yang lebih banyak sebelum kuis",
+          "Kuis kedua yang lebih panjang setelah penjelasan topik baru",
+          "Jeda istirahat singkat tanpa kegiatan di antara kuis dan topik baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjelasan 12 menit adalah Chunk dan kuis cepat adalah Check, jadi yang hilang adalah Chew. Di tahap ini siswa mengunyah informasi lewat diskusi, diagram, atau ringkasan, sedangkan penjelasan tambahan hanya memperpanjang Chunk.",
+        "evidence_quote": "melalui aktivitas (diskusi, membuat diagram, atau menulis ringkasan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kuis memberi jawaban benar skor 100 + max(0, 50 − waktu menjawab). Dua siswa menjawab dengan benar, yang satu dengan waktu 20 dan yang lain dengan waktu 65. Berapa selisih skor mereka?",
+        "options": [
+          "50 poin",
+          "30 poin",
+          "15 poin",
+          "45 poin"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa pertama mendapat 100 + 30 = 130. Untuk siswa kedua, 50 − 65 bernilai negatif, sehingga bonusnya nol dan skornya 100. Selisih 45 muncul kalau bonus dibiarkan negatif.",
+        "evidence_quote": "bonus itu tidak pernah kurang dari nol",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di jam terakhir, siswa gelisah dan mulai gaduh. Guru sejarah membagi mereka menjadi faksi yang menyusun strategi dari dokumen singkat, dan kegaduhan mereda. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Energi siswa habis karena mereka harus terus bergerak di kelas",
+          "Siswa segan ribut karena diawasi oleh teman satu faksinya",
+          "Energi siswa beralih ke tugas yang memberi mereka peran dan misi",
+          "Siswa lebih tenang karena bebas memilih kegiatan yang disukai"
+        ],
+        "answer_index": 2,
+        "explanation": "Kegiatan itu mengalihkan energi yang tadinya dipakai mengganggu menjadi persaingan sehat dalam konteks akademis. Energinya tetap ada, hanya arahnya yang berubah.",
+        "evidence_quote": "Karena setiap siswa memiliki \"peran\" dan \"misi\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin membagi siswa menurut hasil angket gaya belajar, lalu memberi tiap kelompok satu jenis kegiatan saja. Saran mana yang paling tepat?",
+        "options": [
+          "Pakai beragam cara penyajian untuk seluruh kelas",
+          "Terapkan hanya bila hasil angketnya jelas",
+          "Ulangi angketnya tiap semester supaya kelompoknya akurat",
+          "Beri tiap siswa dua gaya terkuat dari hasil angketnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Variasi penyajian tetap berguna, tetapi mencocokkan siswa dengan gaya tertentu belum didukung bukti yang memadai menurut tinjauan Pashler dkk. (2008). Menunggu hasil angket yang jelas, mengulang angket, atau memakai dua gaya terkuat tetap mempertahankan pencocokan itu.",
+        "evidence_quote": "Jangan memakainya untuk mencocokkan siswa dengan gaya tertentu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_teknik-pemindaian-dan-kehadiran-guru.html": [
+      {
+        "question": "Guru menangkap bisik-bisik di deret belakang sebelum suasana menjadi ribut. Ia menegur siswa yang tertawa paling keras, padahal yang memulai adalah siswa di sebelahnya. Komponen withitness mana yang luput?",
+        "options": [
+          "Target yang tepat",
+          "Deteksi dini",
+          "Kontak mata berkelanjutan",
+          "Overlapping"
+        ],
+        "answer_index": 0,
+        "explanation": "Target yang tepat berarti guru tahu siapa pemicunya dan merespons orang itu. Deteksi dininya sudah berjalan, sebab bisik-bisik itu tertangkap sebelum membesar.",
+        "evidence_quote": "guru tahu persis siapa pemicunya dan merespons orang yang tepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat guru sama-sama sedang membantu seorang siswa yang kesulitan. Guru mana yang menunjukkan overlapping?",
+        "options": [
+          "Ia mengajak dua siswa lain bergabung agar sekali menerangkan untuk bertiga",
+          "Ia menerangkan soal kepada siswa itu sambil memantau meja lain",
+          "Ia menuntaskan bantuannya dulu, lalu segera memindai seluruh kelas",
+          "Ia meminta ketua kelas mengawasi teman-temannya selama ia membantu"
+        ],
+        "answer_index": 1,
+        "explanation": "Overlapping adalah kemampuan mengawasi seluruh kelas selagi membantu satu siswa, jadi keduanya berjalan bersamaan. Memindai setelah bantuan selesai menyisakan waktu ketika kelas tidak terpantau.",
+        "evidence_quote": "Kemampuan mengawasi seluruh kelas sambil membantu satu siswa secara individual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mendampingi satu kelompok selama delapan menit. Ia duduk menghadap seluruh ruangan, tetapi baru tahu dua kelompok lain berselisih ketika suara mereka meninggi. Apa yang paling perlu ia tambahkan?",
+        "options": [
+          "Posisi tubuh yang membuka pandangan 180 derajat",
+          "Tempat berdiri di pusat perhatian selama mendampingi",
+          "Pandangan ke seluruh kelas setiap beberapa detik",
+          "Jarak duduk yang lebih rapat dengan kelompok itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemindaian dilakukan tiap 5 hingga 10 detik, juga saat guru bekerja dengan kelompok kecil. Arah duduknya sudah memungkinkan ia melihat kelas, tetapi perhatiannya terkunci pada satu kelompok, dan itulah pandangan terowongan.",
+        "evidence_quote": "Lakukan pemindaian visual ke seluruh penjuru kelas setiap 5 hingga 10 detik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap pagi seorang guru berdiri di pintu kelas saat siswa masuk. Kegiatan mana yang menjadikan pintu itu 'radar awal' dalam arti withitness?",
+        "options": [
+          "Membaca suasana hati siswa yang masuk",
+          "Mengingatkan siswa tentang tugas pembuka",
+          "Memuji siswa yang datang tepat waktu",
+          "Menyapa siswa yang masuk dengan namanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Di pintu, guru memindai siapa yang tampak sedih dan siapa yang terlalu bersemangat. Sapaan dan pujian memang hangat, tetapi keduanya belum berarti guru membaca keadaan siswa.",
+        "evidence_quote": "Pindai suasana hati mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru menyampaikan aturan main sebuah tugas penting, lalu siswa mengerjakannya sendiri-sendiri. Bagaimana letak guru sebaiknya berubah?",
+        "options": [
+          "Dari pusat perhatian ke kursi di meja guru",
+          "Dari pusat perhatian ke jalur di pinggir kelas",
+          "Dari pintu kelas ke titik tetap di pojok belakang",
+          "Dari jalur di pinggir kelas ke pusat perhatian"
+        ],
+        "answer_index": 1,
+        "explanation": "Instruksi penting disampaikan dari pusat perhatian. Saat siswa bekerja mandiri, guru mengelilingi pinggiran kelas supaya bisa memantau dari berbagai sudut. Titik tetap di belakang hanya memberi satu sudut pandang.",
+        "evidence_quote": "saat siswa bekerja mandiri, bergeraklah mengelilingi perimeter (pinggiran) kelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kendali kelas dapat digambarkan dengan K = W + (M × B). W adalah kewaspadaan, M pergerakan, dan B bahasa tubuh yang positif. Seorang guru hampir tidak beranjak dari kursinya, lalu ia memperbaiki bahasa tubuhnya. Apa yang terjadi pada K?",
+        "options": [
+          "K naik sebesar kenaikan B, karena B dijumlahkan dengan W",
+          "K hampir tetap, karena B dikalikan M yang sangat kecil",
+          "K naik berlipat, karena B dikalikan dengan W dan M",
+          "K turun, karena B yang naik mengurangi peran W"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam rumus itu B berpasangan dengan M lewat perkalian. Kalau M mendekati nol, kenaikan B hampir tidak menambah apa-apa, sehingga K terutama bertumpu pada W.",
+        "evidence_quote": "$K = W + (M \\times B)$",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru perlu menulis lima kalimat di papan tulis. Cara mana yang paling sesuai dengan kebiasaan guru proaktif?",
+        "options": [
+          "Menulis kelimanya sambil melempar pertanyaan ke tiap baris",
+          "Menulis kelimanya sambil meminta siswa membacanya bersama",
+          "Menulis sekalimat, menoleh ke kelas, lalu menulis lagi",
+          "Menulis kelimanya dengan cepat, lalu memindai kelas lebih lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Tulisan dipotong per kalimat supaya guru bisa memindai di sela-selanya. Memindai lama setelah semuanya selesai tetap berarti guru memunggungi kelas selama kelima kalimat itu ditulis.",
+        "evidence_quote": "menulis satu kalimat, lalu menoleh sebentar sambil memindai kelas (scanning)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru berdiri tegak dan rileks di dekat siswa yang bermain ponsel. Ia menunjuk buku siswa itu sambil tersenyum hangat supaya siswa kembali bekerja. Elemen bahasa tubuh mana yang belum sesuai?",
+        "options": [
+          "Ekspresi, karena senyum baru dipakai setelah kelas tertib",
+          "Postur, karena berdiri tegak memberi kesan menantang siswa",
+          "Isyarat tangan, karena menunjuk buku terasa seperti menuduh",
+          "Ekspresi, karena koreksi memerlukan tatapan serius yang tenang"
+        ],
+        "answer_index": 3,
+        "explanation": "Ekspresi guru disesuaikan dengan situasi: senyum hangat untuk menyapa, tatapan serius tetapi tenang untuk mengoreksi. Postur tegak yang rileks dan tangan yang menunjuk buku sudah sesuai.",
+        "evidence_quote": "tatapan serius tetapi tenang untuk mengoreksi perilaku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin melatih kecepatan memindai kelas. Kapan saat yang paling pas untuk segera melihat ke sekeliling?",
+        "options": [
+          "Ketika suasana mulai terasa sedikit riuh",
+          "Ketika kelas kembali tenang setelah ditegur",
+          "Ketika seorang siswa melaporkan ulah temannya",
+          "Ketika suara gaduh mulai terdengar jelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Latihannya adalah memindai saat suasana baru mulai riuh, sebelum gaduh benar-benar muncul. Menunggu suara yang jelas berarti gangguannya sudah telanjur terjadi.",
+        "evidence_quote": "tepat saat kamu merasakan suasana mulai menjadi sedikit riuh, sebelum suara gaduh itu benar-benar muncul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua guru sama-sama rajin berkeliling dan memindai. Di kelas pertama siswa merasa dijaga, sedangkan di kelas kedua siswa merasa dicurigai. Perbedaan apa yang paling menjelaskan hal itu?",
+        "options": [
+          "Dekatnya guru dengan meja siswa",
+          "Seringnya guru memindai seisi kelas",
+          "Banyaknya barisan yang dilalui guru",
+          "Maksud guru ketika memantau siswa"
+        ],
+        "answer_index": 3,
+        "explanation": "Kehadiran proaktif menempatkan guru sebagai pelindung suasana belajar. Teknik yang sama berubah rasa ketika guru bertindak seperti polisi yang mencari kesalahan. Frekuensi memindai saja belum membedakan keduanya.",
+        "evidence_quote": "menjadikan kamu \"pelindung\" yang memastikan lingkungan belajar tetap kondusif bagi semua orang",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_intervensi-non-verbal-dan-edukatif.html": [
+      {
+        "question": "Seorang guru berhenti menjelaskan selama sepuluh detik untuk menegur satu siswa. Ia yakin kerugian kelas hanya sepuluh detik itu. Bagian biaya gangguan (interruptive cost) mana yang luput ia hitung?",
+        "options": [
+          "Rasa malu siswa yang ditegur di depan teman-temannya",
+          "Waktu yang sudah dihabiskan siswa itu untuk mengobrol",
+          "Tenaga guru yang terpakai untuk menahan emosinya",
+          "Waktu untuk memulihkan fokus dan alur berpikir kelas"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya gangguan mencakup momentum yang hilang dan waktu ekstra untuk mengembalikan fokus kelas. Rasa malu memang bisa timbul dari teguran terbuka, tetapi itu dampak pada satu siswa, sedangkan biaya ini dihitung dari alur belajar kelas.",
+        "evidence_quote": "Alur berpikir kelas terputus, dan kamu butuh waktu ekstra untuk mengembalikan fokus mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa melamun. Guru sudah menatapnya beberapa detik dengan wajah tenang, tetapi ia belum kembali fokus. Jika guru naik satu tingkat saja dari yang paling halus, apa langkah berikutnya?",
+        "options": [
+          "Bergerak ke arah mejanya sambil terus mengajar",
+          "Membisikkan instruksi singkat di samping kursinya",
+          "Mengetuk pelan mejanya ketika lewat di dekatnya",
+          "Menempelkan catatan berisi nomor halaman di mejanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Urutannya dimulai dari kontak mata, lalu kedekatan, lalu isyarat tangan atau ketukan. Bisikan dan catatan kecil termasuk pendekatan privat yang baru dipakai saat isyarat nonverbal tidak cukup.",
+        "evidence_quote": "Bergeraklah ke arah siswa yang mulai terdistraksi sambil tetap melanjutkan penjelasan kamu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa asyik bermain saat pelajaran. Dari depan kelas, guru menegurnya dengan nada biasa, tetapi siswa itu malah membantah. Penjelasan mana yang sejalan dengan alasan di balik teknik berbisik?",
+        "options": [
+          "Ditegur tanpa penjelasan membuatnya merasa diperlakukan tidak adil",
+          "Ditegur dengan nada biasa membuatnya menganggap guru tidak serius",
+          "Ditegur dari depan kelas membuatnya merasa dipermalukan",
+          "Ditegur saat asyik bermain membuatnya merasa terganggu"
+        ],
+        "answer_index": 2,
+        "explanation": "Teguran dari depan kelas membuat siswa merasa dipermalukan dan cenderung melawan. Karena itu guru mendekat dan membisikkan instruksi singkat, tanpa perlu menambah penjelasan panjang.",
+        "evidence_quote": "yang membuat siswa merasa dipermalukan dan cenderung melawan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru yang ramah membisikkan pujian kepada siswa yang rajin, lalu mengoreksi siswa lain dengan candaan yang terdengar seisi kelas. Apa yang perlu diubah agar martabat siswa terjaga?",
+        "options": [
+          "Pujian tetap dibisikkan, koreksi dibuat pribadi",
+          "Pujian dibuat terbuka, koreksi dibuat pribadi",
+          "Pujian tetap dibisikkan, candaan diganti nada serius",
+          "Pujian dan koreksi sama-sama dibuat terbuka"
+        ],
+        "answer_index": 1,
+        "explanation": "Prinsipnya adalah kritik secara pribadi dan puji secara terbuka. Mengganti candaan dengan nada serius belum menyelesaikan masalah, karena koreksinya masih didengar semua orang.",
+        "evidence_quote": "Kritik secara pribadi, puji secara terbuka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru berdiri tegak di samping siswa yang duduk, membisikkan satu instruksi pendek, lalu langsung menjauh. Bagian mana yang belum sesuai dengan teknik berbisik?",
+        "options": [
+          "Ia mendatangi kursi siswa tanpa memanggilnya dulu",
+          "Instruksinya terlalu pendek untuk ditindaklanjuti",
+          "Ia pergi sebelum siswa sempat menanggapi",
+          "Matanya lebih tinggi dari mata siswa"
+        ],
+        "answer_index": 3,
+        "explanation": "Guru perlu membungkuk sehingga matanya sejajar atau lebih rendah dari mata siswa. Pergi segera terasa kurang sopan, padahal itu bagian dari teknik ini supaya tidak berkembang menjadi perdebatan.",
+        "evidence_quote": "Bungkukkan badan sehingga posisi mata kamu sejajar atau lebih rendah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru sedang menerangkan dan tidak ingin suaranya terputus sedikit pun. Isyarat sudah dicoba, tetapi seorang siswa tetap belum mulai mengerjakan bagiannya. Cara privat mana yang paling cocok?",
+        "options": [
+          "Membisikkan halaman dan nomor soal di samping kursinya",
+          "Menaruh catatan berisi halaman dan nomor soal di mejanya",
+          "Menunjuk mata lalu buku teks dari depan kelas",
+          "Menuliskan namanya dan nomor soal di sudut papan tulis"
+        ],
+        "answer_index": 1,
+        "explanation": "Catatan kecil menyampaikan instruksi selagi guru terus berbicara. Bisikan juga menjaga privasi, tetapi guru harus menghentikan penjelasannya sebentar untuk berbisik.",
+        "evidence_quote": "tempelkan di meja siswa yang tidak fokus sambil kamu terus mengajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa mengobrol. Guru diam, berjalan ke meja mereka tanpa sepatah kata, menunggu sampai keduanya tenang, lalu kembali ke depan dan melanjutkan materi. Apa yang masih kurang dari cara ini?",
+        "options": [
+          "Alur penjelasan bagi siswa lain tetap terputus",
+          "Guru mendekat sebelum mencoba isyarat tangan",
+          "Guru belum menatap keduanya dengan cukup tegas",
+          "Mereka belum diberi tahu perilaku yang perlu diubah"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuan intervensi nonverbal adalah menghentikan gangguan ringan sambil menjaga pelajaran tetap mengalir. Tanpa kata saja belum cukup, sebab seisi kelas ikut menunggu selama guru diam.",
+        "evidence_quote": "menghentikan gangguan ringan sambil menjaga alur pembelajaran tetap mengalir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efisiensi intervensi dirumuskan sebagai kejelasan instruksi dibagi durasi interupsi. Guru pertama memberi instruksi berskor 8 dan menyela kelas 4 menit. Guru kedua memberi instruksi berskor 6 dan menyela 2 menit. Siapa yang lebih efisien?",
+        "options": [
+          "Keduanya setara, karena skor dan durasinya sama-sama turun 2",
+          "Guru pertama, karena hasil kali keduanya lebih besar",
+          "Guru pertama, karena instruksinya lebih jelas",
+          "Guru kedua, karena hasil baginya lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Guru pertama mendapat 8 ÷ 4 = 2, sedangkan guru kedua 6 ÷ 2 = 3. Instruksi yang lebih jelas belum menjamin lebih efisien kalau kelas terhenti lebih lama.",
+        "evidence_quote": "(durasi interupsi), semakin tinggi efisiensi manajemen kelas kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kerja kelompok, suara dari hampir semua meja meninggi. Guru ingin mengingatkan batas suara untuk seisi kelas tanpa bicara. Alat mana yang memang disiapkan untuk keperluan itu?",
+        "options": [
+          "Gambar lampu lalu lintas di papan tulis",
+          "Tumpukan catatan kecil berisi instruksi",
+          "Kontak mata beberapa detik dengan satu siswa",
+          "Ketukan pelan di meja yang paling dekat"
+        ],
+        "answer_index": 0,
+        "explanation": "Warna merah, kuning, dan hijau menunjukkan tingkat kebisingan yang diperbolehkan, dan guru cukup menunjuknya. Ketukan, catatan, dan tatapan ditujukan kepada siswa tertentu yang kehilangan fokus.",
+        "evidence_quote": "untuk menunjukkan level kebisingan yang diperbolehkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru bercerita bahwa kelasnya langsung diam karena siswa gentar pada tatapannya. Ia tidak perlu bicara dan pelajaran tidak terputus. Bagaimana cara itu dinilai menurut dasar intervensi nonverbal?",
+        "options": [
+          "Belum sesuai, karena tatapan perlu diikuti langkah mendekat",
+          "Sudah sesuai, karena gangguan berhenti tanpa memotong pelajaran",
+          "Belum sesuai, karena diamnya bertumpu pada intimidasi",
+          "Belum sesuai, karena siswa belum diberi tahu kesalahannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Intervensi nonverbal bertumpu pada dua hal, efisiensi dan rasa hormat, dan dijalankan tanpa intimidasi. Kelas yang diam karena gentar baru memenuhi yang pertama, walaupun pelajarannya tidak terputus.",
+        "evidence_quote": "Intervensi nonverbal bertumpu pada **efisiensi dan rasa hormat**, tanpa intimidasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_manajemen-konflik-dan-restorative-practices.html": [
+      {
+        "question": "Meja kelas penuh coretan, dan guru hendak membuka pembicaraan. Pertanyaan pembuka mana yang mencerminkan cara pandang praktik restoratif?",
+        "options": [
+          "\"Aturan mana yang dilanggar, dan bagaimana mencegahnya?\"",
+          "\"Siapa yang terkena akibatnya, dan apa yang memulihkannya?\"",
+          "\"Siapa yang melakukannya, dan apakah ia sudah menyesal?\"",
+          "\"Sanksi apa yang mendidik, dan apakah kalian setuju?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Praktik restoratif memusatkan perhatian pada pihak yang dirugikan dan cara memulihkan keadaan. Menanyakan penyesalan terdengar lembut, tetapi perhatiannya masih tertuju pada siapa yang salah.",
+        "evidence_quote": "\"Siapa yang dirugikan dan bagaimana kita memperbaikinya?\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam sebuah dialog restoratif, siswa sendiri yang mengusulkan cara memperbaiki kesalahannya. Bagaimana kedudukan otoritas guru di situ?",
+        "options": [
+          "Dilepas sementara sampai siswa mencapai kesepakatan",
+          "Berpindah ke siswa yang paling dirugikan",
+          "Disimpan untuk memaksa bila usulan siswa terlalu ringan",
+          "Tetap ada, dan dipakai untuk memfasilitasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berubah adalah sifat otoritasnya, dari memaksa menjadi memfasilitasi. Memberi ruang kepada siswa untuk mengusulkan perbaikan tidak berarti guru melepas perannya.",
+        "evidence_quote": "| Otoritas guru bersifat memaksa. | Otoritas guru bersifat memfasilitasi. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa yang masih kesal ditanya, \"Kenapa kamu melakukannya?\" Ia menjawab, \"Enggak tahu.\" Pertanyaan lanjutan mana yang paling mungkin membuka dialog?",
+        "options": [
+          "\"Apa yang membuatmu sampai semarah itu?\"",
+          "\"Kamu tahu itu menyakiti temanmu, kan?\"",
+          "\"Coba ceritakan, tadi apa yang terjadi?\"",
+          "\"Boleh Ibu tahu alasanmu yang sebenarnya?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Menanyakan kejadiannya lebih efektif membuka dialog karena perhatiannya tertuju pada kronologi. Pertanyaan tentang alasan, walau diucapkan dengan lembut, masih serupa dengan \"mengapa\" yang biasanya dijawab \"tidak tahu\" atau dengan pembelaan diri.",
+        "evidence_quote": "Pertanyaan \"Apa yang terjadi?\" lebih efektif untuk membuka dialog.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Praktik restoratif menyiapkan daftar pertanyaan tersendiri untuk siswa yang dirugikan. Pertanyaan mana yang ada dalam daftar itu?",
+        "options": [
+          "\"Apa yang perlu kamu lakukan agar keadaan pulih?\"",
+          "\"Apa yang terjadi, dan siapa saja yang terkena dampaknya?\"",
+          "\"Apa hal tersulit dari kejadian ini?\"",
+          "\"Dengan cara apa orang lain terkena dampaknya?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Siswa yang dirugikan ditanya tentang pengalaman dan kebutuhannya. Menanyakan apa yang perlu ia lakukan membebankan perbaikan kepadanya, padahal tugas memperbaiki ada pada pelaku.",
+        "evidence_quote": "Apa hal tersulit bagi kamu dari kejadian ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru berkata, \"Saya merasa kecewa ketika giliran bicara teman kalian dipotong.\" Bagian apa yang masih kurang agar kalimat itu menjadi pernyataan afektif yang utuh?",
+        "options": [
+          "Harapan guru untuk pertemuan berikutnya",
+          "Nama siswa yang memotong giliran",
+          "Dampak dari perilaku tersebut",
+          "Perilaku yang sedang dibicarakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Formatnya memuat perasaan, perilaku, lalu dampak setelah kata \"karena\". Perasaan dan perilaku sudah ada di kalimat itu. Harapan ke depan memang terdengar baik, tetapi tidak termasuk dalam format ini.",
+        "evidence_quote": "\"Saya merasa [perasaan] ketika [perilaku] karena [dampak].\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak pembagian peran pentas, dua kubu siswa saling diam dan pekerjaan seisi kelas ikut tersendat. Bentuk praktik restoratif mana yang paling sesuai?",
+        "options": [
+          "Problem-solving circle",
+          "Check-in circle",
+          "Pernyataan afektif dari guru",
+          "Diskusi restoratif impromptu"
+        ],
+        "answer_index": 0,
+        "explanation": "Problem-solving circle dipakai ketika ada ketegangan antarkelompok yang berdampak luas. Check-in circle juga berupa lingkaran, tetapi gunanya membangun koneksi sebelum masalah muncul.",
+        "evidence_quote": "Digunakan ketika ada ketegangan antarkelompok di kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa baru saja dilerai dari adu mulut. Guru segera memberi keduanya giliran bercerita tanpa disela, memakai pertanyaan restoratif. Dua menit kemudian mereka kembali saling teriak. Langkah apa yang terlewat?",
+        "options": [
+          "Membantu keduanya memahami dampak ucapannya",
+          "Menetapkan siapa yang memulai pertengkaran",
+          "Meminta keduanya mengusulkan bentuk perbaikan",
+          "Memastikan emosi keduanya sudah reda"
+        ],
+        "answer_index": 3,
+        "explanation": "Regulasi emosi mendahului berbagi perspektif, sebab diskusi restoratif tidak berjalan saat otak masih dalam mode melawan atau lari. Memahami dampak dan mengusulkan perbaikan memang penting, tetapi tempatnya setelah keduanya bercerita.",
+        "evidence_quote": "Kita tidak bisa berdiskusi secara restoratif saat otak sedang dalam mode \"fight or flight\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menumpahkan minuman ke buku catatan temannya sampai rusak. Ia sudah meminta maaf. Apa wujud langkah kesepakatan perbaikan yang paling tepat setelah itu?",
+        "options": [
+          "Ia mengusulkan untuk menyalin ulang catatan yang rusak",
+          "Guru memberinya tugas tambahan yang setara dengan kerugian",
+          "Guru meminta temannya menerima maaf supaya masalah selesai",
+          "Ia mengulang permintaan maafnya di hadapan seluruh kelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah ini meminta siswa mengusulkan perbaikan yang nyata, dan maaf sering kali baru berupa kata-kata. Tugas dari guru menggeser usulan itu dari tangan siswa. Temannya juga tidak perlu didesak untuk memaafkan.",
+        "evidence_quote": "Biarkan siswa mengusulkan cara memperbaiki keadaan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa kesal karena antreannya diserobot. Tangannya sudah terangkat hendak mendorong, lalu ia menurunkannya lagi. Kemampuan sosial-emosional mana yang paling jelas tampak pada saat itu?",
+        "options": [
+          "Kesadaran sosial",
+          "Manajemen diri",
+          "Keterampilan relasi",
+          "Kesadaran diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Menahan dorongan untuk mendorong adalah mengontrol impuls, inti dari manajemen diri. Kesadaran diri berhenti pada mengenali emosi, misalnya menyadari bahwa ia sedang kesal.",
+        "evidence_quote": "**Manajemen Diri:** Siswa belajar mengontrol impuls.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang wali murid menilai dialog restoratif lebih ringan daripada menyuruh siswa berdiri di pojok. Penjelasan mana yang menjawab keberatan itu?",
+        "options": [
+          "Siswa diberi waktu untuk tenang sehingga tidak mengulanginya",
+          "Siswa dituntut menghadapi dampak ulahnya dan memperbaikinya",
+          "Siswa tetap menerima sanksi setelah dialognya selesai",
+          "Siswa dijauhkan dari rasa malu sehingga lebih mudah menyesal"
+        ],
+        "answer_index": 1,
+        "explanation": "Praktik restoratif menuntut tanggung jawab lebih besar daripada diam di pojok, karena siswa berhadapan dengan akibat tindakannya dan bekerja memulihkannya. Terhindar dari rasa malu belum menjawab keberatan bahwa tuntutannya ringan.",
+        "evidence_quote": "Siswa harus berhadapan langsung dengan dampak tindakan mereka dan bekerja keras untuk memperbaikinya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_komunikasi-proaktif-dengan-orang-tua.html": [
+      {
+        "question": "Karena semester berjalan lancar, seorang guru merasa belum perlu menyapa orang tua siswa. Saat masalah besar muncul, ia menelepon dengan sopan, tetapi pembicaraannya kaku dan penuh curiga. Bagaimana analogi jembatan menjelaskannya?",
+        "options": [
+          "Beban masalahnya terlalu berat untuk jembatan mana pun",
+          "Jembatannya hanya dibangun dari pihak guru saja",
+          "Jembatannya tidak dibangun selagi cuaca masih cerah",
+          "Jembatannya rusak karena terlalu sering dilewati masalah"
+        ],
+        "answer_index": 2,
+        "explanation": "Jembatan yang baru dibangun saat badai kemungkinan besar roboh. Hubungan yang dibangun sejak awal semester mampu menahan beban saat krisis, jadi beratnya masalah belum tentu merobohkannya.",
+        "evidence_quote": "jika jembatan dibangun dengan kokoh saat cuaca cerah (sejak awal semester), jembatan itu akan mampu menahan beban saat krisis terjadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat pesan berikut sama ramahnya. Pesan mana yang pemicunya paling menunjukkan komunikasi proaktif?",
+        "options": [
+          "Tawaran bantuan belajar setelah nilai anak anjlok",
+          "Undangan berbincang setelah anak berselisih di kelas",
+          "Ucapan terima kasih karena orang tua memenuhi panggilan",
+          "Sapaan bulanan yang bercerita tentang kegiatan anak"
+        ],
+        "answer_index": 3,
+        "explanation": "Komunikasi proaktif dipicu rutinitas dan niat baik. Tawaran bantuan setelah nilai anjlok terasa hangat, tetapi pemicunya tetap sebuah masalah, sehingga termasuk pola reaktif.",
+        "evidence_quote": "| **Pemicu** | Masalah atau krisis. | Rutinitas dan niat baik. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menunggu nilai yang menonjol sebelum mengirim kabar baik tentang seorang siswa. Nilai siswa itu biasa saja sepanjang semester, jadi kabar baik tidak pernah terkirim. Apa yang sebaiknya ia ubah?",
+        "options": [
+          "Mengabarkan kemajuan perilaku yang kecil",
+          "Memberi bimbingan supaya nilai berikutnya menonjol",
+          "Mengganti kabar baik dengan undangan konsultasi",
+          "Mengirim daftar nilai secara berkala walau biasa saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Kabar baik tidak perlu menunggu nilai ujian tinggi, karena perubahan perilaku sekecil apa pun layak dilaporkan. Daftar nilai rutin memang menambah kontak, tetapi belum menunjukkan apa yang berjalan baik pada anak itu.",
+        "evidence_quote": "Laporkan perubahan perilaku sekecil apa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepada satu keluarga, guru sudah mengirim 5 laporan positif dan 2 laporan korektif. Sebentar lagi ia harus mengirim laporan korektif ketiga. Agar rasio 3 banding 1 terpenuhi, berapa laporan positif lagi yang perlu ia kirim lebih dulu?",
+        "options": [
+          "Satu",
+          "Empat",
+          "Tiga",
+          "Sembilan"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga laporan korektif menuntut minimal 3 × 3 = 9 laporan positif. Sudah ada 5, jadi kurang 4. Jawaban tiga hanya menghitung laporan korektif yang baru dan melupakan kekurangan dari dua laporan sebelumnya.",
+        "evidence_quote": "pastikan kamu telah memberikan minimal tiga laporan positif sebelumnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di kelas, seorang siswa langsung mengecilkan suara ketika mendengar \"Gunakan Suara Level 2\". Di rumah, permintaan \"jangan berisik\" jarang berhasil. Langkah kolaborasi mana yang paling pas?",
+        "options": [
+          "Mengisi jurnal target perilaku bersama orang tuanya",
+          "Mengenalkan istilah kelas itu kepada orang tuanya",
+          "Membagikan daftar norma kelas kepada orang tuanya",
+          "Memakai istilah dari rumah untuk siswa itu di kelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Bahasa yang seragam berarti istilah di kelas diajarkan kepada orang tua agar dipakai juga di rumah. Berbagi norma dan mengisi jurnal juga langkah kolaborasi, tetapi yang berbeda di sini adalah istilah yang didengar siswa.",
+        "evidence_quote": "ajarkan istilah ini kepada orang tua agar bisa digunakan saat anak belajar di rumah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Grup WhatsApp wali murid ramai sampai malam, dan pengumuman guru tenggelam di antara obrolan. Pengaturan mana yang sesuai untuk pengumuman umum?",
+        "options": [
+          "Mengirimnya ulang di grup yang sama setiap pagi",
+          "Membagi wali murid ke dalam beberapa grup obrolan kecil",
+          "Menyampaikannya lewat telepon bergiliran setiap sore",
+          "Mengirimnya lewat broadcast atau grup satu arah"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesan instan efektif untuk kabar cepat, tetapi berisiko mengganggu waktu pribadi, sehingga pengumuman umum memakai broadcast atau grup satu arah. Telepon bergiliran punya tujuan lain, yaitu menyapa orang tua satu per satu.",
+        "evidence_quote": "Gunakan fitur *broadcast* atau grup satu arah untuk pengumuman umum.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap sore seorang guru menelepon dua orang tua sebagai \"Sapaan Hangat\". Isi percakapan mana yang paling sesuai dengan maksud panggilan itu?",
+        "options": [
+          "Memuji satu hal dari anak, lalu membahas PR yang tertinggal",
+          "Menanyakan kabar, lalu memuji satu hal dari anak",
+          "Memuji satu hal dari anak, lalu meminta bantuan acara kelas",
+          "Menanyakan kabar, lalu mengingatkan jadwal ujian terdekat"
+        ],
+        "answer_index": 1,
+        "explanation": "Panggilan ini hanya untuk menanyakan kabar dan memuji satu hal positif. Begitu ada PR, ujian, atau permintaan yang diselipkan, panggilan itu memikul tujuan lain.",
+        "evidence_quote": "hanya untuk menanyakan kabar dan memuji satu hal positif dari anak mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru menyusun bagian \"isi\" dari pesan sandwich kepada orang tua. Kalimat mana yang paling memenuhi syaratnya?",
+        "options": [
+          "\"Minggu ini ia tiga kali berjalan-jalan saat kerja mandiri\"",
+          "\"Belakangan ini ia tampak enggan berusaha saat kerja mandiri\"",
+          "\"Ia anak yang baik, hanya saja masih suka mencari perhatian\"",
+          "\"Minggu ini ia kurang menghargai teman yang sedang bekerja\""
+        ],
+        "answer_index": 0,
+        "explanation": "Bagian isi memuat fakta perilaku secara objektif tanpa menghakimi. Kata seperti \"kurang menghargai\" atau \"enggan berusaha\" terdengar halus, tetapi sudah berupa penilaian atas sikap anak.",
+        "evidence_quote": "Sampaikan fakta perilaku yang perlu diperbaiki secara objektif (tanpa menghakimi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesan memuji keaktifan siswa, lalu memaparkan fakta bahwa tugasnya sering belum selesai. Penutupnya berbunyi, \"Mohon Bapak menasihatinya di rumah. Terima kasih.\" Apa yang masih kurang dari lapisan \"roti bawah\"?",
+        "options": [
+          "Pujian kedua supaya pesan berakhir manis",
+          "Rincian tugas mana saja yang belum selesai",
+          "Ajakan mencari jalan keluar bersama",
+          "Batas waktu bagi orang tua untuk memberi kabar"
+        ],
+        "answer_index": 2,
+        "explanation": "Roti bawah mengajak orang tua bekerja sama mencari solusi, misalnya dengan bertanya strategi apa yang biasa dipakai di rumah. Menitipkan nasihat menyerahkan urusan itu kepada orang tua saja. Pujian sudah mendapat tempat di roti atas.",
+        "evidence_quote": "Ajak orang tua bekerja sama mencari solusi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada minggu ketiga rencana 30 hari, seorang guru menawarkan konsultasi 10 menit hanya kepada orang tua siswa yang nilainya turun. Apa yang meleset dari maksud langkah itu?",
+        "options": [
+          "Konsultasi itu dimaksudkan untuk mendata hobi anak di rumah",
+          "Konsultasi itu dimaksudkan sebagai pertemuan tatap muka",
+          "Konsultasi itu dimaksudkan untuk saat tidak ada masalah",
+          "Konsultasi itu dimaksudkan sebagai penutup laporan bulanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Konsultasi minggu ketiga adalah obrolan santai tentang perkembangan anak ketika tidak ada masalah. Mendata hobi dan gaya belajar anak termasuk survei minggu pertama, sedangkan ringkasan sebulan dibagikan pada minggu keempat.",
+        "evidence_quote": "berdiskusi santai tentang perkembangan anak di saat tidak ada masalah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_monitoring-dan-refleksi-iklim-kelas.html": [
+      {
+        "question": "Sebuah kelas selalu hening dan tertib. Dalam obrolan santai, beberapa siswa mengaku takut ditertawakan kalau bertanya. Apa kesimpulan yang tepat tentang iklim kelas itu?",
+        "options": [
+          "Iklimnya bermasalah, karena siswa belum merasa aman untuk bertanya",
+          "Iklimnya baik, karena siswa berani jujur dalam obrolan santai",
+          "Iklimnya baik, karena gangguan hampir tidak pernah muncul",
+          "Iklimnya belum dapat dinilai, karena belum ada survei anonim"
+        ],
+        "answer_index": 0,
+        "explanation": "Iklim kelas diukur dari apakah siswa merasa aman, dihargai, dan tertantang. Ketenangan mudah terlihat dari luar, tetapi ukurannya tidak berhenti di situ.",
+        "evidence_quote": "apakah siswa merasa aman, dihargai, dan tertantang untuk belajar, tidak berhenti pada apakah mereka \"tenang\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Gangguan yang sama terus muncul di sebuah kelas, dan gurunya memutuskan mulai dengan evaluasi diri. Pertanyaan mana yang paling sesuai dengan langkah itu?",
+        "options": [
+          "Apakah saya sudah mencatat siswa yang memulai gangguan?",
+          "Apakah saya perlu menanyakan pendapat siswa lewat survei?",
+          "Apakah saya selama ini kurang konsisten menjalankan aturan kelas?",
+          "Apakah siswa merasa materi pekan ini terlalu sulit diikuti?"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi diri menolong guru melihat apakah inkonsistensinya sendiri yang menyebabkan gangguan. Mencatat pemicu atau menanyakan pendapat siswa bisa berguna, tetapi sorotannya mengarah ke luar diri guru.",
+        "evidence_quote": "apakah inkonsistensi kamu sendiri yang menyebabkan gangguan di kelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di akhir pekan guru menulis, \"Pelajaran tepat waktu dan saya tetap tenang, tetapi saya baru bertindak setelah obrolan kecil menjalar ke seisi ruangan.\" Skor mana yang paling pantas ia turunkan?",
+        "options": [
+          "Rasio interaksi positif",
+          "Withitness",
+          "Respons emosional",
+          "Kepatuhan prosedur"
+        ],
+        "answer_index": 1,
+        "explanation": "Withitness dinilai dari seberapa sering guru menyadari gangguan kecil sebelum membesar. Sikapnya yang tetap tenang justru mendukung skor respons emosional, dan ketepatan waktunya mendukung skor kepatuhan prosedur.",
+        "evidence_quote": "Seberapa sering saya menyadari gangguan kecil sebelum menjadi besar?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru rutin meminta umpan balik siswa tentang cara ia mengelola kelas. Apa arti kebiasaan ini bagi hubungan guru dan siswa?",
+        "options": [
+          "Kemitraan terbangun setelah guru memenuhi semua permintaan",
+          "Kemitraan terbangun, kendali kelas tetap pada guru",
+          "Siswa menjadi penilai, sehingga evaluasi diri tidak diperlukan",
+          "Kendali kelas dibagi rata supaya siswa ikut memiliki kelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Mendengarkan siswa membangun kemitraan tanpa menyerahkan kendali kelas. Umpan balik juga melengkapi evaluasi diri, sebab hasil keduanya dipakai bersama untuk melakukan perbaikan.",
+        "evidence_quote": "membangun kemitraan tanpa menyerahkan kendali kelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam metode \"Stop, Start, Continue\", seorang siswa menulis, \"Diskusinya seru, tapi sering mendadak selesai. Tolong beri aba-aba lima menit sebelumnya.\" Ke kolom mana permintaannya paling tepat dimasukkan?",
+        "options": [
+          "Start, karena ia meminta hal yang belum dilakukan guru",
+          "Stop, karena diskusi itu menghambat kegiatan belajarnya",
+          "Continue, karena ia senang dengan diskusi di kelasnya",
+          "Stop, karena diskusi yang mendadak selesai mengganggunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Start memuat hal yang harus mulai dilakukan guru, dan yang diminta di sini adalah aba-aba baru. Pujiannya untuk diskusi bisa masuk Continue, tetapi pertanyaannya tentang permintaan siswa itu.",
+        "evidence_quote": "Apa yang harus guru mulai lakukan untuk membantu kelas lebih tertib?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap bulan seorang guru membagikan survei anonim dan menyimpan hasilnya dengan rapi. Setelah satu semester, keluhan yang ditulis siswa masih itu-itu saja. Apa yang paling ia perlukan?",
+        "options": [
+          "Meminta siswa menulis nama supaya jawabannya bisa ditelusuri",
+          "Memakai hasilnya untuk menyesuaikan cara ia mengelola kelas",
+          "Memperpendek jarak antarsurvei menjadi seminggu sekali",
+          "Membacakan hasilnya kepada siswa supaya mereka merasa didengar"
+        ],
+        "answer_index": 1,
+        "explanation": "Data tanpa aksi hanya menjadi tumpukan kertas. Membacakan hasil atau lebih sering mengumpulkan data tidak menghilangkan keluhan selama belum ada yang disesuaikan di kelas.",
+        "evidence_quote": "Data tanpa aksi adalah tumpukan kertas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas kelas dianalogikan sebagai E = (K × H) ÷ L, dengan K konsistensi, H kualitas hubungan, dan L hambatan lingkungan. Mula-mula K = 4, H = 3, L = 2. Sebulan kemudian K = 4, H = 3, L = 4. Apa bacaan yang tepat?",
+        "options": [
+          "E turun dari 6 ke 3, jadi periksa konsistensi guru",
+          "E tetap 6, karena konsistensi dan hubungan tidak berubah",
+          "E naik dari 6 ke 12, jadi pertahankan cara yang ada",
+          "E turun dari 6 ke 3, jadi periksa distraksi fisik"
+        ],
+        "answer_index": 3,
+        "explanation": "Awalnya 12 ÷ 2 = 6, kemudian 12 ÷ 4 = 3. Karena yang berubah hanya L, pemeriksaan diarahkan ke hambatan lingkungan. Konsistensi memang bisa menurunkan E, tetapi nilainya di sini tetap 4.",
+        "evidence_quote": "apakah ada faktor lingkungan (distraksi fisik) yang meningkat?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dari survei, seorang guru menemukan kelas paling ribut menjelang pulang. Ia menata ulang tempat duduk, memendekkan ceramah, dan mengganti jenis tugas pada hari yang sama. Ia menilai hasilnya setelah waktu yang cukup. Langkah mana yang menyimpang dari siklus refleksi?",
+        "options": [
+          "Evaluasi ulang",
+          "Pengumpulan data",
+          "Analisis pola",
+          "Penyesuaian"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada tahap penyesuaian, guru mengubah satu variabel saja, misalnya tempat duduk atau lama ceramah. Datanya sudah ada, polanya sudah ditemukan, dan hasilnya tetap dievaluasi, jadi tiga tahap lainnya berjalan.",
+        "evidence_quote": "Ubah satu variabel (misalnya mengubah tempat duduk atau memperpendek durasi ceramah).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Hari Senin guru menata ulang tempat duduk berdasarkan pola gangguan yang ia temukan. Hari Rabu kelas masih ribut. Langkah mana yang sesuai dengan siklus refleksi proaktif?",
+        "options": [
+          "Mempertahankan susunan baru, lalu menilainya di akhir semester",
+          "Kembali ke susunan lama, lalu mengulang survei siswa",
+          "Bertahan dulu, lalu menilai hasilnya dalam dua minggu",
+          "Menambah satu perubahan lagi, lalu membandingkan keduanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi ulang melihat hasil dalam dua minggu ke depan, sehingga dua hari belum cukup untuk menyimpulkan. Menambah perubahan lain juga menyalahi langkah penyesuaian, yang mengubah satu variabel saja.",
+        "evidence_quote": "Lihat hasilnya dalam dua minggu ke depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Evaluasi diri menunjukkan seorang guru jarang memantau kelompok yang ribut. Survei menunjukkan siswa bingung karena instruksi diskusinya terlalu panjang. Tindakan mana yang menjawab temuan dari survei?",
+        "options": [
+          "Menampilkan langkah diskusi dalam bentuk visual",
+          "Berkeliling ke tiap kelompok setiap beberapa menit",
+          "Menerangkan instruksi lebih rinci sebelum diskusi",
+          "Menunjuk satu siswa per kelompok untuk menjaga suara"
+        ],
+        "answer_index": 0,
+        "explanation": "Bantuan visual berisi langkah-langkah menjawab kebingungan siswa atas instruksi yang panjang. Berkeliling juga tindakan yang baik, tetapi itu menjawab temuan dari evaluasi diri tentang kewaspadaan guru.",
+        "evidence_quote": "menggunakan bantuan visual (PowerPoint) berisi langkah-langkah diskusi (Refleksi dari umpan balik)",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
