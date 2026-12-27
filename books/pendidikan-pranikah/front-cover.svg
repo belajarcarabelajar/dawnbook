@@ -119,16 +119,16 @@
 <path d="M8 -42 Q26 0 8 42" fill="none" stroke="#cf5a36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g transform="rotate(-2 500 1430)">
-<path d="M222 1386 H784 Q798 1386 798 1400 V1450 Q798 1464 784 1464 H222 L188 1440 V1410Z" fill="#7a4a08" opacity=".4" transform="translate(6 10)"/>
-<path d="M222 1386 H784 Q798 1386 798 1400 V1450 Q798 1464 784 1464 H222 L188 1440 V1410Z" fill="#fff1d6"/>
-<circle cx="222" cy="1425" r="13" fill="#3b1a3e"/>
+<path d="M290 1386 H714 Q728 1386 728 1400 V1450 Q728 1464 714 1464 H290 L256 1440 V1410Z" fill="#7a4a08" opacity=".4" transform="translate(6 10)"/>
+<path d="M290 1386 H714 Q728 1386 728 1400 V1450 Q728 1464 714 1464 H290 L256 1440 V1410Z" fill="#fff1d6"/>
+<circle cx="290" cy="1425" r="13" fill="#3b1a3e"/>
 </g>
-<path d="M222 1434 Q250 1364 342 1352" fill="none" stroke="#cf5a36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 1432 Q296 1366 342 1352" fill="none" stroke="#cf5a36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M342 1348 H378 M342 1358 H378" fill="none" stroke="#cf5a36" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 <text data-slot="title" data-font="newsreader-700" x="126" y="205" font-size="115.4" fill="#3b1a3e">Bicarakan Ini</text>
 <text data-slot="title" data-font="newsreader-700" x="123" y="365" font-size="181" fill="#3b1a3e">Sebelum</text>
 <text data-slot="title" data-font="newsreader-700" x="123" y="524" font-size="171" fill="#3b1a3e">Menikah</text>
 <text data-slot="subtitle" data-font="newsreader-600" x="126" y="622" font-size="38" fill="#3b1a3e">Bekal pranikah</text>
 <text data-slot="subtitle" data-font="newsreader-600" x="126" y="664" font-size="38" fill="#3b1a3e">untuk kamu dan pasanganmu</text>
-<text data-slot="author" data-font="newsreader-600" x="512" y="1438" font-size="46" fill="#3b1a3e" text-anchor="middle" transform="rotate(-2 500 1430)">Iwan Kurniawan</text>
+<text data-slot="author" data-font="newsreader-600" x="511" y="1439" font-size="48" fill="#3b1a3e" text-anchor="middle" transform="rotate(-2 500 1430)">Iwan Kurniawan</text>
 </svg>
