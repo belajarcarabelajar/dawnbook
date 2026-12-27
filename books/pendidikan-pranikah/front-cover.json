@@ -1,0 +1,17 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Bekal pranikah untuk kamu dan pasanganmu",
+  "concept": "One open suitcase, seen from above, shared by two people. The left half is folded into tidy stacks under a fastened strap; the right half is a loose pile with a sleeve hanging over the edge into the lid, a rolled pair of socks and a book at an angle. Two ways of packing in one case, like the habits and belongings that two homes bring into one marriage. The title is written inside the lid and the author's name is on the luggage tag. Mustard with aubergine is warm and practical, and stays away from the pink and white of wedding books.",
+  "palette": ["#e8b32a", "#3b1a3e", "#fff1d6", "#cf5a36", "#1f7a78", "#a9c29a", "#f7d67c"],
+  "fonts": ["newsreader-700", "newsreader-600"],
+  "motifs": [
+    {
+      "what": "Two ways of packing one case: the habits each person learned in a childhood home",
+      "chapter": "content/02_harapan-yang-kalian-bawa-ke-pernikahan.md"
+    },
+    {
+      "what": "The things in the case: the belongings each person brings into the marriage",
+      "chapter": "content/06_harta-bersama-dan-perjanjian-perkawinan.md"
+    }
+  ]
+}
