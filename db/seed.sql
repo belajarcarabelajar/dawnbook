@@ -1298,8 +1298,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2445,8 +2445,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4106,8 +4106,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5070,8 +5070,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5793,8 +5793,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7070,8 +7070,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8017,8 +8017,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8932,8 +8932,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -10218,8 +10218,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11302,8 +11302,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13188,8 +13188,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14340,8 +14340,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15421,8 +15421,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15439,8 +15439,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16741,8 +16741,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -17605,8 +17605,8 @@ Tolkien, J. R. R. (2020). *The two towers*. Clarion Books. [https://www.harperst
 Watson, C. (t.t.). *The lotus flower: Sacred symbol of transcendence*. Rubin Museum of Himalayan Art. [https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/)
 
 Wordsworth, W. (t.t.). *Lines composed a few miles above Tintern Abbey, on revisiting the banks of the Wye during a tour. July 13, 1798*. Poetry Foundation. [https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18488,8 +18488,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -20179,8 +20179,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21314,8 +21314,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22421,8 +22421,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23390,8 +23390,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -24471,8 +24471,8 @@ Wikipedia. (t.t.). [*告白実行委員会〜恋愛シリーズ〜*](https://ja.
 ヒロインたるもの製作委員会. (2022). [*STORY, TVアニメ『ヒロインたるもの』公式サイト*](https://honeyworks-tvanime.com/story/).
 
 ヒロインたるもの製作委員会. (2022, 3 Februari). [*成海聖奈、成海萌奈のキャラクタービジュアル＆キャスト発表*](https://honeyworks-tvanime.com/article/post87/).',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25679,8 +25679,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -26870,8 +26870,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27885,8 +27885,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -29078,8 +29078,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -29987,8 +29987,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31582,8 +31582,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -32750,8 +32750,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34045,8 +34045,8 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34983,8 +34983,8 @@ Wilke, C. (2020). *Microplastics are showing up in places as remote as Mount Eve
 Windhager, S., Slice, D. E., Schaefer, K., Oberzaucher, E., Thorstensen, T., & Grammer, K. (2008). Face to face: The perception of automotive designs. *Human Nature, 19*(4), 331-346. [https://link.springer.com/article/10.1007/s12110-008-9047-z](https://link.springer.com/article/10.1007/s12110-008-9047-z)
 
 World Health Organization Regional Office for Africa. (t.t.). *Encouraging safe and dignified burial of people who have died from Ebola*. World Health Organization. [https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36166,8 +36166,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37288,8 +37288,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38292,8 +38292,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39286,8 +39286,8 @@ Williams, K. D. (2009). Ostracism. *Advances in Experimental Social Psychology, 
 Williams, K. D., & Nida, S. A. (2011). Ostracism: Consequences and coping. *Current Directions in Psychological Science, 20*(2), 71-75. [https://doi.org/10.1177/0963721411402480](https://doi.org/10.1177/0963721411402480)
 
 Zhao, X., & Epley, N. (2021). Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. *Journal of Personality and Social Psychology, 121*(2), 239-256. [https://doi.org/10.1037/pspa0000277](https://doi.org/10.1037/pspa0000277)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39943,8 +39943,8 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -41252,8 +41252,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -42215,8 +42215,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43441,8 +43441,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -44686,8 +44686,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45977,8 +45977,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46603,8 +46603,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47820,8 +47820,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48922,8 +48922,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48940,8 +48940,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -49566,8 +49566,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50906,8 +50906,8 @@ U.S. Department of Justice. (2024). *Herfindahl-Hirschman index*. [https://www.j
 Undang-Undang Republik Indonesia Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat. [https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM](https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM)
 
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -51822,8 +51822,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52617,8 +52617,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -53715,8 +53715,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55192,8 +55192,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56844,8 +56844,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -58063,8 +58063,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59124,8 +59124,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60492,8 +60492,1355 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
+)
+ON CONFLICT(slug) DO UPDATE SET
+  title = excluded.title,
+  status = excluded.status,
+  subject_label = excluded.subject_label,
+  content_md = excluded.content_md,
+  updated_at = excluded.updated_at;
+
+INSERT INTO books (id, slug, title, status, subject_label, content_md, created_at, updated_at)
+VALUES (
+  'pendidikan-pranikah',
+  'pendidikan-pranikah',
+  'Bicarakan Ini Sebelum Menikah',
+  'published',
+  'Keluarga',
+  '<!-- Chapter: 01_apa-gunanya-belajar-sebelum-menikah -->
+
+## Apa Gunanya Belajar Sebelum Menikah
+
+Bab ini menjelaskan apa yang bisa dan tidak bisa kalian dapat dari belajar sebelum menikah, lalu cara memakai buku ini berdua.
+
+Buku ini tidak menjanjikan pernikahan yang bahagia. Janji seperti itu mudah dicetak di sampul, dan tidak ada penelitian yang bisa menjaminnya. Karena itu buku ini memulai dari pertanyaan yang lebih jujur. Kalau belajar sebelum menikah tidak menjamin kebahagiaan, apa yang kalian dapat dari waktu yang disisihkan untuk itu?
+
+Belajar semacam ini biasa disebut pendidikan pranikah, dan bentuknya bermacam-macam. Pasangan Muslim mengenalnya sebagai bimbingan perkawinan di Kantor Urusan Agama atau KUA. Gereja punya kursus persiapan perkawinan, dan umat Hindu serta Buddha juga punya pembinaan bagi calon pengantin. Ada modul yang disusun psikolog, dan ada buku seperti yang sedang kamu baca. Semuanya mengajak dua orang membicarakan hal yang sering baru muncul setelah pesta selesai, seperti uang, orang tua, dan cara bertengkar.
+
+## Yang Berubah Setelah Orang Ikut Kursus
+
+Pada 2010, Fawcett dan rekan-rekannya mengumpulkan 47 penelitian tentang kursus pranikah dan membaca hasilnya sebagai satu gambar besar. Peserta kursus menjadi lebih terampil berbicara dengan pasangannya. Kemajuan itu jelas terlihat oleh peneliti yang mengamati mereka mengobrol, sedangkan peserta sendiri hanya merasakan sedikit perubahan. Kepuasan terhadap hubungan tidak terbukti naik.
+
+Tinjauan yang lebih tua, dari 2003, lebih optimistis tentang hasil sesaat setelah kursus. Keduanya bertemu pada satu kekurangan, yaitu sedikit sekali penelitian yang mengikuti pasangan cukup lama untuk tahu keadaan mereka bertahun-tahun kemudian. Ada juga hasil yang berlawanan arah. Cobb dan Sullivan (2015) mengikuti 191 pasangan pengantin baru di Amerika Serikat, dan kepuasan para istri yang pernah ikut kursus menurun, sementara kepuasan istri yang tidak ikut kursus tidak berubah banyak. Pasangan di sana memilih sendiri ikut atau tidak, jadi kursusnya belum tentu menjadi sebab.
+
+Jadi yang bertambah adalah keterampilan. Rasa puas dipengaruhi banyak hal lain, termasuk tekanan hidup dan keadaan ekonomi yang tidak bisa dibereskan oleh kelas mana pun.
+
+## Menonton Film lalu Mengobrol 45 Menit
+
+Keterampilan berbicara sudah berharga dengan sendirinya, dan satu percobaan di Amerika Serikat memperlihatkan bahwa latihannya bisa sederhana. Rogge dan rekan-rekannya (2013) mengikuti 174 pasangan pengantin baru. Dua kelompok ikut pelatihan keterampilan berumah tangga selama sekitar 20 jam. Satu kelompok lagi mendapat tugas yang jauh lebih murah. Mereka mendengar ceramah sepuluh menit, lalu selama sebulan menonton satu film tentang sepasang kekasih setiap minggu di rumah. Setelah film selesai, mereka mengobrol sekitar 45 menit dengan daftar 12 pertanyaan. Sebagai pembanding, ada kelompok pasangan yang tidak mendapat program apa pun.
+
+Tiga tahun kemudian, 11% pasangan di masing-masing kelompok yang mendapat program sudah berpisah atau bercerai. Di kelompok tanpa program angkanya 24%. Kelompok film sama baiknya dengan dua kelompok pelatihan yang panjang.
+
+Itu baru satu penelitian pada pengantin baru di satu negara, yang dihitung hanya perpisahan, dan siaran persnya tidak menjelaskan bagaimana kelompok pembandingnya dipilih. Percobaan ini tidak membuktikan bahwa film menyelamatkan pernikahan. Yang bisa kamu bawa pulang adalah bentuk latihannya, yaitu obrolan pendek dengan pertanyaan yang sudah tertulis, di rumah sendiri, tanpa pelatih. Bentuk itulah yang dipakai sepanjang buku ini.
+
+Ada satu manfaat lain yang jarang disebut. Di kawasan berpenghasilan rendah di Los Angeles, 431 pasangan pengantin baru ditanya apakah mereka kemudian menjalani konseling untuk hubungannya. Di antara pasangan yang pernah belajar sebelum menikah, 36% menjawab ya. Di antara yang tidak pernah, 23% (Williamson dkk., 2018). Mereka yang pernah belajar juga pergi ke konselor beberapa bulan lebih awal. Bisa jadi mereka memang orang yang lebih mudah meminta bantuan. Bisa jadi pula, sekali pernah membicarakan hubungan di depan orang lain, meminta bantuan terasa lebih mudah.
+
+## Kelas Pranikah yang Kalian Temui di Indonesia
+
+Kelas pranikah tidak selalu berjalan selengkap rencananya. Penelitian lapangan Ridwan, Ansor, dan Hardani (2026) di tiga KUA di Kabupaten Kampar, Riau, menemukan seluruh bimbingan dipadatkan menjadi empat sampai lima jam pelajaran dalam satu hari, lebih singkat daripada yang diminta pedoman saat itu. Beberapa pasangan pulang dengan keinginan menyelesaikan masalah lewat obrolan, dan ada juga peserta yang menyebutnya formalitas. Tidak ada yang mengukur keadaan mereka setelah menikah. Siapa yang wajib ikut kelas dan apa bekal tiap agama dijelaskan di bab 11.
+
+Psikolog Universitas Gadjah Mada pernah menguji modul tiga pertemuan yang membahas watak masing-masing, pengaruh keluarga asal, dan harapan. Kesiapan menikah para peserta naik, sedangkan kelompok pembanding tidak berubah. Pesertanya hanya delapan orang dan pengamatannya dua minggu, jadi hasil ini baru petunjuk awal.
+
+Angka perceraian juga perlu dibaca dengan hati-hati. Sepanjang 2025, pengadilan agama mengabulkan 438.168 perceraian pasangan Muslim, dan pada sekitar 64% di antaranya sebab yang dicatat adalah perselisihan terus-menerus. Kategori itu dibuat untuk keperluan perkara. Di baliknya bisa ada masalah uang atau kekerasan yang tidak tertulis, dan angkanya tidak meramalkan apa pun tentang kalian.
+
+## Isi Buku Ini dan Cara Memakainya
+
+Setelah bab ini ada dua belas urusan, satu urusan satu bab. Kalian mulai dari harapan dan cara berbeda pendapat. Sesudahnya giliran keamanan, uang, harta, keluarga besar, pekerjaan rumah, kesehatan, seks dan rencana anak, serta surat nikah. Dua bab terakhir membahas hidup sesudah bayi lahir dan pengasuhan. Kalau kalian tidak berencana punya anak, lewati keduanya dan buka lembar kesepakatan di akhir bab 13.
+
+Bacalah satu bab seminggu. Baca sendiri-sendiri dulu, lalu kerjakan latihannya berdua. Urutannya boleh diubah kalau ada urusan yang mendesak, misalnya surat. Kamu belum punya tanggal, atau belum punya pasangan? Bagian yang dikerjakan sendiri masih bisa dipakai.
+
+Ada satu pengecualian. Bab 4 tentang hubungan yang tidak aman dibaca sendiri-sendiri, tidak berdua. Bukalah lewat daftar isi. Kalau kamu pernah takut pada pasanganmu, baca bab itu lebih dulu dan tunda semua latihan berdua. Kalau kamu butuh pertolongan sekarang, hubungi SAPA 129 lewat telepon 129, atau polisi di 110 kalau nyawamu terancam.
+
+Buku ini juga punya batas. Ia tidak menggantikan dokter, konselor, pembimbing agama, atau petugas pencatat nikah, yang bisa melihat keadaan kalian secara langsung.
+
+## Janji Temu Pertama
+
+Latihan pertama ini hanya menyiapkan tempat untuk semua latihan sesudahnya. Siapkan kertas dan pena.
+
+1. Pilih satu waktu tetap setiap minggu sampai buku ini selesai, misalnya Sabtu pagi. Kira-kira tiga bulan. Tulis di kalender kalian berdua.
+2. Pilih tempat yang cukup tenang untuk bicara tanpa didengar orang lain.
+3. Batasi obrolannya 45 menit, kecuali latihannya menyebut waktu lain. Waktu menonton film tidak ikut dihitung. Kalau belum selesai, catat sisanya untuk minggu depan.
+4. Simpan ponsel di luar jangkauan tangan.
+5. Sediakan satu buku tulis untuk mencatat hal yang sudah disepakati dan yang belum.
+6. Sepakati satu kata untuk berhenti. Siapa pun boleh mengucapkannya tanpa menjelaskan alasan, dan yang lain langsung berhenti. Sebelum bubar, tentukan kapan obrolan dilanjutkan.
+
+Pertemuan pertama boleh memakai cara pasangan dalam percobaan tadi. Tonton satu film tentang sepasang kekasih atau suami istri, lalu jawab bergantian beberapa pertanyaan pembuka ini. Apa yang mirip antara cara mereka menghadapi masalah dan cara kita? Apa yang berbeda? Kebiasaan mana yang ingin kita tiru, dan mana yang ingin kita hindari? Membahas orang lain biasanya lebih ringan untuk memulai.
+
+## Yang Bisa Kamu Harapkan
+
+Kalau kalian menjalani semua bab, kalian akan punya latihan berbicara tentang hal yang canggung. Kalian akan punya catatan keputusan yang sudah dibahas sebelum hari pernikahan, dan daftar pendek hal yang belum selesai. Meminta bantuan mungkin juga tidak lagi terasa sebagai tanda gagal.
+
+Selebihnya masih terbuka. Sebuah tinjauan riset dari 2020 mencatat bahwa sebagian pasangan yang puas dan stabil akhirnya bercerai juga, 14% dalam sepuluh tahun pada salah satu penelitian. Tidak ada buku yang bisa menutup kemungkinan itu. Ada kabar baik dari tinjauan yang sama. Kebanyakan pasangan memulai dengan cukup bahagia dan bertahan begitu untuk waktu yang lama.
+
+Mungkin juga kalian selesai membaca lalu memutuskan menunggu setahun lagi, atau tidak jadi menikah. Keputusan yang lahir dari obrolan jujur seperti itu sama berharganya dengan tanggal pernikahan.
+
+
+<!-- Chapter: 02_harapan-yang-kalian-bawa-ke-pernikahan -->
+
+## Harapan yang Kalian Bawa ke Pernikahan
+
+Bab ini mengajak kamu dan pasanganmu membuka alasan menikah, harapan, kebiasaan dari rumah, dan soal iman yang jarang diucapkan.
+
+Kenapa kamu ingin menikah? Coba jawab dalam satu kalimat sebelum membaca lebih jauh, dan jangan buru-buru memperindahnya. Mungkin jawabanmu cinta, ingin punya anak, lelah ditanya keluarga, atau campuran semuanya. Pasanganmu juga punya jawaban, dan belum tentu kamu pernah mendengarnya.
+
+## Alasan Menikah dan Persetujuan yang Bebas
+
+Dalam sebuah survei kecil terhadap 107 lajang Indonesia, alasan yang paling banyak disebut adalah kebutuhan emosional, disusul keinginan punya anak dan pemenuhan spiritual. Survei itu dikutip Himawan dan rekan-rekannya (2018), dan pesertanya terlalu sedikit untuk mewakili lajang di Indonesia. Di antara 107 orang itu, lebih dari 90% mengaku tertekan oleh desakan orang sekitar. Meski begitu, kebanyakan punya alasan sendiri yang lebih dari sekadar memenuhi tuntutan orang lain.
+
+Hanya saja, desakan orang lain mudah menyamar menjadi keinginan sendiri. Orang tua ingin menimang cucu, teman-teman sudah menikah semua, gedung telanjur dipesan. Coba bayangkan semua orang itu berhenti bertanya selama setahun. Apakah kamu tetap ingin menikah dengan orang ini, pada waktu ini?
+
+Hukum pun menyerahkan keputusan itu kepada kalian. Undang-Undang Perkawinan berbunyi, "Perkawinan harus didasarkan atas persetujuan kedua calon mempelai", dan penjelasannya menuntut persetujuan itu bebas dari paksaan pihak mana pun. Izin orang tua diwajibkan hanya bagi yang belum berusia 21 tahun, dan batas usia terendahnya dijelaskan di bab 11. Memaksa orang menikah adalah tindak pidana dengan ancaman penjara sampai sembilan tahun menurut Undang-Undang Tindak Pidana Kekerasan Seksual tahun 2022. Memaksa atas nama adat, perkawinan anak di bawah umur, dan memaksa korban menikah dengan pemerkosanya termasuk di dalamnya. Kalau kamu sedang dipaksa, hubungi SAPA 129, layanan pemerintah untuk perempuan dan anak, lewat telepon 129. Pilihan bantuan lain ada di [bagian akhir bab 4](04_tanda-hubungan-yang-tidak-aman.md).
+
+## Harapan Tinggi Membutuhkan Keterampilan
+
+Orang sering menasihati calon pengantin supaya jangan berharap terlalu banyak. Penelitian McNulty dan Karney (2004) terhadap 82 pasangan pengantin baru di Florida, Amerika Serikat, memberi jawaban yang lebih teliti. Selama empat tahun, harapan tinggi berjalan baik pada pasangan yang mampu menangani masalah bersama. Pasangan yang terbiasa saling menyalahkan hanya bertahan puas kalau harapannya sederhana.
+
+Makin tinggi harapan, makin banyak hal yang harus kalian bereskan supaya terwujud. Keterampilan berbeda pendapat, yang menjadi isi bab 3, bisa membantu kalian membereskannya.
+
+Ada pula harapan yang bentuknya ramalan. Lavner, Karney, dan Bradbury (2013) meminta 251 pasangan pengantin baru di Amerika Serikat menebak masa depan pernikahannya. Hampir separuh orang, 48% istri dan 43% suami, menduga pernikahan mereka akan terasa jauh lebih baik empat tahun lagi. Rata-rata kepuasan para pasangan malah turun. Pada istri dengan ramalan paling manis, kepuasan itu turun sedikit lebih cepat, dan sejak awal mereka memang menanggung lebih banyak masalah. Kaitannya kecil dan hanya terlihat pada istri. Bagi kalian, ini cukup menjadi alasan untuk membicarakan masalah yang sudah terlihat sekarang.
+
+Sebagai contoh, seorang calon pengantin membayangkan hari Minggu sebagai hari berdua di rumah. Pasangannya membayangkan hari Minggu di rumah orang tua, makan siang ramai-ramai seperti sejak kecil. Keduanya menganggap gambarannya wajar, jadi tidak ada yang menyebutkannya. Perbedaan itu baru terdengar pada Minggu keempat, dalam bentuk kekecewaan.
+
+## Kebiasaan yang Kalian Pelajari di Rumah Masa Kecil
+
+Gambaran hari Minggu tadi datang dari suatu tempat. Rumah masa kecil mengajari kita banyak hal tanpa pelajaran resmi, seperti siapa yang memegang uang, apakah orang berteriak atau diam ketika marah, bagaimana orang meminta maaf, dan apakah pintu kamar diketuk. Karena dipelajari diam-diam, kebiasaan ini terasa seperti cara hidup yang normal.
+
+Perceraian orang tua sering dibicarakan dengan nada khawatir. Pada 265 pasangan bertunangan di Amerika Serikat, perempuan yang orang tuanya bercerai sedikit kurang yakin pada pernikahannya, sedangkan pada laki-laki pengaruh itu tidak terlihat (Whitton dkk., 2008). Nasib pernikahan mereka sendiri tidak diperiksa, jadi jangan memakainya untuk meramal. Perceraian orang tua cukup menjadi bahan obrolan. Tanyakan apa yang dulu terasa berat dan apa yang ingin dijaga supaya tidak terulang, lalu berhenti di situ. Riwayat keluarga tidak memutuskan akhir sebuah pernikahan.
+
+## Iman dalam Jadwal, Uang, dan Pengasuhan
+
+Banyak pasangan sudah tahu agama masing-masing, lalu mengira urusannya selesai. Yang lebih jarang dibahas adalah praktiknya. Schafer dan Kwon (2017) meneliti pasangan berusia lanjut di Amerika Serikat. Kalau satu orang rajin ke rumah ibadah sedangkan pasangannya jarang, pasangan itu cenderung kurang bahagia. Perbedaan pendapat tentang seberapa penting iman tidak menunjukkan kaitan itu. Usia dan negara mereka mungkin jauh dari keadaan kalian, tetapi pertanyaannya berguna. Bagaimana iman mengisi minggu kalian yang biasa?
+
+Kalian bisa membahasnya lewat hal-hal kecil. Seberapa sering kamu beribadah, dan apakah kamu berharap ditemani? Berapa waktu dan uang yang ingin kamu berikan untuk kegiatan komunitas? Aturan makan, pakaian, atau puasa apa yang ingin berlaku di rumah? Kalau nanti ada anak, siapa yang mengajarinya berdoa, dan bagaimana kalau pendapat kalian berbeda?
+
+Pertanyaan ini berlaku untuk pasangan yang seagama juga, sebab dua orang dari rumah ibadah yang sama bisa punya kebiasaan yang jauh berbeda. Kalau agama kalian berbeda, semuanya makin perlu dibuka sejak awal, dan aturan pencatatannya dijelaskan di bab 11. Kalau kamu masih [menimbang apakah kamu sungguh menyukai seseorang](/books/saat-dia-suka-tapi-kamu-tidak/), daftar ini membantu mengenali nilai mana yang kamu jalani setiap hari.
+
+Cara membicarakannya juga patut dijaga. Pada 164 pasangan Amerika yang menanti anak pertama, keterbukaan tentang pengalaman iman berkaitan dengan pertengkaran yang lebih sedikit (Mahoney dkk., 2020). Merasa lebih saleh daripada pasangan berkaitan dengan kebiasaan saling menutup diri.
+
+## Rasa Ragu yang Layak Diceritakan
+
+Ragu menjelang menikah itu umum. Lavner, Karney, dan Bradbury (2012) juga bertanya kepada 232 pasangan pengantin baru di Los Angeles apakah mereka pernah ragu untuk menikah. Pada sekitar dua pertiga pasangan, paling sedikit satu orang menjawab pernah. Empat tahun kemudian, 19% istri yang pernah ragu sudah bercerai, dibandingkan 8% istri yang tidak pernah ragu. Pada suami, perbedaannya tidak cukup jelas.
+
+Sebagian besar istri yang pernah ragu masih menikah setelah empat tahun, jadi keraguan tidak memutuskan nasibmu. Keraguan hanya memberi tahu bahwa ada sesuatu yang perlu dibicarakan. Kalau setelah itu kamu ingin menunda atau membatalkan pernikahan, itu pilihan yang sah. Coba cari pangkalnya. Ragu karena takut pada perubahan besar berbeda dari ragu karena utang yang disembunyikan, atau karena kamu tidak berani berkata tidak kepadanya. Yang terakhir itu tempatnya di bab 4.
+
+## Dua Daftar yang Ditukar
+
+Latihan ini untuk hubungan yang aman. Kalau kamu takut pada reaksi pasanganmu, baca bab 4 lebih dulu dan lewati dulu bagian ini.
+
+Sediakan dua lembar kertas dan waktu sekitar 45 menit. Selama 15 menit pertama, tulis sendiri-sendiri tanpa saling mengintip. Lanjutkan kalimat berikut dengan jujur dan sependek mungkin.
+
+1. Alasan terbesarku menikah denganmu adalah ...
+2. Orang yang paling menginginkan pernikahan ini selain kita adalah ...
+3. Empat tahun lagi, hari Minggu kita akan terlihat seperti ...
+4. Kebiasaan orang yang membesarkanku yang ingin kutiru adalah ...
+5. Kebiasaan orang yang membesarkanku yang tidak ingin kubawa adalah ...
+6. Dalam hal ibadah, harapanku untuk kita adalah ...
+
+Setelah itu tukar kertasnya. Baca sampai habis tanpa menyela. Masing-masing lalu memberi tiga tanda, yaitu garis bawah untuk jawaban yang mengejutkan, tanda tanya untuk jawaban yang belum jelas, dan bintang untuk jawaban yang membuat senang. Mulailah berbicara dari bintang.
+
+Keraguan sengaja tidak masuk daftar yang ditukar. Tulis di kertas lain untuk dirimu sendiri, lalu ceritakan ketika kamu siap.
+
+## Harapan yang Sudah Terucap
+
+Setelah kertas ditukar, kalian mungkin melihat bahwa sebagian harapan ternyata sama, dan sebagian lagi tidak bisa dipenuhi sekaligus. Untuk yang berbeda, pilih satu saja minggu ini. Tulis di buku catatan kalian apa yang diinginkan masing-masing dan satu percobaan yang bisa dijalankan sebulan, misalnya dua hari Minggu untuk berdua dan dua untuk makan siang bersama keluarga.
+
+Simpan kedua daftar itu. Harapan berubah, dan membacanya lagi setahun kemudian akan memperlihatkan mana yang sudah terwujud, mana yang sudah tidak penting, dan mana yang belum sempat kalian ucapkan.
+
+
+<!-- Chapter: 03_berbeda-pendapat-tanpa-saling-melukai -->
+
+## Berbeda Pendapat Tanpa Saling Melukai
+
+Bab ini membantu kalian memilih kapan perlu bicara tegas, kapan cukup lembut, dan kapan sebaiknya berhenti sebentar saat berbeda pendapat.
+
+Calon pengantin sering mendengar dua nasihat yang bertabrakan. Ada yang bilang jagalah nada bicara dan mengalahlah. Ada yang bilang katakan saja semuanya, jangan dipendam. Keduanya ternyata cocok untuk masalah yang berlainan. Orang yang patuh pada nasihat pertama bisa memendam masalah besar bertahun-tahun. Orang yang patuh pada nasihat kedua bisa melukai pasangannya karena urusan handuk basah. Kalian memerlukan cara memilih.
+
+Satu syarat berlaku untuk seluruh isi bab ini. Latihan berdua di sini hanya untuk hubungan yang aman bagi kalian berdua, dan kalau kamu takut pada reaksi pasanganmu, mulailah dari [bab 4](04_tanda-hubungan-yang-tidak-aman.md).
+
+## Kapan Perlu Tegas dan Kapan Cukup Lembut
+
+Pada 2017, dua peneliti hubungan, Overall dan McNulty, meninjau berbagai penelitian tentang pertengkaran pasangan. Kesimpulan mereka bisa diringkas menjadi dua pertanyaan untuk dirimu sebelum mulai bicara. Apakah masalah ini serius? Apakah pasanganmu mampu mengubahnya?
+
+Kalau jawabannya ya untuk keduanya, bicaralah terus terang. Contohnya tagihan yang tiga bulan lupa dibayar padahal uangnya ada. Dalam salah satu penelitian yang mereka tinjau, ucapan yang tegas dan kritis diikuti perubahan yang lebih besar setahun kemudian. Tegas di sini berarti menyebut masalahnya dengan jelas, tanpa menghina atau mengancam. Kalau dihaluskan sampai kabur, pasanganmu bisa selesai mengobrol tanpa tahu bahwa ada yang harus berubah.
+
+Kalau masalahnya kecil, atau memang di luar kendali pasanganmu, ketegasan yang sama terasa kejam. Suara dengkur, logat bicara, atau atasan yang gemar menelepon malam hari tidak berubah karena dimarahi. Kelembutan dan humor lebih berguna untuk hal seperti ini, juga ketika pasanganmu mulai membela diri. Untuk hal berat yang tidak bisa ia ubah, seperti kehilangan pekerjaan atau penyakit, yang ia perlukan adalah teman menghadapinya. Hati-hati pula saat ia sedang depresi. Orang yang depresi sering merasa tidak sanggup mengubah apa pun, sehingga kritik lebih banyak melukai. Ajak ia menemui dokter atau psikolog.
+
+Ada satu cara yang jarang menolong, yaitu membuat pasangan merasa bersalah. Kalimat seperti "ya sudah, biar aku kerjakan semuanya sendirian" mungkin melegakan yang mengucapkannya. Masalahnya tetap di tempat, dan orang yang terbiasa menjaga jarak cenderung makin keras menolak. Gantilah dengan permintaan yang bisa dijawab. Sebutkan apa yang kamu perlukan, alasannya, dan kapan.
+
+## Yang Satu Mendesak, yang Lain Diam
+
+Banyak pertengkaran berjalan dengan urutan yang sama. Satu orang bertanya, lalu mendesak, lalu menaikkan suara. Yang lain menjawab pendek, melihat ponsel, lalu keluar ruangan. Makin didesak ia makin diam, dan makin ia diam makin keras desakannya. Pada akhirnya masing-masing merasa hanya bereaksi terhadap yang lain.
+
+Schrodt dan rekan-rekannya (2014) menggabungkan 74 penelitian dengan lebih dari 14.000 orang tentang pola ini. Pasangan yang sering terjebak di dalamnya cenderung kurang puas dan kurang dekat, siapa pun yang mendesak dan siapa pun yang diam. Penelitian itu tidak bisa memastikan mana yang datang lebih dulu, polanya atau rasa tidak puasnya. Kalau tarikan antara mengejar dan menjauh ini terasa akrab, kenali lebih jauh lewat [teori gaya kelekatan](/books/teori-gaya-kelekatan/), penjelasan psikologi tentang cara orang mencari dan menghindari kedekatan.
+
+Jalan keluarnya bisa dimulai dari sisi mana pun. Yang biasa mendesak dapat mengajukan satu permintaan saja, lalu berhenti dan menunggu. Yang biasa diam dapat memberi tanda bahwa ia mendengar, sekalipun belum punya jawaban, misalnya dengan berkata bahwa ia perlu waktu sampai selesai makan malam. Keduanya terbantu oleh kebiasaan [mendengarkan untuk memahami](/books/kecerdasan-interpersonal/) sebelum menyiapkan bantahan.
+
+## Aturan Jeda yang Dibuat di Hari Tenang
+
+Dalam penelitian Universitas St Andrews, Skotlandia (2024), 81 pasangan memainkan permainan yang aneh di laboratorium. Pada setiap ronde mereka bisa mengganggu pasangannya dengan suara bising. Kebisingan dari satu orang segera dibalas oleh yang lain. Ketika peneliti memaksa mereka berhenti lima detik sebelum membalas, balasannya melunak, dan lima detik sama manjurnya dengan sepuluh atau lima belas detik. Permainan tentu lebih sederhana daripada pertengkaran di dapur, dan penelitinya menegaskan bahwa hasil ini tidak berlaku untuk kekerasan dalam rumah tangga. Untuk perselisihan sehari-hari, lima detik diam sebelum membalas kalimat pedas mudah dicoba.
+
+Kadang lima detik tidak cukup. Jeda yang lebih panjang memerlukan aturan yang disepakati ketika tidak ada yang marah. Penyuluhan keluarga Utah State University di Amerika Serikat menyarankan jeda paling singkat 15 menit dan biasanya paling lama satu jam. Isinya bisa kalian salin seperti ini.
+
+- Siapa pun boleh meminta jeda, dengan satu kata atau isyarat yang sudah dipilih, lalu menyebut jam kembali.
+- Yang lain langsung berhenti bicara, tanpa kalimat penutup.
+- Kalian pergi ke tempat terpisah dan menenangkan diri, tanpa menyusun serangan berikutnya.
+- Kalian kembali pada jam itu.
+
+Kedua orang harus tahu aturannya. Jeda yang hanya dipahami satu pihak mudah terlihat seperti pergi begitu saja, atau malah dipakai untuk membungkam.
+
+## Ketika Masalahnya Datang dari Luar Rumah
+
+Berbicara dengan baik ada batasnya. Karney dan Bradbury (2020), yang meninjau penelitian selama sepuluh tahun, menemukan bahwa pasangan yang puas cenderung kemudian berkomunikasi lebih baik. Pengaruh sebaliknya, dari komunikasi yang baik ke rasa puas, tidak selalu muncul. Artinya, cara bicara bisa menolong, dan ia hanya satu dari banyak hal yang menentukan. Pasangan dengan uang pas-pasan juga lebih sering menyebut uang sebagai masalah utama daripada cara bicara.
+
+Jadi sebelum menyimpulkan bahwa kalian tidak cocok, periksa keadaan di sekitar pertengkaran itu. Mungkin kalian bertengkar setiap Kamis karena Kamis hari lembur. Mungkin nada bicara memburuk setiap akhir bulan. Tidur, jadwal, dan anggaran kadang lebih perlu dibereskan daripada pilihan kata.
+
+## Meminta Maaf dengan Menyebut Bagianmu
+
+Semua orang sesekali salah bicara. Dalam dua percobaan Ohio State University di Amerika Serikat (2016), 755 orang diminta menilai berbagai permintaan maaf tertulis. Bagian yang paling mereka hargai adalah pengakuan tanggung jawab, disusul tawaran memperbaiki. Permohonan seperti "tolong maafkan aku" paling kecil nilainya. Permintaan maaf dalam percobaan itu datang dari pelamar kerja kepada calon atasannya, sehingga ukurannya belum tentu sama untuk pasangan. Pelajarannya mudah dicoba di rumah.
+
+Bandingkan "maaf kalau kamu tersinggung" dengan "tadi suaraku meninggi di depan ibumu, itu salahku, besok kita bicara berdua saja". Kalimat kedua menyebut perbuatannya, mengakuinya, dan menawarkan perbaikan. Pasanganmu tetap berhak memerlukan waktu sebelum merasa baik lagi.
+
+## Latihan dari Perbedaan Kecil
+
+Pilih perbedaan yang betul-betul kecil, seperti pukul berapa tiba di acara keluarga. Masalah besar menunggu sampai kalian terbiasa dengan langkahnya. Siapkan kertas, dan sisihkan sekitar 40 menit.
+
+1. Tulis aturan jeda kalian. Pakai kata berhenti yang sudah kalian pilih di bab 1, lalu tentukan tempat masing-masing dan lamanya.
+2. Orang pertama menyampaikan satu permintaan beserta alasannya dalam dua atau tiga kalimat.
+3. Orang kedua mengulang isi permintaan itu dengan kata-katanya sendiri, lalu bertanya apakah sudah tepat. Setelah itu baru ia menanggapi.
+4. Bertukar peran.
+5. Kalau suara meninggi, diam lima detik. Kalau masih meninggi, pakai kata jeda.
+6. Tulis satu percobaan yang akan dijalankan minggu ini.
+
+Tutup dengan menulis sendiri-sendiri selama tujuh menit. Bayangkan ada orang yang netral dan menginginkan yang terbaik bagi kalian berdua. Bagaimana ia melihat perbedaan tadi? Kebaikan apa yang bisa ia temukan di dalamnya? Apa yang membuatmu sulit memakai cara pandangnya, dan bagaimana kamu akan mencobanya sampai menulis lagi? Ulangi tulisan ini setiap empat bulan.
+
+Tugas menulis ini pernah diuji Finkel dan timnya (2013) pada 120 pasangan suami istri di sekitar Chicago. Separuhnya menulis tiga kali dalam setahun. Mutu hubungan mereka tidak naik, tetapi berhenti merosot, sementara pasangan yang tidak menulis terus menurun. Pasangan yang sedang bermasalah berat tidak diteliti.
+
+## Kapan Perlu Berhenti Dulu
+
+Jeda paling lama satu jam tadi dimaksudkan untuk meredakan marah. Kalau malam sudah larut atau salah satu dari kalian kelelahan, obrolannya boleh pindah ke besok sore. Sebutkan jamnya, supaya menunda tidak berubah menjadi menghindar.
+
+Carilah orang ketiga ketika perselisihan yang sama kembali berkali-kali tanpa perubahan, atau ketika salah satu terus merasa tidak didengar. Konselor, psikolog, atau pembimbing agama yang kalian percayai bisa membantu. Kalian tidak perlu menunggu sampai semuanya retak. Kalau biaya menjadi halangan, tanyakan layanan konseling di puskesmas, KUA, atau rumah ibadah kalian.
+
+Ada keadaan yang tidak bisa dijawab dengan jeda atau konseling berdua. Kalau kamu menimbang setiap kata karena takut dihukum, diancam, atau disakiti, yang kamu hadapi sudah berbeda dari perbedaan pendapat. Hentikan latihan bab ini dan baca bab 4 sendirian, di tempat yang aman.
+
+
+<!-- Chapter: 04_tanda-hubungan-yang-tidak-aman -->
+
+## Tanda Hubungan yang Tidak Aman
+
+Pada 2024, sekitar 3 dari 10 perempuan Indonesia menyatakan pernah dikekang pasangannya, dan bab ini membantumu mengenali tandanya.
+
+Pikirkan sebentar tempatmu membaca. Kalau ponsel atau komputer ini juga dibuka oleh orang yang kamu takuti, pindahlah dulu ke tempat dan perangkat yang tidak bisa ia periksa. Jangan mendadak menghapus seluruh riwayat peramban kalau itu tidak biasa kamu lakukan, karena ia bisa curiga. Ponsel yang diawasi pakailah untuk hal-hal biasa saja, dan cari bantuan lewat perangkat lain, karena panggilan dan pesanmu bisa terlihat. Dalam keadaan darurat, pakai telepon apa pun yang ada. Kalau nyawamu terancam, hubungi polisi di 110 lebih dulu. Nomor lain ada di bagian akhir.
+
+Bab lain di buku ini punya latihan berdua. Bab ini tidak, dan sebaiknya dibaca sendirian, sebab latihan semacam itu hanya aman kalau kedua orang bisa jujur tanpa rasa takut. Isinya juga tidak akan memintamu lebih sabar. Yang bertanggung jawab atas kekerasan adalah orang yang melakukannya.
+
+## Ketika Perhatian Berubah Menjadi Kendali
+
+Angka tadi berasal dari Survei Pengalaman Hidup Perempuan Nasional 2024, yang mewawancarai perempuan berusia 15 sampai 64 tahun di 38 provinsi. Di antara bentuk yang angkanya dicantumkan di lembar fakta survei itu, yang paling sering dialami adalah pembatasan perilaku, yaitu dikekang dalam keseharian. Sekitar 1 dari 13 perempuan pernah mengalami kekerasan fisik dari pasangannya. Banyak hubungan yang menyakitkan tidak meninggalkan bekas di kulit, sehingga orang di dalamnya bisa ragu apakah yang dialaminya pantas disebut kekerasan.
+
+Kendali jarang datang dengan nama aslinya. Mula-mula ia minta kata sandi ponselmu, katanya supaya tidak ada rahasia. Lalu ia ingin tahu lokasimu sepanjang hari, memeriksa siapa yang mengirim pesan, dan menentukan foto mana yang boleh kamu unggah. Bertemu teman menjadi bahan pertengkaran, sehingga kamu berhenti pergi. Uangmu ia pegang, atau utang dibuat atas namamu. Kamu dicela terus-menerus, dan rahasiamu dijadikan ancaman.
+
+Pedoman pemerintah Inggris (2023) tentang kendali dalam hubungan mengajak orang melihat polanya. Setiap kejadian mungkin tampak kecil. Kalau disusun berurutan, hidupmu ternyata menyempit, dan kamu mengatur segalanya supaya ia tidak marah.
+
+Dikendalikan tanpa dipukul pun berat. Gabungan 45 penelitian, kebanyakan dari Amerika Serikat, mengaitkannya dengan gejala trauma dan depresi (Lohmann dkk., 2024).
+
+## Empat Bentuk Kekerasan yang Dikenal Hukum
+
+Undang-Undang Penghapusan Kekerasan dalam Rumah Tangga tahun 2004 menyebut empat bentuk.
+
+- **Kekerasan fisik.** Perbuatan yang membuatmu kesakitan, jatuh sakit, atau luka berat.
+- **Kekerasan psikis.** Perbuatan yang membuatmu ketakutan, kehilangan percaya diri, atau merasa tidak berdaya.
+- **Kekerasan seksual.** Pemaksaan hubungan seksual, termasuk oleh suami atau istri sendiri.
+- **Penelantaran rumah tangga.** Tidak memberi nafkah atau perawatan kepada orang yang wajib dinafkahi. Melarangmu bekerja sampai kamu bergantung dan berada di bawah kendalinya juga termasuk.
+
+Di dalam rumah tangga, undang-undang itu melindungi suami, istri, anak, kerabat yang tinggal serumah, dan pekerja rumah tangga yang menetap di sana.
+
+Kalau kamu belum menikah, pelindungmu adalah hukum pidana umum dan Undang-Undang Tindak Pidana Kekerasan Seksual tahun 2022. Yang kedua mencakup juga pemaksaan perkawinan, perekaman konten seksual tanpa persetujuanmu, dan ancaman memakai rekaman itu.
+
+## Kekerasan Bisa Dimulai Sebelum Pernikahan
+
+Sepanjang 2024, Komnas Perempuan, lembaga negara yang mendokumentasikan kekerasan terhadap perempuan, menerima 407 pengaduan kekerasan dalam pacaran dan 632 pengaduan kekerasan oleh mantan pacar. Digabungkan, jumlahnya melebihi pengaduan kekerasan terhadap istri, yaitu 672. Ini hanya hitungan pengaduan yang masuk, tetapi cukup menunjukkan bahwa kekerasan tidak menunggu surat nikah.
+
+Laki-laki pun bisa menjadi korban. Rasa malu, takut tidak dipercaya, dan kurangnya layanan membuat banyak yang diam. Kalau kamu salah satunya, ceritamu juga layak didengar. Polisi di 110 dan layanan kesehatan jiwa Healing119 terbuka untukmu, dan Undang-Undang Penghapusan Kekerasan dalam Rumah Tangga melindungi suami seperti melindungi istri.
+
+Kamu boleh menunda pernikahan. Kamu boleh membatalkannya, sekalipun undangan tersebar dan gedung sudah dibayar. Kamu tidak bertugas memperbaiki orang yang menyakitimu. Kalau kamu takut pada reaksinya, bicarakan dulu dengan layanan di akhir bab sebelum memberitahunya.
+
+## Mengapa Banyak Orang Memilih Diam
+
+Dalam survei tadi, lebih dari separuh perempuan yang mengalami kekerasan fisik atau seksual dari pasangannya tidak pernah bercerita kepada siapa pun. Hanya sekitar 1 dari 9 yang pernah mencari pertolongan atau melapor. Ongkos jalan, surat-surat, biaya pemeriksaan, dan upah harian yang hilang ikut menghalangi.
+
+Alasan lain mungkin kamu kenal sendiri. Kamu masih sayang, atau ingat hari-hari ketika ia baik. Kamu takut keluarga malu, atau takut tidak dipercaya. Semua itu masuk akal, dan diam selama ini tidak membuatmu bersalah.
+
+Orang luar gampang berkata, tinggalkan saja. Padahal masa berpisah bisa berbahaya, terutama kalau pasanganmu sangat mengendalikan. Penelitian Campbell dan rekan-rekannya (2003) di 11 kota Amerika Serikat membandingkan perempuan yang dibunuh pasangannya dengan perempuan lain yang juga mengalami kekerasan. Risiko dibunuh jauh lebih tinggi pada mereka yang berpisah setelah tinggal serumah dengan pasangan yang sangat mengendalikan. Kamu tetap berhak pergi. Risiko itu adalah alasan untuk merencanakannya bersama orang yang bisa membantu, dan tidak pernah menjadi alasan untuk bertahan.
+
+## Daftar Periksa untuk Dirimu Sendiri
+
+Jawablah dalam hati, sendirian. Kamu tidak perlu menulis apa pun. Kalau ingin mencatat, simpan di tempat yang tidak bisa ia buka, dan jangan tulis alamat tempat amanmu.
+
+Tentang hari-hari biasa:
+
+- Apakah kamu takut pada reaksinya ketika berkata tidak?
+- Apakah ia memeriksa ponsel, pesan, atau lokasimu, dan marah kalau kamu keberatan?
+- Apakah kamu makin jarang bertemu keluarga atau teman karena ia tidak suka?
+- Apakah ia mengambil uangmu, melarangmu bekerja, atau membuat utang atas namamu?
+- Apakah ia merendahkanmu, atau mengancam menyebarkan rahasia dan fotomu?
+- Apakah ia pernah memaksamu melakukan hal seksual, atau menekanmu untuk menikah?
+- Apakah ia pernah memukul, mendorong, atau melempar barang ke arahmu?
+
+Satu jawaban ya sudah cukup untuk bercerita kepada orang yang kamu percaya atau menghubungi layanan di bawah.
+
+Tanda bahaya yang mendesak:
+
+- Kekerasannya makin sering atau makin parah dalam enam bulan terakhir.
+- Ia pernah memakai senjata atau mengancammu dengan senjata.
+- Ia pernah mencekikmu.
+- Ia pernah memukulmu saat kamu hamil.
+- Ia cemburu terus-menerus dan melampiaskannya dengan kekerasan.
+- Kamu percaya ia sanggup membunuhmu.
+
+Kalau ada satu saja, hubungi SAPA 129 hari ini, atau polisi di 110 kalau nyawamu terancam. Tiga atau lebih menandakan bahaya yang sangat tinggi. Jumlah yang lebih sedikit tidak berarti kamu aman. Rasa takutmu sendiri layak dipercaya. Kalau kamu pernah dicekik, periksakan diri ke dokter walaupun tidak ada bekasnya, karena akibatnya bisa muncul belakangan.
+
+## Kalau Temanmu yang Bercerita
+
+Dengarkan, dan katakan bahwa kamu percaya. Jangan mencari kesalahannya, jangan mendamaikan mereka, dan jangan mendatangi pelakunya. Tanyakan apa yang temanmu butuhkan, lalu tawarkan hal yang nyata, seperti menyimpan salinan surat pentingnya atau menemaninya melapor. Sepakati satu kata rahasia. Kalau ia mengucapkan atau mengirimnya, artinya ia perlu segera ditolong.
+
+Hukum mewajibkan orang yang mengetahui kekerasan dalam rumah tangga menolong sesuai kemampuannya. Saksi juga boleh melapor ke layanan di bawah ini. Kalau kamu mendengar kekerasan sedang terjadi, telepon 110.
+
+## Tempat Mencari Pertolongan
+
+- **Polisi, 110.** Gratis, 24 jam. Kalau nyawamu terancam, hubungi 110 lebih dulu.
+- **SAPA 129.** Layanan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak lewat telepon 129 atau WhatsApp 08111-129-129. Tanyakan langkah berikutnya kalau kamu bingung harus ke mana.
+- **UPTD PPA.** Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak, layanan pemerintah di provinsi dan kabupaten atau kota. Mereka membantu urusan kesehatan, psikologis, dan hukum, juga kebutuhan tempat tinggal sementara. Kalau kamu tidak tahu alamatnya, tanyakan kepada SAPA 129.
+- **Healing119.** Telepon 119 lalu tekan 8, atau buka healing119.id, untuk pertolongan pertama saat batinmu tertekan. Untuk perlindungan dari pelaku, pakai nomor di atas.
+
+Untuk kekerasan dalam rumah tangga, undang-undang mewajibkan polisi memberi perlindungan sementara paling lambat 24 jam setelah menerima laporan. Korban juga berhak didampingi, dan kerahasiaannya dijaga. Kalau kamu belum menikah, kamu tetap bisa melapor, dan petugas SAPA 129 atau UPTD PPA dapat menjelaskan perlindungan yang berlaku untukmu.
+
+Susunlah rencana pergi bersama petugas atau orang yang kamu percaya. Enam pertanyaan ini membantu.
+
+1. Ke mana kamu bisa pergi kalau harus cepat?
+2. Apakah kamu pergi sendiri atau membawa anak?
+3. Naik apa ke sana?
+4. Surat, kunci, uang, dan pakaian apa yang dibawa, dan siapa yang bisa menyimpankannya?
+5. Uang mana yang bisa kamu pakai dalam keadaan darurat?
+6. Tetangga mana yang bisa menelepon polisi kalau mendengar sesuatu?
+
+Hafalkan satu atau dua nomor penting. Kalau bahaya datang sebelum rencananya siap, tinggalkan tas dan surat, dan selamatkan dirimu dulu.
+
+Kamu tidak harus memutuskan seluruh hidupmu malam ini. Mulailah dengan memberi tahu satu orang, atau dengan satu telepon.
+
+
+<!-- Chapter: 05_membuka-gaji-utang-dan-tabungan -->
+
+## Membuka Gaji, Utang, dan Tabungan
+
+Sebelum menikah, kalian perlu saling tahu berapa gaji yang masuk, utang yang masih berjalan, dan tabungan yang sudah terkumpul.
+
+Bayangkan dua slip gaji tergeletak berdampingan di atas meja. Masing-masing memuat nama, potongan, dan jumlah yang diterima. Banyak hal lain tidak tercetak di sana, seperti cicilan motor, uang yang dikirim ke rumah orang tua, pinjaman yang belum sempat diceritakan, atau simpanan yang selama ini hanya kamu yang tahu. Setelah menikah, semua itu ikut menentukan di mana kalian tinggal dan apa yang bisa kalian rencanakan. Bab ini mengajak kalian membukanya satu per satu, lalu menyusun anggaran untuk bulan pertama.
+
+Latihan di bab ini hanya untuk kalian yang merasa aman satu sama lain. Kalau pasanganmu mengambil gajimu, melarangmu bekerja, atau menguasai semua uang, baca dulu [bab 4](04_tanda-hubungan-yang-tidak-aman.md) sendirian.
+
+## Pertengkaran soal Uang yang Datang Lagi
+
+Orang sering mengira uang adalah bahan ribut nomor satu di rumah. Catatan harian 100 pasangan Amerika Serikat yang sudah punya anak memperlihatkan urutan lain. Urusan anak dan pekerjaan rumah lebih sering memicu pertengkaran (Papp dkk., 2009). Hanya saja, pertengkaran soal uang dirasakan lebih penting, menurut para suami lebih sering terulang, dan lebih sering berakhir dengan ditunda.
+
+Masalah yang ditunda itu patut dipikirkan. Pada 4.574 pasangan dalam survei nasional di negara yang sama, perselisihan tentang uang lebih kuat berkaitan dengan perceraian dibandingkan perselisihan tentang hal lain (Dew dkk., 2012). Setelah perselisihan soal uang diperhitungkan, banyak sedikitnya harta tidak lagi berkaitan dengan perceraian. Angka itu menggambarkan keterkaitan dan tidak bisa meramal nasib satu pasangan. Uang yang kurang tetap berat dijalani. Meski begitu, cara membicarakannya sudah bisa kalian latih sekarang, berapa pun penghasilannya.
+
+## Belanja dan Pinjaman yang Dirahasiakan
+
+Ada istilah *financial infidelity*, artinya ketidakjujuran kepada pasangan dalam urusan uang. Seseorang memakai uang dengan cara yang ia kira tidak akan disetujui pasangannya, lalu sengaja tidak memberi tahu. Bentuknya bisa belanja, utang, hadiah, atau judi. Tabungan dan penghasilan yang disembunyikan juga termasuk. Menyimpan uang diam-diam untuk menyelamatkan diri dari pasangan yang menyakitimu adalah hal lain, dan kamu tidak perlu merasa bersalah karenanya.
+
+Garbinsky dan rekan-rekannya (2020), peneliti dari Amerika Serikat, menyusun kuesioner tentang kebiasaan ini, dan dua pertanyaannya bisa kamu pinjam. Apakah kamu akan menyembunyikan tagihan supaya pasanganmu tidak kesal? Apakah kamu lebih suka merahasiakan besar penghasilanmu? Pada 1.169 pengguna sebuah aplikasi keuangan untuk pasangan, orang yang skornya lebih tinggi menyembunyikan lebih banyak rekening atau transaksi.
+
+Jawab dua pertanyaan itu untuk dirimu sendiri sebelum duduk berdua. Kalau jawabanmu "ya" karena malu, ceritakan rasa malunya lebih dulu, baru angkanya. Kalau jawabanmu "ya" karena takut pada reaksi pasanganmu, kamu perlu membaca bab 4 sebelum meneruskan latihan di sini.
+
+## Empat Hal yang Perlu Dibuka
+
+- **Penghasilan.** Sebutkan jumlah bersih yang kamu terima, sumbernya, dan seberapa pasti datangnya. Upah proyek dan hasil dagang yang naik turun perlu dijelaskan dengan bulan terbaik dan bulan terburuknya.
+- **Utang.** Tulis semuanya, termasuk paylater dan pinjaman dari teman atau saudara. Sertakan sisa utang, cicilan per bulan, dan kapan lunas.
+- **Tabungan dan harta lain.** Masukkan juga simpanan yang kamu niatkan sebagai cadangan pribadi. Kalian boleh sepakat bahwa simpanan itu dipegang sendiri, asalkan keberadaannya diketahui berdua.
+- **Janji kepada keluarga.** Uang bulanan untuk orang tua atau biaya sekolah adik adalah pengeluaran sungguhan. Banyak orang menanggungnya. Dalam jajak pendapat Kompas pada Agustus 2022, 67% dari 504 orang mengaku menopang anak dan orang tua, kadang ditambah saudara.
+
+Untuk pinjaman di bank dan lembaga keuangan, ada catatan yang lebih bisa diandalkan daripada ingatan. Otoritas Jasa Keuangan (OJK), lembaga negara yang mengawasi jasa keuangan, menyediakan laporan bernama iDeb. Isinya kredit yang pernah disetujui, sisa utang, jumlah hari keterlambatan, dan kelancaran pembayaran selama 24 bulan terakhir. Kamu bisa memintanya tanpa biaya lewat aplikasi iDebku atau di kantor OJK dengan membawa KTP. Masing-masing meminta laporannya sendiri, lalu kalian saling memperlihatkan hasilnya. Pinjaman dari teman dan saudara perlu ditanyakan langsung. Langkah terbarunya bisa dicek di situs resmi OJK. Kata sandi dan PIN tidak termasuk hal yang perlu dibuka, jadi jangan diminta dan jangan diberikan.
+
+## Rekening Bersama atau Terpisah
+
+Setelah angka-angka terbuka, muncul pertanyaan tentang tempat menyimpannya. Olson dan rekan-rekannya (2023) mengikuti 230 pasangan Amerika Serikat yang bertunangan atau baru menikah, dan semuanya masih memakai rekening sendiri-sendiri. Sebagian diminta membuka rekening bersama, sebagian diminta bertahan dengan rekening terpisah, sebagian lagi bebas memilih. Selama dua tahun mereka berkali-kali menilai hubungannya sendiri. Nilai kelompok rekening bersama bertahan, sedangkan nilai dua kelompok lain menurun.
+
+Hasil itu punya batas. Rata-rata usia pesertanya 28 tahun, itu pernikahan pertama mereka, dan sekitar seperlima peserta berhenti mengikuti penelitian sebelum selesai. Menggabungkan sebagian uang saja tidak menunjukkan manfaat yang sama. Penelitinya juga mengingatkan bahwa dalam hubungan yang tidak aman, rekening bersama bisa dipakai satu orang untuk mengendalikan uang yang lain. Satu penelitian di satu negara belum cukup untuk menyuruh semua pasangan menyatukan seluruh uangnya. Pilihan kalian boleh berbeda, asalkan aturannya jelas. Tentukan pengeluaran mana yang dibayar bersama, siapa yang bisa membuka rekeningnya, dan sampai jumlah berapa seseorang boleh belanja tanpa bertanya dulu.
+
+Bicarakan juga apakah rumah tangga kalian akan hidup dari satu atau dua penghasilan, dan pengeluaran apa yang dikurangi kalau salah satunya berhenti. Siapa yang mungkin berhenti bekerja dibahas di [bab 8](08_siapa-mengerjakan-apa-di-rumah.md). Siapa pemilik harta menurut hukum adalah urusan lain, dan jawabannya ada di [bab 6](06_harta-bersama-dan-perjanjian-perkawinan.md).
+
+## Satu Lembar Keuangan Masing-Masing
+
+Salin tabel ini ke dua lembar kertas. Isi sendiri-sendiri selama sekitar setengah jam, dengan slip gaji atau catatan penghasilan di dekatmu.
+
+| Yang ditulis | Jumlah | Keterangan |
+|---|---|---|
+| Penghasilan bersih per bulan | | pasti atau berubah |
+| Pengeluaran per bulan | | termasuk cicilan dan bantuan keluarga |
+| Cicilan per bulan | | kapan lunas |
+| Sisa semua utang | | kepada siapa |
+| Tabungan dan uang tunai | | disimpan di mana |
+| Harta lain | | perkiraan nilai |
+| Bantuan untuk keluarga | | untuk siapa |
+| Keinginan terdekat | | kapan |
+
+Tukarkan lembarnya. Yang membaca boleh bertanya, sedangkan komentar disimpan sampai kedua lembar selesai dibaca. Setelah itu jumlahkan angka kalian berdua dan bandingkan dengan empat ukuran dari buku saku OJK untuk calon pengantin (2021).
+
+1. Uang tunai cukup untuk paling sedikit tiga bulan pengeluaran. Bagi tabungan dan uang tunai dengan pengeluaran per bulan. Hasilnya sebaiknya 3 atau lebih.
+2. Uang yang tersisa setelah pengeluaran, yang bisa ditabung, paling sedikit 10% dari penghasilan.
+3. Seluruh cicilan paling banyak 30% dari penghasilan bulanan.
+4. Sisa semua utang paling banyak separuh dari seluruh harta.
+
+Jangan kaget kalau hampir semuanya belum terpenuhi. Ukuran ini menunjukkan arah dan tidak menentukan siapa yang pantas menikah. Pilih satu yang akan kalian kerjakan lebih dulu, lalu tulis siapa melakukan apa.
+
+Kadang lembar itu memunculkan utang besar, pinjaman daring, atau judi yang belum pernah diceritakan. Jangan memutuskan apa pun malam itu. Minta daftar lengkapnya, periksa bersama laporan iDeb, dan susun rencana pelunasan dengan tanggal. Menggeser hari pernikahan sampai keadaannya jelas adalah pilihan yang wajar.
+
+## Anggaran Bulan Pertama
+
+OJK juga menawarkan pembagian kasar. Sekitar 10% penghasilan untuk kegiatan sosial, paling sedikit 20% untuk investasi, paling banyak 30% untuk cicilan, dan sisanya 40% untuk kebutuhan sehari-hari. Sebagai contoh, penghasilan gabungan Rp8.000.000 terbagi menjadi Rp800.000 untuk sosial, Rp1.600.000 untuk investasi, Rp2.400.000 untuk cicilan, dan Rp3.200.000 untuk kebutuhan harian. Angka 10% di daftar tadi mengukur kemampuan menabung. Kalau 20% belum terjangkau, mulailah dari 10%.
+
+Bisa jadi sewa dan makan kalian sudah melewati bagian terakhir, atau kalian tidak punya cicilan sama sekali. Pakailah pembagian itu sebagai rancangan pertama untuk ditawar bersama. Tulis lima baris di selembar kertas, yaitu kebutuhan harian, cicilan, tabungan, bantuan untuk keluarga, dan kegiatan sosial. Di samping tiap baris, sediakan satu kolom untuk rencana dan satu kolom kosong untuk kenyataannya.
+
+Sisihkan tabungan pada awal bulan dan jangan mengandalkan sisa di akhir bulan. Kalau tujuannya masih banyak, urutan yang disarankan OJK untuk keluarga baru adalah dana darurat, rumah atau uang mukanya, lalu dana pensiun. Kalau kalian belum pernah membuat anggaran, buku [Literasi Keuangan](/books/literasi-keuangan/) menuntunnya dari dasar. Kalau kalian heran mengapa rencana yang rapi masih bobol oleh potongan harga, buku tentang [cara otak memutuskan soal uang](/books/psikologi-di-balik-keputusan-finansial-kita/) menjelaskan sebabnya.
+
+Tandai satu tanggal sebulan setelah pernikahan. Pada hari itu isi kolom kenyataannya, lalu ubah angka yang meleset.
+
+
+<!-- Chapter: 06_harta-bersama-dan-perjanjian-perkawinan -->
+
+## Harta Bersama dan Perjanjian Perkawinan
+
+Rumah yang dibeli setelah menikah umumnya milik berdua di mata hukum, siapa pun yang membayar dan nama siapa pun yang tertulis.
+
+Banyak orang berpegang pada nama di sertifikat atau pada bukti transfer. "Rumah ini punyaku, aku yang mencicil." Hukum perkawinan Indonesia memakai ukuran lain, yaitu kapan harta itu didapat dan dengan cara apa. Bab ini menjelaskan ukuran tersebut, utang yang ikut terbawa, dan perjanjian yang bisa kalian buat kalau ingin aturan yang berbeda. Isinya informasi umum, dicek pada Desember 2026. Untuk keadaan kalian sendiri, bertanyalah kepada notaris, yaitu pejabat yang berwenang membuat akta resmi.
+
+## Yang Didapat Bersama dan yang Dibawa Sendiri
+
+Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan membedakan dua jenis harta suami istri. Harta bersama adalah harta yang diperoleh selama perkawinan. Harta bawaan adalah harta yang sudah dimiliki masing-masing sebelum menikah. Hadiah dan warisan yang diterima salah satu dari kalian diperlakukan seperti harta bawaan, walaupun datangnya setelah menikah. Pemiliknya berhak penuh mengurusnya sendiri. Semua ini berlaku selama kalian tidak membuat kesepakatan lain (Pasal 35 dan 36).
+
+Seorang istri pernah meminta Mahkamah Konstitusi mengubah cara pandang itu. Ia ingin sumbangan masing-masing ikut diperhitungkan. Pada 12 Mei 2026 Mahkamah menolak permohonannya lewat Putusan Nomor 108/PUU-XXIV/2026 dan menegaskan bahwa harta bersama "tidak mempermasalahkan sumber harta". Artinya, tidak ditanyakan siapa yang mencari uangnya selama menikah. Orang yang tidak bergaji ikut memiliki rumah yang dibeli pada masa itu.
+
+Keadaannya tidak sejelas itu kalau harta bawaan ikut bercampur. Contohnya rumah yang dibeli sebelum menikah lalu dilunasi selama menikah, atau rumah yang dibeli selama menikah dengan uang warisan. Simpan bukti asal uangnya dan tanyakan kepada notaris.
+
+## Persetujuan Berdua dan Utang Keluarga
+
+Untuk harta bersama, undang-undang menulis bahwa "suami atau isteri dapat bertindak atas persetujuan kedua belah pihak" (Pasal 36 ayat 1). Dalam praktiknya, menjual rumah milik bersama, memberikannya kepada orang lain, atau menjadikannya jaminan utang memerlukan persetujuan kalian berdua, walaupun di sertifikat hanya ada satu nama.
+
+Pasangan Muslim juga memakai Kompilasi Hukum Islam, kumpulan aturan dari tahun 1991 yang biasa disingkat KHI. Bunyinya lebih tegas. Suami atau istri tidak boleh menjual atau memindahkan harta bersama tanpa persetujuan yang lain (Pasal 92), dan baru boleh menjadikannya jaminan utang kalau yang lain setuju (Pasal 91 ayat 4).
+
+Lalu bagaimana dengan utang? Misalkan satu orang menandatangani pinjaman untuk kebutuhan keluarga, sedangkan pasangannya tidak ikut tanda tangan. Mahkamah Agung pernah memutus soal semacam ini (Putusan Nomor 80 K/Sip/1976). Menurut putusan itu, utang untuk keluarga adalah tanggungan berdua, walaupun yang menandatanganinya satu orang. Pelunasannya diambil dari harta bersama lebih dulu. Kalau tidak cukup, harta pribadi pasangan yang tidak menandatangani bisa ikut dipakai.
+
+KHI menyusun urutan bagi pasangan Muslim (Pasal 93). Utang pribadi dibayar dari harta orang yang berutang. Utang untuk keluarga dibayar dari harta bersama, lalu dari harta suami, lalu dari harta istri. Karena itu, sepakati bahwa setiap pinjaman untuk keluarga dibicarakan sebelum ditandatangani, lalu catat siapa yang menandatangani dan untuk apa uangnya dipakai. Kalau pasanganmu memaksamu menandatangani pinjaman, baca [bab 4](04_tanda-hubungan-yang-tidak-aman.md).
+
+## Kalau Berpisah atau Salah Satu Meninggal
+
+Undang-Undang Perkawinan tidak menulis bahwa harta bersama selalu dibagi dua. Kalau terjadi perceraian, pembagiannya mengikuti hukum masing-masing, yaitu hukum agama, hukum adat, atau hukum lain yang berlaku bagi kalian (Pasal 37). Bagi pasangan Muslim aturannya jelas. Masing-masing berhak atas separuh, kecuali perjanjian perkawinan menentukan lain (KHI Pasal 97). Kalau salah satu meninggal, separuh harta bersama menjadi hak yang masih hidup (KHI Pasal 96), sedangkan bagian almarhum mengikuti aturan waris. Bagi pasangan Buddha, Hindu, Katolik, Khonghucu, Kristen Protestan, dan penghayat kepercayaan, tidak ditemukan satu angka yang ditulis undang-undang untuk semuanya. Jawabannya bergantung pada hukum yang berlaku bagi kalian, jadi tanyakan kepada notaris, atau tulis sendiri pembagiannya dalam perjanjian perkawinan.
+
+Rumah yang masih menjadi jaminan pinjaman menambah satu kesulitan lagi. Menurut Surat Edaran Mahkamah Agung Nomor 3 Tahun 2018, gugatan untuk membaginya di pengadilan agama tidak dapat diterima selama jaminannya belum lepas. Dalam sebuah putusan tahun 2025 (Nomor 296 K/Ag/2025), Mahkamah Agung lebih lentur. Bagian masing-masing ditetapkan lebih dulu, dan rumahnya baru dibagi setelah utang kepada bank lunas.
+
+## Perjanjian Sebelum atau Selama Menikah
+
+Perjanjian perkawinan adalah kesepakatan tertulis suami istri, terutama tentang harta. Orang sering menyebutnya perjanjian pranikah, padahal waktunya lebih longgar. Dulu ia hanya boleh dibuat sebelum atau pada hari pernikahan. Sejak 27 Oktober 2016, pasangan yang sudah menikah boleh membuatnya juga.
+
+Perubahan itu berawal dari seorang perempuan Indonesia yang bersuami warga negara asing. Orang asing tidak boleh memegang hak milik atau hak guna bangunan, dua jenis hak atas tanah. Karena harta suami istri bercampur, sang istri ikut terhalang. Ia membawa soal ini ke Mahkamah Konstitusi, dan lahirlah Putusan Nomor 69/PUU-XIII/2015. Aturan tanahnya sendiri tetap berlaku. Jadi, kalau salah satu dari kalian warga negara asing, temui notaris sejak awal.
+
+Isinya bisa mengatur harta mana yang dipisah atau dicampur, siapa yang mengurusnya, dan kesepakatan lain, selama tidak melanggar batas hukum, agama, dan kesusilaan. Bagi pasangan Muslim, pemisahan harta tidak menghapus kewajiban suami memenuhi kebutuhan rumah tangga (KHI Pasal 48). Pisah harta juga tidak otomatis membebaskanmu dari utang pasangan, terutama utang untuk kebutuhan keluarga. Perjanjian berlaku sejak hari pernikahan, kecuali kalian menulis lain. Mengubahnya perlu persetujuan berdua dan tidak boleh merugikan pihak ketiga, contohnya orang yang memberi pinjaman.
+
+Mengajukan perjanjian kepada pasangan bisa terasa seperti menuduh. Pada Juni 2018 pejabat kependudukan dan catatan sipil menyebut belum ada satu pun yang didaftarkan sejak putusan 2016. Keadaan sekarang bisa berbeda, tetapi wajar kalau kalian belum pernah melihat contohnya. Mulailah dari alasanmu sendiri. "Usahaku bisa rugi, dan aku tidak ingin rumah orang tuamu ikut terbawa. Menurutmu apa yang perlu kita lindungi?" Memutuskan untuk tidak membuatnya juga boleh, asalkan kalian tahu aturan yang berlaku. Jangan menandatangani perjanjian karena takut. Kalau kamu ditekan, mintalah bicara sendiri dengan notaris.
+
+## Mencatatkan Akta Perjanjian
+
+Setelah aktanya jadi di notaris, perjanjian perlu dicatat, supaya isinya juga berlaku bagi orang lain yang berurusan dengan harta kalian, misalnya pemberi pinjaman. Pasangan Muslim mencatatkannya di Kantor Urusan Agama (KUA), yang menulis nomor akta, nama notaris, dan tanggalnya di Akta Nikah dan Buku Nikah. Pasangan dengan agama lain pergi ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil), yang menambahkan catatan pinggir pada akta perkawinan. Siapkan KTP, kartu keluarga, dan salinan akta notaris yang sudah dilegalisasi beserta aslinya. Kalau sudah menikah, bawa juga buku nikah atau kutipan akta perkawinan, yaitu lembar bukti yang kalian pegang dari Disdukcapil. Daftar ini berasal dari surat edaran tahun 2017, jadi tanyakan dulu syarat terbarunya.
+
+## Mendata Barang Bawaan
+
+Buat tabel ini di satu kertas besar. Baris pertama hanya contoh.
+
+| Milikku sebelum menikah | Milikmu sebelum menikah | Akan dibeli bersama |
+|---|---|---|
+| motor, 2022, BPKB atas namaku | tabungan, rekening koran | uang muka rumah |
+| | | |
+
+Untuk setiap barang, tulis sejak kapan dimiliki, atas nama siapa, apa buktinya, dan sisa utangnya. Bukti bisa berupa sertifikat, kuitansi, rekening koran bertanggal sebelum pernikahan, atau surat hibah dan warisan. Di bawah tabel, tambahkan utang yang dibawa masing-masing, kepada siapa, berapa, dan sampai kapan.
+
+Tanda tangani berdua, lalu simpan salinannya. Lembar ini baru catatan bukti dan belum menjadi perjanjian perkawinan. Kalau kalian membuat perjanjian, daftar seperti ini sebaiknya dilampirkan pada akta notaris, menurut kajian Judiasih dan rekan-rekannya dari Universitas Padjadjaran (2018). Barang yang tidak tercatat bisa dianggap milik berdua ketika terjadi sengketa. Barang yang sedang menjadi jaminan pinjaman lebih baik tidak dimasukkan ke dalam harta yang dipisah, karena pemberi pinjaman masih punya hak atasnya.
+
+## Pertanyaan untuk Notaris
+
+- Hukum mana yang berlaku bagi harta kami kalau berpisah atau salah satu meninggal?
+- Bagaimana status rumah yang dibeli sebelum menikah dan dicicil sesudahnya?
+- Apakah kami memerlukan perjanjian, dan apa akibatnya bagi masing-masing?
+- Bagaimana dengan barang yang sedang menjadi jaminan pinjaman?
+- Sejauh mana perjanjian melindungi kami dari utang pasangan?
+- Berapa seluruh biayanya, apakah konsultasi awalnya gratis, dan siapa yang mengurus pencatatannya?
+
+
+<!-- Chapter: 07_mertua-orang-tua-dan-tempat-tinggal -->
+
+## Mertua, Orang Tua, dan Tempat Tinggal
+
+Setelah menikah, keluarga pasangan ikut masuk ke hidupmu, terutama kalau kalian tinggal serumah dengan orang tua atau mertua.
+
+Seorang perempuan Jawa berusia 28 tahun semula ingin punya rumah sendiri. Ia akhirnya tinggal bersama orang tua suaminya di Jawa Tengah. Ketika ia hamil kembar, rumah yang ramai itu menjadi pertolongan besar. Saat ia kelelahan mengurus anak, keluarga suaminya ikut memandikan dan menjaga. Di rumah yang sama ia pernah menangis karena dilarang menggendong bayinya. Waktu ia memberi stimulasi untuk perkembangan anaknya, ia ditegur "ojo diteruske", artinya jangan diteruskan.
+
+Untuk kebanyakan hal ia memilih diam. Soal anak, ia membantah. Suaminya mau mendengar, membelanya, dan menyampaikan pesan antara dirinya dan keluarga. Ia menyebut suaminya "narahubung", orang yang menghubungkan dua pihak, dan ia tidak merasa disalahkan.
+
+Cerita itu datang dari wawancara Fadhilah dan rekan-rekannya (2026). Di dalamnya ada hampir semua hal yang perlu kalian bicarakan sebelum memilih tempat tinggal. Rumah keluarga bisa menolong dan menyesakkan pada minggu yang sama, dan banyak hal bergantung pada orang yang berdiri di tengah.
+
+## Pengalaman Lima Menantu Lain
+
+Dalam wawancara yang sama ada dua perempuan lain. Yang berusia 38 tahun menganggap mertuanya ibu kedua. Ia senang karena nasihat datang ketika diminta, dan ia mengikuti pilihan sekolah dari mertuanya sebab ia sendiri belum mengenal daerah itu. Yang berusia 24 tahun lebih sering mendengar sindiran, contohnya tentang rumah kotor yang dibiarkan. Ia merasa hanya dirinya yang dikoreksi, lalu mulai menjaga jarak dan memilih kata.
+
+Menantu laki-laki mengalami hal serupa. Putri dan Priadi (2024) mewawancarai tiga laki-laki yang tinggal dengan orang tua istrinya di Jakarta dan Bekasi pada 2019. Yang berusia 33 tahun berpenghasilan tidak menentu, dan ia mendengar secara tidak langsung bahwa ayah mertuanya membandingkannya dengan menantu lain yang penghasilannya lebih tinggi. Ia ikut mengerjakan pekerjaan rumah, dan masakannya dipuji mertuanya. Yang berusia 35 tahun berkali-kali dikirimi iklan rumah oleh mertuanya dan membacanya sebagai isyarat untuk pindah. Ia juga mengurangi hobinya melukis karena takut mengganggu. Yang termuda, 27 tahun, kekurangan ruang dan privasi. Ia dan istrinya akhirnya memakai penitipan anak karena cara mengasuh mereka berbeda dari cara mertuanya. Ketiganya merasa privasinya berkurang.
+
+Enam orang terlalu sedikit untuk mewakili menantu di Indonesia. Pengalaman mereka berguna sebagai daftar hal yang bisa kalian tanyakan lebih awal, yaitu bagaimana nasihat disampaikan, siapa yang ditegur, siapa yang memutuskan soal anak, dan di mana seseorang bisa sendirian sebentar.
+
+## Serumah, Berdekatan, atau Rumah Sendiri
+
+Tinggal bersama orang tua setelah menikah adalah hal biasa di Indonesia. Banyak pasangan baru melakukannya selama beberapa bulan atau beberapa tahun, dan masa itu memberi mereka waktu untuk menabung (Nobles dan Buttenheim, 2008). Di sejumlah daerah, adat ikut menentukan rumah mana yang ditempati lebih dulu.
+
+Setiap pilihan punya untung dan ruginya. Tinggal serumah menghemat sewa dan menyediakan bantuan, sekaligus mengurangi privasi dan suara kalian dalam urusan rumah. Data dari Indonesia dan tiga negara tetangga di Asia Tenggara menunjukkan bahwa istri yang tinggal dengan keluarga suami kurang ikut mengambil keputusan dibandingkan istri di rumah sendiri, sedangkan istri yang tinggal dengan orang tuanya sendiri lebih ikut menentukan (Khalil dkk., 2024). Penelitian itu belum membuktikan bahwa tempat tinggallah penyebabnya. Tetap saja, tanyakan apa yang dibutuhkan orang yang akan menjadi pendatang di rumah itu. Tinggal berdekatan memberi pintu sendiri dan membuat bantuan mudah dijangkau. Tinggal jauh memberi keleluasaan, dan kalian perlu menyiapkan sendiri penjaga anak serta orang yang bisa dipanggil saat sakit.
+
+Undang-Undang Perkawinan meminta suami istri punya tempat kediaman yang ditentukan bersama (Pasal 32). Keputusan ini milik kalian berdua, walaupun orang tua boleh didengar pendapatnya. Kalau uang belum memungkinkan untuk pindah, kalian masih bisa memilih aturan di rumah itu dan kapan membicarakannya lagi.
+
+Orang tua yang menua juga perlu masuk perhitungan, karena suatu hari mungkin mereka yang memerlukan rumah dan bantuan kalian. Kalau sekarang salah satu orang tua bergantung pada kiriman kalian, masukkan jumlahnya ke lembar keuangan di [bab 5](05_membuka-gaji-utang-dan-tabungan.md).
+
+## Mengira Diri Sudah Dekat dengan Mertua
+
+Sebuah proyek penelitian di Amerika Serikat mengikuti selama bertahun-tahun pasangan yang menikah pada 1986 (Fiori dkk., 2021). Suami dan istri sama-sama ditanya seberapa dekat sang suami dengan keluarga istrinya. Pada 36 pasangan, suami merasa dekat sedangkan istrinya melihat sebaliknya. Dari 36 pasangan itu, 26 akhirnya bercerai, atau 72%. Di antara semua pasangan, angkanya 46%.
+
+Kelompoknya kecil dan tinggal di satu wilayah. Beda jawaban juga tidak terbukti menyebabkan perceraian, jadi angka itu tidak menebak masa depan kalian. Yang layak kalian pinjam adalah pertanyaannya. Pada saat yang tenang, tanyakan kepada pasanganmu, "Menurutmu, seberapa dekat aku dengan keluargamu?" Lalu bertukar giliran. Kalau jawaban kalian berbeda, minta satu contoh kejadian yang membuatnya berpikir begitu.
+
+## Batas yang Disepakati Berdua
+
+Latihan ini untuk hubungan yang aman. Kalau kamu takut pada pasanganmu atau pada orang di rumahnya, buka [bab 4](04_tanda-hubungan-yang-tidak-aman.md) sendirian lebih dulu.
+
+Masing-masing menulis angka 1 sampai 7 di selembar kertas. Tanpa melihat kertas pasangan, beri huruf S untuk "sudah jelas", B untuk "perlu dibahas", dan K untuk "aku keberatan".
+
+1. Berapa lama kita tinggal di sana, dan apa tanda bahwa waktunya pindah.
+2. Uang apa yang kita tanggung, seperti listrik, belanja, atau perbaikan rumah.
+3. Siapa memakai dapur dan mengerjakan apa.
+4. Kamar, ketukan pintu, dan waktu untuk berdua.
+5. Tamu, saudara yang menginap, dan siapa yang memegang kunci.
+6. Siapa yang memberi kata akhir tentang makan, tidur, dan sekolah anak.
+7. Apa yang kita lakukan kalau orang tua sakit atau tidak bisa tinggal sendiri.
+
+Kalau kalian akan tinggal terpisah, ganti nomor 1 sampai 3 dengan jadwal berkunjung, hari raya, dan uang bulanan. Buka kertasnya bersamaan. Mulailah dari nomor yang mendapat huruf K, karena keberatan lebih mudah dibicarakan sebelum koper dipindahkan. Untuk setiap nomor, tulis satu kalimat kesepakatan. Pilih tiga yang perlu diketahui orang tua, lalu tentukan kapan menyampaikannya.
+
+## Siapa yang Bicara kepada Siapa
+
+Pegang satu aturan yang mudah diingat. Masing-masing bicara kepada orang tuanya sendiri. Kamu lebih mengenal cara orang tuamu menerima permintaan, dan pasanganmu tidak perlu menanggung risiko dianggap menantu yang membantah. Suami dari perempuan yang hamil kembar tadi melakukan hal ini, dan menantu laki-laki berusia 27 tahun itu juga menitipkan keluhannya lewat istrinya.
+
+Sebelum menjadi penyambung pesan, jadilah pendengar. Ketika pasanganmu mengeluh tentang ibumu, tahan dulu kalimat "maksudnya baik". Tanyakan apa yang terjadi dan apa yang ia inginkan. Setelah itu, sampaikan keputusan sebagai milik berdua. Misalnya, pasanganmu terganggu karena kamar sering dibuka tanpa diketuk. Kepada orang tuamu, katakan, "Bu, kami minta pintunya diketuk dulu, ya." Kata "kami" mencegah pasanganmu menjadi pihak yang dituduh.
+
+Kadang aturan ini tidak bisa dipakai. Orang tuamu mungkin sudah tiada, atau hubunganmu dengan mereka sulit. Kalau perlu perantara, pilihlah kerabat yang kamu percaya. Kalau pasanganmu belum berani bicara kepada orang tuanya, sepakati dulu satu kalimat pendek yang akan ia sampaikan.
+
+Sampaikan juga hal yang baik. Menantu yang mendengar bahwa masakannya dipuji, atau orang tua yang tahu bantuannya dihargai, akan lebih mudah menerima permintaan yang sulit.
+
+
+<!-- Chapter: 08_siapa-mengerjakan-apa-di-rumah -->
+
+## Siapa Mengerjakan Apa di Rumah
+
+Pekerjaan rumah perlu dibagi dengan sadar, termasuk bagian yang tidak terlihat seperti mengingat, merencanakan, dan memeriksa.
+
+Kantong sampah tinggal satu. Gas habis ketika nasi belum matang. Keran menetes sejak minggu lalu, iuran lingkungan jatuh tempo besok, dan kado untuk pernikahan sepupu belum dibeli. Hal-hal seperti ini jarang disebut saat orang membayangkan hidup berumah tangga, padahal harus ada yang mengurusnya. Kalau tidak dibicarakan, bisa jadi hanya satu orang yang diam-diam mengingat semuanya. Bab ini membahas cara membagi pekerjaan rumah, cara membagi kerja mencari nafkah, dan cara mengetahui apakah pembagiannya terasa adil bagi kalian berdua.
+
+## Jam Kerja di Rumah dan di Luar Rumah
+
+Badan Pusat Statistik (BPS) pernah meminta anggota 4.000 rumah tangga di 34 provinsi mencatat pemakaian waktu mereka dalam sehari. Hasil tahun 2023 itu memperlihatkan bahwa 95,9% perempuan mengerjakan pekerjaan rumah tanpa upah pada hari pencatatan, dibandingkan 56,3% laki-laki. Perempuan yang mengerjakannya menghabiskan rata-rata hampir 4,5 jam. Laki-laki yang mengerjakannya menghabiskan kurang dari 2 jam.
+
+Pembicaraan yang jujur juga perlu menghitung kerja di luar rumah. Pada hari yang sama, 74,1% laki-laki melakukan kerja berbayar dengan rata-rata hampir 9 jam, sedangkan 41,9% perempuan melakukannya dengan rata-rata sekitar 7 jam. Kelelahan karena kerja di luar dan kelelahan karena kerja di rumah sama-sama nyata. Kesulitan muncul ketika yang dihitung hanya salah satunya.
+
+Bahasa ikut membentuk pembagian. Dalam wawancara dengan sepuluh pasangan Muslim di Jawa dan Aceh (Kiram, 2025), para suami sering menyebut memasak, bersih-bersih, atau mengasuh anak sebagai "membantu" istri. Kata itu menyiratkan bahwa pekerjaannya milik orang lain. Ada juga suami yang memasukkan bersih-bersih dan mengasuh anak ke dalam kewajibannya sendiri. Coba dengarkan kata yang kalian pakai sendiri selama beberapa hari ini.
+
+## Empat Langkah di Balik Satu Kado
+
+Daminger (2019), seorang sosiolog, mewawancarai 35 pasangan berpendidikan tinggi di Amerika Serikat yang sudah punya anak dan menemukan bahwa pekerjaan rumah punya bagian yang terjadi di kepala. Misalnya kado untuk sepupu tadi. Sebelum kado itu berpindah tangan, ada empat langkah yang harus dikerjakan seseorang.
+
+1. **Menyadari.** Ingat bahwa pernikahannya hari Sabtu dan kadonya belum ada.
+2. **Mencari pilihan.** Menimbang uang tunai, alat dapur, atau patungan dengan saudara.
+3. **Memutuskan.** Memilih satu dan menentukan harganya.
+4. **Memeriksa.** Memastikan barangnya datang, dibungkus, dan dibawa.
+
+Pada pasangan-pasangan itu, keputusan diambil kurang lebih bersama. Langkah menyadari dan memeriksa lebih banyak jatuh kepada perempuan. Sering kali suami dan istri sama-sama tidak melihatnya sebagai pekerjaan, padahal bagian ini kerap menjadi sumber gesekan.
+
+Orang yang berkata "bilang saja kalau perlu dibantu" masih meninggalkan langkah pertama dan terakhir di pundak pasangannya. Lebih ringan kalau satu tugas diserahkan utuh. Yang memegang urusan gas, contohnya, juga memantau kapan gas hampir habis dan memastikan tabung baru sudah terpasang.
+
+## Adil Menurut Kalian Berdua
+
+Pembagian yang adil belum tentu sama rata. Penelitian terhadap 487 pasangan Amerika Serikat yang punya anak menemukan bahwa perempuan yang mengerjakan sebagian besar pekerjaan rumah kurang puas dengan hubungannya dibandingkan perempuan yang berbagi (Carlson dkk., 2020). Sebagian besar selisih itu ternyata berkaitan dengan apakah pembagiannya terasa adil, dan juga dengan seberapa baik pasangannya berkomunikasi. Tampaknya dua hal itu lebih berpengaruh daripada siapa mengerjakan berapa banyak. Semua jawaban diambil pada satu waktu, jadi arah sebab dan akibatnya belum pasti.
+
+Rasa tidak adil juga mudah luput dari orang yang diuntungkan. Dalam survei daring tahun 2008 yang diisi sukarela oleh 10.236 pembaca sebuah situs berita Amerika Serikat, 41,9% perempuan dan 15,7% laki-laki merasa pembagian pekerjaan rumah tidak adil bagi dirinya (Gillespie dkk., 2019). Orang yang merasa dirugikan cenderung kurang puas. Pada orang yang mengakui bahwa pasangannya dirugikan, kepuasan yang lebih rendah itu tidak terlihat. Jadi, seseorang bisa merasa hubungannya baik-baik saja sementara pasangannya tidak.
+
+Karena itu, jangan menunggu keluhan. Tanyakan, "Apakah pembagian ini terasa adil buatmu?" Tanyakan juga ketika kamu merasa semuanya baik-baik saja.
+
+## Kalau Salah Satu Berhenti Bekerja Setelah Punya Anak
+
+Pembagian yang tampak seimbang sebelum menikah bisa berubah setelah ada anak. Survei jangka panjang di Indonesia menunjukkan bahwa sekitar 20% perempuan yang bekerja sebelum kelahiran pertama sudah tidak bekerja setahun sesudahnya. Di antara perempuan dengan pekerjaan formal bergaji, angkanya 38% (Cameron dkk., 2023). Kelahiran yang dihitung terjadi sampai tahun 2014, jadi keadaan sekarang bisa berbeda.
+
+Masuk lagi ke dunia kerja memakan waktu. Dari perempuan yang tidak bekerja pada tahun setelah kelahiran pertama, sekitar 45% sudah bekerja lima tahun kemudian. Setelah sepuluh tahun, sedikit di atas 30% masih belum bekerja. Data itu tidak bisa membedakan mana yang memilih di rumah dan mana yang tidak punya pilihan. Kalian bisa membedakannya, asalkan dibicarakan. Kalau salah satu akan berhenti, siapa orangnya, berapa lama, dari mana uangnya, dan apa yang disiapkan supaya ia bisa kembali?
+
+Sepakat berhenti berbeda dengan dilarang bekerja. Kalau kamu tidak bebas menolak permintaan untuk berhenti, atau pertanyaan di bab ini membuatmu takut pada reaksi pasanganmu, buka [bab 4](04_tanda-hubungan-yang-tidak-aman.md) lebih dulu.
+
+Undang-Undang Perkawinan menyatakan hak dan kedudukan suami dan istri seimbang (Pasal 31). Undang-undang yang sama menyebut suami sebagai kepala keluarga yang melindungi istri dan memenuhi keperluan rumah tangga sesuai kemampuannya, dan istri sebagai ibu rumah tangga yang mengatur urusan rumah sebaik-baiknya (Pasal 31 dan 34). Keyakinan dan kebiasaan keluarga kalian mungkin punya pandangan sendiri. Bicarakan apa artinya untuk hari Senin sampai Minggu di rumah kalian.
+
+## Catatan Pekerjaan Selama Seminggu
+
+Mulailah pada hari yang sama dan berhenti setelah tujuh hari. Masing-masing menyalin lembar ini dan mengisinya sebelum tidur, paling lama lima menit.
+
+| Pekerjaan | Siapa yang ingat | Siapa yang mengerjakan |
+|---|---|---|
+| cuci piring | | |
+| belanja dapur | | |
+| bayar tagihan | | |
+| | | |
+
+Kalau kalian belum serumah, catat pekerjaan di tempat tinggal masing-masing. Tulis juga pekerjaan yang selama ini dikerjakan orang lain untukmu, karena setelah menikah harus ada yang mengambilnya.
+
+Pada hari kedelapan, sediakan waktu satu jam. Gabungkan kedua lembar menjadi satu daftar. Beri tanda bintang pada tugas yang belum pernah kamu sadari. Lalu bagilah tugas secara utuh, dari menyadari sampai memeriksa, dengan mempertimbangkan jam kerja, tenaga, dan apa yang paling tidak disukai masing-masing. Tugas yang sama-sama dihindari bisa digilir setiap minggu. Tutup dengan bertanya, "Apakah pembagian ini terasa adil buatmu?" Dengarkan jawabannya sampai selesai.
+
+## Pembagian yang Bisa Ditinjau Lagi
+
+Daftar yang kalian buat minggu ini cocok untuk hidup kalian sekarang. Pekerjaan baru, pindah rumah, orang tua yang sakit, atau kelahiran anak akan membuatnya usang. Tulis tanggal peninjauan di bawah daftar, tiga bulan dari sekarang, dan tambahkan satu aturan, yaitu siapa pun boleh meminta peninjauan lebih awal tanpa harus menunggu marah.
+
+
+<!-- Chapter: 09_pemeriksaan-kesehatan-untuk-calon-pengantin -->
+
+## Pemeriksaan Kesehatan untuk Calon Pengantin
+
+Sebelum menikah, kalian berdua perlu memeriksakan kesehatan, dan bab ini menjelaskan apa yang diperiksa serta cara membicarakan hasilnya.
+
+Kunjungan ke puskesmas biasanya sederhana. Di rumah, kamu mendaftar lewat ponsel dan mengisi kuesioner tentang kesehatanmu. Di puskesmas, kamu menunjukkan KTP atau KK, menjawab beberapa pertanyaan, lalu petugas mengambil sedikit darah. Setelah itu seorang tenaga kesehatan menerangkan artinya. Hasilnya juga dikirim ke ponselmu. Yang mudah terlupa adalah sepakat sebelum berangkat. Kalau ada yang perlu ditindaklanjuti, siapa yang tahu lebih dulu, dan bagaimana kalian saling memberi tahu?
+
+Bab ini memberi bekal untuk pertanyaan itu. Isinya informasi umum yang diperiksa pada Desember 2026. Untuk keadaan tubuhmu sendiri, dokter dan bidanlah tempat bertanya.
+
+## Layanan Gratis untuk Kalian Berdua
+
+Peraturan Menteri Kesehatan Nomor 2 Tahun 2025 mewajibkan semua calon pengantin, perempuan maupun laki-laki, menjalani pemeriksaan kesehatan. Tempatnya bisa puskesmas atau fasilitas lain yang memenuhi standar. Sesudahnya kalian menerima surat keterangan yang dipakai saat mengurus pernikahan. Pasal-pasal yang dibaca untuk buku ini tidak menyebut satu pun hasil yang membuat orang dilarang menikah. Kalau kamu khawatir isi surat itu dibaca orang lain, tanyakan kepada petugas apa saja yang tertulis di sana.
+
+Biayanya bisa nol. Dalam program Cek Kesehatan Gratis tahun 2026, calon pengantin diperiksa untuk HIV dan sifilis, dua infeksi yang dapat menular lewat hubungan seksual. Kamu dan pasanganmu sama-sama menjalani kedua tes itu. Calon pengantin perempuan juga diperiksa kadar hemoglobinnya untuk mengetahui anemia, yaitu kurang darah, dan ditanya riwayat imunisasi tetanusnya. Buku imunisasi lama akan sangat menolong di sini.
+
+Kamu bisa mendaftar lewat aplikasi SATUSEHAT Mobile, lewat WhatsApp Kementerian Kesehatan di 0812-7887-8812, atau langsung di puskesmas. Kamu tidak harus menjadi peserta JKN (BPJS Kesehatan). Meski begitu, kartu yang aktif berguna kalau ternyata kamu butuh pengobatan lanjutan. Telepon dulu puskesmasnya untuk menanyakan jadwal dan syarat. Tanyakan juga pemeriksaan apa yang ditambahkan di daerahmu.
+
+Mungkin petugas juga menyebut Elsimil, aplikasi pemerintah untuk edukasi dan pendampingan kesiapan menikah dan hamil. Tidak ditemukan aturan yang menjadikannya syarat menikah, jadi tanyakan apakah daerahmu memakainya.
+
+## Pemeriksaan yang Perlu Kamu Minta
+
+Daftar untuk calon pengantin memang pendek. Pada kunjungan yang sama kamu bisa meminta pemeriksaan lain. Orang dewasa berhak atas pemeriksaan umum gratis setahun sekali. Isinya bergantung pada umur. Untuk usia 18 sampai 29 tahun, antara lain tekanan darah, gula darah, gigi, tuberkulosis, hepatitis B dan C, serta pertanyaan tentang depresi dan kecemasan.
+
+Mintalah tes hepatitis B pada hari yang sama. Infeksi hati ini menular lewat darah dan cairan tubuh, termasuk saat berhubungan seks, dan vaksinnya memberi perlindungan hampir 100% menurut Organisasi Kesehatan Dunia (WHO, 2026). Kalau salah satu dari kalian ternyata membawa virusnya, pasangannya bisa dites dan divaksin. Tanyakan kapan perlindungannya mulai bekerja dan apa yang perlu dijaga sebelum itu.
+
+Jawab juga pertanyaan soal kesehatan jiwa dengan jujur. Riwayat cemas atau depresi pantas dibicarakan, sama seperti riwayat asma.
+
+Kalau kalian ingin segera punya anak, tanyakan pula soal asam folat. WHO menyarankan suplemen ini diminum setiap hari oleh perempuan sejak mulai mencoba hamil sampai usia kehamilan 12 minggu, untuk menurunkan risiko kelainan otak dan tulang belakang pada janin. Bidan atau dokter akan memberi tahu jenis dan takarannya.
+
+## Talasemia, Kelainan Darah yang Bisa Menurun ke Anak
+
+Talasemia adalah kelainan darah yang diturunkan orang tua kepada anak. Bentuk beratnya dapat membuat seseorang membutuhkan transfusi berulang. Pemeriksaan ini tidak ada dalam daftar calon pengantin 2026, jadi kamu harus memintanya sendiri.
+
+Talasemia mudah terlewat karena ada orang yang hanya membawa sifatnya. Pembawa sifat bisa menurunkan sifat itu kepada anak, sedangkan dirinya biasanya sehat dan tidak merasakan apa pun. Jumlahnya diperkirakan 3 sampai 10% penduduk Indonesia (Kementerian Kesehatan, 2023). Yang perlu diwaspadai adalah kalau kalian dua-duanya pembawa sifat. Setiap kehamilan membawa peluang 25%, atau satu dari empat, untuk anak dengan talasemia. Peluang itu terulang utuh pada kehamilan berikutnya, berapa pun anak yang sudah lahir.
+
+Mengetahuinya butuh dua langkah. Pertama, hitung darah lengkap di puskesmas atau klinik untuk melihat apakah sel darah merah lebih kecil dan lebih pucat. Kalau ada tanda ke sana, analisis hemoglobin di laboratorium yang lebih besar memastikannya. Kalau hasil pertama normal, tanyakan apakah itu sudah cukup untuk memastikan kamu bukan pembawa sifat. Tanyakan juga biayanya.
+
+Karena risiko tadi, Kementerian Kesehatan menganjurkan sesama pembawa sifat sedapat mungkin tidak menikah. Ini anjuran. Dalam aturan yang dibaca untuk buku ini tidak ada larangannya. Pedoman kementerian menyebut bayi tabung dan adopsi sebagai pilihan bagi pasangan yang memutuskan menikah. Dokter dapat menerangkan pilihan lain, termasuk pemeriksaan selama kehamilan atau hidup tanpa anak. Setiap pilihan punya sisi medis, biaya, dan keyakinan. Bicarakan dengan dokter yang memberi penjelasan lengkap tanpa mendorong ke satu jawaban, lalu putuskan berdua.
+
+## HIV dan Kerahasiaan Hasil
+
+Rasa takut pada tes ini bisa dimengerti, apalagi kalau kamu tumbuh dengan cerita bahwa HIV selalu berakhir dengan kematian. HIV memang belum bisa disembuhkan, tetapi dengan pengobatan orang dapat hidup sehat dan beraktivitas seperti biasa. Orang yang rutin berobat sampai virusnya tidak lagi terdeteksi tidak menularkannya kepada pasangan seksual (WHO, 2026). Dokterlah yang memastikan keadaan itu, dan pasangan yang negatif dapat bertanya tentang obat pencegahan bernama PrEP.
+
+Hasil tes cepat yang reaktif, artinya memberi tanda adanya infeksi, belum menjadi jawaban akhir. Tes kedua dan ketiga akan menyusul. Hasil negatif pun belum tentu pasti, karena infeksi yang baru terjadi bisa belum terbaca sampai 28 hari. Kalau dalam sebulan terakhir ada kejadian yang mungkin menularkan HIV, misalnya hubungan seks tanpa kondom, katakan kepada petugas supaya tesnya diulang.
+
+Data kesehatanmu dilindungi Undang-Undang Kesehatan tahun 2023, dengan pengecualian seperti penegakan hukum dan penanggulangan wabah. Yang membagikannya kepada pasangan, dan kelak kepada keluarga, adalah kamu sendiri. Sebaiknya kalian berjanji sejak awal untuk saling membuka hasil yang bisa memengaruhi tubuh pasangan, sebab ia perlu tahu untuk menjaga dirinya. Kalau membayangkan pasanganmu membaca hasil itu membuatmu takut akan keselamatanmu, sampaikan kepada petugas, tanyakan cara menerima hasil selain lewat ponsel, dan baca [bab 4](04_tanda-hubungan-yang-tidak-aman.md) lebih dulu.
+
+## Jadwal Periksa Kalian
+
+Usahakan pergi beberapa bulan sebelum hari pernikahan. Ini saran buku ini, dan alasannya praktis. Tes yang hasilnya belum jelas kadang diulang setelah 14 hari, imunisasi tetanus diberikan bertahap, dan anemia ringan diperiksa lagi setelah sekitar sebulan. Kalau pernikahanmu tinggal sebentar lagi, tetaplah pergi. Duduklah berdua setengah jam dengan kertas dan pena, lalu kerjakan lima langkah ini.
+
+1. Pilih satu tanggal dan satu puskesmas. Tulis siapa yang menelepon untuk menanyakan jadwal.
+2. Masing-masing menulis daftar bawaan, yaitu KTP atau KK, catatan imunisasi, daftar obat dan alergi, serta penyakit yang pernah dialami.
+3. Bagi tugas bertanya kepada keluarga sendiri. Adakah kelainan darah, transfusi berulang, diabetes, darah tinggi, gangguan jiwa, atau anak yang meninggal saat kecil? Jelaskan bahwa pertanyaanmu untuk pemeriksaan, dan terima kalau ada yang tidak ingin menjawab.
+4. Tulis tes tambahan yang akan kalian minta. Hepatitis B dan pemeriksaan pembawa sifat talasemia layak ada di urutan atas.
+5. Sepakati cara membuka hasil. Tentukan harinya, apakah masing-masing membaca sendiri dulu, dan siapa di luar kalian yang boleh tahu.
+
+Setelah selesai, tukarkan bagian yang sudah siap kamu bagikan. Tambahkan satu kalimat yang ingin kamu dengar dari pasanganmu seandainya hasilmu kurang baik.
+
+## Setelah Hasilnya Keluar
+
+Untuk pemeriksaan calon pengantin sudah ada langkah lanjutannya. Orang dengan sifilis diobati, tidak berhubungan seks selama pengobatan, lalu diperiksa ulang. Tanyakan kepada petugas kapan kalian aman berhubungan lagi. HIV yang sudah dipastikan diikuti konseling dan pengobatan, termasuk pendampingan supaya orang itu dapat memberi tahu calon pasangannya sendiri. Hepatitis B, kalau kalian memintanya dan hasilnya reaktif, serta anemia berat dirujuk ke fasilitas yang lebih lengkap.
+
+Kertas dari puskesmas memberi tahu apa yang perlu dirawat. Keputusan tentang pernikahan tetap ada pada kalian, dan boleh diambil perlahan. Kalian boleh menggeser tanggal, menunda kehamilan sambil berobat, atau meminta satu pertemuan lagi dengan dokter.
+
+Kalau hasil pasanganmu yang mengejutkan, mulailah dengan bertanya bagaimana perasaannya. Penjelasan medis bisa kalian dengarkan bersama keesokan harinya. Simpan hasilnya di tempat aman, dan mintalah izin sebelum menceritakannya kepada siapa pun.
+
+
+<!-- Chapter: 10_seks-kontrasepsi-dan-rencana-punya-anak -->
+
+## Seks, Kontrasepsi, dan Rencana Punya Anak
+
+Bab ini membahas tiga hal yang sering dianggap sudah jelas sebelum menikah, yaitu persetujuan untuk seks, kontrasepsi, dan rencana punya anak.
+
+Orang bisa masuk ke pernikahan dengan anggapan yang tidak pernah diucapkan. Yang satu mengira menikah berarti selalu bersedia. Yang lain mengira semua orang ingin segera punya anak. Selama belum diucapkan, tidak ada yang tahu bahwa pasangannya mungkin berpikir lain. Bab ini memberi bahan untuk mengucapkannya dengan bahasa yang terang.
+
+Pertanyaan di bagian akhir dikerjakan berdua hanya kalau kamu merasa aman berkata jujur kepada pasanganmu. Kalau tidak, mulailah dari [bab 4](04_tanda-hubungan-yang-tidak-aman.md).
+
+## Persetujuan di Dalam Pernikahan
+
+Upacara pernikahan, apa pun agamanya, tidak menghapus hak seseorang atas tubuhnya. Setelah menikah, kamu masih boleh menolak, dan pasanganmu juga.
+
+Hukum Indonesia, yang diperiksa pada Desember 2026, sejalan dengan itu. Undang-undang tentang kekerasan dalam rumah tangga tahun 2004 sudah menggolongkan hubungan seks yang dipaksakan kepada anggota rumah tangga sebagai kekerasan seksual. Kitab Undang-Undang Hukum Pidana yang baru memperlakukan pemaksaan dengan kekerasan atau ancaman di dalam pernikahan sebagai perkosaan. Perkaranya diproses kalau pasangan yang menjadi korban mengadu. Desakan tanpa kekerasan atau ancaman mungkin tidak termasuk pasal itu. Meski begitu, kata setuju yang keluar karena takut dimarahi atau lelah dibujuk belum merupakan persetujuan. Kalau kamu mengalaminya, bantuan di bab 4 juga untukmu.
+
+Dalam keseharian, persetujuan jarang berupa pernyataan resmi. Ia terdengar ketika seseorang bertanya apakah pasangannya mau, lalu menerima jawabannya tanpa wajah masam. Bicarakan sebelum menikah bagaimana kalian ingin menolak dan ditolak. "Aku capek, malam ini pelukan saja, ya." Kalimat seperti itu lebih mudah diterima kalau kalian pernah membahasnya di hari yang tenang.
+
+## Pengalaman Pertama dan Rasa Sakit
+
+Malam pertama dibebani banyak mitos, dan salah satu yang melukai adalah soal selaput dara. Menurut pernyataan bersama Organisasi Kesehatan Dunia (WHO) dan dua badan PBB lain pada 2018, tidak ada pemeriksaan yang bisa membuktikan seorang perempuan pernah berhubungan seks. Bentuk selaput dara berbeda-beda sejak semula, dan banyak perempuan tidak berdarah saat pertama kali. Seprai yang bersih tidak membuktikan apa pun tentang masa lalu seseorang.
+
+Rasa sakit juga tidak perlu ditahan demi menyenangkan pasangan. Penyebabnya bisa tubuh yang belum siap, kurang pelumas alami, gugup, atau infeksi. Pelan-pelan, berhenti ketika diminta, dan memakai pelumas berbahan air sering menolong. Kalau sakitnya terus datang, periksakan ke bidan atau dokter. Ada kondisi bernama vaginismus, ketika otot vagina mengencang sendiri, dan kondisi itu bisa diobati.
+
+Tidak ada yang mengharuskan kalian berhubungan seks malam itu juga. Malam pertama boleh dipakai untuk tidur setelah seharian berdiri menyalami tamu.
+
+## Memilih Kontrasepsi Bersama
+
+Kontrasepsi adalah cara mencegah kehamilan. Alat yang sama bisa bekerja sangat baik di atas kertas dan kurang baik di rumah, sebab orang lupa, terlambat, atau salah pakai. Menurut layanan kesehatan Inggris, NHS (2024), pil yang diminum sempurna mencegah kehamilan pada lebih dari 99 dari 100 perempuan dalam setahun. Dalam pemakaian sehari-hari, ketika orang kadang lupa, angkanya 91. Inilah angka pemakaian sehari-hari untuk beberapa cara:
+
+| Cara | Tidak hamil dalam setahun, dari 100 perempuan | Yang perlu diketahui |
+|---|---|---|
+| Implan atau IUD | Lebih dari 99 | Dipasang tenaga kesehatan, bertahan lama |
+| Suntik | Sekitar 94 | Perlu kembali tepat waktu |
+| Pil | Sekitar 91 | Diminum teratur sesuai petunjuk |
+| Kondom laki-laki | Sekitar 82 | Dipakai benar setiap kali |
+
+IUD adalah alat kecil yang dipasang di dalam rahim, sedangkan implan dipasang di bawah kulit. Ada pula sterilisasi, yaitu tubektomi pada perempuan dan vasektomi pada laki-laki. Cara ini sangat efektif dan dimaksudkan untuk selamanya, jadi cocok hanya kalau kalian yakin tidak ingin punya anak lagi. Metode kalender dan senggama terputus kurang dapat diandalkan dibanding cara dalam tabel.
+
+Dari semua cara itu, hanya kondom yang sekaligus melindungi dari infeksi menular seksual, termasuk HIV. Laki-laki punya dua metode sendiri, yakni kondom dan vasektomi, sehingga kontrasepsi tidak otomatis menjadi tugas tubuh perempuan. WHO juga menegaskan bahwa kontrasepsi modern tidak menyebabkan mandul. Sterilisasi berbeda, karena memang dimaksudkan mengakhiri kesuburan.
+
+Keputusan akhir ada pada orang yang tubuhnya memakai alat itu. Memaksa orang lain memakai kontrasepsi dengan ancaman atau tipuan adalah tindak pidana menurut undang-undang tentang kekerasan seksual tahun 2022. Datanglah berdua ke bidan atau dokter, ceritakan riwayat kesehatan dan rencana kalian, lalu dengarkan pilihan yang cocok. Kalau kamu tidak leluasa bicara di depan pasanganmu, mintalah waktu berbicara sendiri.
+
+## Kontrasepsi dalam Ajaran Agama
+
+Ajaran agama memandang kontrasepsi dengan cara yang tidak sama, dan dua orang yang seiman pun bisa memegang pendapat berbeda. Urutan di bawah ini hanya menurut abjad.
+
+- **Buddha.** Tinjauan medis Srikanthan dan Reid (2008) mencatat bahwa kontrasepsi diterima selama caranya tidak mengandung kekerasan. Tanyakan kepada pandita atau biksu cara mana yang termasuk.
+- **Hindu.** Tinjauan yang sama tidak menemukan larangan.
+- **Islam.** Majelis Ulama Indonesia pada 2012 menempatkan kontrasepsi sebagai sarana mengatur kelahiran dan mengharamkan vasektomi kecuali dengan syarat tertentu, antara lain tidak menyebabkan kemandulan tetap. Keputusan Nahdlatul Ulama tahun 1960 memandang pencegahan sementara makruh, artinya sebaiknya dihindari, dan pengakhiran kesuburan selamanya haram kecuali dalam keadaan bahaya.
+- **Katolik.** *Humanae vitae*, surat Paus Paulus VI tahun 1968, membolehkan pasangan dengan alasan serius berhubungan hanya pada masa tidak subur dan menolak cara yang langsung mencegah pembuahan.
+- **Khonghucu.** Tinjauan tahun 2008 tadi tidak menemukan larangan.
+- **Kristen Protestan.** Pandangan gereja-gerejanya beragam. Banyak yang menerima kontrasepsi dalam pernikahan, dan sebagian yang konservatif keberatan.
+- **Penghayat kepercayaan.** Tinjauan tadi tidak membahasnya, jadi tanyakan kepada pemuka kalian.
+
+Untuk Buddha, Hindu, Khonghucu, dan Kristen Protestan, belum ditemukan pernyataan resmi dari lembaga di Indonesia. Ringkasan sependek ini juga tidak mewakili setiap umat. Bawalah pertanyaan kalian kepada pembina agama atau kepercayaan masing-masing, dan datanglah berdua supaya kalian mendengar jawaban yang sama.
+
+## Jawaban Masing-Masing soal Anak
+
+Ingin anak, ingin nanti, ragu, dan tidak ingin adalah empat jawaban yang sama-sama boleh diucapkan. Buku ini memperlakukan tidak ingin punya anak sebagai pilihan yang sah, walaupun tidak setiap ajaran agama sependapat. Badan Pusat Statistik memperkirakan sekitar 71 ribu perempuan usia 15 sampai 49 tahun tidak menginginkan anak pada 2022. Yang dihitung hanya perempuan yang pernah menikah, belum punya anak, dan tidak memakai kontrasepsi, jadi jumlah sebenarnya bisa lebih besar. Laki-laki tidak ditanya. Yang penting bagimu adalah mengetahui jawaban pasanganmu sebelum tanggal ditetapkan.
+
+Ambil kertas masing-masing. Tulis jawaban sendiri-sendiri selama lima belas menit, lalu bacakan bergantian. Selama satu orang membaca, yang lain hanya boleh bertanya.
+
+- Apakah kamu ingin punya anak, dan apa yang membuatmu ingin atau tidak ingin?
+- Kalau ingin, kapan kira-kira dan berapa?
+- Cara apa yang kalian pakai sampai saat itu, dan siapa yang memakainya?
+- Apa kata keyakinanmu tentang hal ini, dan apa yang masih ingin kamu tanyakan?
+- Kalau setahun lebih mencoba dan belum hamil, apa yang ingin kamu lakukan?
+- Bagaimana kamu ingin menolak saat sedang tidak mau, dan bagaimana kamu akan menerima penolakan?
+
+Lingkari jawaban yang berlainan. Pilih satu lingkaran untuk dibicarakan minggu ini. Kalau yang berlainan adalah ingin atau tidaknya punya anak, jangan berharap salah satu akan berubah dengan sendirinya setelah menikah. Beri perbedaan itu waktu, dan ajak konselor bila perlu. Kalau jawaban kalian tetap berlawanan, menunda pernikahan boleh dipilih, begitu juga tidak melanjutkannya.
+
+## Rencana yang Boleh Berubah
+
+Tubuh dan keadaan tidak selalu mengikuti kertas. Kalau kehamilan tak kunjung datang setelah 12 bulan berhubungan teratur tanpa kontrasepsi, WHO menyebutnya infertilitas, dan sekitar 1 dari 6 orang di dunia pernah mengalaminya. Penyebabnya bisa ada pada laki-laki, perempuan, keduanya, atau tidak ditemukan. Pada saat itulah, atau lebih awal kalau dokter menyarankan, kalian perlu memeriksakan diri. Kalau calon ibunya berusia 36 tahun ke atas, sebaiknya kalian datang sebelum genap setahun mencoba (NHS, 2023). Datanglah berdua sejak kunjungan pertama, supaya tidak ada satu orang yang menanggung pertanyaan keluarga sendirian.
+
+Bagi yang sudah punya anak dan ingin menambah, WHO pada 2005 menyarankan jeda paling sedikit 24 bulan setelah melahirkan sebelum mencoba hamil lagi. Penelitian yang lebih baru umumnya menemukan bahwa jarak pendek berkaitan dengan gangguan kehamilan, dengan kaitan yang tidak besar. Pakailah 24 bulan sebagai titik awal, lalu tanyakan jarak yang cocok untukmu kepada bidan atau dokter.
+
+Beri tanggal pada kertas jawaban kalian. Orang boleh berubah pikiran, juga setelah menikah. Yang kalian sepakati sekarang adalah kebiasaan memberi tahu lebih dulu ketika itu terjadi.
+
+
+<!-- Chapter: 11_mengurus-surat-di-kua-atau-catatan-sipil -->
+
+## Mengurus Surat di KUA atau Catatan Sipil
+
+Bab ini menuntun kalian mengurus surat nikah, mulai dari memilih KUA atau kantor catatan sipil sampai mengganti KK dan KTP. Aturannya diperiksa pada Desember 2026. Kantor di daerahmu bisa meminta tambahan, jadi telepon dulu.
+
+| Keadaan kalian | Tempat mencatat | Urutannya |
+|---|---|---|
+| Keduanya Islam | KUA di kecamatan tempat akad | Daftar dulu, lalu akad |
+| Seagama, dan agamanya Buddha, Hindu, Katolik, Khonghucu, atau Kristen Protestan | Disdukcapil di tempat perkawinan | Upacara agama dulu, lalu lapor |
+| Keduanya penghayat kepercayaan | Disdukcapil | Di hadapan pemuka penghayat, lalu lapor |
+| Agama kalian berbeda | Lihat bagian khusus di bawah | Bicarakan sebelum memilih tanggal |
+
+KUA adalah Kantor Urusan Agama. Disdukcapil adalah Dinas Kependudukan dan Pencatatan Sipil, kantor yang juga mengurus KTP dan akta kelahiran. Penghayat kepercayaan adalah penganut kepercayaan kepada Tuhan Yang Maha Esa di luar enam agama dalam tabel ini. Pasangan yang tercatat di KUA tidak perlu akta lagi dari Disdukcapil.
+
+## Syarat yang Sama untuk Semua Pasangan
+
+Undang-Undang Perkawinan menyatakan perkawinan sah apabila dilakukan menurut hukum agama dan kepercayaan masing-masing, dan setiap perkawinan dicatat. Buku nikah atau akta perkawinan menjadi bukti kalian untuk urusan sesudahnya, dari KK baru sampai akta kelahiran anak. Kalian berdua harus setuju. Usia terendah 19 tahun, sama untuk laki-laki dan perempuan. Di bawah itu kalian belum boleh menikah, kecuali pengadilan memberi dispensasi. Permohonannya diajukan orang tua dengan alasan sangat mendesak, dan hakim wajib mendengar kedua calon. Siapa pun yang belum berusia 21 tahun memerlukan izin kedua orang tua. Kalau salah satunya sudah meninggal, cukup izin dari yang masih hidup. Kalau keduanya sudah tiada, izinnya dari wali atau keluarga yang mengasuh.
+
+Satu pekerjaan sudah bisa dimulai malam ini. Nama dan tanggal lahir perlu sama di KTP, KK, dan akta kelahiran, begitu juga nama orang tua di KK dan akta. Bandingkan huruf demi huruf. Kalau ada yang berbeda, tanyakan cara memperbaikinya selagi waktunya masih longgar.
+
+## Langkah di KUA
+
+Pendaftaran dilakukan di KUA tempat akad akan berlangsung atau lewat SIMKAH, layanan daring Kementerian Agama, paling lambat 10 hari kerja sebelum akad (Peraturan Menteri Agama Nomor 30 Tahun 2024). Lewat dari itu, kalian memerlukan surat dispensasi dari camat atau surat pernyataan bermeterai yang memuat alasannya. Laman informasi Kementerian Agama meminta pendaftar daring membawa berkas asli paling lambat 15 hari kerja sebelumnya. Kalau terlewat, pendaftaran daringnya gugur dan harus diulang. Jadi, pendaftar daring memakai batas 15 hari kerja.
+
+Setelah mendaftar, kalian wajib mengikuti bimbingan perkawinan. Sertifikatnya dicek pada tahap berikutnya. Kalau tertarik pada kelas dari lembaga lain, tanyakan dulu kepada KUA apakah sertifikatnya diterima.
+
+Tahap berikutnya adalah pemeriksaan data. Kedua calon dan wali datang ke KUA untuk mencocokkannya dengan surat asli. Penutup wajah dan masker dilepas supaya petugas dapat memastikan orangnya. Kalian lalu menandatangani pernyataan bahwa data itu benar. Berkas yang kurang diberitahukan secara tertulis dan harus lengkap paling lambat satu hari kerja sebelum akad.
+
+Wali adalah orang yang menikahkan calon pengantin perempuan, biasanya ayah kandungnya. Wali yang berhalangan dapat mewakilkan tugasnya di hadapan petugas dengan dua saksi. Kalau di keluarganya tidak ada yang bisa menjadi wali, tidak ada wali yang beragama Islam, atau walinya tidak diketahui keberadaannya, tugas itu diambil wali hakim, pejabat yang ditunjuk negara. Kalau wali menolak menikahkan, pengadilan memeriksa penolakan itu lebih dulu.
+
+Buku nikah diserahkan seusai akad, atau paling lambat tujuh hari kerja kemudian.
+
+Biayanya Rp0 untuk akad di KUA pada hari dan jam kerja, dan Rp600.000 untuk akad di luar kantor atau di luar jam kerja. Kalian menyetornya sendiri ke kas negara lewat bank, kantor pos, atau kanal pembayaran resmi. Pasangan yang tidak mampu dapat meminta pembebasan biaya untuk akad di luar kantor dengan surat dari lurah atau kepala desa yang diketahui camat. Tidak ada uang bensin, uang lelah, atau pungutan seikhlasnya. Kementerian Agama pada September 2026 mengingatkan warga agar tidak membayar lewat pesan pribadi, tautan, rekening, dompet digital, atau QRIS dari orang yang mengaku petugas KUA.
+
+## Langkah di Catatan Sipil
+
+Di jalur ini upacara agama berlangsung lebih dulu. Setelah itu kalian melapor ke Disdukcapil di tempat perkawinan paling lambat 60 hari sejak tanggalnya. Pemuka agama membuat surat keterangan bahwa perkawinan sudah berlangsung. Di loket kalian mengisi formulir, petugas memeriksa, lalu suami dan istri masing-masing menerima kutipan akta perkawinan. Terlambat melapor dapat berujung denda administratif.
+
+Formulirnya diperbarui pada 2026, jadi mintalah versi terbaru. Layanannya gratis, dan lamanya bergantung pada tiap kantor. Contohnya, Kota Cimahi menjanjikan dua hari kerja, dan Kabupaten Ngawi satu hari kerja dengan dua orang saksi. Keduanya sekaligus menyerahkan KK baru dan KTP dengan status kawin.
+
+Penghayat kepercayaan menikah di hadapan pemuka penghayat dari organisasi yang terdaftar di kementerian. Tanyakan lebih dulu apakah organisasimu sudah terdaftar. Pemuka itu menandatangani surat perkawinan, lalu kalian mendaftar dalam batas 60 hari yang sama.
+
+Ada gereja yang meminta bukti bahwa permohonan sipil sudah diajukan sebelum pemberkatan, jadi hubungi rumah ibadah dan Disdukcapil sejak awal.
+
+## Bekal dari Tiap Agama dan Kepercayaan
+
+Setiap tradisi menyiapkan calon pengantin dengan caranya sendiri. Contoh ini datang dari tempat tertentu, jadi jadwal di tempatmu bisa berbeda. Urutannya menurut abjad.
+
+- **Buddha.** Pedoman tahun 2025 mensyaratkan bimbingan perkawinan dari pemerintah atau majelis agama Buddha, pemeriksaan kesehatan, dan imunisasi. Upacaranya, *Vivahamangala*, dipimpin pandita.
+- **Hindu.** Penyuluh agama Hindu dari Kementerian Agama membimbing tentang komunikasi, dua keluarga besar, dan persiapan punya anak. Di Lampung Tengah, penyuluh datang ke rumah calon pengantin.
+- **Islam.** Bimbingan dari KUA membahas komunikasi, hak dan kewajiban, keuangan, kesehatan, pengasuhan, dan pencegahan kekerasan.
+- **Katolik.** Ada kursus persiapan dan penyelidikan kanonik, yaitu wawancara dengan pastor. Satu paroki, Boro, meminta pendaftaran paling lambat 3 bulan sebelumnya. Paroki lain di Jakarta hanya membuka kursus pada Mei dan November, dan meminta cerita sedikitnya tiga halaman tentang hubungan kalian.
+- **Khonghucu.** Upacaranya bernama *Li Yuan*. Majelis Tinggi Agama Khonghucu Indonesia, atau Matakin, menerbitkan surat *Li Yuan* secara elektronik, dan majelis setempat dapat menjelaskan caranya.
+- **Kristen Protestan.** Tiap gereja punya aturan sendiri. GKI Kayu Putih di Jakarta meminta permohonan 3 bulan sebelumnya, katekisasi nikah atau kelas persiapan nikah, dan percakapan dengan pendeta.
+- **Penghayat kepercayaan.** Tanyakan bekal pranikah kepada organisasi dan pemuka yang akan menikahkan kalian.
+
+## Kalau Agama Kalian Berbeda
+
+Sahnya perkawinan mengikuti hukum agama dan kepercayaan masing-masing. Undang-undang administrasi kependudukan tahun 2006 masih memuat pencatatan perkawinan beda agama yang ditetapkan pengadilan. Sejak 17 Juli 2023, Mahkamah Agung meminta pengadilan tidak mengabulkan permohonan semacam itu. Mahkamah Konstitusi juga menolak permohonan yang menguji syarat sah menurut agama pada 2023, 2025, dan terakhir 2 Februari 2026. Jadi, per Desember 2026 kalian tidak bisa mengandalkan penetapan pengadilan.
+
+Bagi sebagian pembaca, kabar ini berat. Tanyakan langsung ke Disdukcapil dan pemuka agama masing-masing apa artinya bagi kalian, dan lakukan sebelum tanggal dipilih serta gedung dipesan. Apa pun yang kalian putuskan, tidak seorang pun boleh dipaksa menikah atau dipaksa pindah agama.
+
+## Daftar Surat Sesuai Jalurmu
+
+Salin daftar yang cocok, lalu beri tanda pada yang sudah ada. Di samping tiap surat yang belum ada, tulis nama orang yang mengurusnya dan tanggal selesainya.
+
+Untuk KUA:
+
+- Surat pengantar nikah dari desa atau kelurahan
+- Fotokopi akta kelahiran, KTP, dan KK
+- Surat keterangan sehat dari fasilitas kesehatan ([bab 9](09_pemeriksaan-kesehatan-untuk-calon-pengantin.md))
+- Surat persetujuan kedua calon
+- Surat rekomendasi KUA asal, kalau akadnya di kecamatan lain
+- Izin orang tua kalau belum 21 tahun, dan izin atasan bagi anggota TNI atau Polri
+- Akta cerai atau akta kematian pasangan terdahulu, kalau pernah menikah
+
+Untuk Disdukcapil:
+
+- Surat keterangan perkawinan dari pemuka agama atau pemuka penghayat
+- Pasfoto berwarna suami dan istri
+- KTP dan KK, serta akta kelahiran bagi penghayat
+- Izin orang tua kalau belum 21 tahun
+- Surat keterangan sehat, kalau kantornya meminta
+- Akta perceraian atau akta kematian pasangan terdahulu, kalau pernah menikah
+
+Kalau salah satu dari kalian warga negara asing, minta daftar tambahannya langsung dari kantor yang dituju.
+
+## Sebelum Hari Pencatatan
+
+Tenggat di nomor 3 dan 4 berasal dari aturan dan laman resmi. Jarak lainnya saran buku ini.
+
+1. Tiga sampai enam bulan sebelumnya, tanyakan jadwal rumah ibadah, cocokkan data di semua surat, dan jalani pemeriksaan kesehatan. Tanyakan sekalian kapan surat keterangan sehatnya bisa diambil.
+2. Satu sampai dua bulan sebelumnya, siapkan surat dari kelurahan. Untuk KUA, inilah waktu yang longgar untuk mendaftar dan mengikuti bimbingan.
+3. Untuk KUA, pendaftaran masuk paling lambat 10 hari kerja sebelum akad, berkas asli pendaftar daring 15 hari kerja sebelumnya, dan semua berkas lengkap satu hari kerja sebelumnya.
+4. Untuk catatan sipil, lapor paling lambat 60 hari setelah perkawinan.
+5. Sesudahnya, apa pun jalurnya, periksa KK dan KTP kalian. Pastikan status kawin sudah tertulis di sana.
+
+Kalau kalian membuat perjanjian seperti di [bab 6](06_harta-bersama-dan-perjanjian-perkawinan.md), sebutkan sejak mendaftar supaya ikut dicatat.
+
+
+<!-- Chapter: 12_hubungan-kalian-setelah-bayi-lahir -->
+
+## Hubungan Kalian Setelah Bayi Lahir
+
+Kelahiran bayi mengubah tidur, tugas rumah, dan waktu berdua, dan bab ini membantu kalian menyiapkan empat puluh hari pertama sesudahnya. Kalau kalian tidak berencana punya anak, lewati saja dan buka lembar kesepakatan di akhir [bab 13](13_menjadi-orang-tua-yang-sepaham.md).
+
+Tidur adalah perubahan yang paling mudah diukur. Tiga bulan setelah melahirkan, ibu rata-rata tidur sekitar satu jam lebih sedikit dibanding sebelum hamil, sedangkan ayah kehilangan sekitar 13 menit. Angka itu datang dari ribuan orang tua di Jerman (Richter dkk., 2019). Dua orang di kasur yang sama ternyata menjalani malam yang berbeda. Kalau selisih itu tidak diucapkan, yang satu mudah merasa sendirian dan yang lain merasa disalahkan tanpa tahu sebabnya.
+
+Malam terputus karena bayi baru lahir menyusu lebih dari delapan kali dalam 24 jam, dan banyak dari tidurnya masih tidur ringan. Pola itu wajar. Menyusui langsung memang hanya bisa dilakukan ibu, tetapi mengganti popok, menidurkan lagi, mencuci, dan menjaga bayi pada pagi hari supaya ibu bisa tidur dapat dikerjakan orang lain.
+
+## Kepuasan yang Rata-Rata Turun
+
+Mungkin kamu berharap bayi akan mendekatkan kalian. Harapan itu bisa terwujud, walaupun rata-ratanya bergerak ke arah lain. Kepuasan ibu dan ayah pada hubungan mereka cenderung turun sejak masa hamil sampai bayi berumur setahun, lalu turun sedikit lagi sampai umur dua tahun. Penurunannya terasa, tetapi jauh dari runtuh. Kesimpulan ini datang dari gabungan 49 penelitian, kebanyakan di Amerika Utara dan Eropa (Bogdan dkk., 2022). Pasangan tanpa bayi juga mengalami penurunan, hanya lebih kecil, meski data pembandingnya sedikit.
+
+Tiap pasangan bisa berbeda jauh dari rata-rata itu. Di Amerika Serikat, 218 pasangan diikuti selama delapan tahun sejak sebelum menikah (Doss dkk., 2009). Pada mereka yang punya anak, penurunan datang mendadak di sekitar kelahiran dan cenderung menetap. Namun sekitar 7% ibu dan 15% ayah malah mendadak lebih puas. Ciri-ciri yang diteliti hanya sedikit membantu meramalkannya, jadi masa depanmu tidak bisa dibaca dari angka ini. Penelitian sepanjang itu pada pasangan Indonesia juga belum ditemukan.
+
+Cara berselisih ikut berubah. Nada negatif dalam percakapan pasangan di Amerika tadi bertambah, dan para ibu merasa pertengkaran lebih sulit diselesaikan. Bahan pertengkarannya sering sangat biasa. Pemicu terbesarnya setelah melahirkan, menurut para ibu, adalah pekerjaan rumah (ulasan dalam Feinberg, 2003). Catatan pekerjaan seminggu dari [bab 8](08_siapa-mengerjakan-apa-di-rumah.md) layak dibuka lagi, kali ini dengan popok dan jadwal menyusui di dalamnya.
+
+## Cuti Ibu dan Cuti Suami
+
+Lamanya cuti menentukan siapa yang ada di rumah pada minggu-minggu awal. Menurut UU Nomor 4 Tahun 2024, yang diperiksa pada Desember 2026, ibu bekerja berhak atas cuti melahirkan paling singkat tiga bulan. Tambahan paling lama tiga bulan hanya diberikan bila ibu atau anak mengalami gangguan kesehatan atau komplikasi, dengan surat dokter. Upahnya penuh selama tiga bulan pertama. Kalau tambahan itu diberikan, bulan keempat masih dibayar penuh, lalu bulan kelima dan keenam 75%. Ibu tidak boleh diberhentikan karena mengambil cuti ini.
+
+Suami mendapat dua hari pada masa persalinan, yang bisa ditambah paling banyak tiga hari atau sesuai kesepakatan dengan pemberi kerja. Undang-undang bahkan menuliskan tugasnya selama cuti, yaitu menjaga kesehatan istri dan anak, memperhatikan gizi mereka, mendukung ASI eksklusif, dan menemani ke layanan kesehatan. Kalau istri atau bayi mengalami gangguan kesehatan atau komplikasi, atau salah satunya meninggal, undang-undang memberi suami waktu yang cukup untuk mendampingi. Pasal tentang cuti suami tidak menyebut siapa yang membayar, jadi tanyakan ke kantor jauh hari.
+
+PNS, TNI, dan Polri memakai aturan masing-masing. Pekerja lepas dan pemilik usaha tidak punya atasan yang memberi cuti, sehingga waktu dan uangnya perlu kalian sisihkan sendiri.
+
+## Pemulihan Ibu dan Bantuan Keluarga
+
+Ketika semua orang menengok bayi, ibunya mudah terlewat. Padahal selama nifas, masa pemulihan setelah melahirkan, ibu dijadwalkan diperiksa empat kali, yaitu pada 6 sampai 48 jam, hari ke-3 sampai ke-7, hari ke-8 sampai ke-28, dan hari ke-29 sampai ke-42. Dalam Survei Kesehatan Indonesia 2023, hanya 26,8% ibu yang menjalani keempatnya. Tunjuk satu orang sejak sekarang untuk mengantar sampai pemeriksaan terakhir, saat tamu sudah berhenti datang.
+
+Adat merawat ibu selama sekitar empat puluh hari dapat menolong. Dalam penelitian kecil di pedesaan Nusa Tenggara Timur (Toy dan rekan, 2024, sembilan peserta), suami, ibu mertua, dan kerabat mengambil alih dapur, cucian, dan bayi. Para ibu mensyukurinya. Ada pula kebiasaan yang berisiko, seperti menaruh bara di bawah tempat tidur dan melarang makanan tertentu. Terimalah bantuan dan waktu istirahatnya, dan jangan menaruh bara di bawah tempat tidur. Tanyakan soal pantangan makan kepada bidan.
+
+Saran tentang waktu kembali berhubungan seks berbeda-beda. Artikel Kementerian Kesehatan menganjurkan menunggu nifas selesai, biasanya sekitar enam minggu. NHS, layanan kesehatan Inggris, tidak menetapkan tanggal dan menyerahkannya pada kesiapan kedua pihak. Kalian berdua perlu sama-sama mau, dan berhentilah kalau salah satu merasa sakit. Kehamilan baru sudah mungkin terjadi sekitar tiga minggu setelah melahirkan, sebelum haid kembali, maka bicarakan kontrasepsi dari [bab 10](10_seks-kontrasepsi-dan-rencana-punya-anak.md) sebelum bayi lahir.
+
+## Baby Blues dan Depresi Setelah Melahirkan
+
+Pada hari-hari pertama, ibu bisa mudah menangis, cemas, lekas kesal, dan sulit tidur. Keadaan ini disebut *baby blues*, perasaan murung singkat setelah melahirkan. Puncaknya datang dalam beberapa hari dan biasanya lewat dalam dua minggu. Selama itu, temani ibu, ringankan pekerjaannya, dan biarkan ia bercerita tanpa buru-buru dinasihati.
+
+Depresi berlangsung lebih lama. Tandanya bisa berupa rasa sangat sedih atau tertekan sedikitnya dua minggu berturut-turut, hilang semangat, perubahan tidur dan nafsu makan, rasa bersalah, atau takut tidak menjadi ibu yang baik. Ketakutan itu termasuk tanda depresi, dan tidak membuktikan apa pun tentang baik buruknya seorang ibu. WHO memperkirakan sekitar 13% perempuan di dunia mengalami gangguan jiwa setelah melahirkan, terutama depresi. Gangguan ini bisa ditangani.
+
+Ayah pun bisa mengalaminya. Gabungan 74 studi oleh Cameron dan rekan (2016) menemukan depresi pada sekitar 8 dari 100 ayah, dari masa hamil sampai setahun setelah kelahiran. Karena itu, kalian berdua sama-sama perlu ditanya kabarnya. Kalian juga bisa mengenali [cara masing-masing menghadapi tekanan](/books/mekanisme-koping-dan-manajemen-stres/) sejak sekarang, walaupun bekal itu tidak menggantikan bantuan tenaga kesehatan.
+
+## Rencana Empat Puluh Hari
+
+Kerjakan ini berdua hanya kalau kamu merasa aman berkata jujur kepada pasanganmu. Kalau tidak, baca [bab 4](04_tanda-hubungan-yang-tidak-aman.md) lebih dulu. Sediakan selembar kertas dan waktu sekitar satu jam. Kalau kehamilan masih jauh, isilah sebagai perkiraan. Tulis nama orang di setiap baris, sebab bantuan tanpa nama sulit ditagih pada pukul tiga pagi.
+
+1. **Malam dan pagi.** Siapa bangun untuk popok, dan kapan masing-masing mendapat jatah tidur yang tidak diganggu?
+2. **Pekerjaan rumah.** Pilih tiga pekerjaan yang boleh dibiarkan dulu. Kalau ada yang bisa menolong, pilih tiga lagi untuk diserahkan kepadanya.
+3. **Keluarga dan tamu.** Siapa yang datang membantu, berapa lama, dan siapa yang menyampaikan jam berkunjung? Kalau keluarga jauh, tanyakan kepada bidan atau puskesmas apakah ada kunjungan rumah.
+4. **Pemeriksaan ibu.** Catat empat rentang harinya dan nama pengantarnya.
+5. **Cuti dan uang.** Berapa hari cuti kalian, dan dari mana biaya hidup selama itu?
+6. **Sepuluh menit setiap minggu.** Pilih harinya. Masing-masing menyebut hal yang paling berat, hal yang menolong, dan satu perubahan untuk minggu depan.
+7. **Nomor yang dihubungi.** Tulis nomor bidan atau puskesmas dan dua orang yang kalian percaya. Sepakati bahwa siapa pun boleh meminta bantuan tanpa menunggu izin yang lain.
+
+## Saat Perlu Bantuan
+
+Sebagian tanda bahaya ada pada tubuh ibu. Bawa ia segera ke puskesmas atau rumah sakit kalau ada satu saja dari tanda ini, yaitu perdarahan banyak, demam, kejang, tidak sadar, sulit bernapas, nyeri perut berat, sakit kepala hebat dengan pandangan kabur, atau muntah berlebihan. Daftar itu ada di bagan pelayanan pascapersalinan Kementerian Kesehatan (2019). Cairan berbau dari jalan lahir juga perlu diperiksakan hari itu juga. Kalau ragu apakah perdarahannya wajar, tetaplah periksa.
+
+Kalau rasa murung bertahan dua minggu atau lebih, pada ibu maupun ayah, datanglah ke bidan, dokter, puskesmas, atau psikolog. Datang lebih awal juga boleh.
+
+Segera cari pertolongan, jangan menunggu besok, bila muncul pikiran untuk menyakiti diri sendiri atau bayi, atau bila seseorang melihat atau meyakini hal-hal yang tidak nyata. Jangan tinggalkan orang itu sendirian, dan temani ia ke fasilitas kesehatan terdekat. Healing119, layanan kesehatan jiwa dari pemerintah, bisa dihubungi gratis lewat telepon 119 lalu tekan 8, atau melalui healing119.id. Bila sambungannya tidak masuk dalam keadaan darurat, langsung berangkat ke fasilitas kesehatan.
+
+Kalian tidak perlu menentukan sendiri apakah ini *baby blues* atau depresi. Serahkan penilaian itu kepada tenaga kesehatan. Bagian kalian adalah memperhatikan, menemani, dan mengantar.
+
+
+<!-- Chapter: 13_menjadi-orang-tua-yang-sepaham -->
+
+## Menjadi Orang Tua yang Sepaham
+
+Menjadi orang tua yang sepaham berarti saling mendukung dalam mengasuh anak, termasuk ketika kalian berbeda pendapat tentang caranya. Bab terakhir ini juga menutup seluruh buku dengan selembar kesepakatan. Kalau tidak berencana punya anak, langsung saja ke bagian Lembar Kesepakatan Kalian.
+
+Misalnya, seorang anak minta satu buku cerita lagi pada pukul sembilan malam. Salah satu orang tuanya sudah berkata waktunya tidur. Yang lain baru pulang, seharian belum bertemu anaknya, lalu mengambil buku itu dari rak. Alasan keduanya sama-sama baik. Namun si anak belajar kepada siapa ia perlu bertanya besok malam, dan orang tua yang tadi berkata tidak kini berdiri sendirian. Mereka bisa membicarakannya setelah anak tidur, misalnya dengan menetapkan jumlah buku dan siapa yang memutuskan bila salah satu pulang larut.
+
+## Empat Bagian Kerja Sama Mengasuh
+
+Mark Feinberg, peneliti pengasuhan dari Amerika Serikat, menyebut kerja sama ini *coparenting*, pengasuhan bersama. Kerangka yang ia susun pada 2003 berangkat dari penelitian terdahulu, sebagian besar di negaranya. Pakailah sebagai daftar bahan obrolan, sebab kerangka ini belum teruji sebagai resep. Isinya empat bagian:
+
+- **Kesepakatan tentang anak.** Nilai, disiplin, keamanan, sekolah, dan pertemanan. Dalam keseharian bentuknya jam tidur, permen, ibadah, dan ponsel.
+- **Pembagian tugas.** Siapa memandikan, siapa membawa ke dokter, siapa mengurus uang dan suratnya. Rasa puas masing-masing terhadap pembagian itu lebih berpengaruh daripada jumlah yang persis sama.
+- **Dukungan.** Menghormati keputusan pasangan dan mengatakan bahwa ia melakukannya dengan baik. Membatalkan larangannya di depan anak menggerus dukungan itu.
+- **Suasana keluarga.** Menjauhkan pertengkaran dari anak dan tidak mengeluhkan pasangan kepadanya.
+
+Berbeda pendapat tetap boleh. Perbedaan lebih berisiko bagi keluarga ketika berlangsung lama, bermusuhan, dan bercampur celaan. Selama belum sepakat, kalian masih bisa menjaga keputusan yang sudah telanjur diucapkan, lalu membahasnya berdua. Pengecualiannya adalah keputusan yang menyakiti atau membahayakan anak. Yang itu dihentikan saat itu juga.
+
+Kesulitan serupa terdengar di Indonesia. Dalam diskusi kelompok dengan 15 ayah dan 15 ibu, Setiawan dan rekan (2022) mendengar dua keluhan utama, yaitu tugas yang timpang dan sulitnya mencapai kata sepakat. Yang menolong mereka adalah obrolan terbuka, tugas yang disepakati, ucapan terima kasih, dan bacaan yang baik. Pesertanya memang sedikit, tetapi ucapan terima kasih bisa kalian coba malam ini.
+
+## Yang Bisa Dipelajari Sebelum Bayi Lahir
+
+Kerja sama mengasuh tampaknya bisa sedikit terbantu oleh latihan. Di Amerika Serikat, 399 pasangan yang menanti anak pertama dibagi secara acak. Sebagian mengikuti sembilan kelas sebelum dan sesudah kelahiran, sebagian menerima bahan bacaan (Feinberg dan rekan, 2016). Sepuluh bulan kemudian, peserta kelas terlihat lebih hangat bekerja sama dalam rekaman video dan melaporkan lebih sedikit kekerasan fisik, baik antara pasangan maupun terhadap anak.
+
+Peserta kelas sendiri tidak merasa kerja sama mereka membaik, dan kepuasan pada hubungannya malah sedikit lebih rendah. Para penelitinya menduga kepuasan yang lebih rendah itu kebetulan. Feinberg juga memiliki perusahaan yang menjual program itu, jadi hasilnya perlu dibaca hati-hati. Kelas boleh kalian ikuti sebagai tempat berlatih, tanpa berharap ia membereskan semuanya.
+
+## Lima Kebutuhan Anak Kecil
+
+WHO, UNICEF, dan Bank Dunia pada 2018 merangkum kebutuhan anak sejak dalam kandungan sampai umur tiga tahun menjadi lima, yaitu kesehatan, gizi yang cukup, rasa aman, pengasuhan yang tanggap, dan kesempatan belajar. Bentuknya sangat sehari-hari. Anak mendorong makanannya, pengasuh membacanya sebagai tanda cukup, lalu berhenti menyuapi. Bayi memukul-mukulkan cangkir ke panci, dan ia sedang belajar. Kesehatan jiwa pengasuhnya ikut dihitung dalam daftar itu, maka menjaga diri kalian termasuk merawat anak. Mengetahui [cara anak berpikir pada tiap tahap usia](/books/piaget/) juga membantu kalian tidak menuntut hal yang belum bisa ia lakukan.
+
+Kedua orang tua perlu kesempatan untuk menjadi terampil. Di 62 negara berpendapatan rendah dan menengah, menurut laporan para ibu, hanya sekitar 12% ayah melakukan sedikitnya empat dari enam kegiatan bermain dan belajar dengan anaknya yang berumur tiga atau empat tahun, sedangkan ibu sekitar 40% (Cuartas dan rekan, 2020). Siapa pun yang lebih jarang memegang bayi perlu waktu berdua saja dengannya, tanpa dikoreksi setiap menit.
+
+## Mendidik Tanpa Memukul
+
+Mungkin kamu dulu dicubit atau dipukul di rumah. Membicarakannya sekarang tidak harus menjadi tuduhan kepada orang tuamu. Kalian hanya sedang memilih cara untuk rumah kalian sendiri. Kalau yang kamu alami lebih berat dari itu, kamu berhak menyebutnya kekerasan dan mencari teman bicara atau psikolog.
+
+Gershoff dan Grogan-Kaylor (2016) menggabungkan 75 studi tentang sekitar 161.000 anak. Memukul bokong atau lengan dan kaki anak dengan tangan terbuka berkaitan dengan lebih banyak masalah perilaku dan kesehatan jiwa. Kaitannya kecil sampai sedang, dan perilaku anak juga bisa memancing pukulan, sehingga arah sebab akibatnya tidak selalu jelas. WHO, dalam lembar fakta tahun 2026, menyimpulkan bahwa hukuman fisik merugikan kesehatan anak, tidak membawa manfaat, dan pukulan ringan pun bisa menjadi makin keras. Di Indonesia, UU Nomor 35 Tahun 2014 tentang perlindungan anak melarang kekerasan fisik dan psikis terhadap anak, termasuk oleh orang tuanya.
+
+Sepakati sejak sekarang apa yang kalian lakukan ketika marah memuncak. Salah satu dari kalian cukup meminta gantian, dan yang lain mengambil alih tanpa bertanya dulu. Kalau sedang sendirian, pastikan anak berada di tempat aman, lalu ambil jarak sebentar. Meminta bantuan soal pengasuhan adalah hal biasa, dan WHO menganjurkan agar program pengasuhan tersedia bagi semua orang tua. Kalau ada anak yang sedang dalam bahaya, hubungi polisi di 110.
+
+## Layar, Kakek Nenek, dan Akta Kelahiran
+
+Aturan layar bisa menjadi hal pertama yang kalian sepakati. Buku KIA, buku kesehatan ibu dan anak dari Kementerian Kesehatan (edisi 2024), menyarankan tanpa gawai sebelum umur 18 bulan, kecuali panggilan video yang ditemani orang tua. Pada umur 18 sampai 24 bulan, tontonannya dipilih dan ditemani, paling lama satu jam sehari. Untuk umur dua sampai empat tahun, batas dari WHO paling lama satu jam sehari. Buku KIA juga meminta waktu makan dan satu jam sebelum tidur bebas layar. Bicarakan apakah ponsel kalian ikut disimpan pada jam-jam itu.
+
+Kakek dan nenek sering ikut mengasuh, dan penelitian kecil di Surabaya dan Semarang menunjukkan bahwa kehadiran mereka bisa menguatkan maupun menegangkan rumah. Pilih beberapa aturan yang benar-benar penting, lalu sampaikan sekali dengan jelas. Kamu yang menyampaikannya kepada orang tuamu, dan pasanganmu kepada orang tuanya, seperti pada [bab 7](07_mertua-orang-tua-dan-tempat-tinggal.md).
+
+Satu urusan surat jangan sampai tertinggal. Laporkan kelahiran ke Disdukcapil, dinas kependudukan setempat, dalam 60 hari dengan membawa surat keterangan lahir, bukti pernikahan seperti buku nikah atau kutipan akta perkawinan, KK, dan KTP. Aktanya gratis. Kalau tidak punya bukti pernikahan, tanyakan syarat penggantinya, karena anak tetap berhak atas akta kelahiran.
+
+## Lembar Kesepakatan Kalian
+
+Isi lembar ini berdua hanya kalau kamu merasa aman berkata jujur. Kalau tidak, [bab 4](04_tanda-hubungan-yang-tidak-aman.md) lebih penting, dan lembar ini serta tanggal pernikahannya bisa menunggu.
+
+Salin tabel di bawah ke selembar kertas. Isi tiap baris dengan satu kalimat yang kalian berdua setujui. Kalau belum sepakat, tulis tanggal untuk membicarakannya lagi. Coret baris yang tidak berlaku untuk kalian.
+
+| Yang dibicarakan | Kesepakatan kami |
+|---|---|
+| Harapan dan ibadah sehari-hari (bab 2) | |
+| Cara berhenti sejenak saat bertengkar (bab 3) | |
+| Gaji, utang, dan tabungan (bab 5) | |
+| Harta dan perjanjian perkawinan (bab 6) | |
+| Tempat tinggal dan batas dengan keluarga (bab 7) | |
+| Tugas rumah dan pekerjaan (bab 8) | |
+| Jadwal periksa kesehatan (bab 9) | |
+| Anak dan kontrasepsi (bab 10) | |
+| Surat dan tanggal pencatatan (bab 11) | |
+| Empat puluh hari setelah melahirkan (bab 12) | |
+| Jam tidur, layar, dan cara menegur anak (bab 13) | |
+
+Bab 1 hanya berisi persiapan, dan bab 4 sengaja tidak ada di sini karena daftar periksanya milikmu sendiri.
+
+## Dibuka Lagi Tahun Depan
+
+Tulis tanggal hari ini di sudut kertas, lalu pilih satu hari tahun depan untuk membukanya lagi. Sebagian kalimat di dalamnya mungkin sudah tidak cocok. Pekerjaan berganti, orang tua menua, rencana tentang anak bergeser. Ganti saja kalimatnya, bersama-sama.
+
+Buku ini tidak tahu pernikahan seperti apa yang akan kalian jalani, atau apakah kalian akan memutuskan untuk menikah. Yang ada di tangan kalian sekarang adalah beberapa hal penting yang sudah pernah diucapkan keras-keras, dan kebiasaan duduk berdua untuk membicarakan sisanya. Simpan kertas itu di tempat yang mudah kalian temukan.
+
+
+<!-- Chapter: 14_referensi -->
+
+## Referensi
+
+Semua halaman di bawah ini dibuka pada 27 Desember 2026. Singkatan t.t. berarti tanpa tahun.
+
+Kekuatan sumbernya berbeda-beda. Banyak penelitian tentang pasangan berasal dari Amerika Serikat dan Eropa, sedangkan penelitian Indonesia yang ditemukan umumnya kecil. Sebagian penelitian hanya bisa dibaca lewat abstrak, siaran pers, atau berita ilmiah, misalnya tentang tugas menonton film di bab 1, pola mendesak dan diam di bab 3, serta rekening bersama di bab 5. Beberapa peraturan dibaca dari salinan di laman pemerintah daerah atau universitas, dan jenis salinannya ditulis di entri masing-masing.
+
+Aturan tentang pernikahan, kesehatan, dan cuti bisa berubah. Sebelum mengurus surat atau mengambil keputusan hukum, periksa versi terbarunya di kantor yang berwenang. Buku ini belum dibaca oleh notaris, tenaga kesehatan, psikolog, penghulu, atau petugas pencatatan sipil, jadi dahulukan penjelasan mereka kalau berbeda dari buku ini.
+
+Ahrens, K. A., Hutcheon, J. A., Ananth, C. V., dkk. (2019). [*Report of the Office of Population Affairs'' expert work group meeting on short birth spacing and adverse pregnancy outcomes*](https://pmc.ncbi.nlm.nih.gov/articles/PMC6378402). *Paediatric and Perinatal Epidemiology, 33*(1), O5–O14.
+
+Anindita, V. S., & Adiyanti, M. G. (2020). [*Validasi modul "PEREKAT" untuk meningkatkan kesiapan hidup perkawinan pada pasangan pranikah*](https://journal.ugm.ac.id/gamajpp/article/download/54866/pdf). Gadjah Mada Journal of Professional Psychology, 6(2), 151–164.
+
+ANTARA. (2026, 6 Mei). [*Kemendukbangga-Kemenag perkuat Elsimil guna cegah perceraian*](https://www.antaranews.com/berita/5556837/kemendukbangga-kemenag-perkuat-elsimil-guna-cegah-perceraian). ANTARA News.
+
+Antawati, D. I. (2020). [*Mother-grandmother co-parenting in multigenerational urban family in Indonesia*](https://doi.org/10.2991/assehr.k.200529.244). *Proceedings of the 1st Borobudur International Symposium on Humanities, Economics and Social Sciences (BIS-HESS 2019)*, 1163-1169. Atlantis Press.
+
+Ayshford, E. (2023, 9 Mei). [*One key to a happy marriage? A joint bank account*](https://insight.kellogg.northwestern.edu/article/key-to-happy-marriage-joint-bank-account). Kellogg Insight, Northwestern University.
+
+Badan Kebijakan Pembangunan Kesehatan. (2024). [*Laporan tematik Survei Kesehatan Indonesia 2023*](https://www.badankebijakan.kemkes.go.id/repositori/id/eprint/5537/1/SKI%20TEMATIK%202023%20-%20SEPTEMBER.pdf). Kementerian Kesehatan RI.
+
+Badan Pusat Statistik. (2026, 23 Februari). [*Jumlah perceraian menurut provinsi dan faktor penyebab perceraian (perkara), 2025*](https://www.bps.go.id/id/statistics-table/3/YVdoU1IwVmlTM2h4YzFoV1psWkViRXhqTlZwRFVUMDkjMw==/jumlah-perceraian-menurut-provinsi-dan-faktor-penyebab-perceraian--perkara-.html?year=2025).
+
+Badan Pusat Statistik. (2026, 9 Februari). [*Nikah dan cerai menurut provinsi (kejadian), 2025*](https://www.bps.go.id/id/statistics-table/3/VkhwVUszTXJPVmQ2ZFRKamNIZG9RMVo2VEdsbVVUMDkjMw==/nikah-dan-cerai-menurut-provinsi.html?year=2025).
+
+Bogdan, I., Turliuc, M. N., & Candel, O. S. (2022). [*Transition to parenthood and marital satisfaction: A meta-analysis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC9350520/). *Frontiers in Psychology*, 13, 901362.
+
+Brigham Young University. (t.t.). [*Faith and friction: How religion shapes marital dynamics*](https://lebaron-black.byu.edu/faith-and-friction-how-religion-shapes-marital-dynamics). Ringkasan penelitian Kelley, Marks, dan Dollahite (2020).
+
+Brook. (2024, Mei). [*Painful sex*](https://www.brook.org.uk/your-life/painful-sex/).
+
+Buttenheim, A. M., & Nobles, J. (2009). [*Ethnic-based nuptial regimes and marriage behaviour*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3052796). Population Studies, 63(3), 277–294.
+
+Cambridge University Hospitals NHS Foundation Trust. (t.t.). [*Postnatal signs and symptoms and who to call*](https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/).
+
+Cameron, E. E., Sedov, I. D., & Tomfohr-Madsen, L. M. (2016). [*Prevalence of paternal depression in pregnancy and the postpartum: An updated meta-analysis*](https://pubmed.ncbi.nlm.nih.gov/27475890/). *Journal of Affective Disorders*, 206, 189–203.
+
+Cameron, L., Contreras Suarez, D., & Tseng, Y.-P. (2023). [*Women''s transitions in the labour market as a result of childbearing: The challenges of formal sector employment in Indonesia*](https://melbourneinstitute.unimelb.edu.au/__data/assets/pdf_file/0005/4622468/wp2023n06.pdf) (Working Paper No. 06/23). Melbourne Institute, University of Melbourne.
+
+Campbell, J. C., Webster, D., Koziol-McLain, J., Block, C. R., Campbell, D., Curry, M. A., dkk. (2003). [*Risk factors for femicide in abusive relationships: Results from a multisite case control study*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1447915). *American Journal of Public Health, 93*(7), 1089–1097.
+
+Cao, A., & Kan, Y. W. (2013). [*The prevention of thalassemia*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3552345). *Cold Spring Harbor Perspectives in Medicine, 3*(2), a011775.
+
+Carlson, D. L., Miller, A. J., & Rudd, S. (2020). [*Division of housework, communication, and couples'' relationship satisfaction*](https://journals.sagepub.com/doi/10.1177/2378023120924805). *Socius*.
+
+Carroll, J. S., & Doherty, W. J. (2003). [*Evaluating the effectiveness of premarital prevention programs: A meta-analytic review of outcome research*](https://scholarsarchive.byu.edu/facpub/4333). Family Relations, 52, 105–118.
+
+Cobb, R. J., & Sullivan, K. T. (2015). [*Relationship education and marital satisfaction in newlywed couples: A propensity score analysis*](https://pubmed.ncbi.nlm.nih.gov/26236959/). *Journal of Family Psychology*, 29(5), 667–678.
+
+Cuartas, J., Jeong, J., Rey-Guerra, C., McCoy, D. C., Yoshikawa, H., & Tran, T. D. (2020). [*Maternal, paternal, and other caregivers'' stimulation in low- and middle-income countries*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7351158/). *PLoS ONE*, 15(7), e0236107.
+
+Daminger, A. (2019). [*The cognitive dimension of household labor*](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor). *American Sociological Review*.
+
+Dew, J. P., Britt, S., & Huston, S. J. (2012). [*Examining the relationship between financial issues and divorce*](https://scholarsarchive.byu.edu/facpub/4526). Family Relations, 61, 615–628.
+
+Dinas Kependudukan dan Pencatatan Sipil Kabupaten Ngawi. (2025). [*Standar pelayanan akta perkawinan WNI*](https://dukcapil.ngawikab.go.id/wp-content/uploads/2025/03/SP-Akta-Perkawinan-WNI-a01.pdf).
+
+Dinas Kependudukan dan Pencatatan Sipil Kota Cimahi. (t.t.). [*Standar pelayanan: Pencatatan perkawinan WNI dalam wilayah NKRI*](https://disdukcapil.cimahikota.go.id/view-file/standar-pelayanan-publik/STANDAR_PELAYANAN_-_25._PENCATATAN_PERKAWINAN_WNI_DALAM_WILAYAH_NKRI.pdf).
+
+Direktorat Jenderal Bimbingan Masyarakat Buddha. (2026, 19 Februari). [*Kemenag tetapkan ketentuan Vivahamangala dalam juknis perkawinan agama Buddha tahun 2025*](https://bimasbuddha.kemenag.go.id/kemenag-tetapkan-ketentuan-vivahamangala-dalam-juknis-perkawinan-agama-buddha-tahun-2025-berita-1787.html). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Hindu. (2026, 5 September). [*Tak harus menunggu pembinaan terpusat, penyuluh Hindu Lampung Tengah datangi calon pengantin dari rumah ke rumah*](https://bimashindu.kemenag.go.id/berita-daerah/tak-harus-menunggu-pembinaan-terpusat-penyuluh-hindu-lampung-tengah-datangi-calon-pengantin-dari-rumah-ke-rumah-9Lek7). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Hindu. (2026, Mei). [*Pembinaan calon pengantin Hindu jadi langkah awal mewujudkan keluarga harmonis dan sejahtera*](https://bimashindu.kemenag.go.id/berita-daerah/pembinaan-calon-pengantin-hindu-jadi-langkah-awal-mewujudkan-keluarga-harmonis-dan-sejahtera-sFPs0). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Islam. (2026, 14 September). [*Tegaskan tidak ada pungutan tambahan dalam layanan nikah, Kemenag: Warga jangan bayar di luar ketentuan*](https://bimasislam.kemenag.go.id/artikel/tegaskan-tidak-ada-pungutan-tambahan-dalam-layanan-nikah-kemenag-warga-jangan-bayar-di-luar-ketentuan). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Islam. (2026, 6 November). [*Mau start the wedding? Ikuti dulu program persiapan nikah dari Kemenag*](https://bimasislam.kemenag.go.id/artikel/mau-start-the-wedding-ikuti-dulu-program-persiapan-nikah-dari-kemenag). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Islam. (2026, 8 Oktober). [*Kemenag siapkan skema bimbingan perkawinan dan penguatan keluarga sakinah-maslahat melalui PTKI hingga ormas*](https://bimasislam.kemenag.go.id/artikel/kemenag-siapkan-skema-bimbingan-perkawinan-dan-penguatan-keluarga-sakinah-maslahat-melalui-ptki-hingga-ormas). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Islam. (2026, 9 Oktober). [*Kemenag gandeng 10 lembaga mitra perluas program bimbingan perkawinan*](https://bimasislam.kemenag.go.id/artikel/kemenag-gandeng-10-lembaga-mitra-perluas-program-bimbingan-perkawinan). Kementerian Agama RI.
+
+Direktorat Jenderal Bimbingan Masyarakat Islam. (t.t.). [*Info nikah*](https://bimasislam.kemenag.go.id/en/info-nikah). Kementerian Agama RI.
+
+Direktorat Jenderal Kependudukan dan Pencatatan Sipil. (2017, Mei). [*Pencatatan pelaporan perjanjian perkawinan*](https://dukcapil.kemendagri.go.id/download/downloaded/173) [Surat edaran]. Kementerian Dalam Negeri.
+
+Direktorat Jenderal Kesehatan Lanjutan. (2022, 9 Juni). [*Sudah terampilkah ibu dalam menyusui bayinya?*](https://keslan.kemkes.go.id/view_artikel/27/sudah-terampilkah-ibu-dalam-menyusui-bayinya) Kementerian Kesehatan RI.
+
+Direktorat Jenderal Kesehatan Primer dan Komunitas. (2025, 7 Agustus). [*Cegah bunuh diri, dukung kesehatan jiwa: Kenali layanan Healing119.id*](https://kesprimkom.kemkes.go.id/konten/158/151/0/cegah-bunuh-diri-dukung-kesehatan-jiwa-kenali-layanan-healing119-id). Kementerian Kesehatan RI.
+
+Doss, B. D., Rhoades, G. K., Stanley, S. M., & Markman, H. J. (2009). [*The effect of the transition to parenthood on relationship quality: An eight-year prospective study*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2702669). *Journal of Personality and Social Psychology*, 96(3), 601-619.
+
+Fadhilah, Z. U., Paramesti, M. N., Akbar, A. I., Lestari, S., & Nurani, G. A. (2026). [*"Manut wong tuo iku apik": Penyesuaian diri menantu perempuan dalam keluarga Jawa*](https://journal.ipb.ac.id/jikk/article/download/71012/33716/411570). Jurnal Ilmu Keluarga dan Konsumen, 19(1), 41–56.
+
+Fauziah, N., Suryanto, Hendriani, W., & Hartini, N. (2020). [*The role of grandmother''s grandparenting on family harmony: A phenomenological analysis*](https://journal.uad.ac.id/index.php/Psychology/article/view/17017/pdf_104). *Journal of Educational, Health and Community Psychology*, 9(4), 574-590.
+
+Fawcett, E. B., Hawkins, A. J., Blanchard, V. L., & Carroll, J. S. (2010). [*Do premarital education programs really work? A meta-analytic study*](https://scholarsarchive.byu.edu/facpub/4230). Family Relations, 59, 232–239.
+
+Feinberg, M. E. (2003). [*The internal structure and ecological context of coparenting: A framework for research and intervention*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3185375). *Parenting: Science and Practice*, 3(2), 95-131.
+
+Feinberg, M. E., Jones, D. E., Hostetler, M. L., Roettger, M. E., Paul, I. M., & Ehrenthal, D. B. (2016). [*Couple-focused prevention at the transition to parenthood, a randomized trial: Effects on coparenting, parenting, family violence, and parent and child adjustment*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10351206). *Prevention Science*, 17(6), 751-764.
+
+Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). [*A brief intervention to promote conflict reappraisal preserves marital quality over time*](https://faculty.wcas.northwestern.edu/eli-finkel/documents/InPress_FinkelSlotterLuchiesWaltonGross_PSci.pdf). *Psychological Science*, 24(8), 1595–1601.
+
+Fiori, K. L., Rauer, A. J., Birditt, K. S., Brown, E., & Orbuch, T. L. (2021). [*You aren''t as close to my family as you think: Discordant perceptions about in-laws and risk of divorce*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8133523). Research in Human Development, 17(4), 258–273.
+
+Garbinsky, E. N., Gladstone, J. J., Nikolova, H., & Olson, J. G. (2020). [*Love, lies, and money: Financial infidelity in romantic relationships*](https://discovery-pp.ucl.ac.uk/id/eprint/10089369/3/ucz052.pdf). *Journal of Consumer Research*, 47(1), 1–24.
+
+Gereja Santa Perawan Maria Ratu Paroki Blok Q. (t.t.). [*Sakramen perkawinan*](https://gerejasanta.org/perkawinan).
+
+Gereja Santa Theresia Lisieux Boro. (t.t.). [*Buku petunjuk pelaksanaan perkawinan*](https://boro.kas.or.id/assets/pdf/181760234764117.pdf).
+
+Gershoff, E. T., & Grogan-Kaylor, A. (2016). [*Spanking and child outcomes: Old controversies and new meta-analyses*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7992110). *Journal of Family Psychology*, 30(4), 453-469.
+
+Gillespie, B. J., Peterson, G., & Lever, J. (2019). [*Gendered perceptions of fairness in housework and shared expenses: Implications for relationship satisfaction and sex frequency*](https://pmc.ncbi.nlm.nih.gov/articles/PMC6426245). PLOS ONE.
+
+GKI Kayu Putih. (t.t.). [*Pernikahan*](https://www.gkikayuputih.or.id/pernikahan/).
+
+Gloucestershire Hospitals NHS Foundation Trust. (2026, 15 September). [*Non-fatal strangulation: There is no safe way to strangle*](https://www.gloshospitals.nhs.uk/about-us/news-media/press-releases-statements/non-fatal-strangulation-there-is-no-safe-way-to-strangle/).
+
+Grabmeier, J. (2016, 12 April). [*The 6 elements of an effective apology, according to science*](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/). Ohio State News.
+
+Hawkins, J. (t.t.). [*Managing conflict with negotiated time-outs*](https://extension.usu.edu/relationships/faq/managing-conflict-with-negotiated-time-outs.php). Utah State University Extension.
+
+Healthify He Puna Waiora. (2025, 3 Maret). [*Hymens and virginity*](https://healthify.nz/hymens-and-virginity). Health Navigator Charitable Trust.
+
+Himawan, K. K., Bambling, M., & Edirippulige, S. (2018). [*Singleness, religiosity, and the implications for counselors: The Indonesian case*](https://ejop.psychopen.eu/index.php/ejop/article/download/1530/1530.html?inline=1). Europe''s Journal of Psychology, 14(2), 485–497.
+
+Home Office. (2023). [*Controlling or coercive behaviour: Statutory guidance framework*](https://gov.uk/government/publications/controlling-or-coercive-behaviour-statutory-guidance-framework/controlling-or-coercive-behaviour-statutory-guidance-framework-accessible). GOV.UK.
+
+Hukumonline. (2017). [*5 poin SE Kemenag soal pencatatan perjanjian perkawinan*](https://www.hukumonline.com/berita/a/5-poin-se-kemenag-soal-pencatatan-perjanjian-perkawinan-lt59cdfc6a2df7e).
+
+Hukumonline. (2018, 14 Juni). [*Penyebab minimnya pencatatan perjanjian kawin*](https://www.hukumonline.com/berita/a/penyebab-minimnya-pencatatan-perjanjian-kawin-lt5b1f7b01a54b5/?page=all). Hukumonline.
+
+Iman, R. Q. (2026, 26 Juli). [*Pembagian harta bersama yang masih diagunkan*](https://marinews.mahkamahagung.go.id/artikel/pembagian-harta-bersama-yang-masih-diagunkan-0bqK). MARINews, Mahkamah Agung RI.
+
+Indiana University. (2023, 4 Mei). [*Married couples who merge finances may be happier, stay together longer*](https://www.eurekalert.org/news-releases/988250) [Siaran pers]. EurekAlert!.
+
+Judiasih, S. D., Yuanitasari, D., & Inayatillah, R. (2018). [*Model perjanjian kawin yang dibuat setelah perkawinan berlangsung pasca berlakunya Putusan Mahkamah Konstitusi Nomor 69/PUU-XIII/2015*](https://ejournal.undip.ac.id/index.php/mmh/article/download/17297/14402). *Masalah-Masalah Hukum, 47*(3), 252–267.
+
+Karney, B. R., & Bradbury, T. N. (2020). [*Research on marital satisfaction and stability in the 2010s: Challenging conventional wisdom*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8186435). Journal of Marriage and Family, 82(1), 100–116.
+
+Kementerian Agama Kabupaten Kebumen. (t.t.). [*Mau menikah? Ini syarat dan tahapan pendaftaran nikah di KUA sesuai PMA 30 Tahun 2024*](https://kebumen.kemenag.go.id/mau-menikah-ini-syarat-dan-tahapan-pendaftaran-nikah-di-kua-sesuai-pma-30-tahun-2024/).
+
+Kementerian Agama Republik Indonesia. (2024). [*Peraturan Menteri Agama Nomor 14 Tahun 2024 tentang Persyaratan dan Tata Cara Pengenaan Tarif atas Jenis Penerimaan Negara Bukan Pajak Nol Rupiah atas Jasa Layanan Nikah atau Rujuk di Luar Kantor Urusan Agama Kecamatan*](https://www.peraturan.go.id/files/permenag-no-14-tahun-2024.pdf). Peraturan.go.id.
+
+Kementerian Agama Republik Indonesia. (2024). [*Peraturan Menteri Agama Nomor 30 Tahun 2024 tentang Pencatatan Pernikahan*](https://purbalingga.kemenag.go.id/wp-content/uploads/2026/08/PERMENAG-30-2024.pdf). Salinan di laman Kementerian Agama Kabupaten Purbalingga.
+
+Kementerian Dalam Negeri Republik Indonesia. (2019). [*Peraturan Menteri Dalam Negeri Nomor 108 Tahun 2019 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 96 Tahun 2018 tentang Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil*](https://peraturan.go.id/files/bn1789-2019.pdf). Berita Negara Republik Indonesia Tahun 2019 Nomor 1789.
+
+Kementerian Dalam Negeri Republik Indonesia. (2026). [*Peraturan Menteri Dalam Negeri Nomor 6 Tahun 2026 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 109 Tahun 2019 tentang Formulir dan Buku yang Digunakan dalam Administrasi Kependudukan*](https://peraturan.go.id/files/permendagri-no-6-tahun-2026.pdf). Peraturan.go.id.
+
+Kementerian Kesehatan Republik Indonesia. (2014, 21 Maret). [*Menkes: Kontrasepsi bukan hanya urusan perempuan, laki-laki juga harus berperan*](https://www.kemkes.go.id/eng/%20menkes-kontrasepsi-bukan-hanya-urusan-perempuan-laki-laki-juga-harus-berperan). Kemenkes.
+
+Kementerian Kesehatan Republik Indonesia. (2019). [*Bagan tata laksana terpadu pelayanan pasca persalinan*](https://eprints.triatmamulya.ac.id/582/1/21.%20Bagan%20tata%20laksana%20terpadu%20pelayanan%20pasca%20persalinan.pdf). Salinan di repositori Triatma Mulya.
+
+Kementerian Kesehatan Republik Indonesia. (2023, 8 Mei). [*Cegah thalassemia, hindari pernikahan sesama pembawa sifat*](https://kemkes.go.id/id/cegah-thalassemia-hindari-pernikahan-sesama-pembawa-sifat). Kemenkes.
+
+Kementerian Kesehatan Republik Indonesia. (2024, 21 Mei). [*Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1028/2024 tentang Percontohan Deteksi Dini Talasemia pada Anak Usia Sekolah*](https://jdih.kemkes.go.id/storage/documents/pdfs/2024kepmenkes1028.pdf).
+
+Kementerian Kesehatan Republik Indonesia. (2024). [*Buku kesehatan ibu dan anak*](https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf).
+
+Kementerian Kesehatan Republik Indonesia. (2025). [*Peraturan Menteri Kesehatan Nomor 2 Tahun 2025 tentang Penyelenggaraan Upaya Kesehatan Reproduksi*](https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Permenkes_No._2_Tahun_2025.pdf).
+
+Kementerian Kesehatan Republik Indonesia. (2026, 1 September). [*Kenapa bayi sering bangun malam? Pahami pola tidurnya dan ajari kemampuan tidur*](https://ayosehat.kemkes.go.id/kenapa-bayi-sering-bangun-malam-pahami-pola-tidurnya-dan-ajari-kemampuan-tidur). Ayo Sehat.
+
+Kementerian Kesehatan Republik Indonesia. (2026, 9 Februari). [*Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis Cek Kesehatan Gratis*](https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/2026kepmenkes084.pdf).
+
+Kementerian Kesehatan Republik Indonesia. (t.t.). [*FAQ cegah bunuh diri, dukung kesehatan jiwa: Kenali layanan Healing119.id*](https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf). Kemenkes.
+
+Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan. (2026, November). [*Buku saku BERKAH: Bekal ringkas keluarga aman dan harmonis*](https://kemenkopmk.go.id/sites/default/files/artikel/2026-11/Buku%20Saku%20BERKAH-V3-18112026.pdf) [Naskah dalam pengembangan].
+
+Kementerian Pemberdayaan Perempuan dan Perlindungan Anak, & UNFPA Indonesia. (2026). [*Lembar fakta mendalam: Survei Pengalaman Hidup Perempuan Nasional (SPHPN) 2024*](https://indonesia.unfpa.org/sites/default/files/pub-pdf/2026-01/Lembar%20Fakta_Factsheet_Mendalam%20SPHPN%202024.pdf). UNFPA Indonesia.
+
+Kementerian Pemberdayaan Perempuan dan Perlindungan Anak. (t.t.). [*Lapor SAPA 129*](https://laporsapa129.kemenpppa.go.id/). KemenPPPA.
+
+Kepolisian Negara Republik Indonesia. (2026, 14 Januari). [*INP invites public to call 110 in any emergency situation*](https://inp.polri.go.id/artikel/inp-invites-public-to-call-110-in-any-emergency-situation). INP Polri.
+
+Kersting, K. (2004, September). [*High hopes and happy homes*](https://www.apa.org/monitor/sep04/highhopes.html). *Monitor on Psychology*, 35(8). Laporan tentang penelitian McNulty dan Karney (2004).
+
+Khalil, U., Mookerjee, S., & Ray, A. (2024). [*Post-marital residence and female wellbeing*](https://ideas.repec.org/a/spr/jopoec/v37y2024i2d10.1007_s00148-024-01025-8.html). Journal of Population Economics, 37(2), 1–31.
+
+Kiram, M. Z. (2025). [*Gendered division of domestic labour: Indonesian Muslim men''s perceptions, participation and experiences in housework and childcare*](https://eprints.whiterose.ac.uk/id/eprint/224229/8/Accepted%20Version%20Gendered%20Division%20of%20Domestic%20Labour.pdf). Journal of Gender Studies, 35(1), 174–191.
+
+Komnas Perempuan. (2025, 7 Maret). [*Menata data, menajamkan arah: Refleksi pendokumentasian dan tren kasus kekerasan terhadap perempuan 2024*](https://komnasperempuan.go.id/download-file/1364). Komnas Perempuan.
+
+Kompas. (2022, 8 September). [*Heavy burden of the "sandwich generation"*](https://www.kompas.id/baca/english/2022/09/08/heavy-burden-of-the-sandwich-generation). Kompas.id.
+
+Landa-Blanco, M., & Mejía Sánchez, R. (2025). [*Breaking the cycle: Addressing barriers to help-seeking and mental health impacts for male victims of intimate partner violence in low- and middle-income countries*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12088939/). *Frontiers in Public Health, 13*, 1565284.
+
+Lavner, J. A., Karney, B. R., & Bradbury, T. N. (2012). [*Do cold feet warn of trouble ahead? Premarital uncertainty and four-year marital outcomes*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3525794). Journal of Family Psychology, 26(6), 1012–1017.
+
+Lavner, J. A., Karney, B. R., & Bradbury, T. N. (2013). [*Newlyweds'' optimistic forecasts of their marriage: For better or for worse?*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758370) Journal of Family Psychology, 27(4), 531–540.
+
+Lohmann, S., Cowlishaw, S., Ney, L., O''Donnell, M., & Felmingham, K. (2024). [*The trauma and mental health impacts of coercive control: A systematic review and meta-analysis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10666508/). *Trauma, Violence, & Abuse, 25*(1), 630–647.
+
+Mahkamah Agung Republik Indonesia. (2023, 17 Juli). [*Surat Edaran Mahkamah Agung Nomor 2 Tahun 2023 tentang Petunjuk bagi Hakim dalam Mengadili Perkara Permohonan Pencatatan Perkawinan Antar-Umat yang Berbeda Agama dan Kepercayaan*](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SEMA%20NOMOR%202%20TAHUN%202023/1689675357_2023sema002.pdf). JDIH Mahkamah Agung.
+
+Mahkamah Konstitusi Republik Indonesia. (2023, 31 Januari). [*Court rejects petition on interfaith marriage*](https://en.mkri.id/news/details/2023-01-31/Court%20Rejects%20Petition%20on%20Interfaith%20Marriage).
+
+Mahkamah Konstitusi Republik Indonesia. (2025, 3 Januari). [*Court: 1945 Constitution is a religious constitution*](https://en.mkri.id/news/details/2025-01-03/Court:_1945_Constitution_is_a_Religious_Constitution).
+
+Mahkamah Konstitusi Republik Indonesia. (2026, 12 Mei). [*Ikhtisar Putusan Perkara Nomor 108/PUU-XXIV/2026*](https://s.mkri.id/public/content/persidangan/sinopsis/ikhtisar_4950_3024_IKHTISAR%20PUTUSAN%20PERKARA%20108%20PUU%202026%20ttg%20UU%20PERKAWINAN%20%28sudah%20koreksi%29.pdf). Mahkamah Konstitusi.
+
+Mahkamah Konstitusi Republik Indonesia. (2026, 2 Februari). [*Larangan nikah beda agama dalam UU Perkawinan konstitusional*](https://www.mkri.id/berita/larangan-nikah-beda-agama-dalam-uu-perkawinan-konstitusional-24514).
+
+Mahkamah Konstitusi Republik Indonesia. (t.t.). [*Anotasi Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan*](https://www.mkri.id/public/content/infoumum/undang/pdf/Anotasi_96_Anotasi%20Dody%20UU%201%20Tahun%201974%20kawin.pdf). Mahkamah Konstitusi.
+
+Mahoney, A., Pargament, K. I., & DeMaris, A. (2020). [*Spiritual intimacy, spiritual one-upmanship, and marital conflict across the transition to parenthood*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10588148/). Journal of Family Psychology, 35(4), 552–558.
+
+Majelis Tinggi Agama Khonghucu Indonesia. (2021, 30 Oktober). [*Pelayanan surat Liyuan pernikahan Khonghucu berbasis elektronik*](https://matakin.or.id/category/berita/read/pelayanan-surat-liyuan-pernikahan-khonghucu-berbasis-elektronik).
+
+Majelis Ulama Indonesia. (2012, 1 Juli). [*Hasil keputusan Ijtima'' Ulama Komisi Fatwa se-Indonesia IV tahun 2012 tentang vasektomi*](https://fatwamui.com/storage/451/VASEKTOMI.pdf). MUI.
+
+National Health Service. (2023, 9 Agustus). [*Infertility*](https://www.nhs.uk/conditions/infertility/). NHS.
+
+National Health Service. (2024, 13 Mei). [*Vaginismus*](https://www.nhs.uk/conditions/vaginismus). NHS.
+
+National Health Service. (2024, 31 Januari). [*How well contraception works at preventing pregnancy*](https://www.nhs.uk/contraception/choosing-contraception/how-well-it-works-at-preventing-pregnancy/). NHS.
+
+NHS Healthier Together. (t.t.). [*Sex and contraception*](https://www.healthiertogether.nhs.uk/new-parent-and-baby/sex-and-contraception).
+
+Nobles, J., & Buttenheim, A. (2008). [*Marriage and socioeconomic change in contemporary Indonesia*](https://pmc.ncbi.nlm.nih.gov/articles/PMC4553690). Journal of Marriage and Family, 70(4), 904–918.
+
+NU Online. (t.t.). [*KB dan childfree dalam Islam, sejauh mana negara boleh intervensi?*](https://nu.or.id/lapsus/kb-dan-childfree-dalam-islam-sejauh-mana-negara-boleh-intervensi-OhPY1) Nahdlatul Ulama.
+
+Nurturing Care for Early Childhood Development. (2023). [*Nurturing care practice guide 1: Nurturing care, another look*](https://nurturing-care.org/wp-content/uploads/2023/01/PG1.pdf).
+
+Nurturing Care for Early Childhood Development. (t.t.). [*What is the nurturing care framework?*](https://nurturing-care.org/about/what-is-the-nurturing-care-framework/)
+
+Office on Women''s Health. (2026, 7 Desember). [*Leaving an abusive relationship*](https://www.womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship). U.S. Department of Health and Human Services.
+
+Oktavira, B. A. (2023, 28 Juni). [*Perjanjian perkawinan dalam Islam*](https://www.hukumonline.com/klinik/a/perjanjian-perkawinan-dalam-Islam-lt5ef9b31bddfd7/). Hukumonline Klinik.
+
+Olson, J. G., Rick, S. I., Small, D. A., & Finkel, E. J. (2023). [*Common cents: Bank account structure and couples'' relationship dynamics*](https://ideas.repec.org/a/oup/jconrs/v50y2023i4p704-721..html). Journal of Consumer Research, 50(4), 704–721.
+
+Otoritas Jasa Keuangan. (2021). [*Buku saku cerdas mengelola keuangan bagi calon pengantin*](https://sikapiuangmu.ojk.go.id/FrontEnd/CMS/Download/539). Otoritas Jasa Keuangan.
+
+Otoritas Jasa Keuangan. (2022, 8 November). [*OJK luncurkan aplikasi iDebku sebagai sarana penyediaan layanan informasi debitur bagi masyarakat*](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Luncurkan-Aplikasi-Idebku-Sebagai-Sarana-Penyediaan-Layanan-Informasi-Debitur-Bagi-Masyarakat.aspx) [Siaran pers].
+
+Otoritas Jasa Keuangan. (t.t.). [*Informasi debitur*](https://www.ojk.go.id/id/kanal/perbankan/Documents/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK/Informasi%20Debitur.pdf). Otoritas Jasa Keuangan.
+
+Otoritas Jasa Keuangan. (t.t.). [*Sistem Layanan Informasi Keuangan (SLIK)*](https://www.ojk.go.id/id/kanal/perbankan/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK.aspx). Otoritas Jasa Keuangan.
+
+Overall, N. C., & McNulty, J. K. (2017). [*What type of communication during conflict is beneficial for intimate relationships?*](https://pmc.ncbi.nlm.nih.gov/articles/PMC5181851/) Current Opinion in Psychology, 13, 1–5.
+
+Panuntun, S. B. (2023). [*Menelusuri jejak childfree di Indonesia*](https://bigdata.bps.go.id/documents/datain/2023_01_1_Menelusuri_Jejak_Childfree_Di_Indonesia.pdf) (DATAin, Edisi 2023.01-1). Badan Pusat Statistik.
+
+Papp, L. M., Cummings, E. M., & Goeke-Morey, M. C. (2009). [*For richer, for poorer: Money as a topic of marital conflict in the home*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3230928). Family Relations, 58(1), 91–103.
+
+Paulus VI. (1968, 25 Juli). [*Humanae vitae*](https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html). Vatikan.
+
+Prakoso, A. (2025, 7 Agustus). [*Hutang kepentingan keluarga dibebankan harta bawaan pihak lain (suami/isteri)*](https://marinews.mahkamahagung.go.id/putusan/hutang-kepentingan-keluarga-dibebankan-harta-pihak-lain-0tf). MARINews, Mahkamah Agung RI.
+
+Putri, G. (2022, 27 Juli). [*Seksualitas dan masa nifas*](https://keslan.kemkes.go.id/view_artikel/602/seksualitas-dan-masa-nifas). Direktorat Jenderal Kesehatan Lanjutan, Kementerian Kesehatan RI.
+
+Putri, N. E., & Priadi, M. A. G. (2024). [*Gambaran psychological well-being menantu laki-laki yang tinggal bersama mertua*](https://ejournal.atmajaya.ac.id/index.php/Manasa/article/download/5526/2611/23815). Jurnal Ilmiah Psikologi MANASA, 13(1), 130–142.
+
+Republik Indonesia. (1974). [*Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan*](https://jdih.setkab.go.id/PUUdoc/4050/uu0011974.pdf). JDIH Sekretariat Kabinet.
+
+Republik Indonesia. (1991). [*Kompilasi Hukum Islam*](https://idr.uin-antasari.ac.id/21951/10/LAMPIRAN.pdf) (Instruksi Presiden Nomor 1 Tahun 1991), Pasal 85 sampai 97. Salinan dalam lampiran, UIN Antasari.
+
+Republik Indonesia. (2004). [*Undang-Undang Nomor 23 Tahun 2004 tentang Penghapusan Kekerasan dalam Rumah Tangga*](https://peraturan.go.id/files/uu23-2004.pdf).
+
+Republik Indonesia. (2006). [*Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan*](https://peraturan.go.id/files/uu23-2006.pdf). Peraturan.go.id.
+
+Republik Indonesia. (2013). [*Undang-Undang Nomor 24 Tahun 2013 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan*](https://peraturan.go.id/files/uu24-2013bt.pdf). Peraturan.go.id.
+
+Republik Indonesia. (2014). [*Undang-Undang Nomor 35 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak*](https://peraturan.go.id/files/uu35-2014bt.pdf). Peraturan.go.id.
+
+Republik Indonesia. (2018). [*Peraturan Presiden Nomor 96 Tahun 2018 tentang Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil*](https://jdih.setkab.go.id/PUUdoc/175657/Perpres%20Nomor%2096%20Tahun%202018.pdf). JDIH Sekretariat Kabinet.
+
+Republik Indonesia. (2019). [*Peraturan Pemerintah Nomor 40 Tahun 2019 tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana telah diubah dengan Undang-Undang Nomor 24 Tahun 2013*](https://peraturan.go.id/files/pp40-2019bt.pdf). Peraturan.go.id.
+
+Republik Indonesia. (2019). [*Undang-Undang Nomor 16 Tahun 2019 tentang Perubahan atas Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan*](https://peraturan.bpk.go.id/Download/113523/UU%20Nomor%2016%20Tahun%202019.pdf). JDIH BPK.
+
+Republik Indonesia. (2022). [*Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual*](https://peraturan.go.id/files/uu12-2022.pdf). Direktorat Jenderal Peraturan Perundang-undangan.
+
+Republik Indonesia. (2023). [*Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan*](https://pasal.id/peraturan/uu/uu-17-2023). Salinan di Pasal.id.
+
+Republik Indonesia. (2024). [*Peraturan Presiden Nomor 55 Tahun 2024 tentang Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak*](https://peraturan.go.id/files/perpres-no-55-tahun-2024.pdf).
+
+Republik Indonesia. (2024). [*Undang-Undang Nomor 4 Tahun 2024 tentang Kesejahteraan Ibu dan Anak pada Fase Seribu Hari Pertama Kehidupan*](https://peraturan.go.id/files/uu-no-4-tahun-2024.pdf). Peraturan.go.id.
+
+Republik Indonesia. (2026). [*Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana*](https://www.peraturan.go.id/files/uu-no-1-tahun-2026.pdf). Memuat bunyi Pasal 473 Kitab Undang-Undang Hukum Pidana (UU Nomor 1 Tahun 2023) yang berlaku sekarang.
+
+Richter, D., Krämer, M. D., Tang, N. K. Y., Montgomery-Downs, H. E., & Lemola, S. (2019). [*Long-term effects of pregnancy and childbirth on sleep satisfaction and duration of first-time and experienced mothers and fathers*](https://wrap.warwick.ac.uk/113259). *Sleep*, 42(4), zsz015.
+
+Ridwan, Ansor, M., & Hardani, S. (2026). [*Social construction of premarital guidance and sakinah family formation: A maqashid al-shari''ah analysis in Kampar Regency, Indonesia*](https://ejournal.uin-suska.ac.id/index.php/Anida/article/download/40186/16161/129579). An-Nida'': Journal of Islamic Thought, 50(2), 298–321.
+
+Rosen, K. H., Matheson, J. L., Stith, S. M., McCollum, E. E., & Locke, L. D. (2003). [*Negotiated time-out: A de-escalation tool for couples*](https://pubmed.ncbi.nlm.nih.gov/12870404/). Journal of Marital and Family Therapy, 29(3), 291–298.
+
+RSUP dr. Soeradji Tirtonegoro Klaten. (2026, 5 Oktober). [*Kenali jenis kontrasepsi dan pilihan MKJP untuk merencanakan kehamilan dengan bijak*](https://keslan.kemkes.go.id/view_artikel/4464/kenali-jenis-kontrasepsi-dan-pilihan-mkjp-untuk-merencanakan-kehamilan-dengan-bijak). Kementerian Kesehatan RI.
+
+Schafer, M. H., & Kwon, S. (2017). [*Religious heterogamy and partnership quality in later life*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357957). The Journals of Gerontology: Series B, 74(7), 1266–1277.
+
+ScienceDaily. (2014, 4 Agustus). [*What the ''silent treatment'' says about your relationship*](https://www.sciencedaily.com/releases/2014/08/140804122903.htm). Laporan tentang penelitian Schrodt, Witt, dan Shimkowski (2014), *Communication Monographs*, 81(1).
+
+Setiawan, B. (2026, 29 Juli). [*Time-use survey in Indonesia*](https://unstats.un.org/unsd/demographic-social/meetings/2026/gender-wk-china-20260728/Session5c-Indonesia.pdf) [Salindia presentasi]. BPS-Statistics Indonesia, International Workshop on Gender Statistics.
+
+Setiawan, J. L., Widhigdo, J. C., Teonata, A., Indriati, L., & Engel, M. M. (2022). [*Understanding the issues of coparenting in Indonesia*](https://journal.uad.ac.id/index.php/Psychology/article/view/24574). *Journal of Educational, Health and Community Psychology*, 11(3), 588-607.
+
+Srikanthan, A., & Reid, R. L. (2008). [*Religious and cultural influences on contraception*](https://rise.mmu.ac.uk/wp-content/uploads/PIIS1701216316327360.pdf). *Journal of Obstetrics and Gynaecology Canada*, 30(2), 129–137.
+
+Toy, S. M., Ndoen, E. M., & Ndun, H. J. N. (2024). [*Traditional beliefs and practices of postpartum care in rural East Nusa Tenggara, Indonesia*](https://ijphs.iaescore.com/index.php/IJPHS/article/download/24294/14173). *International Journal of Public Health Science*, 13(4), 1783-1793.
+
+United Nations. (t.t.). [*Digital safety*](https://www.un.org/en/coronavirus/digital-safety). United Nations.
+
+University of Rochester. (2014). [*Divorce rate cut in half for couples who discussed relationship movies*](https://www.rochester.edu/newscenter/divorce-rate-cut-in-half-for-couples-who-discussed-relationship-movies/). University of Rochester News Center. Laporan tentang penelitian Rogge dan rekan (2013), *Journal of Consulting and Clinical Psychology*, 81(6).
+
+University of St Andrews. (2024, 15 Agustus). [*Cheaper than couples counselling: Take a five-second break*](https://news.st-andrews.ac.uk/archive/cheaper-than-couples-counselling-take-a-five-second-break/). University of St Andrews News.
+
+Whitton, S. W., Rhoades, G. K., Stanley, S. M., & Markman, H. J. (2008). [*Effects of parental divorce on marital commitment and confidence*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2704052). Journal of Family Psychology, 22(5), 789–793.
+
+Williamson, H. C., Hammett, J. F., Ross, J. M., Karney, B. R., & Bradbury, T. N. (2018). [*Premarital education and later relationship help-seeking*](https://pmc.ncbi.nlm.nih.gov/articles/PMC5907919). Journal of Family Psychology, 32(2), 276–281.
+
+World Health Organization. (2005). [*Report of a WHO technical consultation on birth spacing: Geneva, Switzerland, 13–15 June 2005*](https://rhsupplies.org/activities-resources/publications/report-of-a-who-technical-consultation-on-birth-spacing-geneva-switzerland-13-15-june-2005-7842). Ringkasan di laman Reproductive Health Supplies Coalition.
+
+World Health Organization. (2014). [*Health care for women subjected to intimate partner violence or sexual violence: A clinical handbook*](https://www.philippines.unfpa.org/sites/default/files/pub-pdf/WHO_RHR_14.26_eng_1.pdf) (WHO/RHR/14.26). WHO.
+
+World Health Organization. (2018, 17 Oktober). [*Interagency statement calls for the elimination of "virginity-testing"*](https://www.who.int/news/item/17-10-2018-interagency-statement-calls-for-the-elimination-of-virginity-testing). WHO.
+
+World Health Organization. (2019, 24 April). [*To grow up healthy, children need to sit less and play more*](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more).
+
+World Health Organization. (2023, 23 Februari). [*New WHO guidelines on parenting aim to help prevent child maltreatment and enhance parent-child relationships*](https://www.who.int/news/item/23-02-2023-new-who-guidelines-on-parenting-aim-to-help-prevent-child-maltreatment-and-enhance--parent-child-relationships).
+
+World Health Organization. (2023, 9 Agustus). [*Periconceptional folic acid supplementation to prevent neural tube defects*](https://www.who.int/tools/elena/interventions/folate-periconceptional). e-Library of Evidence for Nutrition Actions (eLENA).
+
+World Health Organization. (2023). [*WHO guidelines on parenting interventions to prevent maltreatment and enhance parent-child relationships with children aged 0-17 years*](https://www.who.int/publications/i/item/9789240065505).
+
+World Health Organization. (2025, 28 November). [*Infertility*](https://www.who.int/News-Room/Fact-Sheets/Detail/Infertility). WHO.
+
+World Health Organization. (2025, 3 Juli). [*Family planning/contraception methods*](https://who.int/mediacentre/factsheets/fs351/en/). WHO.
+
+World Health Organization. (2026, 11 Desember). [*Hepatitis B*](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b). WHO.
+
+World Health Organization. (2026, 11 Mei). [*Corporal punishment of children and health*](https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health).
+
+World Health Organization. (2026, 27 Juli). [*HIV and AIDS*](https://who.int/news-room/fact-sheets/detail/hiv-aids). WHO.
+
+World Health Organization. (t.t.). [*Perinatal mental health*](https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health).
+
+World Health Organization, UN Human Rights, & UN Women. (2018). [*Eliminating virginity testing: An interagency statement*](https://ft.dk/samling/20201/almdel/suu/spm/1670/svar/1819377/2464153.pdf). Salinan di laman parlemen Denmark.
+
+Yuvens, D. A. (2017). [*Analisis kritis terhadap perjanjian perkawinan dalam Putusan Mahkamah Konstitusi Nomor 69/PUU-XIII/2015*](https://jurnalkonstitusi.mkri.id/index.php/jk/article/download/1445/344/1755). *Jurnal Konstitusi, 14*(4), 799–819.',
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61842,8 +63189,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61860,8 +63207,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -62646,8 +63993,8 @@ Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). B
 Wikipedia. (t.t.). *Harvest Moon: Back to Nature*. Wikipedia. [https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)
 
 World Health Organization. (2021, 17 Mei). *Long working hours increasing deaths from heart disease and stroke: WHO, ILO* [Siaran pers]. [https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -63896,8 +65243,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65115,8 +66462,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67104,8 +68451,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67894,8 +69241,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68671,8 +70018,8 @@ Walsh, J. (2018, 16 Juli). *30 years of Akira: Teenage kicks, anime-style*. BFI.
 読売新聞オンライン. (2026, 23 Juni). ゲームやアニメなどコンテンツ産業の海外展開支援、司令塔の法人設立へ…日本の「勝ち筋」に官民の叡智結集. *読売新聞*. [https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/)
 
 トラベルボイス. (2017, 26 Agustus). 訪れてみたい「アニメ聖地」を選出、「君の名は。」や「釣りキチ三平」などで全国88か所: アニメツーリズム協会. *トラベルボイス*. [https://www.travelvoice.jp/20170826-95799](https://www.travelvoice.jp/20170826-95799)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -70040,8 +71387,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -70793,8 +72140,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -72051,8 +73398,8 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -72782,8 +74129,8 @@ Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines
 Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
 
 William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
-  '2026-12-26T09:02:32.097Z',
-  '2026-12-26T09:02:32.097Z'
+  '2026-12-27T16:55:59.525Z',
+  '2026-12-27T16:55:59.525Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
