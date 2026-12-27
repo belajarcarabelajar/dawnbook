@@ -1,0 +1,19 @@
+[book]
+authors = ["Iwan Kurniawan"]
+language = "id"
+src = "src"
+title = "Bicarakan Ini Sebelum Menikah"
+description = "Panduan pranikah untuk pasangan semua agama tentang uang, keluarga besar, kesehatan, pembagian kerja, dan anak, dengan latihan di tiap bab."
+
+[preprocessor.dawnbook]
+optional = true
+subject_label = "Keluarga"
+synopsis = "Menyiapkan pernikahan biasanya berarti memesan tempat, memilih baju, dan menghitung tamu. Buku ini membantumu menyiapkan kehidupan sesudah acaranya selesai. Kamu dan pasanganmu akan membicarakan utang dan tabungan, rumah mertua, pekerjaan rumah, pemeriksaan kesehatan, sampai anak yang mungkin lahir. Tiap bab menjelaskan satu urusan lewat hasil penelitian dan aturan yang berlaku, lalu memberi latihan, kebanyakan untuk berdua. Setelah bab terakhir, kalian punya catatan kesepakatan yang bisa dibuka lagi kapan saja."
+
+[output.html.print]
+enable = false
+
+[output.html]
+mathjax-support = false
+additional-css = ["../shared-header.css", "../../apps/hub/src/styles/typography.css"]
+additional-js = ["../shared-script.js"]

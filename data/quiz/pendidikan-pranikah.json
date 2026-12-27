@@ -1,0 +1,1721 @@
+{
+  "book": "pendidikan-pranikah",
+  "chapters": {
+    "content/01_apa-gunanya-belajar-sebelum-menikah.html": [
+      {
+        "question": "Sebuah iklan kursus pranikah menulis, \"Ikut kursus ini, hubungan kalian makin memuaskan.\" Klaim mana yang lebih sesuai dengan gabungan 47 penelitian yang terbit pada 2010?",
+        "options": [
+          "Cara peserta mengobrol membaik di mata pengamat",
+          "Cara mengobrol dan kepuasan peserta naik bersama-sama",
+          "Kepuasan peserta naik walaupun cara mengobrolnya tetap",
+          "Peserta merasakan kemajuan besar yang luput dari pengamat"
+        ],
+        "answer_index": 0,
+        "explanation": "Peneliti yang mengamati peserta mengobrol melihat kemajuan yang jelas, sedangkan peserta sendiri merasakan sedikit perubahan. Kepuasan terhadap hubungan tidak terbukti naik, jadi keterampilan yang bertambah belum tentu disertai rasa puas.",
+        "evidence_quote": "Kemajuan itu jelas terlihat oleh peneliti yang mengamati mereka mengobrol, sedangkan peserta sendiri hanya merasakan sedikit perubahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 191 pasangan pengantin baru di Amerika Serikat, kepuasan istri yang pernah ikut kursus pranikah menurun, sedangkan kepuasan istri lain hampir tetap. Keterangan mana yang paling melemahkan kesimpulan bahwa kursus menyebabkan penurunan itu?",
+        "options": [
+          "Setiap pasangan menentukan sendiri mau ikut kursus atau tidak",
+          "Penelitian itu memakai pengantin baru dari satu negara saja",
+          "Penelitian itu punya kelompok istri yang tidak ikut kursus",
+          "Penurunan itu ditemukan pada istri yang pernah ikut kursus"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau pasangan memilih sendiri, mereka yang ikut kursus bisa jadi sudah berbeda sejak awal, sehingga kursus belum tentu menjadi sebab. Peserta dari satu negara membatasi seberapa luas hasilnya berlaku, dan itu pertanyaan yang lain.",
+        "evidence_quote": "Pasangan di sana memilih sendiri ikut atau tidak, jadi kursusnya belum tentu menjadi sebab.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu ingin meniru percobaan yang meminta pasangan menonton film setiap minggu, tetapi ia tidak suka menonton. Unsur mana yang paling perlu ia pertahankan?",
+        "options": [
+          "Tontonan mingguan lain yang bercerita tentang pasangan",
+          "Obrolan pendek di rumah dengan daftar pertanyaan tertulis",
+          "Pelatihan berumah tangga selama kira-kira dua puluh jam",
+          "Ceramah sepuluh menit sebelum latihan bulanan dimulai"
+        ],
+        "answer_index": 1,
+        "explanation": "Percobaan itu tidak membuktikan bahwa film menyelamatkan pernikahan. Yang layak ditiru adalah bentuk latihannya: berbicara sebentar, di rumah sendiri, dengan pertanyaan yang sudah siap, tanpa pelatih.",
+        "evidence_quote": "Yang bisa kamu bawa pulang adalah bentuk latihannya, yaitu obrolan pendek dengan pertanyaan yang sudah tertulis, di rumah sendiri, tanpa pelatih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelompok pengantin baru ikut pelatihan sekitar 20 jam, satu kelompok mendapat tugas menonton film, dan satu kelompok lagi tidak mendapat program. Apa yang terlihat dari angka perpisahan mereka tiga tahun kemudian?",
+        "options": [
+          "Pelatihan panjang lebih kuat menekan perpisahan daripada tugas film",
+          "Pasangan di ketiga kelompok program lebih puas dengan pernikahannya",
+          "Tugas film dan pelatihan panjang setara dalam angka perpisahan",
+          "Perpisahan di kelompok film seperempat dari kelompok tanpa program"
+        ],
+        "answer_index": 2,
+        "explanation": "Angkanya sama, 11% di setiap kelompok program, atau sedikit di bawah separuh dari 24% di kelompok tanpa program. Penelitian ini menghitung perpisahan, sehingga angkanya tidak memberi tahu seberapa puas pasangan yang masih bersama.",
+        "evidence_quote": "Kelompok film sama baiknya dengan dua kelompok pelatihan yang panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di Los Angeles, 36% pasangan yang pernah belajar sebelum menikah kemudian menjalani konseling, dibandingkan 23% pasangan lain. Temanmu berkata, \"Berarti kelas pranikah malah bikin hubungan bermasalah.\" Tanggapan mana yang sejalan dengan penelitian itu?",
+        "options": [
+          "Bisa jadi mereka baru datang setelah masalahnya lama menumpuk",
+          "Bisa jadi mereka memang orang yang tidak sungkan mencari pertolongan",
+          "Selisih itu menunjukkan bahwa kelasnya gagal mengajarkan keterampilan",
+          "Selisih itu memastikan bahwa kelaslah yang membuat mereka ke konselor"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada dua kemungkinan yang masih terbuka: mereka sejak awal lebih mudah meminta bantuan, atau pengalaman belajar membuat meminta bantuan terasa lebih ringan. Mereka juga datang beberapa bulan lebih awal, jadi dugaan menunda-nunda tidak cocok dengan datanya.",
+        "evidence_quote": "Bisa jadi mereka memang orang yang lebih mudah meminta bantuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Psikolog Universitas Gadjah Mada menguji modul pranikah tiga pertemuan, dan kesiapan menikah para pesertanya naik. Mengapa hasil itu baru layak disebut petunjuk awal?",
+        "options": [
+          "Seluruh modulnya dipadatkan menjadi satu hari pelajaran",
+          "Kelompok pembandingnya naik sama tinggi dengan peserta",
+          "Pesertanya delapan orang dan diamati dua minggu",
+          "Yang diukur adalah angka perceraian para pesertanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelompok pembanding tidak berubah, jadi kenaikan pada peserta memang menarik. Namun, delapan orang dan dua minggu terlalu sedikit untuk memastikan hasilnya. Bimbingan yang dipadatkan dalam satu hari ditemukan di tiga KUA di Kampar.",
+        "evidence_quote": "Pesertanya hanya delapan orang dan pengamatannya dua minggu, jadi hasil ini baru petunjuk awal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada 2025, sekitar 64% perceraian yang dikabulkan pengadilan agama dicatat dengan sebab perselisihan terus-menerus. Apa yang perlu kamu ingat saat menemukan angka itu di brosur kelas pranikah?",
+        "options": [
+          "Masalah uang dan kekerasan jarang berperan dalam perceraian itu",
+          "Pasangan yang sering berselisih punya peluang bercerai sekitar 64%",
+          "Di balik sebab yang dicatat bisa ada masalah uang atau kekerasan",
+          "Kelas tentang cara berselisih bisa mencegah 64% perceraian itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kategori itu dibuat untuk keperluan perkara, sehingga masalah lain di baliknya bisa tidak tertulis. Angka 64% adalah bagian dari perceraian yang sudah terjadi dan tidak meramalkan nasib pasangan mana pun.",
+        "evidence_quote": "Di baliknya bisa ada masalah uang atau kekerasan yang tidak tertulis, dan angkanya tidak meramalkan apa pun tentang kalian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah obrolan mingguan, pasanganmu mengucapkan kata berhenti yang sudah kalian sepakati. Apa yang seharusnya terjadi?",
+        "options": [
+          "Obrolan berhenti saat itu, lalu topiknya dicoret dari buku catatan",
+          "Obrolan diteruskan sampai 45 menit, lalu sisanya dicatat",
+          "Obrolan berhenti setelah ia menyebutkan alasannya dengan singkat",
+          "Obrolan berhenti saat itu, lalu kalian menentukan kapan melanjutkannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata berhenti boleh dipakai siapa pun tanpa menjelaskan alasan, dan yang lain langsung berhenti. Topiknya tetap terbuka, sebab sebelum bubar kalian menentukan waktu untuk melanjutkan.",
+        "evidence_quote": "Siapa pun boleh mengucapkannya tanpa menjelaskan alasan, dan yang lain langsung berhenti. Sebelum bubar, tentukan kapan obrolan dilanjutkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang calon pengantin berencana menjalani semua latihan selama kira-kira tiga bulan. Hasil mana yang wajar mereka harapkan?",
+        "options": [
+          "Kesepakatan tentang semua urusan sebelum hari pernikahan tiba",
+          "Bekal yang cukup untuk menggantikan pertemuan dengan konselor",
+          "Kepuasan hubungan yang lebih tinggi daripada sebelum mulai latihan",
+          "Catatan tentang urusan yang sudah diputuskan dan yang masih terbuka"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang bertambah adalah latihan berbicara, catatan keputusan, dan daftar pendek hal yang belum selesai. Bacaan dan latihan tidak menggantikan konselor, dokter, atau pembimbing agama yang bisa melihat keadaan kalian secara langsung.",
+        "evidence_quote": "Kalian akan punya catatan keputusan yang sudah dibahas sebelum hari pernikahan, dan daftar pendek hal yang belum selesai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam salah satu penelitian, 14% pasangan yang puas dan stabil bercerai dalam sepuluh tahun. Kesimpulan mana yang didukung temuan itu?",
+        "options": [
+          "Pasangan yang kurang puas lebih awet daripada yang puas",
+          "Hubungan yang baik masih menyisakan kemungkinan berpisah",
+          "Kebanyakan pasangan yang puas akan kehilangan rasa puasnya",
+          "Pasangan yang bercerai itu menutupi masalahnya sejak awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka 14% menunjukkan bahwa sebagian pasangan yang puas bercerai juga, dan tidak ada buku yang bisa menutup kemungkinan itu. Tinjauan yang sama mencatat bahwa kebanyakan pasangan memulai dengan cukup bahagia dan bertahan begitu untuk waktu yang lama.",
+        "evidence_quote": "Sebuah tinjauan riset dari 2020 mencatat bahwa sebagian pasangan yang puas dan stabil akhirnya bercerai juga, 14% dalam sepuluh tahun pada salah satu penelitian.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_harapan-yang-kalian-bawa-ke-pernikahan.html": [
+      {
+        "question": "Dalam survei terhadap 107 lajang Indonesia, lebih dari 90% merasa tertekan oleh desakan orang sekitar untuk menikah. Apa lagi yang ditunjukkan survei itu?",
+        "options": [
+          "Orang yang merasa didesak bisa tetap punya alasan pribadi untuk menikah",
+          "Orang yang merasa didesak kebanyakan menikah untuk memenuhi tuntutan itu",
+          "Keinginan punya anak lebih sering disebut daripada kebutuhan emosional",
+          "Lajang di seluruh Indonesia kebanyakan merasakan tekanan yang sama besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebanyakan peserta punya alasan sendiri yang lebih dari sekadar memenuhi tuntutan orang lain, dan kebutuhan emosional paling banyak disebut. Pesertanya terlalu sedikit untuk mewakili seluruh lajang di Indonesia.",
+        "evidence_quote": "Meski begitu, kebanyakan punya alasan sendiri yang lebih dari sekadar memenuhi tuntutan orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga memaksa anaknya yang sudah dewasa menikah demi menjaga adat. Orang tua kedua pihak sudah merestui. Bagaimana hukum Indonesia memandang hal ini?",
+        "options": [
+          "Pemaksaan karena adat diselesaikan keluarga, di luar hukum pidana",
+          "Restu kedua orang tua dapat menggantikan persetujuan calon mempelai",
+          "Pemaksaan baru menjadi tindak pidana kalau calonnya di bawah umur",
+          "Memaksa orang menikah adalah tindak pidana, juga atas nama adat"
+        ],
+        "answer_index": 3,
+        "explanation": "Perkawinan harus didasarkan atas persetujuan kedua calon mempelai yang bebas dari paksaan pihak mana pun, dan restu orang tua tidak menggantikannya. Kalau kamu sedang dipaksa, hubungi SAPA 129 lewat telepon 129.",
+        "evidence_quote": "Memaksa orang menikah adalah tindak pidana dengan ancaman penjara sampai sembilan tahun menurut Undang-Undang Tindak Pidana Kekerasan Seksual tahun 2022. Memaksa atas nama adat, perkawinan anak di bawah umur, dan memaksa korban menikah dengan pemerkosanya termasuk di dalamnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah penelitian mengikuti 82 pasangan pengantin baru di Florida selama empat tahun. Kalau hasilnya dipakai, bagi siapa nasihat \"jangan berharap terlalu tinggi\" paling cocok?",
+        "options": [
+          "Pasangan yang usia pernikahannya di bawah empat tahun",
+          "Pasangan yang masih terbiasa saling menyalahkan",
+          "Pasangan yang mampu membereskan masalah bersama",
+          "Pasangan yang harapannya sejak awal sudah sederhana"
+        ],
+        "answer_index": 1,
+        "explanation": "Pasangan yang saling menyalahkan bertahan puas kalau harapannya sederhana. Pada pasangan yang mampu menangani masalah bersama, harapan tinggi berjalan baik, jadi nasihat itu tidak cocok untuk setiap pengantin baru.",
+        "evidence_quote": "Pasangan yang terbiasa saling menyalahkan hanya bertahan puas kalau harapannya sederhana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon istri yakin empat tahun lagi pernikahannya akan terasa jauh lebih baik. Apa yang ditemukan pada istri dengan ramalan semanis itu dalam penelitian terhadap 251 pasangan pengantin baru?",
+        "options": [
+          "Masalah mereka sejak awal lebih sedikit daripada istri lain",
+          "Kepuasan mereka bertahan meskipun masalahnya lebih banyak",
+          "Kepuasan mereka turun sedikit lebih cepat daripada istri lain",
+          "Ramalan mereka terbukti tepat pada hampir separuh pasangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Istri dengan ramalan paling manis sejak awal menanggung lebih banyak masalah, dan kepuasannya turun sedikit lebih cepat. Angka 48% adalah bagian istri yang menduga pernikahannya akan jauh membaik, sedangkan rata-rata kepuasan pasangan justru turun.",
+        "evidence_quote": "Pada istri dengan ramalan paling manis, kepuasan itu turun sedikit lebih cepat, dan sejak awal mereka memang menanggung lebih banyak masalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di keluarga yang satu, makan malam menunggu semua orang berkumpul. Di keluarga yang lain, setiap orang makan kapan saja. Mengapa perbedaan seperti ini bisa lama tidak ketahuan oleh sepasang calon pengantin?",
+        "options": [
+          "Salah satu sengaja menyembunyikan kebiasaan yang dianggapnya memalukan",
+          "Kebiasaan dari rumah berubah dengan sendirinya setelah orang menikah",
+          "Masing-masing menganggap kebiasaan keluarganya sebagai hal yang normal",
+          "Keduanya sudah melihat perbedaannya dan berharap yang lain mengalah"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebiasaan di rumah masa kecil dipelajari diam-diam, tanpa pelajaran resmi, sehingga terasa seperti cara hidup yang wajar. Karena keduanya merasa wajar, tidak ada yang menyebutkannya sampai muncul kekecewaan.",
+        "evidence_quote": "Karena dipelajari diam-diam, kebiasaan ini terasa seperti cara hidup yang normal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang perempuan khawatir pernikahannya akan gagal karena orang tuanya bercerai. Apa yang bisa ia ambil dari penelitian pada 265 pasangan bertunangan di Amerika Serikat?",
+        "options": [
+          "Perempuan seperti dia sedikit kurang yakin, dan nasib pernikahannya tidak diteliti",
+          "Perempuan dan laki-laki seperti dia sama-sama kurang yakin pada pernikahannya",
+          "Perempuan seperti dia sedikit lebih sering bercerai daripada perempuan lain",
+          "Perempuan seperti dia sama yakinnya, sedangkan laki-laki menjadi kurang yakin"
+        ],
+        "answer_index": 0,
+        "explanation": "Penelitian itu mengukur keyakinan sebelum menikah, dan pengaruhnya terlihat pada perempuan, sedangkan pada laki-laki tidak. Karena kelanjutan pernikahannya tidak diperiksa, hasil itu tidak bisa dipakai untuk meramal perceraian.",
+        "evidence_quote": "Nasib pernikahan mereka sendiri tidak diperiksa, jadi jangan memakainya untuk meramal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian terhadap pasangan berusia lanjut di Amerika Serikat menemukan satu perbedaan soal iman yang berkaitan dengan rasa kurang bahagia. Pasangan mana yang memperlihatkan perbedaan itu?",
+        "options": [
+          "Keduanya jarang ke rumah ibadah dan sepakat iman tidak terlalu penting",
+          "Keduanya jarang ke rumah ibadah, yang satu menganggap iman lebih penting",
+          "Yang satu datang ke rumah ibadah tiap minggu, yang lain setahun sekali",
+          "Keduanya rajin ke rumah ibadah, yang satu menganggap iman lebih penting"
+        ],
+        "answer_index": 2,
+        "explanation": "Kaitan itu muncul ketika yang satu rajin ke rumah ibadah dan yang lain jarang. Perbedaan pendapat tentang seberapa penting iman tidak menunjukkan kaitan yang sama, jadi praktik sehari-hari layak dibahas juga.",
+        "evidence_quote": "Kalau satu orang rajin ke rumah ibadah sedangkan pasangannya jarang, pasangan itu cenderung kurang bahagia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri makin jarang bercerita satu sama lain. Dalam penelitian pada 164 pasangan yang menanti anak pertama, sikap mana tentang iman yang berkaitan dengan kebiasaan seperti itu?",
+        "options": [
+          "Mengakui keraguan iman di depan pasangan",
+          "Menganggap diri lebih taat daripada pasangan",
+          "Bercerita tentang pengalaman iman kepada pasangan",
+          "Punya jadwal ibadah yang berlainan dengan pasangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Merasa lebih saleh daripada pasangan berkaitan dengan kebiasaan saling menutup diri. Keterbukaan tentang pengalaman iman justru berkaitan dengan pertengkaran yang lebih sedikit.",
+        "evidence_quote": "Merasa lebih saleh daripada pasangan berkaitan dengan kebiasaan saling menutup diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah penelitian bertanya kepada pengantin baru apakah mereka pernah ragu untuk menikah, lalu melihat keadaan mereka empat tahun kemudian. Istri yang pernah ragu lebih sering bercerai daripada istri yang tidak pernah ragu. Pernyataan mana yang sesuai dengan penelitian itu?",
+        "options": [
+          "Sekitar seperlima dari semua istri yang diteliti sudah bercerai",
+          "Keraguan suami menunjukkan selisih yang sama jelasnya",
+          "Rasa ragu sebelum menikah muncul pada sebagian kecil pasangan",
+          "Sebagian besar istri yang pernah ragu belum bercerai saat itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Empat tahun setelah menikah, 19% istri yang pernah ragu sudah bercerai, jadi sekitar 81% belum bercerai. Angka 19% itu tidak berlaku untuk semua istri. Keraguan tetap memberi tahu bahwa ada yang perlu dibicarakan, dan menunda atau membatalkan pernikahan adalah pilihan yang sah.",
+        "evidence_quote": "Sebagian besar istri yang pernah ragu masih menikah setelah empat tahun, jadi keraguan tidak memutuskan nasibmu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah saling menukar daftar harapan dalam suasana yang aman, kalian menemukan lima harapan yang berbeda. Langkah mana yang disarankan untuk minggu ini?",
+        "options": [
+          "Menyimpan daftarnya setahun, lalu melihat harapan mana yang berubah",
+          "Memilih satu perbedaan, lalu menyusun satu percobaan selama sebulan",
+          "Membahas kelimanya bergantian, supaya setiap harapan mendapat jawaban",
+          "Mengutamakan harapan yang juga disetujui keluarga kedua pihak"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu perbedaan dengan satu percobaan sebulan sudah cukup untuk memulai, misalnya membagi hari Minggu antara waktu berdua dan makan siang keluarga. Daftarnya memang disimpan untuk dibaca lagi setahun kemudian, sambil percobaannya tetap dijalankan sekarang.",
+        "evidence_quote": "Untuk yang berbeda, pilih satu saja minggu ini.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_berbeda-pendapat-tanpa-saling-melukai.html": [
+      {
+        "question": "Dalam keadaan mana ucapan yang terus terang dan tegas paling cocok dipakai kepada pasangan?",
+        "options": [
+          "Ia baru kehilangan pekerjaan karena pabriknya tutup",
+          "Ia punya tawa keras yang kadang membuatmu terganggu",
+          "Ia berkali-kali lupa mematikan kompor sebelum pergi",
+          "Ia menaruh sendok dan garpu di laci yang keliru"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketegasan cocok kalau masalahnya serius dan pasanganmu mampu mengubahnya, seperti kompor yang dibiarkan menyala. Kehilangan pekerjaan memang berat, tetapi di luar kendalinya, sehingga ia lebih memerlukan teman menghadapinya.",
+        "evidence_quote": "Kalau jawabannya ya untuk keduanya, bicaralah terus terang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyinggung tagihan penting yang terus terlambat dengan kalimat yang sangat halus dan berputar-putar. Pasanganmu mengangguk ramah, lalu bulan depan tagihannya terlambat lagi. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Ia tidak menangkap bahwa ada yang perlu ia ubah",
+          "Ia merasa tidak sanggup mengubah keadaan apa pun",
+          "Ia dibuat merasa bersalah lalu mengambil jarak",
+          "Ia merasa diserang lalu sibuk membela dirinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Masalah serius yang dihaluskan sampai kabur bisa membuat pasangan selesai mengobrol tanpa tahu bahwa ada yang harus berubah. Tegas berarti menyebut masalahnya dengan jelas, tanpa menghina atau mengancam.",
+        "evidence_quote": "Kalau dihaluskan sampai kabur, pasanganmu bisa selesai mengobrol tanpa tahu bahwa ada yang harus berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu lelah mengurus cucian sendirian dan ingin pasanganmu membantu. Kalimat mana yang paling mudah ia jawab dengan tindakan?",
+        "options": [
+          "Aku capek sekali minggu ini, semoga kamu bisa mengerti sendiri",
+          "Punggungku pegal, bisa kamu jemur baju sebelum jam delapan?",
+          "Bisa kamu bantu menjemur baju, kalau kamu masih peduli padaku?",
+          "Mulai sekarang tolong lebih peka pada pekerjaan rumah, ya"
+        ],
+        "answer_index": 1,
+        "explanation": "Permintaan yang bisa dijawab menyebutkan apa yang diperlukan, alasannya, dan kapan. Tambahan \"kalau kamu masih peduli\" membuat pasangan merasa bersalah, dan \"lebih peka\" tidak memberi tahu apa yang harus dikerjakan.",
+        "evidence_quote": "Sebutkan apa yang kamu perlukan, alasannya, dan kapan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gabungan 74 penelitian membahas pasangan yang sering terjebak dalam pola satu mendesak dan satu lagi diam. Kesimpulan mana yang didukung hasilnya?",
+        "options": [
+          "Pola itu berkaitan dengan hubungan yang kurang dekat kalau suami yang diam",
+          "Pola itu muncul setelah rasa puas pasangan lebih dulu berkurang",
+          "Pola itu muncul lebih dulu, lalu rasa puas pasangan perlahan berkurang",
+          "Pola itu berkaitan dengan hubungan yang kurang dekat, siapa pun yang diam"
+        ],
+        "answer_index": 3,
+        "explanation": "Pasangan yang sering terjebak di dalamnya cenderung kurang puas dan kurang dekat, siapa pun yang memegang peran mendesak atau diam. Penelitian itu tidak bisa memastikan mana yang datang lebih dulu, polanya atau rasa tidak puasnya.",
+        "evidence_quote": "Pasangan yang sering terjebak di dalamnya cenderung kurang puas dan kurang dekat, siapa pun yang mendesak dan siapa pun yang diam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam permainan di laboratorium, pasangan yang diganggu suara bising dipaksa menunggu 5, 10, atau 15 detik sebelum membalas. Apa yang terlihat dari hasilnya?",
+        "options": [
+          "Makin lama orang menunggu, makin lunak balasannya",
+          "Menunggu lima detik sudah cukup untuk melunakkan balasan",
+          "Menunggu lima detik terlalu singkat untuk mengubah balasan",
+          "Menunggu lebih lama membuat kejengkelan makin menumpuk"
+        ],
+        "answer_index": 1,
+        "explanation": "Lima detik sama manjurnya dengan sepuluh atau lima belas detik. Hasil ini cocok untuk perselisihan sehari-hari, dan penelitinya menegaskan bahwa temuan itu tidak berlaku untuk kekerasan dalam rumah tangga.",
+        "evidence_quote": "balasannya melunak, dan lima detik sama manjurnya dengan sepuluh atau lima belas detik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sudah menyepakati aturan jeda. Saat suasana memanas, satu orang mengucapkan kata jeda lalu pindah ke teras. Yang lain langsung diam di kamar, tetapi menunggu dengan bingung sampai larut. Bagian mana dari aturan yang terlewat?",
+        "options": [
+          "Yang ditinggalkan belum menyetujui permintaan jeda",
+          "Yang meminta jeda belum menjelaskan kemarahannya",
+          "Yang meminta jeda belum menyebut jam kembali",
+          "Yang ditinggalkan belum memberi kalimat penutup"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang meminta jeda menyebut jam kembali, sehingga yang lain tahu kapan obrolan berlanjut. Aturannya justru meminta yang lain langsung berhenti bicara, tanpa kalimat penutup, dan siapa pun boleh meminta jeda.",
+        "evidence_quote": "Siapa pun boleh meminta jeda, dengan satu kata atau isyarat yang sudah dipilih, lalu menyebut jam kembali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri rajin berlatih cara bicara yang baik, tetapi nada mereka tetap memburuk setiap akhir bulan. Hubungan mereka aman bagi keduanya. Langkah mana yang paling masuk akal dicoba lebih dulu?",
+        "options": [
+          "Menyepakati bahwa uang tidak dibicarakan selama akhir bulan",
+          "Memeriksa keadaan yang berulang di akhir bulan, misalnya anggaran",
+          "Menyimpulkan bahwa watak mereka kurang cocok untuk hidup bersama",
+          "Menambah latihan memilih kata sampai nadanya membaik di akhir bulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Cara bicara adalah satu dari banyak hal yang menentukan. Tidur, jadwal, dan anggaran kadang lebih perlu dibereskan daripada pilihan kata, sehingga pola waktunya layak diperiksa sebelum menyimpulkan bahwa kalian tidak cocok.",
+        "evidence_quote": "Tidur, jadwal, dan anggaran kadang lebih perlu dibereskan daripada pilihan kata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam dua percobaan, 755 orang menilai berbagai permintaan maaf tertulis. Kalimat mana yang memuat unsur yang paling mereka hargai?",
+        "options": [
+          "Aku yang salah membocorkan ceritamu kepada teman-teman",
+          "Besok kutraktir makan enak supaya kita baikan lagi, ya",
+          "Maaf kalau ceritaku kemarin membuat perasaanmu kurang enak",
+          "Tolong maafkan aku, aku sungguh tidak tenang sejak kemarin"
+        ],
+        "answer_index": 0,
+        "explanation": "Unsur yang paling dihargai adalah pengakuan tanggung jawab, disusul tawaran memperbaiki, sedangkan permohonan maaf paling kecil nilainya. Permintaan maaf dalam percobaan itu datang dari pelamar kerja, jadi ukurannya belum tentu sama untuk pasangan.",
+        "evidence_quote": "Bagian yang paling mereka hargai adalah pengakuan tanggung jawab, disusul tawaran memperbaiki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah penelitian meminta separuh dari 120 pasangan menulis tentang perselisihannya dari sudut pandang orang netral, tiga kali dalam setahun. Apa yang terjadi pada mutu hubungan mereka?",
+        "options": [
+          "Mutunya naik, sedangkan pada pasangan lain tidak berubah",
+          "Mutunya turun, sama seperti pada pasangan yang tidak menulis",
+          "Mutunya bertahan, sedangkan pada pasangan lain terus turun",
+          "Mutunya naik paling banyak pada pasangan bermasalah berat"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugas menulis itu tidak menaikkan mutu hubungan, dan penurunannya berhenti. Pasangan yang sedang bermasalah berat tidak diteliti, jadi hasil ini tidak bisa dipakai untuk mereka.",
+        "evidence_quote": "Mutu hubungan mereka tidak naik, tetapi berhenti merosot, sementara pasangan yang tidak menulis terus menurun.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Jeda, menunda sampai besok, dan konseling berdua masing-masing punya tempatnya. Tanda mana yang menunjukkan bahwa ketiganya tidak lagi menjawab keadaan?",
+        "options": [
+          "Obrolan memanas pada malam hari ketika keduanya kelelahan",
+          "Perselisihan yang sama kembali berkali-kali tanpa perubahan",
+          "Seseorang terus merasa ucapannya tidak didengar pasangannya",
+          "Seseorang memilih kata dengan hati-hati karena takut dihukum"
+        ],
+        "answer_index": 3,
+        "explanation": "Takut dihukum, diancam, atau disakiti sudah berbeda dari perbedaan pendapat. Latihan berdua dihentikan, dan bab 4 dibaca sendirian di tempat yang aman. Nomor bantuan ada di bab itu, yaitu SAPA 129, atau polisi di 110 kalau nyawa terancam.",
+        "evidence_quote": "Kalau kamu menimbang setiap kata karena takut dihukum, diancam, atau disakiti, yang kamu hadapi sudah berbeda dari perbedaan pendapat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_tanda-hubungan-yang-tidak-aman.html": [
+      {
+        "question": "Mengapa bacaan tentang hubungan yang tidak aman sengaja dibuat tanpa latihan berdua?",
+        "options": [
+          "Latihan berdua untuk topik ini perlu dipimpin petugas layanan",
+          "Topiknya ditujukan bagi orang yang sudah resmi menikah",
+          "Tandanya lebih cepat dikenali oleh orang di luar hubungan",
+          "Latihan berdua memerlukan dua orang yang bisa jujur tanpa takut"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau salah satu takut, kejujuran di depan pasangan bisa membahayakannya. Karena itu bacaan ini sebaiknya dibaca sendirian, di tempat dan perangkat yang tidak bisa diperiksa orang yang ditakuti.",
+        "evidence_quote": "sebab latihan semacam itu hanya aman kalau kedua orang bisa jujur tanpa rasa takut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ponsel seseorang sering diperiksa oleh pasangan yang ia takuti. Cara mana yang lebih aman selama ia mencari bantuan?",
+        "options": [
+          "Memakai ponsel itu untuk urusan biasa dan mencari bantuan lewat perangkat lain",
+          "Memakai ponsel itu untuk mencari bantuan asalkan percakapannya disimpan pendek",
+          "Menghapus seluruh riwayat ponsel itu setiap kali ia selesai membaca tentang bantuan",
+          "Berhenti memakai ponsel itu mulai hari ini dan menyimpannya di tempat tersembunyi"
+        ],
+        "answer_index": 0,
+        "explanation": "Panggilan dan pesan di ponsel yang diawasi bisa terlihat, dan riwayat yang mendadak terhapus bisa membuat pasangan curiga. Karena itu ponselnya tetap dipakai untuk hal-hal biasa. Dalam keadaan darurat, pakai telepon apa pun yang ada, dan hubungi polisi di 110 lebih dulu kalau nyawamu terancam.",
+        "evidence_quote": "Ponsel yang diawasi pakailah untuk hal-hal biasa saja, dan cari bantuan lewat perangkat lain, karena panggilan dan pesanmu bisa terlihat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang diminta membagikan lokasinya sepanjang hari, lalu dilarang mengunggah foto tertentu, lalu tidak lagi bertemu teman supaya pasangannya tidak marah. Cara mana yang paling membantu mengenali apa yang sedang terjadi?",
+        "options": [
+          "Menilai tiap kejadian secara terpisah menurut berat dan ringannya",
+          "Menyusun kejadiannya berurutan dan melihat ruang geraknya makin sempit",
+          "Mencari kejadian yang meninggalkan bekas di tubuhnya sebagai ukuran",
+          "Menimbang apakah pasangannya punya niat baik di balik tiap permintaan"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap kejadian mungkin tampak kecil, sedangkan rangkaiannya memperlihatkan hidup yang menyempit. Banyak hubungan yang menyakitkan tidak meninggalkan bekas di kulit. Yang bertanggung jawab atas kekerasan adalah orang yang melakukannya.",
+        "evidence_quote": "Kalau disusun berurutan, hidupmu ternyata menyempit, dan kamu mengatur segalanya supaya ia tidak marah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pernyataan mana yang sesuai dengan bentuk kekerasan dalam Undang-Undang Penghapusan Kekerasan dalam Rumah Tangga?",
+        "options": [
+          "Penelantaran terbatas pada tidak memberi uang untuk kebutuhan rumah",
+          "Kekerasan psikis diakui kalau terjadi bersama kekerasan fisik",
+          "Perlindungannya berlaku untuk suami, istri, dan anak kandung saja",
+          "Pemaksaan hubungan seksual oleh suami atau istri termasuk kekerasan"
+        ],
+        "answer_index": 3,
+        "explanation": "Ikatan pernikahan tidak membuat pemaksaan seksual menjadi boleh. Kekerasan psikis disebut sebagai bentuk tersendiri, dan penelantaran mencakup juga larangan bekerja sampai korban bergantung. Kerabat dan pekerja rumah tangga yang tinggal serumah ikut dilindungi.",
+        "evidence_quote": "Pemaksaan hubungan seksual, termasuk oleh suami atau istri sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa dewasa direkam oleh pacarnya dalam konten seksual tanpa persetujuannya. Setelah putus, mantan pacarnya itu mengancam memakai rekaman tersebut. Keduanya belum pernah menikah. Undang-undang mana yang mencakup ancaman seperti itu?",
+        "options": [
+          "Undang-Undang Perlindungan Anak dan aturan turunannya",
+          "Undang-Undang Penghapusan Kekerasan dalam Rumah Tangga",
+          "Undang-Undang Tindak Pidana Kekerasan Seksual",
+          "Undang-Undang Perkawinan beserta penjelasannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Undang-undang ini mencakup perekaman konten seksual tanpa persetujuan dan ancaman memakai rekaman itu, juga bagi yang belum menikah. Petugas SAPA 129 atau UPTD PPA dapat menjelaskan perlindungan yang berlaku untukmu.",
+        "evidence_quote": "Yang kedua mencakup juga pemaksaan perkawinan, perekaman konten seksual tanpa persetujuanmu, dan ancaman memakai rekaman itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepanjang 2024, Komnas Perempuan menerima 407 pengaduan kekerasan dalam pacaran, 632 pengaduan kekerasan oleh mantan pacar, dan 672 pengaduan kekerasan terhadap istri. Kesimpulan mana yang didukung angka itu?",
+        "options": [
+          "Kekerasan dari pasangan bisa terjadi sebelum ada pernikahan",
+          "Kekerasan berhenti setelah hubungan pacaran berakhir",
+          "Pengaduan dari istri melebihi gabungan kedua kelompok lain",
+          "Pacaran lebih berbahaya bagi perempuan daripada pernikahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Gabungan pengaduan dari pacaran dan mantan pacar berjumlah 1.039, lebih banyak daripada 672. Angka ini adalah hitungan pengaduan yang masuk, jadi tidak bisa dipakai untuk membandingkan tingkat bahaya pacaran dan pernikahan.",
+        "evidence_quote": "Ini hanya hitungan pengaduan yang masuk, tetapi cukup menunjukkan bahwa kekerasan tidak menunggu surat nikah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian di 11 kota Amerika Serikat menemukan bahwa masa berpisah dari pasangan yang sangat mengendalikan bisa sangat berbahaya. Apa arti temuan itu bagi orang yang ingin pergi?",
+        "options": [
+          "Kepergiannya perlu disiapkan bersama orang yang bisa membantu",
+          "Kepergiannya perlu dirahasiakan juga dari petugas layanan",
+          "Kepergiannya sebaiknya diurus sendirian supaya tidak ketahuan",
+          "Kepergiannya perlu dibicarakan berdua dulu dengan pasangannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kamu tetap berhak pergi, dan risiko itu tidak pernah menjadi alasan untuk bertahan. Susun rencananya bersama petugas atau orang yang kamu percaya, misalnya lewat SAPA 129. Kalau nyawamu terancam, hubungi polisi di 110 lebih dulu.",
+        "evidence_quote": "Risiko itu adalah alasan untuk merencanakannya bersama orang yang bisa membantu, dan tidak pernah menjadi alasan untuk bertahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mencocokkan hubungannya dengan daftar tanda bahaya yang mendesak dan menemukan satu tanda, yaitu pernah dicekik. Bagaimana hasil itu sebaiknya dibaca?",
+        "options": [
+          "Bahayanya masih rendah karena jumlah tandanya belum mencapai tiga",
+          "Tandanya baru berarti kalau kejadiannya terulang dalam enam bulan ini",
+          "Satu tanda sudah cukup alasan untuk mencari pertolongan hari itu juga",
+          "Hasilnya perlu dicocokkan lagi setelah beberapa minggu berjalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga tanda atau lebih menandakan bahaya yang sangat tinggi, dan jumlah yang lebih sedikit tidak berarti aman. Dengan satu tanda saja, hubungi SAPA 129 hari itu juga, atau polisi di 110 kalau nyawa terancam. Rasa takut sendiri layak dipercaya.",
+        "evidence_quote": "Kalau ada satu saja, hubungi SAPA 129 hari ini, atau polisi di 110 kalau nyawamu terancam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bercerita bahwa pasangannya sering menyakitinya. Bantuan mana yang paling sesuai untuk kamu berikan?",
+        "options": [
+          "Menegur pasangannya baik-baik tanpa menyebut siapa yang bercerita",
+          "Menanyakan apa yang ia butuhkan dan menyimpankan salinan surat pentingnya",
+          "Menjadi penengah supaya keduanya bisa berbicara dengan lebih tenang",
+          "Mendesaknya pindah malam ini juga walaupun ia merasa belum siap"
+        ],
+        "answer_index": 1,
+        "explanation": "Percayai ceritanya, tanyakan kebutuhannya, lalu tawarkan hal yang nyata. Mendamaikan atau mendatangi pelakunya tidak dianjurkan. Masa berpisah bisa berbahaya, jadi kepergiannya lebih baik direncanakan. Kalau kekerasan sedang terjadi, telepon 110.",
+        "evidence_quote": "Tanyakan apa yang temanmu butuhkan, lalu tawarkan hal yang nyata, seperti menyimpan salinan surat pentingnya atau menemaninya melapor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sedang menyusun rencana pergi dari rumah yang tidak aman. Tasnya belum terisi dan suratnya belum terkumpul ketika bahaya datang. Apa yang diutamakan?",
+        "options": [
+          "Menghubungi penyimpan suratnya dan menunggu barangnya diantar",
+          "Mengambil surat dan uang yang letaknya sudah diketahui, lalu keluar",
+          "Melengkapi isi tas secepatnya supaya tidak perlu kembali lagi",
+          "Keluar menyelamatkan diri, sekalipun tanpa tas dan surat"
+        ],
+        "answer_index": 3,
+        "explanation": "Daftar barang membantu selama masih ada waktu untuk bersiap. Kalau bahaya datang lebih dulu, tas dan surat ditinggalkan. Polisi bisa dihubungi di 110, gratis dan 24 jam.",
+        "evidence_quote": "Kalau bahaya datang sebelum rencananya siap, tinggalkan tas dan surat, dan selamatkan dirimu dulu.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_membuka-gaji-utang-dan-tabungan.html": [
+      {
+        "question": "Catatan harian 100 pasangan di Amerika Serikat menunjukkan bahwa urusan anak dan pekerjaan rumah lebih sering memicu ribut daripada uang. Seorang teman lalu menyimpulkan bahwa soal uang boleh dibahas belakangan. Temuan mana dari catatan yang sama yang melemahkan kesimpulannya?",
+        "options": [
+          "Ribut soal anak umumnya berawal dari penghasilan yang kurang",
+          "Ribut soal pekerjaan rumah mereda ketika penghasilan bertambah",
+          "Ribut soal uang paling banyak muncul pada pasangan yang hartanya sedikit",
+          "Ribut soal uang dirasakan lebih penting dan lebih sering ditunda"
+        ],
+        "answer_index": 3,
+        "explanation": "Seberapa sering sebuah topik diributkan berbeda dari seberapa berat topik itu dirasakan. Pertengkaran soal uang memang lebih jarang, tetapi dirasakan lebih penting dan lebih sering berakhir tanpa diselesaikan saat itu. Catatan harian tersebut tidak menyebut uang sebagai asal ribut soal anak.",
+        "evidence_quote": "pertengkaran soal uang dirasakan lebih penting, menurut para suami lebih sering terulang, dan lebih sering berakhir dengan ditunda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelompok pasangan sama seringnya berselisih soal uang, padahal harta mereka jauh berbeda. Kalau kamu memakai hasil survei nasional terhadap 4.574 pasangan di Amerika Serikat, bagaimana kaitan harta mereka dengan perceraian?",
+        "options": [
+          "Kelompok yang hartanya lebih banyak justru lebih banyak bercerai",
+          "Beda harta itu lebih kuat kaitannya daripada perselisihan mereka",
+          "Kelompok yang hartanya lebih sedikit tetap lebih banyak bercerai",
+          "Beda harta itu tidak lagi berkaitan dengan perceraian"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam survei itu, setelah perselisihan soal uang ikut diperhitungkan, banyak sedikitnya harta tidak lagi berkaitan dengan perceraian. Uang yang kurang tetap berat dijalani, dan angka ini tidak bisa meramal nasib satu pasangan.",
+        "evidence_quote": "Setelah perselisihan soal uang diperhitungkan, banyak sedikitnya harta tidak lagi berkaitan dengan perceraian.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Manakah yang termasuk financial infidelity (ketidakjujuran soal uang kepada pasangan)?",
+        "options": [
+          "Membeli barang yang tidak disetujui pasangan, lalu memberitahunya pada hari yang sama",
+          "Menyimpan uang diam-diam untuk menyelamatkan diri dari pasangan yang menyakiti",
+          "Menutupi adanya bonus karena menduga pasangan tidak setuju uangnya dipakai untuk hobi",
+          "Memegang sendiri simpanan pribadi yang jumlah dan tujuannya sudah diketahui pasangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ada dua unsur di sini, yaitu dugaan bahwa pasangan tidak akan setuju dan kesengajaan untuk tidak memberi tahu. Penghasilan yang disembunyikan juga termasuk. Menyimpan uang demi keselamatan dari pasangan yang menyakiti adalah hal lain, dan orang yang melakukannya tidak perlu merasa bersalah.",
+        "evidence_quote": "Seseorang memakai uang dengan cara yang ia kira tidak akan disetujui pasangannya, lalu sengaja tidak memberi tahu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang ingin mengerjakan latihan membuka keuangan bersama calon pasangannya. Siapa yang sebaiknya menahan dulu latihan itu?",
+        "options": [
+          "Orang yang penghasilannya naik turun sehingga sulit menulis satu angka",
+          "Orang yang takut pada reaksi pasangannya kalau tagihannya terlihat",
+          "Orang yang ingin tetap memegang sendiri sebagian simpanannya",
+          "Orang yang malu karena utangnya lebih besar daripada utang pasangannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Latihan ini hanya untuk pasangan yang merasa aman satu sama lain. Orang yang takut pada reaksi pasangannya dianjurkan membaca bab 4 lebih dulu. Rasa malu bisa diceritakan sebelum angkanya, penghasilan yang berubah bisa dijelaskan, dan simpanan sendiri boleh disepakati.",
+        "evidence_quote": "Latihan di bab ini hanya untuk kalian yang merasa aman satu sama lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Laporan iDeb milik calon suami menunjukkan semua kreditnya lancar. Calon istrinya menganggap seluruh utang sudah ketahuan. Utang mana yang masih bisa luput?",
+        "options": [
+          "Kredit bank yang pernah terlambat dibayar tahun lalu",
+          "Kredit bank yang sisa utangnya tinggal sedikit",
+          "Pinjaman kepada kakaknya yang belum lunas",
+          "Pinjaman lembaga keuangan yang disetujui setahun lalu"
+        ],
+        "answer_index": 2,
+        "explanation": "iDeb memuat pinjaman di bank dan lembaga keuangan, termasuk sisa utang dan jumlah hari keterlambatan. Pinjaman dari teman dan saudara perlu ditanyakan langsung. Karena itu, laporan yang bersih belum menggambarkan seluruh utang seseorang.",
+        "evidence_quote": "Pinjaman dari teman dan saudara perlu ditanyakan langsung.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam penelitian terhadap 230 pasangan di Amerika Serikat, kelompok yang membuka rekening bersama mempertahankan nilai hubungannya selama dua tahun. Sepasang calon pengantin ingin meniru hasil itu dengan menggabungkan sebagian uang saja. Apa yang perlu mereka ketahui?",
+        "options": [
+          "Penggabungan sebagian belum dilihat dalam penelitian itu",
+          "Penggabungan sebagian membuat nilai hubungan turun paling cepat",
+          "Penggabungan sebagian memberi manfaat yang sama dengan risiko lebih kecil",
+          "Penggabungan sebagian tidak memperlihatkan manfaat yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Manfaat yang terlihat pada kelompok rekening bersama tidak muncul ketika hanya sebagian uang yang digabung. Penelitian ini juga punya batas, jadi belum cukup untuk menyuruh semua pasangan menyatukan uangnya. Dalam hubungan yang tidak aman, rekening bersama bisa dipakai untuk mengendalikan uang pasangan.",
+        "evidence_quote": "Menggabungkan sebagian uang saja tidak menunjukkan manfaat yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang calon pengantin memilih tetap memakai rekening terpisah. Hal apa yang masih perlu mereka sepakati supaya pilihan itu berjalan jelas?",
+        "options": [
+          "Tanggal kedua rekening itu nantinya harus disatukan",
+          "Jumlah belanja yang boleh dilakukan tanpa bertanya dulu",
+          "Kata sandi rekening masing-masing yang harus saling diberikan",
+          "Nama pemilik tiap barang menurut aturan hukum"
+        ],
+        "answer_index": 1,
+        "explanation": "Rekening bersama atau terpisah sama-sama boleh dipilih, asalkan aturannya jelas. Aturan itu mencakup pengeluaran yang dibayar bersama, siapa yang bisa membuka rekening, dan batas belanja tanpa bertanya. Kata sandi dan PIN tidak perlu dibuka, sedangkan pemilik harta menurut hukum adalah urusan lain.",
+        "evidence_quote": "sampai jumlah berapa seseorang boleh belanja tanpa bertanya dulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gabungan angka sepasang calon pengantin: penghasilan Rp8 juta, pengeluaran Rp6 juta termasuk cicilan Rp1,6 juta, uang tunai Rp9 juta, sisa utang Rp10 juta, dan seluruh harta Rp50 juta. Dari empat ukuran OJK, mana yang belum terpenuhi?",
+        "options": [
+          "Uang tunai dibandingkan dengan pengeluaran bulanan",
+          "Uang yang tersisa dibandingkan dengan penghasilan",
+          "Seluruh cicilan dibandingkan dengan penghasilan",
+          "Sisa semua utang dibandingkan dengan seluruh harta"
+        ],
+        "answer_index": 0,
+        "explanation": "Rp9 juta dibagi Rp6 juta menghasilkan 1,5, padahal uang tunai sebaiknya cukup untuk paling sedikit tiga bulan pengeluaran. Sisa uangnya 25% dari penghasilan, cicilannya 20%, dan utangnya 20% dari harta, sehingga ketiganya sudah memenuhi ukuran. Ukuran ini menunjukkan arah dan tidak menentukan siapa yang pantas menikah.",
+        "evidence_quote": "Uang tunai cukup untuk paling sedikit tiga bulan pengeluaran.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat lembar keuangan ditukar, muncul pinjaman daring besar yang belum pernah diceritakan. Keduanya merasa aman satu sama lain. Apa yang sebaiknya dilakukan malam itu?",
+        "options": [
+          "Melunasi pinjamannya dengan tabungan supaya tidak bertambah",
+          "Menyepakati siapa yang menanggungnya, lalu menutup pembahasan",
+          "Menahan keputusan dan meminta daftar utang yang lengkap",
+          "Menetapkan tanggal baru pernikahan setelah utangnya lunas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kabar seperti ini sebaiknya tidak langsung dijawab dengan keputusan apa pun. Daftar lengkap, laporan iDeb, dan rencana pelunasan bertanggal perlu ada lebih dulu. Menggeser hari pernikahan tetap wajar, dan itu bisa dibicarakan setelah malam itu.",
+        "evidence_quote": "Jangan memutuskan apa pun malam itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah semua pengeluaran dibayar, sepasang suami istri baru bisa menabung 12% dari penghasilan gabungan mereka. Bagaimana angka itu dibaca dengan ukuran kemampuan menabung dan pembagian anggaran dari OJK?",
+        "options": [
+          "Ukuran menabungnya terpenuhi, tetapi bagian investasinya belum",
+          "Ukuran menabung dan bagian investasinya sama-sama belum tercapai",
+          "Bagian investasinya terpenuhi, tetapi ukuran menabungnya belum",
+          "Ukuran menabung dan bagian investasinya sama-sama terpenuhi"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukuran kemampuan menabung adalah paling sedikit 10% dari penghasilan, sedangkan pembagian anggaran OJK menyebut paling sedikit 20% untuk investasi. Jadi 12% berada di antara keduanya. Pembagian itu bisa dipakai sebagai rancangan pertama untuk ditawar bersama.",
+        "evidence_quote": "Angka 10% di daftar tadi mengukur kemampuan menabung. Kalau 20% belum terjangkau, mulailah dari 10%.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_harta-bersama-dan-perjanjian-perkawinan.html": [
+      {
+        "question": "Seorang istri tidak bergaji selama menikah. Rumah keluarga dibeli dari gaji suaminya pada masa itu, dan mereka tidak pernah membuat kesepakatan tentang harta. Apa dasar hukum istri ikut memiliki rumah tersebut?",
+        "options": [
+          "Penghasilan suami dianggap hadiah untuk seluruh keluarga",
+          "Pekerjaan istri di rumah dihitung sebagai sumbangan uang",
+          "Suami wajib menyediakan tempat tinggal bagi istrinya",
+          "Rumah itu diperoleh selama masa perkawinan mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Ukuran yang dipakai hukum perkawinan adalah kapan dan dengan cara apa harta itu didapat. Mahkamah Konstitusi menegaskan bahwa sumber harta tidak dipersoalkan, sehingga sumbangan masing-masing tidak perlu dihitung. Untuk keadaanmu sendiri, bertanyalah kepada notaris.",
+        "evidence_quote": "Harta bersama adalah harta yang diperoleh selama perkawinan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga tahun setelah menikah, seorang istri menerima sebidang sawah warisan dari ibunya. Suami istri itu tidak membuat kesepakatan apa pun tentang harta. Bagaimana kedudukan sawah itu?",
+        "options": [
+          "Milik berdua, sedangkan pengurusannya diserahkan kepada istri",
+          "Milik istri, dan ia berhak penuh mengurusnya sendiri",
+          "Milik istri, tetapi penjualannya memerlukan persetujuan suami",
+          "Milik berdua, karena diterima setelah hari pernikahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Warisan dan hadiah untuk salah satu pihak diperlakukan seperti harta bawaan, walaupun datangnya setelah menikah. Pemiliknya mengurus sendiri harta itu. Persetujuan berdua diperlukan untuk harta bersama. Kalau warisan sudah bercampur dengan harta lain, tanyakan kepada notaris.",
+        "evidence_quote": "Hadiah dan warisan yang diterima salah satu dari kalian diperlakukan seperti harta bawaan, walaupun datangnya setelah menikah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tanpa perjanjian apa pun, status harta mana yang paling sulit ditentukan sehingga bukti asal uangnya perlu disimpan dan ditanyakan kepada notaris?",
+        "options": [
+          "Mobil yang dibeli tunai dari gaji suami setelah menikah",
+          "Rumah yang dibeli saat lajang dan cicilannya lunas setelah menikah",
+          "Tabungan suami dari masa lajang yang tidak pernah ditambah atau dipakai",
+          "Perhiasan yang dihadiahkan orang tua kepada istri setelah menikah"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada rumah itu, harta bawaan bercampur dengan uang yang didapat selama menikah. Mobil dari gaji setelah menikah termasuk harta bersama. Hadiah untuk istri dan tabungan dari masa lajang mengikuti aturan harta bawaan.",
+        "evidence_quote": "Keadaannya tidak sejelas itu kalau harta bawaan ikut bercampur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang suami ingin menjadikan rumah yang dibeli selama pernikahannya sebagai jaminan pinjaman usaha. Sertifikatnya hanya memuat namanya, dan mereka tidak pernah membuat kesepakatan tentang harta. Apa yang diperlukan dalam praktiknya?",
+        "options": [
+          "Persetujuan istri, apa pun nama yang ada di sertifikat",
+          "Pemberitahuan kepada istri setelah pinjamannya disetujui",
+          "Tanda tangan suami saja, karena ia yang tercatat sebagai pemilik",
+          "Persetujuan istri, kalau istri ikut membayar cicilan rumahnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Harta bersama memerlukan persetujuan kedua pihak ketika dijual, diberikan, atau dijadikan jaminan utang. Nama di sertifikat dan siapa yang membayar tidak mengubah keharusan itu. Persetujuan harus diberikan dengan bebas, jadi kalau kamu dipaksa menandatangani, baca bab 4.",
+        "evidence_quote": "menjadikannya jaminan utang memerlukan persetujuan kalian berdua, walaupun di sertifikat hanya ada satu nama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang istri menandatangani sendiri pinjaman untuk biaya sekolah anak, lalu keluarga itu tidak sanggup membayar. Kalau mengikuti putusan Mahkamah Agung tentang utang keluarga semacam ini, dari mana pelunasannya diambil?",
+        "options": [
+          "Dari harta pribadi istri saja, karena suami tidak ikut menandatangani",
+          "Dari harta pribadi istri, lalu harta bersama kalau masih kurang",
+          "Dari harta bersama saja, sehingga harta pribadi suami tidak tersentuh",
+          "Dari harta bersama, lalu bisa dari harta pribadi suami kalau masih kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Putusan itu melihat kegunaan utangnya. Karena dipakai untuk keluarga, utang tersebut menjadi tanggungan berdua walaupun satu orang yang menandatanganinya. Harta bersama dipakai lebih dulu, dan harta pribadi pasangan bisa ikut dipakai kalau tidak cukup. Tanyakan keadaanmu sendiri kepada notaris.",
+        "evidence_quote": "Kalau tidak cukup, harta pribadi pasangan yang tidak menandatangani bisa ikut dipakai.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang teman yakin bahwa Undang-Undang Perkawinan membagi dua harta bersama setiap pasangan yang bercerai, apa pun agamanya. Apa yang sebenarnya diatur undang-undang itu?",
+        "options": [
+          "Pembagiannya sama rata, kecuali salah satu pihak tidak bekerja",
+          "Pembagiannya mengikuti besar uang yang disumbangkan masing-masing",
+          "Pembagiannya mengikuti hukum yang berlaku bagi tiap pasangan",
+          "Pembagiannya mengikuti nama yang tertulis pada bukti kepemilikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Undang-Undang Perkawinan menyerahkan pembagian itu kepada hukum agama, hukum adat, atau hukum lain yang berlaku. Angka separuh berasal dari Kompilasi Hukum Islam untuk pasangan Muslim, kecuali perjanjian perkawinan menentukan lain. Pasangan lain sebaiknya bertanya kepada notaris.",
+        "evidence_quote": "pembagiannya mengikuti hukum masing-masing, yaitu hukum agama, hukum adat, atau hukum lain yang berlaku bagi kalian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri sudah menikah lima tahun dan baru sekarang ingin mengatur harta lewat perjanjian perkawinan. Aturan mana yang berlaku bagi mereka?",
+        "options": [
+          "Boleh dibuat, dan berlaku sejak hari pernikahan kecuali ditulis lain",
+          "Terlambat dibuat, karena perjanjian harus ada paling lambat pada hari pernikahan",
+          "Boleh dibuat, dan berlaku sejak hari penandatanganan kecuali ditulis lain",
+          "Boleh dibuat, asalkan salah satu dari mereka warga negara asing"
+        ],
+        "answer_index": 0,
+        "explanation": "Sejak 27 Oktober 2016, pasangan yang sudah menikah juga boleh membuat perjanjian, dan isinya berlaku sejak hari pernikahan kecuali mereka menulis lain. Perkaranya berawal dari seorang istri dengan suami warga negara asing, tetapi hasilnya terbuka bagi pasangan lain. Jangan menandatangani karena takut.",
+        "evidence_quote": "Perjanjian berlaku sejak hari pernikahan, kecuali kalian menulis lain.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepasang calon pengantin Muslim memisahkan seluruh harta lewat perjanjian perkawinan. Hal mana yang tetap ada setelah perjanjian itu berlaku?",
+        "options": [
+          "Status milik berdua atas harta yang didapat setelah menikah",
+          "Hak salah satu pihak mengubah isinya tanpa pasangannya",
+          "Perlindungan otomatis dari utang yang dibuat pasangan",
+          "Kewajiban suami memenuhi kebutuhan rumah tangga"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemisahan harta mengatur milik siapa, sedangkan kewajiban suami memenuhi kebutuhan rumah tangga tidak ikut hapus. Pisah harta juga tidak otomatis membebaskan seseorang dari utang pasangan, terutama utang untuk keluarga. Mengubah isinya perlu persetujuan berdua.",
+        "evidence_quote": "pemisahan harta tidak menghapus kewajiban suami memenuhi kebutuhan rumah tangga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Akta perjanjian pisah harta sudah selesai di notaris, tetapi suami istri itu belum mencatatkannya di KUA atau Disdukcapil. Apa akibatnya selama pencatatan itu belum dilakukan?",
+        "options": [
+          "Isinya belum berlaku bagi pihak lain, seperti pemberi pinjaman",
+          "Aktanya belum sah karena notaris hanya menyiapkan rancangannya",
+          "Isinya belum bisa mengatur siapa yang mengurus tiap harta",
+          "Isinya belum berlaku di antara suami dan istri itu sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Pencatatan dilakukan supaya isi perjanjian juga berlaku bagi orang lain yang berurusan dengan harta suami istri. Membuat akta adalah tugas notaris, sedangkan KUA atau Disdukcapil mencatatnya. Tanyakan dulu syarat terbarunya sebelum datang.",
+        "evidence_quote": "perjanjian perlu dicatat, supaya isinya juga berlaku bagi orang lain yang berurusan dengan harta kalian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang calon pengantin mendata barang bawaan masing-masing di selembar kertas, menandatanganinya berdua, lalu menyimpan salinannya. Apa kedudukan lembar itu?",
+        "options": [
+          "Perjanjian perkawinan sederhana, karena keduanya sudah tanda tangan",
+          "Pengganti sertifikat dan kuitansi, karena isinya sudah diakui berdua",
+          "Catatan bukti yang sebaiknya dilampirkan kalau mereka membuat perjanjian",
+          "Perjanjian perkawinan yang tinggal dicatatkan tanpa melalui notaris"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanda tangan berdua membuatnya berguna sebagai catatan, tetapi belum menjadikannya perjanjian perkawinan. Kalau perjanjian dibuat, daftar seperti ini sebaiknya dilampirkan pada akta notaris. Bukti seperti sertifikat, kuitansi, dan rekening koran tetap perlu disebut untuk setiap barang.",
+        "evidence_quote": "Lembar ini baru catatan bukti dan belum menjadi perjanjian perkawinan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_mertua-orang-tua-dan-tempat-tinggal.html": [
+      {
+        "question": "Seorang menantu perempuan di Jawa Tengah tinggal bersama orang tua suaminya. Ia tertolong saat mengurus bayi kembarnya, tetapi pernah menangis karena dilarang menggendong anaknya. Mengapa ia menyebut suaminya narahubung?",
+        "options": [
+          "Suaminya menyampaikan nasihat keluarga dan memastikan nasihat itu diikuti",
+          "Suaminya bersikap netral dan membiarkannya menyelesaikan masalah itu langsung",
+          "Suaminya mendengarkan, membelanya, dan membawa pesan antara dirinya dan keluarga",
+          "Suaminya memintanya mengalah supaya bantuan dari keluarga tetap berjalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Narahubung adalah orang yang menghubungkan dua pihak. Suaminya mau mendengar, membelanya, dan menyampaikan pesan antara dirinya dan keluarga, dan ia tidak merasa disalahkan. Diam dalam kebanyakan hal adalah pilihan menantu itu sendiri, sedangkan soal anak ia membantah.",
+        "evidence_quote": "Suaminya mau mendengar, membelanya, dan menyampaikan pesan antara dirinya dan keluarga.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua menantu perempuan sama-sama mendapat masukan dari mertuanya. Yang berusia 38 tahun merasa senang, sedangkan yang berusia 24 tahun mulai menjaga jarak. Perbedaan apa yang tampak dari cerita mereka?",
+        "options": [
+          "Cara masukan itu sampai kepada mereka",
+          "Pihak yang mengajak tinggal serumah",
+          "Jarak rumah mereka dari rumah mertua",
+          "Banyaknya bantuan uang dari mertua"
+        ],
+        "answer_index": 0,
+        "explanation": "Menantu yang lebih tua mendapat nasihat ketika ia memintanya. Yang lebih muda lebih sering mendengar sindiran dan merasa hanya dirinya yang dikoreksi. Karena itu, cara nasihat disampaikan dan siapa yang ditegur layak ditanyakan sebelum tinggal serumah.",
+        "evidence_quote": "Ia senang karena nasihat datang ketika diminta, dan ia mengikuti pilihan sekolah dari mertuanya sebab ia sendiri belum mengenal daerah itu. Yang berusia 24 tahun lebih sering mendengar sindiran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membaca cerita enam menantu yang diwawancarai dalam dua penelitian. Beberapa di antaranya merasa kehilangan privasi. Bagaimana cerita itu sebaiknya kamu pakai sebelum menikah?",
+        "options": [
+          "Sebagai alasan memilih rumah sendiri sejak hari pertama",
+          "Sebagai bahan pertanyaan yang diajukan lebih awal",
+          "Sebagai cerita yang dikesampingkan karena jumlahnya sedikit",
+          "Sebagai perkiraan banyaknya menantu yang tidak betah"
+        ],
+        "answer_index": 1,
+        "explanation": "Enam orang terlalu sedikit untuk mewakili menantu di Indonesia, jadi cerita mereka tidak bisa dijadikan perkiraan jumlah. Pengalaman itu tetap berguna sebagai daftar hal yang perlu ditanyakan, misalnya siapa yang memutuskan soal anak dan di mana seseorang bisa sendirian sebentar.",
+        "evidence_quote": "Pengalaman mereka berguna sebagai daftar hal yang bisa kalian tanyakan lebih awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Data dari empat negara Asia Tenggara menunjukkan bahwa istri yang tinggal dengan keluarga suami kurang ikut mengambil keputusan dibandingkan istri di rumah sendiri. Sepasang calon pengantin berencana tinggal dengan orang tua calon suami. Bagaimana temuan itu sebaiknya dipakai?",
+        "options": [
+          "Memilih rumah orang tua istri karena di sana suaranya akan bertambah",
+          "Membatalkan rencana itu karena suara istri akan berkurang di sana",
+          "Melanjutkan rencana itu tanpa membahasnya karena sebabnya belum pasti",
+          "Menanyakan apa yang dibutuhkan calon istri di rumah itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Temuan itu menunjukkan kaitan, dan belum membuktikan bahwa tempat tinggal penyebabnya. Meski begitu, orang yang akan menjadi pendatang tetap perlu ditanya kebutuhannya. Sebab yang belum terbukti tidak membuat temuan itu boleh dilewatkan begitu saja.",
+        "evidence_quote": "Tetap saja, tanyakan apa yang dibutuhkan orang yang akan menjadi pendatang di rumah itu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Orang tua calon suami ingin pasangan baru itu tinggal di rumah mereka, sedangkan calon istri lebih suka menyewa rumah. Kalau mengikuti Undang-Undang Perkawinan, siapa yang menentukan tempat tinggal mereka?",
+        "options": [
+          "Suami dan istri, dan pendapat orang tua boleh didengar",
+          "Keluarga besar kedua pihak, sesuai adat di daerah masing-masing",
+          "Suami sebagai kepala keluarga, setelah mendengar pendapat istri",
+          "Orang tua sebagai pemilik rumah, setelah mendengar pendapat pasangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Undang-undang itu meminta tempat kediaman ditentukan bersama oleh suami istri. Di sejumlah daerah adat memang ikut menentukan rumah yang ditempati lebih dulu, dan orang tua boleh didengar pendapatnya. Keputusannya tetap milik pasangan itu.",
+        "evidence_quote": "Undang-Undang Perkawinan meminta suami istri punya tempat kediaman yang ditentukan bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri belum punya uang untuk pindah dari rumah orang tua. Hal apa yang masih bisa mereka tentukan dalam keadaan itu?",
+        "options": [
+          "Tanggal pindah ke rumah sewa dalam waktu dekat",
+          "Urusan rumah yang seluruhnya diserahkan kepada mereka",
+          "Besar uang sewa yang dikembalikan orang tua saat mereka pindah",
+          "Aturan selama di sana dan waktu untuk membahasnya lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Uang yang terbatas mempersempit pilihan tempat, tetapi masih ada yang bisa dipilih, yaitu aturan di rumah itu dan kapan membicarakannya lagi. Tinggal serumah menghemat sewa, sekaligus mengurangi privasi dan suara pasangan dalam urusan rumah. Karena itu, aturan yang disepakati tetap berguna selama mereka masih di sana.",
+        "evidence_quote": "Kalau uang belum memungkinkan untuk pindah, kalian masih bisa memilih aturan di rumah itu dan kapan membicarakannya lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang suami merasa dekat dengan keluarga istrinya, tetapi istrinya menjawab sebaliknya. Ia pernah membaca penelitian yang mengaitkan beda jawaban semacam ini dengan perceraian. Langkah mana yang sesuai untuknya?",
+        "options": [
+          "Menambah kunjungan ke mertua sampai jawaban istrinya berubah",
+          "Menjelaskan kepada istrinya bukti bahwa ia memang dekat",
+          "Meminta satu contoh kejadian yang mendasari jawaban istrinya",
+          "Menganggapnya tanda bahwa pernikahan mereka sedang menuju perceraian"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelompok yang diteliti kecil, dan beda jawaban tidak terbukti menyebabkan perceraian, jadi angkanya tidak menebak masa depan satu pasangan. Yang berguna adalah pertanyaannya. Kalau jawaban keduanya berbeda, suami bisa meminta satu contoh kejadian yang membuat istrinya berpikir begitu.",
+        "evidence_quote": "Kalau jawaban kalian berbeda, minta satu contoh kejadian yang membuatnya berpikir begitu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang yang merasa aman satu sama lain menandai tujuh hal sebelum pindah ke rumah orang tua: sudah jelas, perlu dibahas, atau keberatan. Setelah kertas dibuka, dari mana pembicaraan dimulai?",
+        "options": [
+          "Dari hal yang sudah jelas bagi keduanya",
+          "Dari hal yang perlu disampaikan kepada orang tua",
+          "Dari hal yang sama-sama ditandai perlu dibahas",
+          "Dari hal yang membuat salah satu keberatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Keberatan lebih mudah dibicarakan sebelum kepindahan terjadi, jadi nomor itu didahulukan walaupun hanya satu orang yang menandainya. Hal yang perlu diketahui orang tua dipilih belakangan, setelah kesepakatan ditulis. Kalau kamu takut pada pasangan atau orang di rumahnya, bacalah bab 4 sendirian lebih dulu.",
+        "evidence_quote": "keberatan lebih mudah dibicarakan sebelum koper dipindahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang suami terganggu karena ayah istrinya sering mengajak tamu ke rumah mereka tanpa kabar. Suami istri itu sudah sepakat meminta kabar lebih dulu. Siapa yang sebaiknya bicara, dan dengan kalimat apa?",
+        "options": [
+          "Istri kepada ayahnya: \"Pak, suamiku minta dikabari dulu kalau ada tamu\"",
+          "Istri kepada ayahnya: \"Pak, kami minta dikabari dulu kalau ada tamu\"",
+          "Suami kepada mertuanya: \"Pak, kami minta dikabari dulu kalau ada tamu\"",
+          "Suami kepada mertuanya: \"Pak, istriku juga ingin dikabari kalau ada tamu\""
+        ],
+        "answer_index": 1,
+        "explanation": "Ada dua hal yang dijaga. Masing-masing bicara kepada orang tuanya sendiri, dan keputusan disampaikan sebagai milik berdua. Menyebut \"suamiku minta\" menjadikan suami pihak yang dituduh, sedangkan kata \"kami\" mencegahnya.",
+        "evidence_quote": "Masing-masing bicara kepada orang tuanya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasanganmu pulang dengan kesal dan mengeluhkan ucapan ibumu. Kamu berniat menyampaikan pesan di antara mereka. Apa yang sebaiknya kamu lakukan lebih dulu?",
+        "options": [
+          "Mengatur pertemuan bertiga supaya keduanya bisa langsung bicara",
+          "Menjelaskan kebiasaan bicara ibumu supaya ia tidak salah paham",
+          "Menanyakan apa yang terjadi dan apa yang ia inginkan",
+          "Menyampaikan keluhannya kepada ibumu sebelum masalahnya membesar"
+        ],
+        "answer_index": 2,
+        "explanation": "Penyambung pesan perlu menjadi pendengar lebih dulu. Kalimat pembelaan seperti \"maksudnya baik\" sebaiknya ditahan. Setelah kejadian dan keinginannya jelas, barulah keputusan disampaikan kepada orang tuamu sebagai milik berdua.",
+        "evidence_quote": "Sebelum menjadi penyambung pesan, jadilah pendengar.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_siapa-mengerjakan-apa-di-rumah.html": [
+      {
+        "question": "Yang satu bekerja di kantor sembilan jam sehari. Yang lain bekerja empat jam dan mengerjakan sebagian besar pekerjaan rumah. Keduanya merasa paling lelah. Bagaimana mereka sebaiknya memulai pembicaraan tentang pembagian tugas?",
+        "options": [
+          "Menyerahkan pekerjaan rumah kepada yang jam kantornya pendek",
+          "Menghitung pekerjaan rumah saja, karena kerja di luar dibayar",
+          "Menghitung kerja di rumah dan kerja di luar bagi keduanya",
+          "Membagi dua pekerjaan rumah tanpa melihat jam kerja di luar"
+        ],
+        "answer_index": 2,
+        "explanation": "Lelah karena kerja di luar dan lelah karena kerja di rumah sama-sama nyata. Kesulitan muncul ketika yang dihitung hanya salah satunya. Pembagian tugas nantinya juga mempertimbangkan jam kerja dan tenaga masing-masing.",
+        "evidence_quote": "Kelelahan karena kerja di luar dan kelelahan karena kerja di rumah sama-sama nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ayah berkata, \"Tiap akhir pekan aku membantu istriku mengasuh anak.\" Pandangan apa yang tersirat dari pilihan katanya?",
+        "options": [
+          "Mengasuh anak adalah tugas istrinya",
+          "Mengasuh anak adalah tugas mereka berdua",
+          "Mengasuh anak lebih melelahkan daripada bekerja",
+          "Mengasuh anak termasuk kewajibannya sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata \"membantu\" menyiratkan bahwa pekerjaan itu milik orang lain. Dalam wawancara dengan sepuluh pasangan di Jawa dan Aceh, ada juga suami yang memasukkan bersih-bersih dan mengasuh anak ke dalam kewajibannya sendiri. Pilihan kata bisa memperlihatkan siapa yang dianggap pemilik tugas.",
+        "evidence_quote": "Kata itu menyiratkan bahwa pekerjaannya milik orang lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah keran menetes. Istri yang pertama kali tahu, suami membandingkan dua tukang dan memilih satu, lalu istri memastikan sore itu kerannya sudah kering. Langkah mana dari kerja di kepala yang dipegang istri?",
+        "options": [
+          "Mencari pilihan dan memeriksa",
+          "Mencari pilihan dan memutuskan",
+          "Menyadari dan memeriksa",
+          "Menyadari dan memutuskan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahu bahwa keran menetes adalah menyadari, dan memastikan hasilnya adalah memeriksa. Suami mencari pilihan ketika membandingkan tukang, lalu memutuskan ketika memilih satu. Pada 35 pasangan yang diwawancarai Daminger, dua langkah yang dipegang istri ini lebih banyak jatuh kepada perempuan.",
+        "evidence_quote": "Langkah menyadari dan memeriksa lebih banyak jatuh kepada perempuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang suami ingin memegang urusan air galon secara utuh. Kebiasaan mana yang menunjukkan bahwa urusan itu benar-benar sudah berpindah kepadanya?",
+        "options": [
+          "Ia memantau sisa galon dan memastikan yang baru terpasang",
+          "Ia segera membeli galon setiap kali istrinya memberi tahu",
+          "Ia memilih toko dan memesan, lalu istrinya mengecek kiriman",
+          "Ia membeli dan memasang galon menurut jadwal buatan istrinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas yang diserahkan utuh mencakup langkah pertama sampai terakhir, dari tahu bahwa galon hampir habis sampai memeriksa hasilnya. Kalau istri masih memberi tahu, membuat jadwal, atau mengecek, sebagian kerja di kepala tetap berada di pundaknya.",
+        "evidence_quote": "Lebih ringan kalau satu tugas diserahkan utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua perempuan sama-sama mengerjakan sebagian besar pekerjaan rumah. Yang satu puas dengan hubungannya, yang lain kurang puas. Berdasarkan penelitian terhadap 487 pasangan di Amerika Serikat, hal apa yang paling layak ditanyakan lebih dulu?",
+        "options": [
+          "Jenis tugas yang paling melelahkan bagi mereka",
+          "Besar penghasilan yang dibawa pasangan mereka",
+          "Selisih jam kerja di rumah antara mereka dan pasangannya",
+          "Rasa adil atas pembagian itu dan komunikasi pasangannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebagian besar selisih kepuasan dalam penelitian itu berkaitan dengan apakah pembagiannya terasa adil dan seberapa baik pasangannya berkomunikasi. Dua hal itu tampaknya lebih berpengaruh daripada siapa mengerjakan berapa banyak. Jawaban diambil pada satu waktu, jadi arah sebab dan akibatnya belum pasti.",
+        "evidence_quote": "Tampaknya dua hal itu lebih berpengaruh daripada siapa mengerjakan berapa banyak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang suami berkata, \"Aku bahagia dengan hubungan kami, jadi istriku pasti tidak keberatan dengan pembagian tugas.\" Temuan mana dari survei terhadap pembaca situs berita di Amerika Serikat yang membuat alasannya lemah?",
+        "options": [
+          "Orang yang tahu pasangannya dirugikan cenderung ikut kurang puas",
+          "Orang yang merasa dirugikan lebih banyak ditemukan di antara laki-laki",
+          "Orang yang merasa dirugikan cenderung tetap puas dengan hubungannya",
+          "Orang yang tahu pasangannya dirugikan tidak terlihat kurang puas"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepuasan satu orang belum menggambarkan perasaan pasangannya, karena orang yang diuntungkan bisa tetap merasa baik-baik saja. Yang cenderung kurang puas adalah orang yang merasa dirugikan. Karena itu, tanyakan rasa adilnya juga ketika kamu merasa semuanya baik.",
+        "evidence_quote": "Pada orang yang mengakui bahwa pasangannya dirugikan, kepuasan yang lebih rendah itu tidak terlihat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah survei di Indonesia mengikuti perempuan yang tidak bekerja setelah kelahiran pertama. Sepuluh tahun kemudian, sedikit di atas 30% masih belum bekerja. Temanmu menyimpulkan bahwa mereka memang ingin di rumah. Apa kelemahan kesimpulan itu?",
+        "options": [
+          "Data itu menunjukkan bahwa mereka dilarang oleh pasangannya",
+          "Data itu tidak memisahkan yang memilih dan yang terpaksa",
+          "Data itu hanya mencatat perempuan dengan pekerjaan formal",
+          "Data itu berhenti mencatat pada tahun kelima setelah kelahiran"
+        ],
+        "answer_index": 1,
+        "explanation": "Survei itu menghitung siapa yang bekerja, dan tidak bisa membedakan yang memilih di rumah dari yang tidak punya pilihan. Karena alasannya tidak terlihat, kesimpulan bahwa mereka dilarang pun tidak didukung data. Pasangan bisa membedakannya dengan membicarakannya.",
+        "evidence_quote": "Data itu tidak bisa membedakan mana yang memilih di rumah dan mana yang tidak punya pilihan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah anak lahir, seseorang berhenti bekerja atas permintaan pasangannya. Apa yang membedakan kesepakatan untuk berhenti dari larangan bekerja?",
+        "options": [
+          "Pasangannya menjelaskan alasannya dengan tenang lebih dulu",
+          "Pasangannya menanggung semua kebutuhan selama ia di rumah",
+          "Keluarga kedua pihak ikut membahas dan sudah menyetujuinya",
+          "Ia bisa berkata tidak tanpa takut pada reaksi pasangannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesepakatan berarti kedua orang bisa berkata tidak. Alasan yang baik, uang yang cukup, atau restu keluarga tidak mengubah larangan menjadi kesepakatan. Kalau kamu tidak bebas menolak atau takut pada reaksi pasanganmu, buka bab 4 lebih dulu.",
+        "evidence_quote": "Kalau kamu tidak bebas menolak permintaan untuk berhenti",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Catatan pekerjaan selama seminggu punya kolom \"siapa yang ingat\" di samping kolom \"siapa yang mengerjakan\". Hal apa yang bisa luput kalau hanya kolom kedua yang diisi?",
+        "options": [
+          "Tugas yang bisa digilir karena sama-sama dihindari",
+          "Tugas yang belum dikerjakan siapa pun minggu itu",
+          "Kerja di kepala yang menumpuk pada satu orang",
+          "Tugas yang memakan waktu paling lama dalam sehari"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang mengerjakan sebuah tugas belum tentu orang yang mengingatnya. Tanpa kolom pertama, terlihat seolah tugas sudah terbagi, padahal bisa jadi satu orang diam-diam mengingat semuanya. Lama pengerjaan dan tugas yang dihindari tidak dicatat di kolom itu.",
+        "evidence_quote": "Kalau tidak dibicarakan, bisa jadi hanya satu orang yang diam-diam mengingat semuanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri menyusun pembagian tugas dan menetapkan peninjauan tiga bulan lagi. Sebulan kemudian, ayah salah satunya sakit dan perlu dirawat. Mereka belum bertengkar. Apa yang sebaiknya dilakukan dengan pembagian itu?",
+        "options": [
+          "Menjalankannya sampai tanggal peninjauan yang sudah disepakati",
+          "Meninjaunya sekarang atas permintaan salah satu dari mereka",
+          "Mempertahankannya selama belum ada yang mengeluh atau marah",
+          "Menambahkan semua tugas baru kepada anak dari ayah yang sakit"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang tua yang sakit adalah salah satu perubahan yang membuat daftar lama usang. Tanggal peninjauan membantu mengingatkan, tetapi siapa pun boleh memintanya lebih awal tanpa menunggu marah. Pembagian baru tetap mempertimbangkan jam kerja dan tenaga masing-masing.",
+        "evidence_quote": "siapa pun boleh meminta peninjauan lebih awal tanpa harus menunggu marah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_pemeriksaan-kesehatan-untuk-calon-pengantin.html": [
+      {
+        "question": "Seorang calon pengantin menunda periksa ke puskesmas karena cemas hasil yang buruk akan membuatnya tidak boleh menikah. Keterangan mana yang sesuai dengan aturan tentang pemeriksaan ini?",
+        "options": [
+          "Pemeriksaannya berupa anjuran, sehingga ia bisa mengurus nikah dengan surat pernyataan sendiri",
+          "Pemeriksaannya wajib, dan larangan menikah berlaku setelah hasilnya dipastikan oleh tes kedua",
+          "Pemeriksaannya wajib, dan pasal yang dibaca penulis tidak menyebut hasil yang melarang orang menikah",
+          "Pemeriksaannya wajib, dan izin menikah ditahan sampai pengobatannya dinyatakan selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang diwajibkan adalah menjalani pemeriksaan, lalu surat keterangannya dipakai saat mengurus pernikahan. Keputusan untuk menikah tetap ada pada kedua calon, dan hasil yang perlu ditangani bisa langsung dibicarakan dengan dokter.",
+        "evidence_quote": "Pasal-pasal yang dibaca untuk buku ini tidak menyebut satu pun hasil yang membuat orang dilarang menikah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang calon pengantin berusia 25 tahun hanya menjalani pemeriksaan yang ada dalam daftar khusus calon pengantin tahun 2026. Mereka tidak meminta tes tambahan. Informasi apa yang masih belum mereka punya?",
+        "options": [
+          "Status hepatitis B dan riwayat imunisasi tetanus calon istri",
+          "Status HIV dan status pembawa sifat talasemia",
+          "Status hepatitis B dan status pembawa sifat talasemia",
+          "Status sifilis dan kadar hemoglobin calon istri"
+        ],
+        "answer_index": 2,
+        "explanation": "Daftar khusus itu memuat tes HIV dan sifilis untuk keduanya, ditambah hemoglobin dan riwayat imunisasi tetanus untuk calon istri. Hepatitis B bisa diminta pada hari yang sama, dan pemeriksaan talasemia juga harus diminta sendiri.",
+        "evidence_quote": "Tulis tes tambahan yang akan kalian minta. Hepatitis B dan pemeriksaan pembawa sifat talasemia layak ada di urutan atas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang merasa bugar dan tidak pernah punya keluhan. Karena itu ia yakin tidak mungkin menurunkan sifat talasemia kepada anaknya kelak. Apa yang luput dari pertimbangannya?",
+        "options": [
+          "Pembawa sifat yang bugar menyimpan sifat itu tanpa bisa menurunkannya",
+          "Pembawa sifat biasanya sehat dan tidak merasakan apa pun",
+          "Pembawa sifat biasanya baru merasakan keluhan setelah punya anak",
+          "Pembawa sifat yang sehat akan terbaca dari daftar tes calon pengantin"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang hanya membawa sifat talasemia bisa menurunkannya, padahal dirinya biasanya sehat dan tidak merasakan apa pun. Pemeriksaan ini tidak termasuk daftar calon pengantin 2026, jadi perlu diminta kepada petugas.",
+        "evidence_quote": "Pembawa sifat bisa menurunkan sifat itu kepada anak, sedangkan dirinya biasanya sehat dan tidak merasakan apa pun.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Suami dan istri sama-sama pembawa sifat talasemia. Anak pertama mereka lahir dengan talasemia. Berapa peluang anak pada kehamilan kedua juga mengalaminya?",
+        "options": [
+          "Tetap 25%, karena setiap kehamilan membawa peluang yang sama",
+          "Di bawah 25%, karena satu dari empat kemungkinan itu sudah terjadi",
+          "Tetap 25%, asalkan jumlah anak mereka nanti tidak lebih dari empat",
+          "Di atas 25%, karena anak pertama menandakan sifatnya kuat menurun"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu dari empat adalah peluang untuk tiap kehamilan, sehingga kelahiran sebelumnya tidak mengurangi atau menambahnya. Angka itu tidak berarti tepat satu dari empat anak akan mengalaminya. Dokter dapat menerangkan pilihan yang tersedia bagi pasangan seperti ini.",
+        "evidence_quote": "Peluang itu terulang utuh pada kehamilan berikutnya, berapa pun anak yang sudah lahir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hitung darah lengkap seorang calon pengantin menunjukkan sel darah merah yang lebih kecil dan lebih pucat. Ia sedang mencari tahu apakah dirinya pembawa sifat talasemia. Bagaimana hasil itu sebaiknya dibaca?",
+        "options": [
+          "Sebagai kepastian bahwa ia pembawa sifat, sehingga giliran pasangannya yang diperiksa",
+          "Sebagai tanda kurang darah saja, sehingga kemungkinan talasemia bisa dikesampingkan",
+          "Sebagai hasil yang belum sah sampai hitung darahnya diulang di puskesmas yang sama",
+          "Sebagai tanda yang masih perlu dipastikan lewat analisis hemoglobin di laboratorium"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemeriksaannya berjalan dalam dua langkah. Hitung darah mencari tanda awal, lalu analisis hemoglobin memberi kepastian. Tanda awal ini belum memastikan dan juga belum menyingkirkan talasemia, jadi bicarakan langkah berikutnya dengan dokter.",
+        "evidence_quote": "Kalau ada tanda ke sana, analisis hemoglobin di laboratorium yang lebih besar memastikannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dokter memastikan bahwa virus HIV pada seseorang yang rutin berobat sudah tidak terdeteksi. Apa arti keadaan ini bagi dirinya dan pasangannya?",
+        "options": [
+          "Ia belum sembuh, tetapi tidak menularkan HIV kepada pasangan seksualnya",
+          "Ia sudah sembuh, sehingga tidak menularkan HIV kepada pasangan seksualnya",
+          "Ia belum sembuh, sehingga masih menularkan HIV kepada pasangan seksualnya",
+          "Ia belum sembuh, dan pasangannya terlindung dari HIV setelah divaksin"
+        ],
+        "answer_index": 0,
+        "explanation": "HIV belum bisa disembuhkan, tetapi pengobatan rutin yang membuat virus tidak terdeteksi mencegah penularan kepada pasangan seksual. Dokterlah yang memastikan keadaan itu. Pasangan yang negatif juga dapat bertanya kepada dokter tentang obat pencegahan.",
+        "evidence_quote": "Orang yang rutin berobat sampai virusnya tidak lagi terdeteksi tidak menularkannya kepada pasangan seksual (WHO, 2026).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga minggu lalu seseorang berhubungan seks tanpa kondom. Hari ini tes HIV-nya negatif. Apa langkah yang tepat?",
+        "options": [
+          "Menunggu munculnya keluhan dulu, lalu meminta tes kedua dan ketiga",
+          "Meminta pasangannya dites, lalu memakai hasilnya untuk mereka berdua",
+          "Memakai hasil itu sebagai kepastian, karena sudah lewat 14 hari dari kejadian",
+          "Menceritakan kejadian itu kepada petugas supaya tesnya bisa diulang"
+        ],
+        "answer_index": 3,
+        "explanation": "Infeksi yang baru terjadi bisa belum terbaca sampai 28 hari, sehingga hasil negatif pada minggu ketiga belum pasti. Petugas perlu tahu soal kejadian itu agar bisa menjadwalkan tes ulang. Hasil tes satu orang juga tidak bisa mewakili orang lain.",
+        "evidence_quote": "Hasil negatif pun belum tentu pasti, karena infeksi yang baru terjadi bisa belum terbaca sampai 28 hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil periksa biasanya dikirim ke ponsel. Seorang calon pengantin tahu pasangannya sering membuka ponselnya, dan ia takut disakiti kalau hasil itu terbaca. Apa yang sebaiknya ia lakukan?",
+        "options": [
+          "Mengajak pasangannya berjanji sejak awal untuk saling membuka hasil",
+          "Memberi tahu petugas dan menanyakan cara lain untuk menerima hasil",
+          "Meminta keluarganya membacakan hasil itu di depan mereka berdua",
+          "Mengandalkan undang-undang yang melindungi kerahasiaan data kesehatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Janji saling membuka hasil cocok untuk pasangan yang merasa aman satu sama lain. Undang-undang memang melindungi data kesehatan, tetapi hasil yang sudah masuk ke ponsel tetap bisa terbaca di sana. Rasa takut akan keselamatan perlu disampaikan kepada petugas, dan tanda hubungan yang tidak aman dibahas di bab 4.",
+        "evidence_quote": "sampaikan kepada petugas, tanyakan cara menerima hasil selain lewat ponsel",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa alasan praktis untuk memeriksakan diri beberapa bulan sebelum hari pernikahan, padahal pengambilan darahnya hanya sebentar?",
+        "options": [
+          "Hasil pemeriksaan baru sah dipakai setelah disimpan selama sebulan",
+          "Sebagian tes mungkin diulang, dan imunisasi tetanus diberikan bertahap",
+          "Pemeriksaan gratis hanya dibuka pada bulan tertentu di setiap puskesmas",
+          "Surat keterangan sehat baru dikeluarkan setelah beberapa kali kunjungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Tes yang hasilnya belum jelas kadang diulang setelah 14 hari, dan anemia ringan diperiksa lagi setelah sekitar sebulan. Jarak beberapa bulan memberi ruang untuk itu semua. Kalau hari pernikahan sudah dekat, pemeriksaan tetap layak dijalani.",
+        "evidence_quote": "Tes yang hasilnya belum jelas kadang diulang setelah 14 hari, imunisasi tetanus diberikan bertahap, dan anemia ringan diperiksa lagi setelah sekitar sebulan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang calon pengantin sedang diobati karena sifilis. Pasangannya bertanya kapan mereka aman untuk berhubungan seks. Jawaban mana yang tepat?",
+        "options": [
+          "Setelah pengobatan dan periksa ulang, pada waktu yang disebutkan petugas",
+          "Setelah pengobatannya selesai, tanpa menunggu periksa ulang",
+          "Setelah surat keterangan untuk mengurus pernikahan mereka terbit",
+          "Setelah 14 hari sejak tes pertama, mengikuti jadwal pengulangan tes"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama pengobatan sifilis, orang yang diobati tidak berhubungan seks, lalu ia diperiksa ulang. Selesainya pengobatan atau terbitnya surat belum menjawab soal keamanan itu. Tanyakan waktunya langsung kepada petugas kesehatan.",
+        "evidence_quote": "Orang dengan sifilis diobati, tidak berhubungan seks selama pengobatan, lalu diperiksa ulang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_seks-kontrasepsi-dan-rencana-punya-anak.html": [
+      {
+        "question": "Seorang istri sudah menolak berhubungan seks. Suaminya terus membujuk selama satu jam tanpa ancaman, sampai si istri lelah dan berkata \"ya sudah\". Bagaimana keadaan ini dinilai?",
+        "options": [
+          "Belum merupakan persetujuan, sehingga pasti masuk pasal perkosaan",
+          "Sudah merupakan persetujuan, karena tidak ada kekerasan atau ancaman",
+          "Belum merupakan persetujuan, walaupun mungkin tidak masuk pasal perkosaan",
+          "Sudah merupakan persetujuan, karena akhirnya kata setuju itu terucap"
+        ],
+        "answer_index": 2,
+        "explanation": "Ukuran persetujuan lebih luas daripada ukuran pasal pidana. Kata setuju karena lelah dibujuk belum berarti setuju, sedangkan pasal perkosaan berbicara tentang pemaksaan dengan kekerasan atau ancaman. Siapa pun yang mengalaminya tetap bisa mencari bantuan yang disebut di bab 4.",
+        "evidence_quote": "Meski begitu, kata setuju yang keluar karena takut dimarahi atau lelah dibujuk belum merupakan persetujuan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang perempuan tidak berdarah pada malam pertamanya. Keluarga suaminya lalu mempertanyakan masa lalunya. Apa yang bisa disimpulkan dari tidak adanya darah itu?",
+        "options": [
+          "Tubuhnya punya kelainan yang perlu diperiksakan ke bidan",
+          "Bentuk selaput daranya telah berubah sebelum malam itu",
+          "Riwayatnya belum jelas dan baru pasti setelah diperiksa dokter",
+          "Tidak ada kesimpulan apa pun tentang riwayat hubungan seksnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Banyak perempuan tidak berdarah saat pertama kali, dan bentuk selaput dara memang berbeda-beda sejak semula. Pemeriksaan dokter pun tidak bisa membuktikan pernah tidaknya seorang perempuan berhubungan seks.",
+        "evidence_quote": "Seprai yang bersih tidak membuktikan apa pun tentang masa lalu seseorang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah beberapa bulan hubungan seks terasa sakit bagi seorang istri, padahal pasangan ini sudah pelan-pelan dan memakai pelumas berbahan air. Apa langkah berikutnya?",
+        "options": [
+          "Memberi tubuh waktu untuk terbiasa, karena rasa sakit di awal akan hilang sendiri",
+          "Mengganti alat kontrasepsinya, karena rasa sakit yang menetap berasal dari sana",
+          "Memeriksakannya ke bidan atau dokter untuk mencari penyebabnya",
+          "Menunggu sampai 12 bulan, karena pada saat itulah pasangan perlu memeriksakan diri"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa sakit bisa datang dari beberapa sebab, misalnya infeksi. Ada juga kondisi bernama vaginismus yang bisa diobati. Batas 12 bulan dipakai untuk pasangan yang belum hamil, jadi tidak berlaku di sini. Rasa sakit tidak perlu ditahan demi pasangan.",
+        "evidence_quote": "Kalau sakitnya terus datang, periksakan ke bidan atau dokter.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Untuk pil kontrasepsi beredar dua angka pencegahan kehamilan dalam setahun, yaitu lebih dari 99 dan sekitar 91 dari 100 perempuan. Dari mana perbedaan itu datang?",
+        "options": [
+          "Yang lebih tinggi menghitung tahun pertama pemakaian, yang lebih rendah tahun-tahun berikutnya",
+          "Yang lebih tinggi menghitung pemakaian sempurna, yang lebih rendah pemakaian sehari-hari",
+          "Yang lebih tinggi menghitung pencegahan kehamilan, yang lebih rendah pencegahan infeksi menular",
+          "Yang lebih tinggi menghitung perempuan muda, yang lebih rendah perempuan yang pernah melahirkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Alat yang sama bekerja kurang baik ketika orang lupa, terlambat, atau salah memakainya. Angka pemakaian sehari-hari memasukkan keadaan itu, jadi lebih dekat dengan kehidupan di rumah. Pil sendiri tidak melindungi dari infeksi menular seksual.",
+        "evidence_quote": "Dalam pemakaian sehari-hari, ketika orang kadang lupa, angkanya 91.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri memakai IUD untuk mencegah kehamilan. Mereka juga ingin terlindung dari infeksi menular seksual. Apa yang perlu mereka lakukan?",
+        "options": [
+          "Memakai kondom juga, karena IUD tidak memberi perlindungan itu",
+          "Beralih ke implan, karena alat ini berada di luar rahim",
+          "Menambah suntik, karena kerjanya melengkapi alat di rahim",
+          "Meneruskan IUD saja, karena angka pencegahannya di atas 99"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka tinggi pada IUD, implan, dan suntik hanya berbicara tentang mencegah kehamilan. Di antara cara kontrasepsi yang dibahas, kondomlah yang sekaligus melindungi dari infeksi menular seksual, termasuk HIV. Bidan atau dokter dapat membantu menyusun pilihannya.",
+        "evidence_quote": "Dari semua cara itu, hanya kondom yang sekaligus melindungi dari infeksi menular seksual, termasuk HIV.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon istri menolak semua kontrasepsi karena takut menjadi mandul. Informasi mana yang bisa membantunya membedakan pilihan?",
+        "options": [
+          "Tubektomi menghentikan kesuburan sementara, sedangkan implan mengakhirinya",
+          "Pil dan IUD tidak membuat mandul, sedangkan tubektomi memang mengakhiri kesuburan",
+          "IUD dan implan mengakhiri kesuburan, sedangkan pil hanya menundanya sementara",
+          "Pil dan suntik membuat mandul bila dipakai lama, sedangkan IUD menjaga kesuburan"
+        ],
+        "answer_index": 1,
+        "explanation": "WHO menegaskan bahwa kontrasepsi modern tidak menyebabkan mandul. Sterilisasi seperti tubektomi dan vasektomi berbeda, karena dimaksudkan untuk selamanya. Cara itu cocok hanya bagi orang yang yakin tidak ingin punya anak lagi, dan perlu dibicarakan dengan dokter.",
+        "evidence_quote": "WHO juga menegaskan bahwa kontrasepsi modern tidak menyebabkan mandul. Sterilisasi berbeda, karena memang dimaksudkan mengakhiri kesuburan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ruang bidan, seorang suami meminta istrinya dipasangi implan. Istrinya terlihat ragu dan sulit bicara di depan suaminya. Bagaimana keputusan ini semestinya diambil?",
+        "options": [
+          "Istri yang memutuskan, dan ia boleh meminta waktu berbicara sendiri dengan bidan",
+          "Suami dan istri memutuskan bersama, dan implan dipasang bila salah satunya sudah yakin",
+          "Suami yang memutuskan, karena kontrasepsi menyangkut rencana seluruh keluarga",
+          "Bidan yang memutuskan, setelah menimbang riwayat kesehatan dan rencana punya anak"
+        ],
+        "answer_index": 0,
+        "explanation": "Rencananya dibicarakan berdua dan bidan memberi penjelasan, tetapi kata akhir ada pada orang yang tubuhnya memakai alat itu. Memaksa orang memakai kontrasepsi dengan ancaman atau tipuan adalah tindak pidana.",
+        "evidence_quote": "Keputusan akhir ada pada orang yang tubuhnya memakai alat itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang yang seiman ternyata memegang pendapat berbeda tentang boleh tidaknya sebuah cara kontrasepsi. Apa langkah yang disarankan untuk mereka?",
+        "options": [
+          "Menyerahkan soal keyakinan ini kepada bidan yang akan memasang alatnya",
+          "Mengikuti ringkasan ajaran di buku, karena isinya sudah mewakili umat seagama",
+          "Bertanya kepada pembina masing-masing, lalu memakai jawaban yang lebih banyak",
+          "Datang berdua kepada pembina agama supaya mendengar jawaban yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang seiman pun bisa memegang pendapat berbeda, dan ringkasan pendek tidak mewakili setiap umat. Mendengar penjelasan bersama membuat keduanya berangkat dari jawaban yang sama. Bidan menjawab sisi kesehatannya.",
+        "evidence_quote": "Bawalah pertanyaan kalian kepada pembina agama atau kepercayaan masing-masing, dan datanglah berdua supaya kalian mendengar jawaban yang sama.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Yang satu ingin punya anak, yang lain tidak. Mereka sudah memberi waktu dan menemui konselor, tetapi jawabannya tetap berlawanan. Sikap mana yang sesuai dengan keadaan mereka?",
+        "options": [
+          "Menikah sesuai rencana, lalu membahasnya lagi setelah setahun bersama",
+          "Mempertimbangkan untuk menunda atau tidak melanjutkan pernikahan",
+          "Menetapkan bahwa jawaban yang tidak ingin anak perlu diperbaiki dulu",
+          "Memakai kontrasepsi dulu sambil menunggu salah satu berubah pikiran"
+        ],
+        "answer_index": 1,
+        "explanation": "Ingin dan tidak ingin punya anak sama-sama boleh diucapkan. Orang memang bisa berubah pikiran, tetapi berharap pasangan berubah dengan sendirinya berarti memasuki pernikahan dengan pertanyaan yang belum terjawab.",
+        "evidence_quote": "Kalau jawaban kalian tetap berlawanan, menunda pernikahan boleh dipilih, begitu juga tidak melanjutkannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah 14 bulan sepasang suami istri berhubungan teratur tanpa kontrasepsi dan belum hamil. Keluarga meminta sang istri diperiksa lebih dulu. Apa saran yang lebih tepat?",
+        "options": [
+          "Istri datang lebih dulu, lalu suami menyusul kalau pemeriksaan istri tidak menemukan sebab",
+          "Berdua menunggu sampai 24 bulan, karena itulah batas yang disebut WHO sebagai infertilitas",
+          "Berdua datang sejak kunjungan pertama, karena penyebabnya bisa ada pada siapa pun",
+          "Suami datang lebih dulu, karena pemeriksaan laki-laki dapat menentukan perlu tidaknya istri datang"
+        ],
+        "answer_index": 2,
+        "explanation": "Datang berdua membuat tidak ada satu orang yang menanggung pertanyaan keluarga sendirian. Penyebabnya juga bisa tidak ditemukan. WHO memakai batas 12 bulan untuk infertilitas, sedangkan 24 bulan adalah saran jeda setelah melahirkan. Dokter bisa menyarankan periksa lebih awal.",
+        "evidence_quote": "Penyebabnya bisa ada pada laki-laki, perempuan, keduanya, atau tidak ditemukan.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/11_mengurus-surat-di-kua-atau-catatan-sipil.html": [
+      {
+        "question": "Sepasang suami istri sudah menerima buku nikah dari KUA. Seorang kerabat menyuruh mereka mengurus akta perkawinan di Disdukcapil juga. Apa yang sebenarnya perlu mereka lakukan?",
+        "options": [
+          "Melapor ke Disdukcapil dalam 60 hari supaya mendapat akta perkawinan",
+          "Menukar buku nikah itu dengan kutipan akta perkawinan di Disdukcapil",
+          "Meminta surat keterangan dari pemuka agama untuk dibawa ke Disdukcapil",
+          "Memeriksa KK dan KTP mereka, karena akta perkawinan itu tidak diperlukan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pasangan yang tercatat di KUA tidak perlu akta lagi dari Disdukcapil. Batas lapor 60 hari dan surat keterangan dari pemuka agama berlaku di jalur catatan sipil. Di jalur mana pun, pastikan status kawin sudah tertulis di KK dan KTP.",
+        "evidence_quote": "Pasangan yang tercatat di KUA tidak perlu akta lagi dari Disdukcapil.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang calon pengantin berusia 20 tahun. Ayahnya sudah meninggal dan ibunya masih ada. Izin apa yang ia perlukan untuk menikah?",
+        "options": [
+          "Dispensasi dari pengadilan atas permohonan ibunya",
+          "Cukup persetujuannya sendiri karena sudah lewat 19 tahun",
+          "Izin dari ibunya dan izin dari pamannya",
+          "Izin dari ibunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Umur 19 tahun adalah batas terendah untuk menikah, sedangkan izin orang tua masih diperlukan sampai umur 21 tahun. Bila satu orang tua sudah meninggal, izin dari yang masih hidup sudah cukup. Dispensasi pengadilan menyangkut calon yang belum 19 tahun.",
+        "evidence_quote": "Kalau salah satunya sudah meninggal, cukup izin dari yang masih hidup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena pindah tugas mendadak, sepasang calon pengantin memajukan akadnya menjadi enam hari kerja lagi. Mereka belum mendaftar di KUA. Apa yang perlu mereka siapkan?",
+        "options": [
+          "Surat dispensasi dari pengadilan dengan alasan yang sangat mendesak",
+          "Pendaftaran lewat SIMKAH, karena jalur daring tidak memakai tenggat",
+          "Surat dispensasi dari camat atau pernyataan bermeterai berisi alasannya",
+          "Pendaftaran sesudah akad, paling lambat tujuh hari kerja kemudian"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendaftaran KUA dibuka sampai 10 hari kerja sebelum akad, dan setelah lewat perlu surat tambahan. Dispensasi pengadilan menyangkut umur calon. Tujuh hari kerja sesudah akad adalah batas penyerahan buku nikah.",
+        "evidence_quote": "Lewat dari itu, kalian memerlukan surat dispensasi dari camat atau surat pernyataan bermeterai yang memuat alasannya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepasang calon pengantin sudah mendaftar lewat SIMKAH sebulan sebelum akad. Mereka bertanya kapan berkas aslinya paling lambat dibawa ke KUA. Jawaban mana yang tepat?",
+        "options": [
+          "Satu hari kerja sebelum akad",
+          "10 hari kerja sebelum akad",
+          "15 hari kerja sebelum akad",
+          "Hari akad, sebelum acara dimulai"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendaftar daring memakai batas 15 hari kerja, dan pendaftarannya gugur bila berkas asli terlambat. Batas 10 hari kerja berlaku untuk mendaftar. Satu hari kerja adalah batas melengkapi berkas yang kurang setelah pemeriksaan data.",
+        "evidence_quote": "Laman informasi Kementerian Agama meminta pendaftar daring membawa berkas asli paling lambat 15 hari kerja sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ayah kandung seorang calon pengantin perempuan ada di kota yang sama, tetapi ia menolak menikahkan putrinya. Apa yang terjadi selanjutnya di jalur KUA?",
+        "options": [
+          "Pengadilan memeriksa dulu penolakan tersebut",
+          "Ayah mewakilkan tugasnya di depan petugas dan dua saksi",
+          "Camat menerbitkan surat dispensasi sebagai pengganti wali",
+          "Wali hakim langsung menggantikannya pada hari akad"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau wali menolak menikahkan, pengadilan memeriksa penolakan itu lebih dulu. Keadaan ini berbeda dari wali yang tidak ada atau tidak diketahui keberadaannya, yang tugasnya diambil wali hakim. Wali yang berhalangan dapat mewakilkan tugasnya di hadapan petugas dengan dua saksi.",
+        "evidence_quote": "Kalau wali menolak menikahkan, pengadilan memeriksa penolakan itu lebih dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalian merencanakan akad di rumah pada hari Minggu. Lewat pesan pribadi, seseorang yang mengaku petugas KUA meminta Rp600.000 dibayar ke QRIS yang ia kirim. Bagaimana menanggapinya?",
+        "options": [
+          "Mengabaikan QRIS itu, lalu menyetor sendiri ke kas negara lewat kanal resmi",
+          "Menolak membayar apa pun, karena biaya akad di mana pun ditetapkan Rp0",
+          "Membayar lewat QRIS itu, karena jumlahnya sesuai dengan biaya akad di luar kantor",
+          "Meminta nomor rekening petugasnya, karena transfer bank bisa dilacak"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlahnya memang cocok dengan biaya akad di luar kantor, sehingga pesan itu tampak meyakinkan. Kementerian Agama mengingatkan warga agar tidak membayar lewat pesan pribadi, rekening, dompet digital, atau QRIS dari orang yang mengaku petugas. Biaya Rp0 berlaku untuk akad di KUA pada hari dan jam kerja.",
+        "evidence_quote": "Kalian menyetornya sendiri ke kas negara lewat bank, kantor pos, atau kanal pembayaran resmi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang pengantin sudah menjalani upacara agama tiga bulan lalu, tetapi belum melapor ke Disdukcapil. Apa akibat yang mungkin mereka hadapi saat melapor?",
+        "options": [
+          "Kewajiban mengikuti bimbingan perkawinan di KUA lebih dulu",
+          "Denda administratif karena melewati batas 60 hari",
+          "Pengulangan upacara agama di hadapan petugas Disdukcapil",
+          "Pembatalan perkawinan karena sahnya bergantung pada laporan"
+        ],
+        "answer_index": 1,
+        "explanation": "Terlambat melapor dapat berujung denda administratif. Sahnya perkawinan mengikuti hukum agama dan kepercayaan masing-masing, dan setiap perkawinan dicatat. Akta perkawinan menjadi bukti untuk urusan sesudahnya, dari KK baru sampai akta kelahiran anak.",
+        "evidence_quote": "Terlambat melapor dapat berujung denda administratif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua penghayat kepercayaan ingin menikah di hadapan pemuka penghayat dan mencatatkannya di Disdukcapil. Hal apa yang perlu mereka pastikan lebih dulu?",
+        "options": [
+          "Apakah camat setempat bisa menandatangani surat perkawinannya",
+          "Apakah organisasi penghayat mereka sudah terdaftar di kementerian",
+          "Apakah KUA di kecamatan mereka bersedia mencatat perkawinannya",
+          "Apakah pengadilan sudah mengeluarkan penetapan untuk perkawinannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemuka yang menikahkan perlu berasal dari organisasi terdaftar, dan dialah yang menandatangani surat perkawinan untuk dibawa ke Disdukcapil. Setelah itu berlaku batas 60 hari yang sama dengan pasangan lain di jalur catatan sipil.",
+        "evidence_quote": "Penghayat kepercayaan menikah di hadapan pemuka penghayat dari organisasi yang terdaftar di kementerian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang calon pengantin berencana melapor ke Disdukcapil sesudah pemberkatan. Belakangan, gereja mereka meminta bukti bahwa permohonan sipilnya sudah diajukan sebelum pemberkatan. Apa yang bisa mencegah kejutan seperti ini?",
+        "options": [
+          "Melapor pada hari ke-60 sesudah pemberkatan, supaya semua surat lengkap",
+          "Memakai urutan umum dari Disdukcapil sebagai pegangan untuk semua gereja",
+          "Menghubungi rumah ibadah dan Disdukcapil sejak awal persiapan",
+          "Mendaftar di SIMKAH sejak awal, supaya bukti sipilnya lebih cepat terbit"
+        ],
+        "answer_index": 2,
+        "explanation": "Di jalur catatan sipil, laporan dilakukan sesudah upacara, tetapi ada gereja yang meminta bukti bahwa permohonannya sudah diajukan sebelumnya. Jadi aturan rumah ibadah perlu ditanyakan bersamaan dengan aturan kantornya. SIMKAH adalah layanan untuk pendaftaran di KUA.",
+        "evidence_quote": "Ada gereja yang meminta bukti bahwa permohonan sipil sudah diajukan sebelum pemberkatan, jadi hubungi rumah ibadah dan Disdukcapil sejak awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang kekasih berbeda agama membaca bahwa undang-undang tahun 2006 memuat pencatatan perkawinan beda agama lewat penetapan pengadilan. Mengapa per Desember 2026 jalan itu praktis tertutup?",
+        "options": [
+          "Pemerintah memindahkan pencatatan semacam itu dari pengadilan ke Disdukcapil",
+          "Pengadilan hanya menerima permohonan dari penganut kepercayaan yang terdaftar",
+          "Mahkamah Konstitusi mencabut ketentuan tentang pencatatan itu dari undang-undang",
+          "Mahkamah Agung meminta pengadilan tidak mengabulkan permohonan semacam itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketentuannya masih termuat dalam undang-undang tahun 2006, tetapi sejak Juli 2023 pengadilan diminta tidak mengabulkannya. Mahkamah Konstitusi menolak permohonan yang menguji syarat sah menurut agama. Tanyakan artinya bagi kalian langsung ke Disdukcapil dan pemuka agama masing-masing sebelum memilih tanggal.",
+        "evidence_quote": "Sejak 17 Juli 2023, Mahkamah Agung meminta pengadilan tidak mengabulkan permohonan semacam itu.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/12_hubungan-kalian-setelah-bayi-lahir.html": [
+      {
+        "question": "Tiga bulan setelah bayi lahir, seorang ayah berkata, \"Kita sama-sama kurang tidur, jadi keadaan kita setara.\" Apa yang ditunjukkan data rata-rata orang tua di Jerman tentang anggapan ini?",
+        "options": [
+          "Ibu kehilangan tidur saat hamil, lalu ayah sesudah kelahiran",
+          "Ibu kehilangan tidur jauh lebih banyak daripada ayah",
+          "Ayah kehilangan tidur lebih banyak karena tetap harus bekerja",
+          "Ibu dan ayah kehilangan tidur kira-kira sama banyaknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Rata-rata ibu tidur sekitar satu jam lebih sedikit dibanding sebelum hamil, sedangkan ayah sekitar 13 menit. Selisih ini perlu diucapkan, sebab tanpa itu yang satu mudah merasa sendirian dan yang lain merasa disalahkan. Malam di rumahmu sendiri bisa berbeda dari rata-rata.",
+        "evidence_quote": "ibu rata-rata tidur sekitar satu jam lebih sedikit dibanding sebelum hamil, sedangkan ayah kehilangan sekitar 13 menit",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sepasang calon orang tua membaca bahwa kepuasan pada hubungan cenderung turun setelah bayi lahir. Kesimpulan mana yang paling sesuai dengan penelitian itu?",
+        "options": [
+          "Arah hubungan mereka sendiri belum bisa diramalkan dari angka rata-rata itu",
+          "Hubungan mereka akan turun tajam, karena puluhan penelitian menemukan arah yang sama",
+          "Penurunannya khusus menimpa orang tua, karena pasangan tanpa bayi tetap stabil",
+          "Kepuasan mereka akan pulih sendiri begitu bayi melewati umur satu tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Rata-ratanya memang turun, tetapi jauh dari runtuh, dan sebagian orang tua malah lebih puas. Pasangan tanpa bayi juga mengalami penurunan yang lebih kecil. Ciri-ciri yang diteliti hanya sedikit membantu meramalkan keadaan tiap pasangan.",
+        "evidence_quote": "Ciri-ciri yang diteliti hanya sedikit membantu meramalkannya, jadi masa depanmu tidak bisa dibaca dari angka ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ibu bekerja mendapat tambahan cuti tiga bulan karena komplikasi, dengan surat dokter. Bagaimana upahnya selama enam bulan cuti menurut UU Nomor 4 Tahun 2024?",
+        "options": [
+          "Penuh pada bulan pertama sampai keenam, karena ada surat dokter",
+          "Penuh pada bulan pertama sampai ketiga, lalu 75% pada tiga bulan terakhir",
+          "Penuh pada bulan pertama sampai keempat, lalu 75% pada dua bulan terakhir",
+          "Penuh pada bulan pertama sampai ketiga, lalu tanpa upah selama tambahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga bulan pertama dibayar penuh, dan bulan keempat ikut dibayar penuh bila tambahan cuti diberikan. Upahnya baru turun menjadi 75% pada bulan kelima dan keenam. Mengetahui pola ini membantu keluarga menghitung uang selama cuti.",
+        "evidence_quote": "Kalau tambahan itu diberikan, bulan keempat masih dibayar penuh, lalu bulan kelima dan keenam 75%.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan swasta sedang menyiapkan cuti untuk mendampingi istrinya melahirkan. Hal apa yang perlu ia tanyakan ke kantor karena pasal tentang cuti suami tidak menyebutkannya?",
+        "options": [
+          "Apa saja yang perlu ia kerjakan selama cuti itu",
+          "Apakah cutinya bisa ditambah lewat kesepakatan",
+          "Apakah ia berhak atas dua hari pada masa persalinan",
+          "Siapa yang membayar upahnya selama cuti itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua hari cuti, kemungkinan menambahnya, dan tugas suami selama cuti sudah tertulis dalam undang-undang. Soal siapa yang membayar tidak disebut dalam pasal cuti suami, sehingga lebih baik ditanyakan jauh hari.",
+        "evidence_quote": "Pasal tentang cuti suami tidak menyebut siapa yang membayar, jadi tanyakan ke kantor jauh hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kelahiran, keluarga menawarkan perawatan adat selama empat puluh hari. Mereka akan memasak dan mencuci, menaruh bara di bawah tempat tidur ibu, dan melarang beberapa makanan. Bagaimana menyikapinya?",
+        "options": [
+          "Terima bantuan rumahnya, tolak baranya, dan tanyakan pantangannya kepada bidan",
+          "Terima bantuan rumah dan pantangannya, lalu tanyakan baranya kepada bidan",
+          "Tolak semuanya, karena perawatan adat lebih banyak membawa risiko bagi ibu",
+          "Terima semuanya, karena para ibu dalam penelitian mensyukuri perawatan adat"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu tradisi bisa memuat bagian yang menolong sekaligus bagian yang berisiko, jadi tiap bagian dinilai sendiri. Yang disyukuri para ibu adalah bantuan di dapur, cucian, dan bayi. Menaruh bara di bawah tempat tidur berisiko dan jangan dilakukan. Soal pantangan makan, tanyakan kepada bidan.",
+        "evidence_quote": "Terimalah bantuan dan waktu istirahatnya, dan jangan menaruh bara di bawah tempat tidur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebulan setelah melahirkan, sepasang suami istri sama-sama siap berhubungan seks lagi. Mereka merasa belum perlu memikirkan kontrasepsi karena haid istri belum kembali. Apa yang perlu mereka ketahui?",
+        "options": [
+          "Kehamilan baru mungkin terjadi setelah jeda 24 bulan",
+          "Kehamilan baru mungkin terjadi setelah haid pertama",
+          "Kehamilan baru mungkin terjadi setelah masa nifas selesai",
+          "Kehamilan sudah mungkin terjadi pada saat itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Kehamilan sudah mungkin terjadi sekitar tiga minggu setelah melahirkan, sebelum haid kembali, jadi kontrasepsi lebih baik dibicarakan sebelum bayi lahir. Soal waktu berhubungan seks, artikel Kementerian Kesehatan menganjurkan menunggu nifas selesai, biasanya sekitar enam minggu. Tanyakan keadaanmu kepada bidan.",
+        "evidence_quote": "Kehamilan baru sudah mungkin terjadi sekitar tiga minggu setelah melahirkan, sebelum haid kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga minggu setelah melahirkan, seorang ibu masih sangat sedih hampir setiap hari, hilang semangat, dan takut tidak menjadi ibu yang baik. Apa yang sebaiknya dilakukan orang di dekatnya?",
+        "options": [
+          "Meyakinkannya bahwa perasaan itu lewat dalam dua minggu",
+          "Menemaninya ke bidan, dokter, puskesmas, atau psikolog",
+          "Memastikan dulu apakah ini baby blues atau depresi",
+          "Meringankan pekerjaannya sampai empat puluh hari lewat"
+        ],
+        "answer_index": 1,
+        "explanation": "Baby blues biasanya lewat dalam dua minggu, sedangkan kesedihan ini sudah lebih lama. Keluarga tidak perlu menentukan sendiri namanya, karena penilaian itu tugas tenaga kesehatan. Ketakutannya tidak membuktikan apa pun tentang dirinya sebagai ibu, dan keadaan ini bisa ditangani.",
+        "evidence_quote": "Kalau rasa murung bertahan dua minggu atau lebih, pada ibu maupun ayah, datanglah ke bidan, dokter, puskesmas, atau psikolog.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman berkata bahwa hanya ibu yang perlu ditanya kabarnya setelah bayi lahir, sebab depresi sesudah kelahiran berkaitan dengan proses melahirkan. Apa yang ditunjukkan gabungan 74 studi?",
+        "options": [
+          "Ayah lebih banyak mengalami depresi daripada ibu pada tahun pertama kelahiran",
+          "Ayah bisa mengalami murung singkat, tetapi depresi hanya ditemukan pada ibu",
+          "Ayah bisa mengalami depresi, tetapi hanya bila istrinya mengalaminya lebih dulu",
+          "Ayah juga bisa mengalami depresi, dari masa hamil sampai setahun setelah kelahiran"
+        ],
+        "answer_index": 3,
+        "explanation": "Gabungan studi itu menemukan depresi pada sekitar 8 dari 100 ayah. Karena itu kedua orang tua sama-sama perlu ditanya kabarnya. Ayah yang murung dua minggu atau lebih juga dianjurkan menemui tenaga kesehatan.",
+        "evidence_quote": "menemukan depresi pada sekitar 8 dari 100 ayah, dari masa hamil sampai setahun setelah kelahiran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepuluh hari setelah melahirkan, seorang ibu sakit kepala dengan pandangan kabur. Ia tidak demam dan tidak mengalami perdarahan. Apa yang perlu dilakukan keluarganya?",
+        "options": [
+          "Membawanya segera ke puskesmas atau rumah sakit",
+          "Memantau dua hari sambil menunggu tanda lain muncul",
+          "Menghubungi Healing119 untuk meminta penilaian awal",
+          "Mencatatnya untuk pemeriksaan nifas berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Sakit kepala dengan pandangan kabur termasuk tanda bahaya pada masa nifas, dan satu tanda saja sudah cukup untuk berangkat. Tidak perlu menunggu demam atau perdarahan. Healing119 adalah layanan kesehatan jiwa.",
+        "evidence_quote": "Bawa ia segera ke puskesmas atau rumah sakit kalau ada satu saja dari tanda ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Malam hari, seorang ibu baru berkata bahwa muncul pikiran untuk menyakiti diri. Suaminya menelepon layanan kesehatan jiwa 119, tetapi sambungannya tidak masuk. Apa yang perlu ia lakukan?",
+        "options": [
+          "Tetap bersamanya dan terus menelepon sampai petugas layanan memberi arahan",
+          "Tetap bersamanya malam itu, lalu mengantarnya ke psikolog keesokan paginya",
+          "Tetap bersamanya dan berangkat ke fasilitas kesehatan terdekat saat itu juga",
+          "Meminta seorang kerabat berjaga, lalu mendaftarkannya lewat laman healing119"
+        ],
+        "answer_index": 2,
+        "explanation": "Pikiran untuk menyakiti diri atau bayi perlu pertolongan segera, dan sambungan yang gagal tidak boleh menunda keberangkatan. Jangan tinggalkan orang itu sendirian. Kalau kamu atau orang di dekatmu mengalaminya, cari bantuan sekarang juga, dan bantuan itu tersedia.",
+        "evidence_quote": "Bila sambungannya tidak masuk dalam keadaan darurat, langsung berangkat ke fasilitas kesehatan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_menjadi-orang-tua-yang-sepaham.html": [
+      {
+        "question": "Seorang ibu melarang anaknya makan permen sebelum makan siang. Ayahnya merasa larangan itu terlalu ketat, dan anak mereka sedang menunggu jawabannya. Apa yang sebaiknya dilakukan sang ayah?",
+        "options": [
+          "Mengikuti larangan itu seterusnya tanpa mengungkapkan keberatannya",
+          "Menyatakan keberatannya di depan anak supaya semua pendapat terdengar",
+          "Menjaga larangan itu dulu, lalu membahasnya berdua dengan istrinya",
+          "Memberi satu permen, lalu menjelaskan alasannya kepada istrinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang tua boleh berbeda pendapat, dan perbedaannya bisa dibahas tanpa anak. Membatalkan larangan di depan anak menggerus dukungan kepada pasangan, sekalipun alasannya disampaikan kemudian. Memendam keberatan membuat kesepakatan tidak pernah dibicarakan.",
+        "evidence_quote": "Selama belum sepakat, kalian masih bisa menjaga keputusan yang sudah telanjur diucapkan, lalu membahasnya berdua.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangan pertama membagi tugas mengasuh tepat separuh-separuh, dan salah satunya sering kesal. Pasangan kedua membaginya enam puluh dan empat puluh, dan tidak ada yang keberatan. Menurut kerangka coparenting (pengasuhan bersama), pembagian mana yang lebih mendukung kerja sama mereka?",
+        "options": [
+          "Pasangan kedua, karena tugas mengasuh lebih baik dipegang satu orang",
+          "Pasangan pertama, karena jumlah tugas yang sama persis lebih berpengaruh",
+          "Pasangan kedua, karena rasa puas atas pembagian lebih berpengaruh",
+          "Pasangan pertama, karena rasa adil akan menyusul setelah jumlahnya sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerangka ini menaruh bobot lebih besar pada rasa puas masing-masing daripada hitungan yang sama persis. Jadi pembicaraan tentang tugas perlu menanyakan perasaan kedua pihak, sebab angka yang seimbang belum menjawabnya.",
+        "evidence_quote": "Rasa puas masing-masing terhadap pembagian itu lebih berpengaruh daripada jumlah yang persis sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena marah, seorang ayah menyuruh anaknya berdiri di luar rumah saat hujan petir. Sang ibu sebenarnya tidak ingin mendebat suaminya di depan anak. Apa yang sebaiknya ia lakukan?",
+        "options": [
+          "Menjaga keputusan itu dulu, lalu membahasnya setelah anak tidur",
+          "Menghentikan hukuman itu saat itu juga",
+          "Meminta suaminya memperpendek hukuman, lalu menyepakati batasnya",
+          "Menunggu hukumannya selesai, lalu menenangkan anaknya di kamar"
+        ],
+        "answer_index": 1,
+        "explanation": "Janji menjaga keputusan pasangan punya pengecualian, yaitu ketika keputusannya menyakiti atau membahayakan anak. Keselamatan anak didahulukan, dan pembicaraan berdua bisa menyusul. Kalau ada anak yang sedang dalam bahaya, polisi bisa dihubungi di 110.",
+        "evidence_quote": "Pengecualiannya adalah keputusan yang menyakiti atau membahayakan anak. Yang itu dihentikan saat itu juga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Iklan kelas calon orang tua berkata, \"Terbukti memperbaiki kerja sama mengasuh.\" Rujukannya adalah penelitian pada 399 pasangan di Amerika Serikat. Catatan mana yang jujur tentang hasil penelitian itu?",
+        "options": [
+          "Perbaikannya terlihat di rekaman video, sedangkan peserta sendiri tidak merasakannya",
+          "Perbaikannya terlihat di rekaman video, sedangkan laporan kekerasan fisik malah bertambah",
+          "Perbaikannya dirasakan oleh peserta, sedangkan pembagian kelompoknya tidak dilakukan acak",
+          "Perbaikannya dirasakan oleh peserta, sedangkan rekaman videonya tidak menunjukkan apa pun"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam rekaman video, peserta kelas terlihat lebih hangat bekerja sama, dan mereka melaporkan lebih sedikit kekerasan fisik. Namun mereka sendiri tidak merasa kerja samanya membaik. Salah satu penelitinya juga memiliki perusahaan yang menjual program itu, jadi hasilnya perlu dibaca hati-hati.",
+        "evidence_quote": "Peserta kelas sendiri tidak merasa kerja sama mereka membaik, dan kepuasan pada hubungannya malah sedikit lebih rendah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Salah satu orang tua jarang memegang bayinya dan merasa canggung. Cara mana yang memberinya kesempatan untuk menjadi terampil?",
+        "options": [
+          "Memberinya tugas rumah lain sampai bayinya lebih mudah diajak bermain",
+          "Memberinya waktu berdua saja dengan bayi, tanpa terus dikoreksi",
+          "Mendampinginya setiap kali, supaya kekeliruannya segera dibetulkan",
+          "Memintanya mengamati dulu sampai gerakan pasangannya bisa ia tiru"
+        ],
+        "answer_index": 1,
+        "explanation": "Keterampilan mengasuh tumbuh dari kesempatan memegang bayi sendiri. Koreksi setiap menit terdengar menolong, padahal ruang untuk belajar jadi hilang. Mengalihkannya ke tugas lain membuatnya makin jarang bersama bayi.",
+        "evidence_quote": "Siapa pun yang lebih jarang memegang bayi perlu waktu berdua saja dengannya, tanpa dikoreksi setiap menit.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Gabungan 75 studi menemukan bahwa memukul anak berkaitan dengan lebih banyak masalah perilaku. Bagaimana temuan itu dibaca dengan hati-hati?",
+        "options": [
+          "Kaitannya ada, dan arah sebab akibatnya tidak selalu jelas",
+          "Kaitannya kecil sampai sedang, dan hanya muncul pada pukulan dengan alat",
+          "Kaitannya kecil sampai sedang, sehingga pukulan ringan tergolong aman",
+          "Kaitannya ada, dan pukulan terbukti menjadi satu-satunya penyebabnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua hal yang berkaitan belum menunjukkan mana sebab dan mana akibat. Kehati-hatian ini tidak membuat pukulan jadi aman. WHO menyimpulkan bahwa hukuman fisik merugikan anak dan tidak bermanfaat, dan hukum Indonesia melarang kekerasan terhadap anak.",
+        "evidence_quote": "Kaitannya kecil sampai sedang, dan perilaku anak juga bisa memancing pukulan, sehingga arah sebab akibatnya tidak selalu jelas.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang ayah sendirian di rumah. Anaknya menangis lama dan kemarahannya mulai memuncak. Tindakan mana yang sesuai dengan kesepakatan mengasuh tanpa memukul?",
+        "options": [
+          "Terus menggendong anak sampai tangisnya berhenti, lalu beristirahat",
+          "Menegur anak dengan suara keras sekali saja, lalu memeluknya",
+          "Menelepon istrinya supaya pulang, dan menahan marah sampai ia tiba",
+          "Memastikan anak di tempat aman, lalu mengambil jarak sebentar"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengambil jarak sebentar memberi waktu untuk tenang, dengan syarat anak sudah berada di tempat aman. Kalau ada pasangan di rumah, cukup minta gantian. Kalau marah seperti ini sering datang, meminta bantuan soal pengasuhan adalah hal biasa.",
+        "evidence_quote": "Kalau sedang sendirian, pastikan anak berada di tempat aman, lalu ambil jarak sebentar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak berumur 20 bulan menonton video pilihan orang tuanya selama 40 menit sehari, sendirian, sementara orang tuanya memasak. Bagaimana keadaan ini dibandingkan dengan saran Buku KIA?",
+        "options": [
+          "Lamanya melewati batas, walaupun tontonannya sudah dipilih",
+          "Lamanya masuk batas, dan pilihan orang tua sudah mencukupi",
+          "Lamanya masuk batas, dan yang kurang adalah pendampingan",
+          "Umurnya masih terlalu muda untuk tontonan selain panggilan video"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk umur 18 sampai 24 bulan, tontonan dipilih dan ditemani, paling lama satu jam sehari. Aturan yang hanya membolehkan panggilan video berlaku sebelum umur 18 bulan. Memilihkan video baru memenuhi sebagian sarannya.",
+        "evidence_quote": "Pada umur 18 sampai 24 bulan, tontonannya dipilih dan ditemani, paling lama satu jam sehari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang orang tua baru saja punya bayi, tetapi mereka tidak punya bukti pernikahan. Apa yang sebaiknya mereka lakukan untuk akta kelahiran anaknya?",
+        "options": [
+          "Melapor tanpa menyebut bahwa bukti itu tidak ada",
+          "Mengurusnya di KUA sebagai pengganti Disdukcapil",
+          "Menunda laporan sampai bukti pernikahan mereka terbit",
+          "Bertanya ke Disdukcapil tentang syarat pengganti bukti itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Anak tetap berhak atas akta kelahiran, juga ketika orang tuanya tidak punya bukti pernikahan. Laporan kelahiran punya batas 60 hari, jadi menunggu bisa membuatnya terlambat. Aktanya diurus di Disdukcapil dan gratis.",
+        "evidence_quote": "Kalau tidak punya bukti pernikahan, tanyakan syarat penggantinya, karena anak tetap berhak atas akta kelahiran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mengisi lembar kesepakatan sebelum menikah, sepasang kekasih yang merasa aman satu sama lain belum sepakat soal tempat tinggal. Apa yang mereka tulis di baris itu?",
+        "options": [
+          "Pendapat orang yang paling yakin",
+          "Tanggal untuk membicarakannya lagi",
+          "Dua pendapat itu sebagai kesepakatan sementara",
+          "Tanda coret, karena belum ada kesepakatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap baris diisi satu kalimat yang disetujui berdua, jadi pendapat sepihak belum memenuhi syaratnya. Baris dicoret hanya kalau memang tidak berlaku. Tanggal membuat pembicaraan itu punya kelanjutan.",
+        "evidence_quote": "Kalau belum sepakat, tulis tanggal untuk membicarakannya lagi.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
