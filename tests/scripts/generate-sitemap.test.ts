@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { premiumSlugs } from "../../functions/lib/premium";
 import * as sitemap from "../../scripts/generate-sitemap";
 
-const { generateSitemap } = sitemap;
+const { generateSitemap, robotsTxt } = sitemap;
 
 describe("Generate Sitemap (scripts/generate-sitemap.ts)", () => {
   const rootDir = process.cwd();
@@ -55,6 +55,7 @@ describe("Generate Sitemap (scripts/generate-sitemap.ts)", () => {
 
       expect(robotsContent).toContain("User-agent: *");
       expect(robotsContent).toContain("Sitemap: https://dawnbook.belajarcarabelajar.com/sitemap.xml");
+      expect(robotsContent).toBe(robotsTxt("https://dawnbook.belajarcarabelajar.com"));
     } finally {
       await rm(testBookDir, { recursive: true, force: true });
     }
@@ -62,6 +63,34 @@ describe("Generate Sitemap (scripts/generate-sitemap.ts)", () => {
 });
 
 const BASE = "https://dawnbook.belajarcarabelajar.com";
+
+/** Rules of the group a crawler obeys: the one naming it, else "*" (RFC 9309, one agent per group here). */
+function rulesFor(agent: string): string[] {
+  const groups = robotsTxt(BASE)
+    .split(/\n\s*\n/)
+    .map((block) => block.split("\n").filter((line) => line && !line.startsWith("#")));
+  const find = (name: string) =>
+    groups.find((lines) => lines[0]?.toLowerCase() === `user-agent: ${name.toLowerCase()}`);
+  return (find(agent) ?? find("*") ?? []).slice(1);
+}
+
+describe("robotsTxt", () => {
+  test.each(["meta-webindexer", "meta-externalagent", "GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot"])(
+    "%s may read the site but not the login pages",
+    (agent) => {
+      expect(rulesFor(agent)).toEqual(["Allow: /", "Disallow: /sign-in", "Disallow: /login/"]);
+    },
+  );
+
+  // /sign-in carries noindex: a search engine must be able to fetch it to see that.
+  test.each(["Googlebot", "Bingbot", "Google-Extended"])("%s keeps full access", (agent) => {
+    expect(rulesFor(agent)).toEqual(["Allow: /"]);
+  });
+
+  test("never disallows /api/, which the hub needs while Google renders it", () => {
+    expect(robotsTxt(BASE)).not.toContain("Disallow: /api");
+  });
+});
 
 function urlBlock(xml: string, loc: string): string {
   const match = new RegExp(`<url>\\s*<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>[\\s\\S]*?</url>`).exec(xml);

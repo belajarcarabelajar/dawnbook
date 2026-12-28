@@ -16,6 +16,38 @@ export interface SitemapOptions {
   lastmods?: Map<string, string>;
 }
 
+/** Crawlers that may read the public pages but have nothing to do on the login pages. */
+const NO_LOGIN_CRAWLERS = [
+  "GPTBot",
+  "ChatGPT-User",
+  "PerplexityBot",
+  "ClaudeBot",
+  "meta-webindexer",
+  "meta-externalagent",
+];
+
+/**
+ * robots.txt. A crawler obeys only the group that names it, so the login rules
+ * are repeated per group. "*" stays open: /sign-in carries noindex, and a search
+ * engine sees that only when it may fetch the page. Never disallow /api/
+ * (docs/rules/indexing.md).
+ */
+export function robotsTxt(baseUrl: string): string {
+  const crawlers = NO_LOGIN_CRAWLERS.map(
+    (agent) => `User-agent: ${agent}\nAllow: /\nDisallow: /sign-in\nDisallow: /login/\n`,
+  );
+  return `User-agent: *
+Allow: /
+
+# AI and Meta crawlers: every public page, no login pages
+${crawlers.join("\n")}
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: ${baseUrl}/sitemap.xml
+`;
+}
+
 const DATE_LINE = /^\d{4}-\d{2}-\d{2}$/;
 
 /**
@@ -195,28 +227,7 @@ ${entries
   await writeFile(join(outputDir, "sitemap.xml"), sitemapContent);
   console.log("✅ sitemap.xml generated with", entries.length, "URLs.");
 
-  const robotsContent = `User-agent: *
-Allow: /
-
-# AI Search Crawlers & LLM Indexers
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-Sitemap: ${baseUrl}/sitemap.xml
-`;
-  await writeFile(join(outputDir, "robots.txt"), robotsContent);
+  await writeFile(join(outputDir, "robots.txt"), robotsTxt(baseUrl));
   console.log("✅ robots.txt generated with AI crawler permissions.");
 }
 
