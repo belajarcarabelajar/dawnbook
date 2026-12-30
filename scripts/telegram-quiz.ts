@@ -9,10 +9,10 @@
  *   bun run scripts/telegram-quiz.ts init [--dry-run] | run [--dry-run] | status |
  *     preview --chat <id> | pause [--reason <text>] | resume [--sent | --not-sent]
  */
-import { readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { homedir } from "node:os";
 import { join } from "node:path";
-import { SITE_URL, chapterUrl } from "./announce-new-books";
+import { SITE_URL, chapterUrl, readJson } from "./announce-new-books";
 import { desktopNotify, parseArgs, pauseOrResume } from "./broadcast-old-books";
 import { sendPoll } from "./broadcast/poll";
 import { describeStatus, runOnce } from "./broadcast/run";
@@ -23,7 +23,7 @@ const USAGE =
   "usage: telegram-quiz.ts init [--dry-run] | run [--dry-run] | status | preview --chat <id> | " +
   "pause [--reason <text>] | resume [--sent | --not-sent]";
 
-interface QuizPick { book: string; chapter: string; index: number; starts: string }
+interface QuizPick { book: string; chapter: string; index: number; starts: string; hash: string }
 interface PollPick { question: string; options: string[]; multiple: boolean }
 interface Picks { startsOn: string; quizzes: QuizPick[]; polls: PollPick[] }
 interface Question { question: string; options: string[]; answer_index: number; explanation: string }
@@ -35,30 +35,40 @@ function checkLimits(where: string, question: string, options: string[], explana
   if (explanation.length > 200) throw new Error(`${where}: explanation is ${explanation.length} characters, Telegram allows 200`);
 }
 
-async function readJson<T>(path: string): Promise<T> {
-  return JSON.parse(await readFile(path, "utf8")) as T;
+/** Ties an approval to the exact question, options, answer and explanation. */
+export function questionHash(q: Question): string {
+  return createHash("sha256").update(JSON.stringify([q.question, q.options, q.answer_index, q.explanation])).digest("hex").slice(0, 12);
 }
 
 async function quizItem(rootDir: string, premium: Set<string>, pick: QuizPick): Promise<QueueItem> {
   const where = `${pick.book} ${pick.chapter} #${pick.index}`;
   if (premium.has(pick.book)) throw new Error(`${where}: premium books stay out of the group`);
-  const bank = await readJson<{ chapters: Record<string, Question[]> }>(join(rootDir, "data", "quiz", `${pick.book}.json`));
+  const bank = (await readJson(join(rootDir, "data", "quiz", `${pick.book}.json`))) as { chapters: Record<string, Question[]> };
   const q = bank.chapters[pick.chapter]?.[pick.index];
   if (!q) throw new Error(`${where}: no such question`);
-  if (!q.question.startsWith(pick.starts)) throw new Error(`${where}: the question changed since it was picked`);
+  if (questionHash(q) !== pick.hash) throw new Error(`${where}: the question changed since it was approved (hash ${questionHash(q)})`);
   if (!q.options[q.answer_index]) throw new Error(`${where}: no right answer`);
   checkLimits(where, q.question, q.options, q.explanation);
   return {
     slug: `${pick.book}/${pick.chapter}#${pick.index}`,
     text: [q.question, ...q.options.map((o, i) => `${i === q.answer_index ? "*" : "-"} ${o}`), `> ${q.explanation}`].join("\n"),
-    url: chapterUrl(pick.book, pick.chapter.replace(/\.html$/, "")),
-    poll: { kind: "quiz", question: q.question, options: q.options, correct: q.answer_index, explanation: q.explanation, button: "Baca babnya" },
+    // Chapters after the first need a sign-in and answer 401, so the link check reads the open book page.
+    url: `${SITE_URL}/books/${pick.book}/`,
+    poll: {
+      kind: "quiz",
+      question: q.question,
+      options: q.options,
+      correct: q.answer_index,
+      explanation: q.explanation,
+      button: { text: "Baca babnya", url: chapterUrl(pick.book, pick.chapter.replace(/\.html$/, "")) },
+    },
   };
 }
 
 async function buildQueue(rootDir: string): Promise<{ startsOn: string; queue: QueueItem[] }> {
-  const picks = await readJson<Picks>(join(rootDir, "data", "telegram-quiz.json"));
-  const premium = new Set(Object.keys((await readJson<{ books: object }>(join(rootDir, "data", "premium-books.json"))).books));
+  const picks = (await readJson(join(rootDir, "data", "telegram-quiz.json"))) as Picks;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(picks.startsOn ?? "")) throw new Error("startsOn must be a date like 2027-01-04");
+  const premium = new Set(Object.keys(((await readJson(join(rootDir, "data", "premium-books.json"))) as { books: object }).books));
   const queue: QueueItem[] = [];
   for (const pick of picks.quizzes) queue.push(await quizItem(rootDir, premium, pick));
   picks.polls.forEach((p, i) => {
@@ -82,9 +92,17 @@ function pickForDay(state: BroadcastState, nowMs: number): QueueItem | undefined
   return state.queue.find((q) => q.poll?.kind === kind && !sent.has(q.slug));
 }
 
-function voterLines(state: BroadcastState): string[] {
+function resultLines(state: BroadcastState): string[] {
   const question = new Map(state.queue.map((q) => [q.slug, q.poll?.question]));
-  return state.sent.filter((s) => typeof s.voters === "number").map((s) => `${s.voters} penjawab: ${question.get(s.slug)}`);
+  return state.sent.map((s) => {
+    const result =
+      typeof s.voters === "number"
+        ? `${s.voters} penjawab`
+        : s.voters === null || s.messageId === null
+          ? "jumlah tidak tercatat, lihat di grup"
+          : "masih terbuka";
+    return `${result}: ${question.get(s.slug)}`;
+  });
 }
 
 type Deps = Partial<{ rootDir: string; stateDir: string; envFile: string; now: () => number; fetch: typeof fetch;
@@ -97,12 +115,13 @@ export async function main(argv: string[], deps: Deps = {}): Promise<number> {
   const now = deps.now ?? Date.now;
   const fetchImpl = deps.fetch ?? fetch;
   const log = deps.log ?? console.log;
-  const notify = deps.notify ?? desktopNotify;
+  const notify = deps.notify ?? ((text: string) => desktopNotify(text, "Dawnbook kuis"));
   try {
     if (argv[0] === "preview") {
-      const { token, chatId } = await readTelegramEnv(envFile);
-      if (argv.length !== 3 || argv[1] !== "--chat" || argv[2] === chatId) {
-        log(`preview needs a chat other than the group\n${USAGE}`);
+      const { token } = await readTelegramEnv(envFile);
+      if (argv.length !== 3 || argv[1] !== "--chat" || !/^[1-9]\d*$/.test(argv[2])) {
+        // Telegram group ids are negative.
+        log(`preview needs the numeric id of a private chat\n${USAGE}`);
         return 2;
       }
       if (!token) throw new Error("TELEGRAM_BOT_TOKEN is not set");
@@ -140,7 +159,7 @@ export async function main(argv: string[], deps: Deps = {}): Promise<number> {
     }
     if (args.command === "status") {
       const state = await readState(stateDir);
-      log(state ? [describeStatus(state), ...voterLines(state)].join("\n") : "belum di-init");
+      log(state ? [describeStatus(state), ...resultLines(state)].join("\n") : "belum di-init");
       return state ? 0 : 1;
     }
     return await pauseOrResume(args, stateDir, log, nowIso);

@@ -15,14 +15,14 @@ const DAY = 86_400_000;
 const QUIZ: QueueItem = {
   slug: "buku-a/01_satu#3",
   text: "Berapa 1 + 1?",
-  url: "https://dawnbook.example.test/books/buku-a/content/01_satu",
+  url: "https://dawnbook.example.test/books/buku-a/",
   poll: {
     kind: "quiz",
     question: "Berapa 1 + 1?",
     options: ["1", "2", "3", "4"],
     correct: 1,
     explanation: "Satu ditambah satu adalah dua.",
-    button: "Baca babnya",
+    button: { text: "Baca babnya", url: "https://dawnbook.example.test/books/buku-a/content/07_tujuh" },
   },
 };
 const POLL: QueueItem = {
@@ -56,16 +56,24 @@ const OK_SEND: Answer = { status: 200, body: { ok: true, result: { message_id: 7
 const OK_STOP: Answer = { status: 200, body: { ok: true, result: { total_voter_count: 42 } } };
 const REFUSED: Answer = { status: 400, body: { ok: false, description: "poll has already been closed " + TOKEN } };
 
-async function run(now: number, answers: { send?: Answer; stop?: Answer; dryRun?: boolean } = {}) {
+async function run(now: number, answers: { send?: Answer; stop?: Answer; dryRun?: boolean; wakesAt?: number } = {}) {
+  let clock = now;
+  let gets = 0;
   const posts: { method: string; body: any }[] = [];
   const logs: string[] = [];
   const notes: string[] = [];
   const code = await runOnce({
-    stateDir, envFile, now: () => now, dryRun: answers.dryRun, sleep: async () => {},
+    stateDir, envFile, now: () => clock, dryRun: answers.dryRun,
+    sleep: async () => {
+      clock = answers.wakesAt ?? clock;
+    },
     log: (t) => logs.push(t), notify: (t) => notes.push(t),
     fetch: (async (input: string | URL | Request, init?: RequestInit) => {
       const url = input.toString();
-      if (!url.startsWith(API)) return new Response("ok", { status: 200 });
+      if (!url.startsWith(API)) {
+        if (answers.wakesAt && gets++ === 0) throw new TypeError("fetch failed");
+        return new Response("ok", { status: 200 });
+      }
       const method = url.slice(API.length);
       posts.push({ method, body: JSON.parse(String(init?.body)) });
       const answer = method === "stopPoll" ? (answers.stop ?? OK_STOP) : (answers.send ?? OK_SEND);
@@ -87,7 +95,7 @@ describe("poll items", () => {
         chat_id: CHAT, type: "quiz", is_anonymous: true, question: "Berapa 1 + 1?",
         options: [{ text: "1" }, { text: "2" }, { text: "3" }, { text: "4" }],
         correct_option_ids: [1], explanation: "Satu ditambah satu adalah dua.",
-        reply_markup: { inline_keyboard: [[{ text: "Baca babnya", url: QUIZ.url }]] },
+        reply_markup: { inline_keyboard: [[{ text: "Baca babnya", url: "https://dawnbook.example.test/books/buku-a/content/07_tujuh" }]] },
       },
     }]);
     expect((await readState(stateDir))?.sent).toEqual([{ slug: QUIZ.slug, at: "2027-01-04T12:00:00.000Z", messageId: 7 }]);
@@ -100,6 +108,16 @@ describe("poll items", () => {
       chat_id: CHAT, type: "regular", is_anonymous: true, question: "Baca kapan?",
       options: [{ text: "Pagi" }, { text: "Malam" }], allows_multiple_answers: true,
     });
+  });
+
+  test("a laptop that sleeps through the link check never sends late", async () => {
+    const saturday = MON + 5 * DAY;
+    await writeState(stateDir, state());
+    const sunday = await run(saturday, { wakesAt: saturday + 13 * 3_600_000 });
+    const sameNight = await run(saturday, { wakesAt: saturday + 3 * 3_600_000 });
+    const nextEvening = await run(saturday, { wakesAt: saturday + DAY });
+    expect([sunday, sameNight, nextEvening].map((r) => [r.code, r.posts.length])).toEqual([[0, 0], [0, 0], [0, 0]]);
+    expect(await readState(stateDir)).toEqual(state());
   });
 
   test("pauses after a refused send, hides the token and does not try again", async () => {
@@ -125,7 +143,10 @@ describe("closing polls", () => {
     await writeState(stateDir, state({ sent: [sentQuiz] }));
     const r = await run(MON + 3 * DAY);
     expect(r.posts.map((p) => p.method)).toEqual(["stopPoll", "sendPoll"]);
-    expect(r.posts[0].body).toEqual({ chat_id: CHAT, message_id: 7 });
+    expect(r.posts[0].body).toEqual({
+      chat_id: CHAT, message_id: 7,
+      reply_markup: { inline_keyboard: [[{ text: "Baca babnya", url: "https://dawnbook.example.test/books/buku-a/content/07_tujuh" }]] },
+    });
     expect((await readState(stateDir))?.sent[0]).toEqual({ ...sentQuiz, voters: 42 });
     expect((await run(MON + 3 * DAY + 3_600_000)).posts).toEqual([]);
   });
@@ -151,6 +172,12 @@ describe("closing polls", () => {
     expect((await readState(stateDir))?.sent[0]).toEqual(sentQuiz);
     const later = await run(MON + 3 * DAY + 3_600_000);
     expect(later.posts.map((p) => p.method)).toEqual(["stopPoll"]);
+  });
+
+  test("a rejected token at close time keeps the poll waiting for a count", async () => {
+    await writeState(stateDir, state({ sent: [sentQuiz] }));
+    await run(MON + 3 * DAY, { stop: { status: 401, body: { ok: false, description: "Unauthorized" } } });
+    expect((await readState(stateDir))?.sent[0]).toEqual(sentQuiz);
   });
 
   test("a dry run closes and sends nothing", async () => {

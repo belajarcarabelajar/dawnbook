@@ -57,8 +57,8 @@ function messageOf(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
 }
 
-export function desktopNotify(text: string): void {
-  Bun.spawnSync(["notify-send", "-u", "critical", "-a", "Dawnbook broadcast", "Dawnbook broadcast", text]);
+export function desktopNotify(text: string, title = "Dawnbook broadcast"): void {
+  Bun.spawnSync(["notify-send", "-u", "critical", "-a", title, title, text]);
 }
 
 async function liveManifest(fetchImpl: typeof fetch): Promise<unknown> {

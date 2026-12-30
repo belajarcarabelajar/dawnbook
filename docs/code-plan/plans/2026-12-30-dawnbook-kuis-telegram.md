@@ -119,8 +119,8 @@ flowchart LR
 - [ ] AC-1: a quiz item is sent as one anonymous Telegram quiz with the right answer, its explanation and a button to its chapter.
 - [ ] AC-2: a quiz is never sent on a Sunday and a Sunday poll never on another day; a missed day moves nothing onto the wrong weekday.
 - [ ] AC-3: a failed or unclear send pauses the job and is never retried, as in the old-book broadcast.
-- [ ] AC-4: a poll older than three days is closed and its number of voters is stored; a failed close never blocks the next post.
-- [ ] AC-5: `init` refuses a question over Telegram's limits (question 300, option 100, explanation 200 characters), a premium book, and an unknown reference.
+- [ ] AC-4: a poll older than three days is closed and its number of voters is stored; a failed close never blocks the next post. An item without a message id is shown as not counted.
+- [ ] AC-5: `init` refuses a question over Telegram's limits (question 300, option 100, explanation 200 characters), a premium book, an unknown reference, and a question that changed after the approval.
 - [ ] AC-6: every old-book broadcast test still passes.
 - [ ] AC-7: an empty queue notifies once and sends nothing more.
 - [ ] AC-8: sections 28 and 33 of `GEMINI.md` state the exception and the kill switch.
@@ -137,6 +137,8 @@ flowchart LR
 | AC-9 | T4 | `bun run scripts/telegram-quiz.ts status` | owner sees both messages |
 
 **Assumptions & Open Questions:** questions stay private on the website (section 33), but the group may show those named in `data/telegram-quiz.json`; the owner accepted this when choosing the plan. `data/quiz` is already readable in this public repository, which is reported to the owner and not changed here. The private chat for T4 is asked for at T4.
+
+The button opens a chapter that needs a sign-in for 10 of the 12 quizzes, so the link check reads the open book page (found by a live check on 2026-12-30).
 
 **Dependencies & Impact:** `scripts/broadcast/{state,run}.ts` gain optional fields; the old broadcast is finished and its timer disabled.
 
@@ -172,5 +174,5 @@ flowchart LR
 
 ### Task T5: Enable the timer (terminal)
 
-- [ ] Step 1: after the merge and the owner's approval, run init, install the units and enable the timer
+- [ ] Step 1: after the merge and the owner's approval, run init, install the units with the local healthchecks.io drop-in, resume that check, and enable the timer
 - [ ] Step 2: check the first post on 2027-01-04

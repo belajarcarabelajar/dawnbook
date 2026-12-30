@@ -29,7 +29,7 @@ import {
 export const WINDOW_FIRST_HOUR = 19;
 export const WINDOW_LAST_HOUR = 21;
 export const NETWORK_RETRY_MS = 30_000;
-// 20 s link check, 30 s wait, 20 s link check and 20 s send stay under the
+// 20 s poll close, 20 s link check, 30 s wait, 20 s link check and 20 s send stay under the
 // unit's TimeoutStartSec=120.
 const LINK_TIMEOUT_MS = 20_000;
 
@@ -97,6 +97,10 @@ export async function runOnce(deps: RunDeps): Promise<number> {
   }
 }
 
+function inWindow(hour: number): boolean {
+  return hour >= WINDOW_FIRST_HOUR && hour <= WINDOW_LAST_HOUR;
+}
+
 async function closeDuePoll(
   deps: RunDeps,
   say: (text: string) => void,
@@ -109,7 +113,7 @@ async function closeDuePoll(
   if (!token || !chatId) return state;
   secret.token = token;
   try {
-    const voters = await closePoll(token, chatId, due.messageId!, deps.fetch);
+    const voters = await closePoll(token, chatId, due.messageId!, state.queue.find((q) => q.slug === due.slug)!, deps.fetch);
     const next = { ...state, sent: state.sent.map((s) => (s === due ? { ...s, voters } : s)) };
     await writeState(deps.stateDir, next);
     say(voters === null ? `Telegram refused to close ${due.slug}` : `closed ${due.slug}: ${voters} voters`);
@@ -149,7 +153,7 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
   }
 
   const today = wibClock(deps.now());
-  if (today.hour < WINDOW_FIRST_HOUR || today.hour > WINDOW_LAST_HOUR) {
+  if (!inWindow(today.hour)) {
     say(`outside the window (WIB hour ${today.hour})`);
     return 0;
   }
@@ -161,7 +165,7 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
 
   if (!nextItem(state)) {
     if (state.doneNotifiedAt) {
-      say("every old book has been sent");
+      say("everything has been sent");
       return 0;
     }
     await save({ ...state, doneNotifiedAt: nowIso() });
@@ -191,6 +195,12 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
     return 0;
   }
 
+  // The laptop may have slept during the link check.
+  const sendClock = wibClock(deps.now());
+  if (sendClock.date !== today.date || !inWindow(sendClock.hour)) {
+    say("the window closed during the link check");
+    return 0;
+  }
   const at = nowIso();
   await writeState(stateDir, { ...state, inFlight: { slug: item.slug, at } });
   let messageId: number | null;

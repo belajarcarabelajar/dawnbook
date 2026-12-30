@@ -79,6 +79,7 @@ export async function readBookInfo(rootDir: string, slug: string): Promise<BookI
   };
 }
 
+/** Telegram answered 400: this request can never succeed as it is. */
 export class TelegramRefusal extends Error {}
 
 export async function callTelegram(
@@ -106,7 +107,7 @@ export async function callTelegram(
   };
   if (!res.ok || !body.ok) {
     const reason = redact(`Telegram ${res.status}: ${body.description ?? "no description"}`);
-    throw res.status >= 400 && res.status < 500 && res.status !== 429 ? new TelegramRefusal(reason) : new Error(reason);
+    throw res.status === 400 ? new TelegramRefusal(reason) : new Error(reason);
   }
   return body.result ?? {};
 }
@@ -148,7 +149,7 @@ function parseArgs(argv: string[]): Options | string {
   return opts;
 }
 
-async function readJson(path: string): Promise<unknown> {
+export async function readJson(path: string): Promise<unknown> {
   return JSON.parse(await readFile(path, "utf8"));
 }
 

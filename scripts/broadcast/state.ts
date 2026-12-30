@@ -20,7 +20,7 @@ export interface PollSpec {
   correct?: number;
   explanation?: string;
   multiple?: boolean;
-  button?: string;
+  button?: { text: string; url: string };
 }
 export interface QueueItem { slug: string; text: string; url: string; poll?: PollSpec }
 // voters: set once the poll is closed; null means Telegram refused to close it.
