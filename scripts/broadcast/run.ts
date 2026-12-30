@@ -9,8 +9,13 @@
  * With `dryRun` the run writes no state, sends no notification and posts nothing.
  * A link check that gets no HTTP answer at all (the network is not up yet after
  * a resume) is tried once more after NETWORK_RETRY_MS; the send is never retried.
+ *
+ * The group quiz (scripts/telegram-quiz.ts) uses the same run with its own state,
+ * names and choice of the next item. Each run closes at most one poll that has been
+ * open for three days, which keeps the whole run under the unit's 120 s.
  */
 import { sendMessage } from "../announce-new-books";
+import { closePoll, duePoll, sendPoll } from "./poll";
 import {
   acquireLock,
   readState,
@@ -37,7 +42,13 @@ export interface RunDeps {
   log: (text: string) => void;
   dryRun?: boolean;
   sleep?: (ms: number) => Promise<void>;
+  name?: string;
+  label?: string;
+  doneText?: string;
+  pick?: (state: BroadcastState, nowMs: number) => QueueItem | undefined;
 }
+
+const DEFAULT_LABEL = "Dawnbook broadcast";
 
 function messageOf(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
@@ -65,7 +76,7 @@ async function linkStatus(deps: RunDeps, say: (text: string) => void, url: strin
 }
 
 export async function runOnce(deps: RunDeps): Promise<number> {
-  const say = (text: string) => deps.log(`broadcast-old-books: ${text}`);
+  const say = (text: string) => deps.log(`${deps.name ?? "broadcast-old-books"}: ${text}`);
   const secret = { token: "" };
   const redact = (text: string) => (secret.token ? text.split(secret.token).join("<token>") : text);
   let release: (() => void) | null = null;
@@ -79,15 +90,39 @@ export async function runOnce(deps: RunDeps): Promise<number> {
   } catch (err) {
     const message = redact(messageOf(err));
     say(`unexpected error: ${message}`);
-    if (!deps.dryRun) deps.notify(`Dawnbook broadcast gagal: ${message}`);
+    if (!deps.dryRun) deps.notify(`${deps.label ?? DEFAULT_LABEL} gagal: ${message}`);
     return 1;
   } finally {
     release?.();
   }
 }
 
+async function closeDuePoll(
+  deps: RunDeps,
+  say: (text: string) => void,
+  secret: { token: string },
+  state: BroadcastState,
+): Promise<BroadcastState> {
+  const due = duePoll(state, deps.now());
+  if (!due) return state;
+  const { token, chatId } = await readTelegramEnv(deps.envFile);
+  if (!token || !chatId) return state;
+  secret.token = token;
+  try {
+    const voters = await closePoll(token, chatId, due.messageId!, deps.fetch);
+    const next = { ...state, sent: state.sent.map((s) => (s === due ? { ...s, voters } : s)) };
+    await writeState(deps.stateDir, next);
+    say(voters === null ? `Telegram refused to close ${due.slug}` : `closed ${due.slug}: ${voters} voters`);
+    return next;
+  } catch (err) {
+    say(`could not close ${due.slug}: ${messageOf(err).split(token).join("<token>")}`);
+    return state;
+  }
+}
+
 async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { token: string }): Promise<number> {
   const { stateDir, dryRun } = deps;
+  const label = deps.label ?? DEFAULT_LABEL;
   const nowIso = () => new Date(deps.now()).toISOString();
   const alert = (text: string) => {
     say(`${dryRun ? "would notify" : "notify"}: ${text}`);
@@ -97,9 +132,9 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
     if (!dryRun) await writeState(stateDir, next);
   };
 
-  const state = await readState(stateDir);
+  let state = await readState(stateDir);
   if (!state) {
-    alert("Dawnbook broadcast belum di-init. Jalankan: bun run scripts/broadcast-old-books.ts init");
+    alert(`${label} belum di-init. Jalankan: bun run scripts/${deps.name ?? "broadcast-old-books"}.ts init`);
     return 1;
   }
   if (state.paused) {
@@ -109,7 +144,7 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
   if (state.inFlight) {
     const slug = state.inFlight.slug;
     await save({ ...state, inFlight: null, paused: { reason: "status kirim tidak pasti", at: state.inFlight.at, attempt: slug } });
-    alert(`Dawnbook broadcast di-pause: status kirim ${slug} tidak pasti. Cek grup, lalu resume --sent atau --not-sent.`);
+    alert(`${label} di-pause: status kirim ${slug} tidak pasti. Cek grup, lalu resume --sent atau --not-sent.`);
     return 1;
   }
 
@@ -118,19 +153,24 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
     say(`outside the window (WIB hour ${today.hour})`);
     return 0;
   }
+  if (!dryRun) state = await closeDuePoll(deps, say, secret, state);
   if (state.sent.some((s) => wibClock(Date.parse(s.at)).date === today.date)) {
     say(`already sent on ${today.date} WIB`);
     return 0;
   }
 
-  const item = nextItem(state);
-  if (!item) {
+  if (!nextItem(state)) {
     if (state.doneNotifiedAt) {
       say("every old book has been sent");
       return 0;
     }
     await save({ ...state, doneNotifiedAt: nowIso() });
-    alert("Semua buku lama Dawnbook sudah dikirim ke grup. Broadcast berhenti.");
+    alert(deps.doneText ?? "Semua buku lama Dawnbook sudah dikirim ke grup. Broadcast berhenti.");
+    return 0;
+  }
+  const item = (deps.pick ?? nextItem)(state, deps.now());
+  if (!item) {
+    say("nothing planned for today");
     return 0;
   }
 
@@ -143,7 +183,7 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
 
   const status = await linkStatus(deps, say, item.url);
   if (status !== 200) {
-    alert(`Dawnbook broadcast: tautan ${item.slug} membalas ${status}, tidak dikirim.`);
+    alert(`${label}: tautan ${item.slug} membalas ${status}, tidak dikirim.`);
     return 1;
   }
   if (dryRun) {
@@ -155,11 +195,13 @@ async function guardedRun(deps: RunDeps, say: (text: string) => void, secret: { 
   await writeState(stateDir, { ...state, inFlight: { slug: item.slug, at } });
   let messageId: number | null;
   try {
-    messageId = await sendMessage(token, chatId, item.text, deps.fetch);
+    messageId = item.poll
+      ? await sendPoll(token, chatId, item, deps.fetch)
+      : await sendMessage(token, chatId, item.text, deps.fetch);
   } catch (err) {
     const reason = messageOf(err).split(token).join("<token>");
     await writeState(stateDir, { ...state, inFlight: null, paused: { reason, at, attempt: item.slug } });
-    alert(`Dawnbook broadcast di-pause: kirim ${item.slug} gagal (${reason}). Cek grup, lalu resume --sent atau --not-sent.`);
+    alert(`${label} di-pause: kirim ${item.slug} gagal (${reason}). Cek grup, lalu resume --sent atau --not-sent.`);
     return 1;
   }
   await writeState(stateDir, { ...state, inFlight: null, sent: [...state.sent, { slug: item.slug, at, messageId }] });

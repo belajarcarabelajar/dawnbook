@@ -1,0 +1,21 @@
+# Dawnbook group quiz: one run of `scripts/telegram-quiz.ts run`, which posts at
+# most one quiz (Monday to Saturday) or poll (Sunday) to the Dawnbook Telegram
+# group (GEMINI.md section 28, "Group quiz"). Started by dawnbook-kuis.timer; the
+# brakes live in the script.
+#
+# Install (enabling the timer is a separate owner decision, after `init`):
+#   cp ~/Proyek/dawnbook/scripts/systemd/dawnbook-kuis.service ~/Proyek/dawnbook/scripts/systemd/dawnbook-kuis.timer ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now dawnbook-kuis.timer
+#
+# Revert (the state in ~/.local/state/dawnbook-kuis/ is removed separately):
+#   systemctl --user disable --now dawnbook-kuis.timer && rm ~/.config/systemd/user/dawnbook-kuis.service ~/.config/systemd/user/dawnbook-kuis.timer && systemctl --user daemon-reload
+#
+# Logs: journalctl --user -u dawnbook-kuis
+
+[Unit]
+Description=Dawnbook group quiz on Telegram (one run)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Proyek/dawnbook
+ExecStart=%h/.bun/bin/bun run scripts/telegram-quiz.ts run
+TimeoutStartSec=120

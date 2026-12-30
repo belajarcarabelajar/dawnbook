@@ -14,6 +14,20 @@ Moved verbatim from `GEMINI.md` on 2026-11-15, when the always-loaded instructio
 - **Exit codes, notifications and logs:** 0 means nothing is needed, 1 means attention is needed and shows in `systemctl --user --failed`, 2 is a usage error. Notifications are `notify-send` desktop messages in Indonesian; the log is `journalctl --user -u dawnbook-broadcast`.
 - **Install, kill switch and revert:** enabling the timer is a separate owner decision, taken after `init`: `cp ~/Proyek/dawnbook/scripts/systemd/dawnbook-broadcast.service ~/Proyek/dawnbook/scripts/systemd/dawnbook-broadcast.timer ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now dawnbook-broadcast.timer`. Kill switch: `systemctl --user disable --now dawnbook-broadcast.timer`; `pause` also stops it, and so does removing either Telegram key, though that silences local new-book announcements too. Revert of the broadcast alone: the kill switch, then `rm ~/.config/systemd/user/dawnbook-broadcast.service ~/.config/systemd/user/dawnbook-broadcast.timer && systemctl --user daemon-reload`, delete `~/.local/state/dawnbook-broadcast/`, and revert its pull request.
 
+## Group quiz (added 2026-12-30)
+
+Members of the group cannot write messages (`can_send_messages` is `false`), so votes and reactions are how they take part. The owner chose one quiz a day from Monday to Saturday and one poll on Sunday, as a trial from 2027-01-04 to 2027-01-17.
+
+- **Content:** `data/telegram-quiz.json` names each quiz question by book, chapter and index, with the first characters of its text, and holds the poll texts. The owner approves every line before it is added. `init` reads the questions from `data/quiz` and refuses a premium book, a question that changed since it was picked, and anything over Telegram's limits (question 300, option 100, explanation 200 characters). An over-long explanation means another question; never shorten one by script.
+- **Choice of question:** it has to make sense to someone who has not read the chapter.
+- **When it runs:** `dawnbook-kuis.timer` starts it at 19.00, 20.00 and 21.00 WIB on the owner's laptop. Sunday takes the next poll and every other day the next quiz, so a missed day delays an item and never moves it to the wrong kind of day. Nothing is sent before `startsOn`.
+- **Brakes:** those of the old-book broadcast above, because it is the same guarded run (`scripts/broadcast/run.ts`) with its own state in `~/.local/state/dawnbook-kuis/`.
+- **Results:** a poll is closed once it has been open for three days, at most one per run, and its number of voters is stored. `status` prints them. A close that Telegram refuses is not repeated.
+- **Commands** (from the repo root, `bun run scripts/telegram-quiz.ts <command>`): `init [--dry-run]`, `run [--dry-run]`, `status`, `pause`, `resume`, and `preview --chat <id>`, which sends the first quiz and the first poll to a private chat and refuses the group.
+- **A new batch:** wait until `status` shows everything sent and closed, move the old state folder aside, change `data/telegram-quiz.json` with the owner's approval, then run `init`.
+- **Monitoring:** the healthchecks.io project is full, so the installed unit pings the check of the finished broadcast (`dawnbook-broadcast`), which has the same schedule.
+- **Install, kill switch and revert:** header of `scripts/systemd/dawnbook-kuis.service`.
+
 ## Moved from section 28 on 2026-12-18 (new-book announcement)
 
 Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.

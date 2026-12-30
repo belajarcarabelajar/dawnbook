@@ -34,7 +34,7 @@ const FLAGS: Record<string, string[]> = {
 interface Args { command: string; dryRun: boolean; manifest?: string; reason?: string; sent: boolean; notSent: boolean }
 type Log = (text: string) => void;
 
-function parseArgs(argv: string[]): Args | string {
+export function parseArgs(argv: string[]): Args | string {
   const [command, ...rest] = argv;
   if (!command || !Object.hasOwn(FLAGS, command)) return `unknown command: ${command ?? "(none)"}`;
   const args: Args = { command, dryRun: false, sent: false, notSent: false };
@@ -57,7 +57,7 @@ function messageOf(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
 }
 
-function desktopNotify(text: string): void {
+export function desktopNotify(text: string): void {
   Bun.spawnSync(["notify-send", "-u", "critical", "-a", "Dawnbook broadcast", "Dawnbook broadcast", text]);
 }
 
@@ -91,7 +91,7 @@ async function init(args: Args, rootDir: string, stateDir: string, fetchImpl: ty
   return 0;
 }
 
-async function pauseOrResume(args: Args, stateDir: string, log: Log, nowIso: string) {
+export async function pauseOrResume(args: Args, stateDir: string, log: Log, nowIso: string) {
   const release = acquireLock(stateDir);
   if (!release) {
     log("a run is in progress, try again");

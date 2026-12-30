@@ -13,8 +13,18 @@ import { open, readFile, rename } from "node:fs/promises";
 import { homedir } from "node:os";
 import { join } from "node:path";
 
-export interface QueueItem { slug: string; text: string; url: string }
-export interface SentItem { slug: string; at: string; messageId: number | null }
+export interface PollSpec {
+  kind: "quiz" | "poll";
+  question: string;
+  options: string[];
+  correct?: number;
+  explanation?: string;
+  multiple?: boolean;
+  button?: string;
+}
+export interface QueueItem { slug: string; text: string; url: string; poll?: PollSpec }
+// voters: set once the poll is closed; null means Telegram refused to close it.
+export interface SentItem { slug: string; at: string; messageId: number | null; voters?: number | null }
 export interface Pause { reason: string; at: string; attempt: string | null }
 export interface BroadcastState {
   version: 1;
@@ -24,6 +34,7 @@ export interface BroadcastState {
   inFlight: { slug: string; at: string } | null;
   paused: Pause | null;
   doneNotifiedAt: string | null;
+  startsOn?: string;
 }
 
 export const DEFAULT_STATE_DIR = join(homedir(), ".local", "state", "dawnbook-broadcast");

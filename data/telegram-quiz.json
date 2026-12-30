@@ -1,0 +1,101 @@
+{
+  "startsOn": "2027-01-04",
+  "quizzes": [
+    {
+      "book": "quarter-life-crisis",
+      "chapter": "content/07_kemandirian-finansial-dan-tekanan-ekonomi.html",
+      "index": 3,
+      "starts": "Seseorang punya tagihan paylater Rp2.000"
+    },
+    {
+      "book": "metakognisi",
+      "chapter": "content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar.html",
+      "index": 1,
+      "starts": "\"Aku akan menulis tiga halaman draf lapo"
+    },
+    {
+      "book": "nudge-theory",
+      "chapter": "content/09_struktur-insentif-dan-salience-membuat-yang-penting-menjadi-terlihat.html",
+      "index": 7,
+      "starts": "Langganan setahun seharga Rp600.000 dipo"
+    },
+    {
+      "book": "bias-kognitif",
+      "chapter": "content/11_dampak-bias-dalam-pengambilan-keputusan.html",
+      "index": 9,
+      "starts": "Dalam rapat panitia, seorang anggota men"
+    },
+    {
+      "book": "saat-dia-suka-tapi-kamu-tidak",
+      "chapter": "content/04_pujian-yang-membuat-canggung.html",
+      "index": 8,
+      "starts": "\"Desain postermu keren! Besok makan mala"
+    },
+    {
+      "book": "sejarah-evolusi-drama-korea",
+      "chapter": "content/05_gelombang-hallyu-pertama-ledakan-di-asia-awal-2000-an.html",
+      "index": 7,
+      "starts": "Pada awal 2000-an, stasiun televisi swas"
+    },
+    {
+      "book": "neuroplastisitas-dalam-belajar",
+      "chapter": "content/01_pengantar-neuroplastisitas-keajaiban-otak-yang-ter.html",
+      "index": 0,
+      "starts": "Otak disebut plastis. Benda mana yang pe"
+    },
+    {
+      "book": "resiliensi-dan-ketangguhan",
+      "chapter": "content/03_kecerdasan-emosional-dalam-krisis-menavigasi-badai-tanpa-kehilangan-arah.html",
+      "index": 6,
+      "starts": "Situasi mana yang paling cocok ditangani"
+    },
+    {
+      "book": "digital-minimalisme",
+      "chapter": "content/05_prinsip-optimalisasi-penggunaan-alat-seni-menajamk.html",
+      "index": 5,
+      "starts": "Seseorang membersihkan layar utama ponse"
+    },
+    {
+      "book": "neurobiologi-motivasi-dopamin",
+      "chapter": "content/11_membangun-fondasi-dopamin.html",
+      "index": 6,
+      "starts": "Setelah rutin terkena cahaya pagi, kantu"
+    },
+    {
+      "book": "pengaruh-uang-terhadap-kebahagiaan",
+      "chapter": "content/05_paradoks-easterlin-negara-kaya-belum-tentu-bahagia.html",
+      "index": 2,
+      "starts": "Di stadion, satu penonton berdiri dan me"
+    },
+    {
+      "book": "gegar-budaya",
+      "chapter": "content/01_pengantar-gegar-budaya.html",
+      "index": 6,
+      "starts": "Di hari pertamanya, seorang mahasiswa pe"
+    }
+  ],
+  "polls": [
+    {
+      "question": "Buku Dawnbook berikutnya enaknya bahas apa? (boleh pilih lebih dari satu)",
+      "options": [
+        "Belajar bahasa asing",
+        "Mengatur waktu kuliah",
+        "Bicara di depan umum",
+        "Membaca jurnal ilmiah",
+        "Pengaruh media sosial"
+      ],
+      "multiple": true
+    },
+    {
+      "question": "Biasanya kamu baca Dawnbook kapan?",
+      "options": [
+        "Pagi",
+        "Siang atau sore",
+        "Malam",
+        "Akhir pekan saja",
+        "Belum pernah baca"
+      ],
+      "multiple": false
+    }
+  ]
+}

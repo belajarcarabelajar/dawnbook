@@ -79,19 +79,21 @@ export async function readBookInfo(rootDir: string, slug: string): Promise<BookI
   };
 }
 
-export async function sendMessage(
+export class TelegramRefusal extends Error {}
+
+export async function callTelegram(
   token: string,
-  chatId: string,
-  text: string,
+  method: string,
+  payload: Record<string, unknown>,
   fetchImpl: typeof fetch,
-): Promise<number | null> {
+): Promise<Record<string, unknown>> {
   const redact = (s: string) => s.split(token).join("<token>");
   let res: Response;
   try {
-    res = await fetchImpl(`https://api.telegram.org/bot${token}/sendMessage`, {
+    res = await fetchImpl(`https://api.telegram.org/bot${token}/${method}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ chat_id: chatId, text }),
+      body: JSON.stringify(payload),
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     });
   } catch (err) {
@@ -100,13 +102,26 @@ export async function sendMessage(
   const body = (await res.json().catch(() => ({}))) as {
     ok?: boolean;
     description?: string;
-    result?: { message_id?: unknown };
+    result?: Record<string, unknown>;
   };
   if (!res.ok || !body.ok) {
-    throw new Error(redact(`Telegram ${res.status}: ${body.description ?? "no description"}`));
+    const reason = redact(`Telegram ${res.status}: ${body.description ?? "no description"}`);
+    throw res.status >= 400 && res.status < 500 && res.status !== 429 ? new TelegramRefusal(reason) : new Error(reason);
   }
-  const id = body.result?.message_id;
-  return typeof id === "number" ? id : null;
+  return body.result ?? {};
+}
+
+export function messageIdOf(result: Record<string, unknown>): number | null {
+  return typeof result.message_id === "number" ? result.message_id : null;
+}
+
+export async function sendMessage(
+  token: string,
+  chatId: string,
+  text: string,
+  fetchImpl: typeof fetch,
+): Promise<number | null> {
+  return messageIdOf(await callTelegram(token, "sendMessage", { chat_id: chatId, text }, fetchImpl));
 }
 
 interface Options {
