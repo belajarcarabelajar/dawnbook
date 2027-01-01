@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-26-tautan-antarbuku
-status: Verification
+status: Complete
 version: 1
 runner_contract: true
 defaults:
@@ -79,3 +79,10 @@ flowchart LR
 - [x] Step 3: Run the guard test and the content gates (guard, quiz data, structure, voice, headings, embeds: exit 0)
 - [x] Step 4: Compare the stripped text with `origin/main` (123 files, no difference)
 - [x] Step 5: Commit and open the pull request
+
+## Closed (2027-01-02)
+
+Closed by the owner after an audit of the open plans.
+
+- Delivered in pull request #353 (0ee166b6), with `tests/books/cross-book-links.test.ts`.
+- No test was run again for this note.
